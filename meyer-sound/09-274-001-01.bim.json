@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-274-001-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.274.001.01",
+ "name": "Meyer Sound 09.274.001.01",
+ "description": "Ultra-compact installation loudspeaker using Meyer Sound IntelligentDC technology. 48 VDC power and balanced audio delivered via PHOENIX 5-pin input. UL & CE listed. M8 mounting points.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHOENIX 5-pin INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "48VDC IN (via PHOENIX 5-pin)",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sbrc",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SBRC",
+ "name": "Shure SBRC",
+ "description": "Rack-mount battery charging station for Shure SB900-series rechargeable batteries with modular charging bays and network monitoring via Shure Wireless Workbench.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

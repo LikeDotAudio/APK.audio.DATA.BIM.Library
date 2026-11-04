@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/pwr-cord-usa-f",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "PWR-CORD-USA-F",
+ "name": "Cisco PWR-CORD-USA-F",
+ "description": "US power cord for Cisco equipment, NEMA 5-15P to IEC C13.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15P",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "IEC C13",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C13",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

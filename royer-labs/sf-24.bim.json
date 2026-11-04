@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "royer-labs/sf-24",
+ "manufacturer": "Royer Labs",
+ "maker": "royer-labs",
+ "model": "SF-24",
+ "name": "Royer Labs SF-24",
+ "description": "The SF-24 is a phantom-powered version of the SF-12 . Both are dual-ribbon stereo microphones with an onboard XLR5 connector, which is split via included jumper cable into two standard XLRM connectors.\nUnlike dynamic ribbon designs, the SF-24 is not sensitive to input loading or impediance from the preamp. Onboard active electronics provide an ideal, constant load on the element, providing a much more sensitive response. This translates to much higher output as compared to a dynamic ribbon mic, allowing the use of any standard preamp, without concern about “impedance matching” controls.\nLike the R-122, the so-called “amplifier circuit” in the SF-24 actually reduces the gain coming from the step-up transformers attached to the two ribbon transducers. The active circuitry performs impedance conversion only, and its output is transformerless.\nThe resulting self-noise is 18dBA.\nThe SF-24 ships with an elastic shockmount, a padded storage case for the mic, and a padded flightcase to store the mic, shockmount, and XLR5F-to-dual-XLR3M breakout cable. The Royer Labs SF-24 is also known as: SF24. Specifications Frequency Response - Blumlein Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (12.5 mV/Pa; 40 - 15,000 Hz) Blumlein\n                                             (12.5 mV/Pa; 40 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise Length: 31.7mm Width: 1.58mm Gauge: 1.8 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 583g (20.56oz) 270mm (10.63'') 39mm (1.54'') 5-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Active Ribbon Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.583,
+  "depth_mm": 270,
+  "width_mm": 39
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00454/Royer-Labs/SF-24.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Royer-Labs/SF-24"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional",
+    "Blumlein"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "stereo",
+    "transformerless",
+    "xy-stereo",
+    "blumlein",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

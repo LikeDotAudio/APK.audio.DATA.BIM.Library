@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/km-88i",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "KM 88i",
+ "name": "Neumann KM 88i",
+ "description": "The KM88 was a small-diaphragm multipattern FET condenser mic. It was, in a sense, a solid-state version of the KM56.\nBoth mics, along with the stereo mics SM2 and SM23, used the same basic capsule design — which itself was very similar to the KM54 capsule. According to Klaus Heyne of German Masterworks, the FET KM88 was designed in order to use up the company’s surplus of these capsules.\nIn the KM56 and KM88, a pair of small-diameter capsules were joined back-to-back with a gap between them. The gap was created to increase the time difference between the arrival of low-frequency signals at the two membranes.\nTypical dual-diaphragm capsules have a very small gap between front and back membranes. Long, low-frequency signals are nearly in phase at both diaphragms simultaneously. When the polarity of the rear diaphragm is reversed to create a figure-of-8 pattern, the resulting low-frequency response is attenuated because the two signals — reversed in polarity but nearly identical in amplitude — cancel out.\nThe diaphragms in the KM56/KM88 capsule are made of 0.7-micron nickel — approximately 1/10 the thickness of typical (~6-micron) condenser capsule membranes. The initial design of this capsule used a relatively loose diaphragm tension, and was subject to damage from high SPLs.\nIn 1982, Neumann changed the tensioning of the nickel diaphragm, in order to make the capsules more durable in close-miked vocal applications (such as German broadcast). This change altered the frequency response of the microphone — specifically, in Cardioid and Figure-of-8 patterns, low-frequency response was lost — 5dB @ 40Hz in Cardioid, and ~11dB @ 40Hz in Figure-8. See the frequency-response graphs below.\nA switch on the microphone body enabled selection of Cardioid, Omni, or Figure-of-8 patterns. In Cardioid mode, the rear capsule was disconnected from the circuit.\nNonetheless, the amplifier circuit maintained sensitivity and noise figures across all three patterns.\nThe output circuit used Neumann’s BV-107 transformer (also found in the KM 83, KM 84, and KM 85).\nThe mic was available in multiple versions:\nThe KM88 was discontinued in 1986.\n(KM88 capsule, circuit, and mic photo credit: Stephen Andrew Bright / CathedralGuitar.com )\nHear the KM 88 in episode 1 of The Microphone Show : The Neumann KM 88i is also known as: KM 88 i, KM 88 i mt. The mic was released in 1969. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (6.5 mV/Pa; 40 - 16,000 Hz) Cardioid\n                                             (6.5 mV/Pa; 40 - 16,000 Hz) Bidirectional\n                                             (6.5 mV/Pa; 40 - 16,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 0.7 microns 200 Ohms (Low) Max SPL: 131 dB Weight Length Max Diameter Interface(s) 130g (4.59oz) 170mm (6.69'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 40–54v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.13,
+  "depth_mm": 170,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01049/Neumann/KM-88.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/KM-88"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "dual-capsule",
+    "nickel-diaphragm",
+    "tripolar",
+    "bv-107"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1969,
+   "max_spl_db": 131.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

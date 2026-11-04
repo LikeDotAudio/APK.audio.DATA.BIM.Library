@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/42-289-03",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "42-289-03",
+ "name": "Extron 42-289-03",
+ "description": "Extron discount package that includes the SF 10C SUB SoundField in‑ceiling subwoofer and the XPA U 2002 SB subwoofer amplifier.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "INPUT 1",
+    "INPUT 2"
+   ]
+  },
+  {
+   "group": "SPEAKER OUTPUT",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "INPUT",
+   "block": "Speaker Post",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (SF 10C SUB)",
+    "url": "https://www.extron.com/product/sf10csub"
+   },
+   {
+    "type": "Product Page (XPA U 2002 SB)",
+    "url": "https://www.extron.com/product/xpau2002sb"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/xpau2002sb"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

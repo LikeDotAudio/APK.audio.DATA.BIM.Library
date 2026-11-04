@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "senal/ub-440",
+ "manufacturer": "Senal",
+ "maker": "senal",
+ "model": "UB-440",
+ "name": "Senal UB-440",
+ "description": "The UB-440 is an electret condenser microphone with a fixed Cardioid polar pattern.\nTwo switches on the microphone body independently enable a pad (-10db) and/or a high-pass filter (80Hz rolloff).\nA slider control on one side of the microphone controls the headphone volume. The 1/8-inch headphone jack allows monitoring of the mic input (zero latency), or an audio signal from the DAW. It is not clear from the manufacturer’s website how the mix of direct to DAW signals is controlled.\nA slider on the other side of the microphone appears to control the mic’s sensitivity.\nThe onboard ADC runs at 16 bits, with a maximum resolution of 48 kHz.\nThe mic’s self-noise level is 24dBA, which is relatively high.\nThe mic ships with a simple desktop stand and USB cable. Permalink: Senal UB-440 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (50 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 80 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 125 dB Self-noise: 24.0 dB(A) Weight Length Max Diameter Interface(s) 430g (15.17oz) 140mm (5.51'') n/a USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.43,
+  "depth_mm": 140
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01682/Senal/UB-440.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Senal/UB-440"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "electret",
+    "condenser",
+    "16-bit",
+    "48-khz",
+    "headphone-jack"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 125.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

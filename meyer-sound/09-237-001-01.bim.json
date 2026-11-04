@@ -1,0 +1,90 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-237-001-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.237.001.01",
+ "name": "Meyer Sound 09.237.001.01",
+ "description": "Meyer Sound GALAXY 408 is a 4-input, 8-output digital loudspeaker processor in a 1 RU chassis. Includes Compass control software and ships with US power cord.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AVB NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "AVB-PRI",
+    "AVB-SEC"
+   ]
+  },
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://meyersound.com/product/galaxy/"
+   },
+   {
+    "type": "Compass Control Software",
+    "url": "https://meyersound.com/product/compass/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/galaxy/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

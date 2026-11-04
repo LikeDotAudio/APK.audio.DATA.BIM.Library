@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jet-wave/psp15v4a0",
+ "manufacturer": "Jet Wave",
+ "maker": "jet-wave",
+ "model": "PSP15V4A0",
+ "name": "Jet Wave PSP15V4A0",
+ "description": "AC mains power supply (90–264 V) providing 15 V DC at 4 A with a 4-pin XLR female DC output.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "15V DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "X4P/S",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "plura-broadcast-inc/sfp-224-25g",
+ "manufacturer": "Plura Broadcast, Inc.",
+ "maker": "plura-broadcast-inc",
+ "model": "SFP-224-25G",
+ "name": "Plura Broadcast, Inc. SFP-224-25G",
+ "description": "24-inch 4K UHD IP broadcast monitor (3840×2160) with SFP/SFP+ 1G/10G/25G interfaces supporting SMPTE ST 2110.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP/SFP+ 25G",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP-1",
+    "SFP-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

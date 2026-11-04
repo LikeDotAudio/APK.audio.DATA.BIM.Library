@@ -1,0 +1,108 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/134",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "134",
+ "name": "Wheatstone 134",
+ "description": "1U rack-mount PC/server configured with Intel Xeon E-2224, 8GB RAM, 1TB storage, dual 1GbE NICs, and redundant power supplies.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "iDRAC Direct",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "iDRAC",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "Gb 1",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "Gb 2",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "Serial",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB 3.0",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB 3 A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-REAR-1",
+    "USB-REAR-2"
+   ]
+  },
+  {
+   "group": "PSU 1",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "PSU 2",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

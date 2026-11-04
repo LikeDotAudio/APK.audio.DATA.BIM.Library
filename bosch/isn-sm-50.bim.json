@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bosch/isn-sm-50",
+ "manufacturer": "Bosch",
+ "maker": "bosch",
+ "model": "ISN-SM-50",
+ "name": "Bosch ISN-SM-50",
+ "description": "Seismic detector for safes, vaults, ATMs, and strong rooms; detects drilling, cutting, mechanical attacks and provides alarm and tamper relay outputs for intrusion systems.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ALARM RELAY",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC",
+    "COM",
+    "NO"
+   ]
+  },
+  {
+   "group": "TAMPER",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "NC",
+    "COM"
+   ]
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "+",
+    "-"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.boschsecurity.com/xc/en/products/intrusion-detection/intrusion-detectors/special-detectors/isn-sm-seismic-detectors/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

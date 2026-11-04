@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11104",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11104",
+ "name": "Wheatstone 11104",
+ "description": "IP88-4M - BLADE 4, 8-Microphone Input/Output Blade. This is the Blade 4 Version with 8-XLR Inputs",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "WHEATNET-IP PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "WHEATNET-IP SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "MIC-1",
+    "MIC-2",
+    "MIC-3",
+    "MIC-4",
+    "MIC-5",
+    "MIC-6",
+    "MIC-7",
+    "MIC-8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

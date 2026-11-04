@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nec/sdm-12gsdi",
+ "manufacturer": "NEC",
+ "maker": "nec",
+ "model": "SDM-12GSDI",
+ "name": "NEC SDM-12GSDI",
+ "description": "12G SDI SDM interface card with full 4K/60Hz support.  Compatible with ME, M, MA and Pxx5 Series.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

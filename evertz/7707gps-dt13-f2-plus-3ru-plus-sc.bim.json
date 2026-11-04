@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/7707gps-dt13-f2-plus-3ru-plus-sc",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "7707GPS-DT13-F2+3RU+SC",
+ "name": "Evertz 7707GPS-DT13-F2+3RU+SC",
+ "description": "Dual GPS Data Fiber Transmitter at 1310nm in 3RU frame with SC optical connectors.",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GPS DATA IN",
+   "block": "Card",
+   "card": "7707GPS-DT13-F2",
+   "side": "input",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "GPS-IN-1",
+    "GPS-IN-2"
+   ]
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Card",
+   "card": "7707GPS-DT13-F2",
+   "side": "output",
+   "connector": "SCS-S",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "OPT-OUT-1",
+    "OPT-OUT-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

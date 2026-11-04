@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shuaiyin/syr40",
+ "manufacturer": "ShuaiYin",
+ "maker": "shuaiyin",
+ "model": "SYR40",
+ "name": "ShuaiYin SYR40",
+ "description": "The SYR40 is a passive, bidirectional ribbon microphone modeled after Royer’s R-121. It is the likely source of all such lookalike ribbons, including the Nady RSM-3, the t.bone RB100, and more (see sidebar for listing).\nBehind the grille, the ribbon motor is identical to that found in the “Fathead”-style ribbon mics; it utilizes a 45mm aluminum ribbon, 37mm Neodymium magnets, and a straight-sided yoke. (For more details on the motor construction, see Michael Joly’s article linked from the sidebar.) The ShuaiYin SYR40 is also known as: SYR-40. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (2 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 45mm aluminum ribbon 600 Ohms (Low) Max SPL: 142 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00678/ShuaiYin/SYR40.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ShuaiYin/SYR40"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

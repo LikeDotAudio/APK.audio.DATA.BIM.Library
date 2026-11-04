@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "micw/e418",
+ "manufacturer": "MicW",
+ "maker": "micw",
+ "model": "e418",
+ "name": "MicW e418",
+ "description": "The Mic-W e418 is a small diaphragm Omnidirectional condenser, part of Mic-W’s entry-level E-series.\nThe e418 uses a 7mm omnidirectional electret capsule, with a gold-coated Mylar diaphragm. The output circuit is transformerless.\nThe mic has a flat frequency response up to 2kHz, followed by a gentle presence boost that peaks at +3.5dB around 8kHz.\nAs is common to microphones with such small diaphragms, the e418 has fast transient response and fast diaphragm settling time.\nAs is also common to these microphones, the e418 has very high self-noise — cited as 32dBA. These microphones are unlikely to be suitable for distance miking of acoustic sources, and might be too noisy even for close-miking of acoustic sources. Permalink: MicW e418 Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 7mm 75 Ohms (Low) Max SPL: 135 dB Self-noise: 32.0 dB(A) Weight Length Max Diameter Interface(s) 135g (4.76oz) 145mm (5.71'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.135,
+  "depth_mm": 145
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01271/Mic-W/e418.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mic-W/e418"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/sk-6000",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "SK-6000",
+ "name": "Sennheiser SK 6000 Digital Bodypack Transmitter",
+ "description": "High-end digital bodypack transmitter for Digital 6000 series with intermodulation-free grid.",
+ "category": "Other",
+ "class": "Sennheiser SK 6000 Digital Bodypack Transmitter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin Lemo",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/sk-6000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "sennheiser",
+    "rf-gear",
+    "bodypack-transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "release_year": 2020
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

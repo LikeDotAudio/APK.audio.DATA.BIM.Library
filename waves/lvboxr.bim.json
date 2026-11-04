@@ -1,0 +1,72 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "waves/lvboxr",
+ "manufacturer": "Waves",
+ "maker": "waves",
+ "model": "LVBOXR",
+ "name": "Waves LVBOXR",
+ "description": "Rackmount VST3 plug-in processor appliance for Waves SuperRack live workflows and plug‑in hosting.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-FRONT-1",
+    "USB-FRONT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "POWER BUTTON",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "power",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SOUNDGRID",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.waves.com/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/602-15",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "602-15",
+ "name": "Tripp Lite 602-15",
+ "description": "Relocatable power tap with metal housing, 5 NEMA 5-15R outlets and a 15-foot NEMA 5-15P input cord. UL-listed for general-purpose power distribution.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "POWER CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "RECEPTACLES",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 5,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

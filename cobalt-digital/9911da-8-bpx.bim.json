@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9911da-8-bpx",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9911DA-8-BPX",
+ "name": "Cobalt Digital 9911DA-8-BPX",
+ "description": "OpenGear 3G/HD/SD-SDI 1x8 distribution amplifier with automatic protection switching between primary and backup inputs.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT A",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "INPUT B",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://cobaltdigital.com/products/9911da-8-bpx"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

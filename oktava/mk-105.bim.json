@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "oktava/mk-105",
+ "manufacturer": "Oktava",
+ "maker": "oktava",
+ "model": "MK-105",
+ "name": "Oktava MK-105",
+ "description": "The MK-105 is a large-diaphragm, side-address, cardioid condenser. It uses the same transformerless impedance conversion circuit as Oktava’s famous MK-102 pencil mic, although reportedly incorporating some component upgrades popularized by aftermarket MK-012 modders.\nThe capsule is a single-sided version of the MKL-5000 tube microphone, introduced in 2003. We believe it is a 34mm capsule with 27.5mm diaphragms.\nThe MK-105 capsule can also be found in the MK-102 head.\nThe mic’s frequency response is nominally flat from 30–3000Hz, with a broad presence boost above 5kHz, peaking at +5dB above 10kHz. This reportedly gives the microphone a modern, “hi-fi” sound.\nThe Oktava MK-105 is also known as: MK105. The mic was released in 2005. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27.5mm Capsule diameter: 34mm Diaphragm gauge: 5 microns 200 Ohms (Low) Max SPL: 120 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 380g (13.40oz) 160mm (6.30'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.38,
+  "depth_mm": 160,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01385/Oktava/MK-105.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Oktava/MK-105"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 120.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

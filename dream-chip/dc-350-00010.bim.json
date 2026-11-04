@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dream-chip/dc-350-00010",
+ "manufacturer": "Dream Chip",
+ "maker": "dream-chip",
+ "model": "DC-350-00010",
+ "name": "Dream Chip DC-350-00010",
+ "description": "RS-485 to USB adapter for control interfacing with Dream Chip devices and systems.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-485",
+   "block": "Networking-Control",
+   "side": "connection",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

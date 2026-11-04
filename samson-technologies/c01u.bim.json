@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/c01u",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "C01U",
+ "name": "Samson C01U",
+ "description": "The C01U was the first USB-powered condenser microphone. It can be connected to any computer with a USB port; no external phantom power supply or mic preamp is necessary.\nAlthough the mic should work on OS X and Windows machines with no additional software, Sampson’s bundled “SoftPre” driver provides input gain control, a phase switch, a high-pass filter, and a VU meter for level monitoring.\nWhether you can use two C01U mics at once to record in stereo depends on your audio application; some do not support multiple simultaneous USB audio sources.\nThe built-in ADC supports 16-bit resolution at 8 kHz, 11.025 kHz, 22.05 kHz, 44.1 kHz, and 48 kHz sampling rates.\nPermalink: Samson C01U The mic was released in 2005. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (22 mV/Pa; 40 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm n/a Max SPL: 136 dB Weight Length Max Diameter Interface(s) 480g (16.93oz) 180mm (7.09'') 54mm (2.13'') USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.48,
+  "depth_mm": 180,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00555/Samson/C01U.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/C01U"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "electret",
+    "back-electret",
+    "condenser",
+    "16-bit",
+    "48-khz"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 136.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

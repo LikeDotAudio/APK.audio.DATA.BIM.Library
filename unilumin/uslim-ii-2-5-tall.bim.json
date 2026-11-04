@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "unilumin/uslim-ii-2-5-tall",
+ "manufacturer": "Unilumin",
+ "maker": "unilumin",
+ "model": "USLIM II 2.5 TALL",
+ "name": "Unilumin USLIM II 2.5 TALL",
+ "description": "Indoor LED video wall panel, 500mm x 1000mm cabinet, 2.5mm pixel pitch, Gold Wire SMD2020.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 500,
+  "height_mm": 1000
+ },
+ "ports": [
+  {
+   "group": "SIGNAL IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SIGNAL OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

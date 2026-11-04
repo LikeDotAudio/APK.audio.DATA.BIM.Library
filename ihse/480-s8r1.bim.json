@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ihse/480-s8r1",
+ "manufacturer": "IHSE",
+ "maker": "ihse",
+ "model": "480-S8R1",
+ "name": "IHSE 480-S8R1",
+ "description": "Draco Tera Enterprise I/O card providing 8 singlemode fiber ports via LC duplex connectors, up to 10 km reach; supports 8 CON MSC connections.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LC DUPLEX PORTS",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4",
+    "PORT-5",
+    "PORT-6",
+    "PORT-7",
+    "PORT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

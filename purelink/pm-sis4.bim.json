@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "purelink/pm-sis4",
+ "manufacturer": "PureLink",
+ "maker": "purelink",
+ "model": "PM-SIS4",
+ "name": "PureLink PM-SIS4",
+ "description": "PureMedia (4) 3G/HD-SDI Input Board for PureLink PM series matrix switchers; provides four 75Ω BNC SDI inputs (3G/HD-SDI) to the chassis backplane.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3G/HD-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

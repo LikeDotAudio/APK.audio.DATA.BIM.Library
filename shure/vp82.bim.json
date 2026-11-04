@@ -1,0 +1,73 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/vp82",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "VP82",
+ "name": "Shure VP82",
+ "description": "VP82 is a compact shotgun microphone for camera-mounted A/V media production.\nThe VP82 has low self-noise (15dBA), and moderate sensitivity (15mV/Pa). The mic’s supercardioid/lobar pattern is uniformly wide from 250–2500Hz, then begins to narrow.\nThe published frequency response plot, measured at 2 ft, shows a low-frequency rolloff below 200Hz, and a gradual 5dB rise above 2kHz.\nThe mic body is made of aircraft-grade aluminum alloy for low weight and high durability. Within this aluminum shell, the mic’s interference tube is made of ABS plastic.\nThe mic’s class-A transformerless output circuitry is fast and transparent, with less distortion than alternative circuit designs.\nThe VP82 ships with a zippered storage pouch and a tapered foam windscreen. Shure stocks optional accessories such as a Lyre hotshoe shockmount and “softie” blimp windscreens (all designed exclusively for Shure by Rycote). Permalink: Shure VP82 The mic was released in 2011. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (15.8 mV/Pa; 150 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 144 Ohms (Low) Max SPL: 131 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 76g (2.68oz) 195mm (7.68'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.076,
+  "depth_mm": 195,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01503/Shure/VP82.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/VP82",
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.shure.com/en-US/products/microphones/vp82"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://pubs.shure.com/guide/VP82/en-US"
+   }
+  ]
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "shotgun",
+    "video-camera",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 131.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols"
+ ]
+}

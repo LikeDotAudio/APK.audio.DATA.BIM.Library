@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/gxl2400",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "GXL2400",
+ "name": "CAD Audio GXL2400",
+ "description": "The CAD GXL2400 is a low-cost, large-diaphragm FET condenser microphone with a fixed cardioid pickup pattern. It was introduced in 2002 as part of CAD’s “Global Audio” product line.\nThe mic’s circuit is identical to the GXL2200. Both are transformerless designs based on the familiar Schoeps circuit. Both have an internal pushbutton switch to enable a high-pass filter (-6dB/octave @ 100 Hz); the filter works by swapping the main pair of output caps for a pair of smaller-value capacitors.\nWith the filter disabled, the circuit is linear over the audible spectrum, with relatively good distortion performance.\nThe capsule is a 32mm K67 type, common to many low-cost Chinese-made condensers. The rear diaphragm is not metallized.\nThe mic’s self-noise level is variously reported as 16dBA (on cadmics.com) or 20dBA (in the 2008 catalog).\nAlthough the CAD website suggests (as of 2014-11) that the GXL2400 has a 10dB “attenuator” (pad switch), it does not. The mic has zero external switches, and only one internal switch (for the high-pass filter).\nThe mic ships with an elastic shockmount and a soft pouch for storage. Permalink: CAD Audio GXL2400 The mic was released in 2002. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 30 - 20,000 Hz) Filter: HPF: -6dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 75 Ohms (Low) Max SPL: 130 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 380g (13.40oz) 150mm (5.91'') 44mm (1.73'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.38,
+  "depth_mm": 150,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00866/CAD/GXL2400.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/GXL2400"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "condenser",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

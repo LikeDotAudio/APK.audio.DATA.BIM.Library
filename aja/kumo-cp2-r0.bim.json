@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/kumo-cp2-r0",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "KUMO-CP2-R0",
+ "name": "AJA KUMO-CP2-R0",
+ "description": "2RU hardware control panel for AJA KUMO SDI routers, providing pushbutton and display-based routing control over Ethernet.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

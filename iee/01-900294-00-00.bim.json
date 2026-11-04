@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "iee/01-900294-00-00",
+ "manufacturer": "IEE",
+ "maker": "iee",
+ "model": "01-900294-00-00",
+ "name": "IEE 01-900294-00-00",
+ "description": "Desktop power supply",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

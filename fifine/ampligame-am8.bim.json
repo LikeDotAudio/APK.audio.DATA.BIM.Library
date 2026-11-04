@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fifine/ampligame-am8",
+ "manufacturer": "Fifine",
+ "maker": "fifine",
+ "model": "Ampligame AM8",
+ "name": "Fifine Ampligame AM8",
+ "description": "Dual USB and XLR dynamic gaming microphone featuring customizable RGB lighting and onboard audio controls.",
+ "category": "Microphones",
+ "class": "Dynamic XLR/USB RGB Gaming Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.6,
+  "depth_mm": 180,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR / USB-C",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fifine/Ampligame AM8"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2022,
+   "impedance_ohm": 600,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

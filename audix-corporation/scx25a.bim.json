@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/scx25a",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "SCX25A",
+ "name": "Audix SCX25A",
+ "description": "The SCX-25A is a revision to the company’s popular SCX25 microphone. Both are side-address, large-diaphragm mics in a compact lollipop-style form factor. The SCX25A first appeared in Audix’ catalog in 2005.\nChanges in the ‘A’ revision have not been fully described by Audix, but appear to include:\nAudix changed its testing procedures and likely tools as well during 2008, resulting in new specs and frequency graphs being published for every microphone — even ones that the company states have not changed, such as the D2 and D4. Therefore it is not known how much of the change in claimed frequency response between the SCX-25 and SCX25A is due to component changes vs. testing methodology.\nThe differences are not trivial; if the top graph is real, below 150Hz these are two different microphones.\nThe 25mm, 5-micron, single-diaphragm capsule remains the same. It has a fixed-cardioid pickup pattern.\nThe mic ships with a foam-lined wooden case and a nylon mic clip. A variety of clips, a shockmount (p/n SMT-25), pop filters, etc., are available separately.\nThe SCX25A-PS is a matched pair of SCX-25A mics, shipped with DFlex mic clips and two 20' Monster Cable XLR cables, in a road case. This kit is intended for stereo piano miking but can of course be used in any coincident or spaced-pair stereo application.\nThe SCX25A won a Reader’s Choice award from ProSoundWeb in 2010. The Audix SCX25A is also known as: SCX25-A, SCX-25A. The mic was released in 2005. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (28 mV/Pa; 30 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 5 microns 200 Ohms (Low) Max SPL: 135 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 244g (8.61oz) 148mm (5.83'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.244,
+  "depth_mm": 148,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00767/Audix/SCX25A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/SCX25A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "lollipop",
+    "center-terminated",
+    "condenser",
+    "externally-polarized",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

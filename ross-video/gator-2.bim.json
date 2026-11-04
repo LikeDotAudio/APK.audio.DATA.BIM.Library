@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/gator-2",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "GATOR-2",
+ "name": "Ross Video GATOR-2",
+ "description": "GATOR 12G-SDI 2-slot card providing six 12G-SDI inputs and six 12G-SDI outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

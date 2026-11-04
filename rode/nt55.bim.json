@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt55",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT55",
+ "name": "RØDE NT55",
+ "description": "The NT5 is a small-diaphragm pencil condenser mic that ships with two interchangeable capsule heads, providing either a cardioid or omni response. The mic body contains switches giving access to a 3-way pad (0, -10, -20dB) and 3-way high-pass filter (flat, 75Hz, 150Hz). The NT45 capsules are compatible with the NT4, NT5, NT55, and NT6 mics. Their diaphragms measure 1/2'' in diameter and are externally-biased (“true” condenser) designs. The mic includes a basic clip (p/n RM5), the NT45-O Omni capsule head, the NT45-C Cardioid capsule head, a metal storage box, and a 10-year warranty. Also available as a matched pair (p/n NT55MP). The RØDE NT55 is also known as: NT55MP. Specifications Compatible Capsules RØDE NT45-C Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.11,
+  "depth_mm": 145,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00592/Rode/NT55.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT55"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "externally-biased",
+    "detachable-capsule",
+    "pressure-gradient",
+    "end-address",
+    "hpf"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 156.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

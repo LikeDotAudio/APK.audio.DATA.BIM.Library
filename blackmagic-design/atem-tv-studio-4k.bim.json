@@ -1,0 +1,111 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blackmagic-design/atem-tv-studio-4k",
+ "manufacturer": "Blackmagic Design",
+ "maker": "blackmagic-design",
+ "model": "ATEM TV Studio 4K",
+ "name": "ATEM TV Studio 4K",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "12G-SDI Inputs 1-4",
+   "terminal": "SDI_IN_1_4",
+   "side": "input",
+   "connector": "BNC",
+   "signal": "12G-SDI",
+   "count": 1,
+   "domain": "video"
+  },
+  {
+   "group": "12G-SDI Inputs 5-8",
+   "terminal": "SDI_IN_5_8",
+   "side": "input",
+   "connector": "BNC",
+   "signal": "12G-SDI",
+   "count": 1,
+   "domain": "video"
+  },
+  {
+   "group": "Analog Audio In L/R",
+   "terminal": "AUDIO_XLR_IN",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "12G-SDI Program Out 1/2",
+   "terminal": "SDI_PGM_OUT",
+   "side": "output",
+   "connector": "BNC",
+   "signal": "12G-SDI",
+   "count": 1,
+   "domain": "video"
+  },
+  {
+   "group": "12G-SDI Aux Output",
+   "terminal": "SDI_AUX_OUT",
+   "side": "output",
+   "connector": "BNC",
+   "signal": "12G-SDI",
+   "count": 1,
+   "domain": "video"
+  },
+  {
+   "group": "HDMI Multiview (4K/HD)",
+   "terminal": "HDMI_MV_OUT",
+   "side": "output",
+   "connector": "HDMI",
+   "signal": "HDMI 2.1",
+   "count": 1,
+   "domain": "video"
+  },
+  {
+   "group": "Analog Audio PGM Out L/R",
+   "terminal": "AUDIO_XLR_OUT",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Ethernet Control & Panel",
+   "terminal": "ETHERNET_SW",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Gigabit PoE+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Blackburst / Tri-Level In",
+   "terminal": "REF_GENLOCK",
+   "side": "input",
+   "connector": "BNC",
+   "signal": "WordClock",
+   "count": 1,
+   "domain": "clock"
+  },
+  {
+   "group": "AC Mains 100-240V IEC",
+   "terminal": "AC_POWER",
+   "side": "input",
+   "connector": "IEC",
+   "signal": "AC Mains 120/240V",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy"
+ ]
+}

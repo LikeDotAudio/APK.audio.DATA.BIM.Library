@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blue-microphones/snowball",
+ "manufacturer": "Blue Microphones",
+ "maker": "blue-microphones",
+ "model": "Snowball",
+ "name": "Blue Microphones Snowball",
+ "description": "USB-powered mic with two capsules and three operational modes: omnidirectional, cardioid, and cardioid with -10dB pad. The mic has built-in A-to-D converters, and outputs digital audio via the USB port at 44.1 kHz, 16 bits.\nAs of July, 2009, BLUE has sold over 300,000 of the Snowball microphone. Permalink: Blue Microphones Snowball The mic was released in 2005. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (40 - 18,000 Hz) Cardioid\n                                             (40 - 18,000 Hz) Pad: -10 dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 14mm n/a Weight Length Max Diameter Interface(s) 460g (16.23oz) 95mm (3.74'') 95mm (3.74'') USB (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.46,
+  "depth_mm": 95,
+  "width_mm": 95
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00341/Blue-Microphones/Snowball.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Blue-Microphones/Snowball"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "electret",
+    "multipattern",
+    "spherical",
+    "condenser",
+    "16-bit",
+    "44.1-khz"
+   ],
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2005,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

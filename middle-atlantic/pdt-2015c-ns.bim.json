@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdt-2015c-ns",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDT-2015C-NS",
+ "name": "Middle Atlantic PDT-2015C-NS",
+ "description": "PDT Series vertical rack power distribution strip with 20 NEMA 5-15R outlets, 15A rating, corded; NS indicates no switch.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-15R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 20,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16",
+    "OUT-17",
+    "OUT-18",
+    "OUT-19",
+    "OUT-20"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Specification Sheet (PDT Series)",
+    "url": "https://www.middleatlantic.com/media/assets/documents/specification-sheets/pdt_ss.pdf"
+   }
+  ],
+  "product_page": "https://www.legrandav.com/products/middle_atlantic_products/pdt-2015c-ns"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

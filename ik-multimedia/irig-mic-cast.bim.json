@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ik-multimedia/irig-mic-cast",
+ "manufacturer": "IK Multimedia",
+ "maker": "ik-multimedia",
+ "model": "iRig MIC Cast",
+ "name": "IK Multimedia iRig MIC Cast",
+ "description": "The iRig MIC Cast is a compact external microphone designed for Apple’s iPhone. It uses the TRRS (combination microphone/earphone jack) and is compatible with Android phones and tables, as well as the iPod Touch and iPad.\nThe element is a miniature electret condenser with a Cardioid polar pattern. The mic has two sensitivity levels, selectable via switch on the face of the unit.\nThe iRig MIC Cast has a passthrough headphone jack (1/8''/3.5mm) to enable monitoring.\nThe product is designed primarily for voice recording: conferencing, Skype, podcasting, etc.\nIt ships with the iRig Recorder and VocaLive iOS apps, as well as iRig Recording FREE for Android. It includes a lightweight, compact desk stand for smartphones, so that the iRig MIC Cast can stand up away from the surface of a desk or table. Permalink: IK Multimedia iRig-MIC-Cast Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; 100 - 15,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 110 dB Weight Length Max Diameter Interface(s) 15g (0.53oz) 47mm (1.85'') n/a Apple Headset TRRS (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.015,
+  "depth_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple Headset TRRS",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01614/IK/iRig-MIC-Cast.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/IK/iRig-MIC-Cast"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "iphone",
+    "trrs"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 110.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clearcom/ifb-104",
+ "manufacturer": "ClearCom",
+ "maker": "clearcom",
+ "model": "IFB-104",
+ "name": "ClearCom IFB-104",
+ "description": "1RU 4 port IFB breakout interface 1RU 4port XLR3 IFB intercom/audio cue break out matrix interface Each IFB output and program audio/cue audio uses XLR3 I/O and is transformer balanced Connection",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PROGRAM IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "PGM-1",
+    "PGM-2",
+    "PGM-3",
+    "PGM-4"
+   ]
+  },
+  {
+   "group": "CUE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CUE-1",
+    "CUE-2",
+    "CUE-3",
+    "CUE-4"
+   ]
+  },
+  {
+   "group": "IFB OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "IFB-1",
+    "IFB-2",
+    "IFB-3",
+    "IFB-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

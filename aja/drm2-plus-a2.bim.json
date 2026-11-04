@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/drm2-plus-a2",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "DRM2-PLUS-A2",
+ "name": "AJA DRM2-PLUS-A2",
+ "description": "Active 3-RU frame with redundant power supply.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-PRI",
+    "AC-SEC"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

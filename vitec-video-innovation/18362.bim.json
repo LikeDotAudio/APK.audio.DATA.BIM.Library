@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vitec-video-innovation/18362",
+ "manufacturer": "Vitec Video Innovation",
+ "maker": "vitec-video-innovation",
+ "model": "18362",
+ "name": "Vitec Video Innovation 18362",
+ "description": "H.264 encoder with 2x HDMI inputs (2x HD channels); does not accept HDCP-protected sources.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/890",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "890",
+ "name": "MXL 890",
+ "description": "Billed as a “critical vocal microphone,” the MXL 890 is a large-diaphragm condenser with a fixed Cardioid polar pattern and high output.\nThe mic’s published sensitivity figure is 25mV/Pa, which helps lower the effective noise floor of the microphone (14dBA).\nThe capsule appears to be MXL’s standard 32mm K67, although in the sample we tested, the frequency response was slightly different than typical — although this might be due to the 890’s larger body and grille, or to circuit differences.\nThe circuit is transformerless. It is implemented with a combination of surface-mount and through-hole components, plus three integrated circuit chips. The electrolytic capacitors are high quality Nichicon types.\nThe capsule polarization voltage in our sample mic was very high, 70VDC. Voltage is supplied to the backplate. Permalink: MXL 890 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (25 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 150 Ohms (Low) Max SPL: 138 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 840g (29.63oz) 185mm (7.28'') 65mm (2.56'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.84,
+  "depth_mm": 185,
+  "width_mm": 65
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01733/MXL/890.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/890"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "surface-mount"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "optical-zonu/a23-gps-00-as-s",
+ "manufacturer": "OPTICAL ZONU",
+ "maker": "optical-zonu",
+ "model": "A23-GPS-00-AS-S",
+ "name": "OPTICAL ZONU A23-GPS-00-AS-S",
+ "description": "GPS fiber optic receiver for single-mode fiber links. Converts optical GPS RF transport back to RF for synchronization/timing distribution.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "SCA-S",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "SMA",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

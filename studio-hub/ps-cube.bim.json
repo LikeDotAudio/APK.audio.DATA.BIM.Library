@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "studio-hub/ps-cube",
+ "manufacturer": "Studio Hub",
+ "maker": "studio-hub",
+ "model": "PS-CUBE",
+ "name": "Studio Hub PS-CUBE",
+ "description": "DC Cube Power Supply",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin M",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

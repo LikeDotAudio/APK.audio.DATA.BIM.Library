@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "marshall-electronics/md-hdix2-a",
+ "manufacturer": "Marshall Electronics",
+ "maker": "marshall-electronics",
+ "model": "MD-HDIX2-A",
+ "name": "Marshall Electronics MD-HDIX2-A",
+ "description": "Dual HDMI Input Module for Large MD Series Monitors; provides two HDMI Type-A inputs to compatible Marshall MD Large monitors.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

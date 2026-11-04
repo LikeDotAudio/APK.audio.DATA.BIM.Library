@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "electrovoice/eng-618",
+ "manufacturer": "Electrovoice",
+ "maker": "electrovoice",
+ "model": "ENG 618",
+ "name": "Electro-Voice ENG 618",
+ "description": "The ENG 618 is a hypercardioid shotgun condenser microphone with an integrated boom pole. It can be powered either by phantom power or a 9V battery.\nIt includes a carrying case. The Electro-Voice ENG 618 is also known as: ENG618, ENG 618. Specifications Pickup Patterns Pads & Filters Hypercardioid\n                                             (19 mV/Pa; 50 - 8,000 Hz) Filter: HPF @ 200Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 100 Ohms (Low) Max SPL: 120 dB Weight Length Max Diameter Interface(s) 1000g (35.27oz) 1800mm (70.87'') 90mm (3.54'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (9V) Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Hypercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.0,
+  "depth_mm": 1800,
+  "width_mm": 90
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00370/Electro-Voice/ENG-618.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Electro-Voice/ENG-618"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "electret",
+    "condenser",
+    "wireless-capsule"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 120.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sterling-audio/st55-fet",
+ "manufacturer": "Sterling Audio",
+ "maker": "sterling-audio",
+ "model": "ST55 FET",
+ "name": "Sterling Audio ST55 FET",
+ "description": "The Sterling Audio ST55 FET appears to be a reincarnation of the Groove Tubes GT55.\nBoth are fixed-cardioid solid-state condenser microphones with the 32mm “disk resonator” capsule pioneered by GT founder Aspen Pittman. The capsule in both mics uses a 3-micron diaphragm.\nIn our sample microphone, the capsule polarization voltage was 38VDC.\nBoth models have very high sensitivity of 32mV/Pa, and high self-noise of 22dBA. Most modern FET condenser have much lower self-noise (4dBA being extraordinary, 12–16dBA being common).\nThe circuit of the ST55 is nearly identical to the circuit of the GT55. The same circuit shows up (albeit without switched features) in the M-Audio Luna .\nThe ST-55’s transformer has an approximate turns ratio of 4.8:1 (as measured here in a sample microphone).\nThe ST-55 has a nickel-plated brass body with a painted black finish and chrome trim.\nTwo switches below the headbasket independently enable the pad (-10dB) and high-pass filter (-12dB/octave @ 75Hz).\nThe mic includes a hardmount (Sterling p/n HM2) and zippered storage case. A shockmount (p/n SM4) is available separately. Permalink: Sterling Audio ST55 The mic was released in 2007. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (32 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 75Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 144 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 544g (19.19oz) 190mm (7.48'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.544,
+  "depth_mm": 190,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01430/Sterling/ST55.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sterling/ST55"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser",
+    "hpf",
+    "class-a",
+    "disk-resonator"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2007,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

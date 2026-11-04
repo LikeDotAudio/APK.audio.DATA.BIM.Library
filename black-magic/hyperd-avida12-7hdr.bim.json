@@ -1,0 +1,127 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/hyperd-avida12-7hdr",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "HYPERD/AVIDA12/7HDR",
+ "name": "Black Magic HYPERD/AVIDA12/7HDR",
+ "description": "7-inch HDR on-camera monitor/recorder with 12G-SDI and HDMI I/O, dual SD card slots, USB‑C external recording, and 12V DC power.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HEADPHONE",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SD CARD",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "SD-1",
+    "SD-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE IN 1",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XS3P",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE IN 2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XS3P",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin M",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "LP-E6 BATTERY",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "BAT-1",
+    "BAT-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicVideoAssist_Manual.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1518844-REG/blackmagic_design_hyperd_avida12_7hdr_blackmagic_video_assist_7_12g.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

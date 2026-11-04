@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "solid-apollo/sa-ps-24v-6a-150w",
+ "manufacturer": "Solid Apollo",
+ "maker": "solid-apollo",
+ "model": "SA-PS-24V-6A-150W",
+ "name": "Solid Apollo SA-PS-24V-6A-150W",
+ "description": "Solid Apollo 24V DC constant-voltage LED power supply rated 150W. Converts AC mains to 24V DC for LED lighting loads.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "L",
+    "N",
+    "GND"
+   ]
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "V+",
+    "V-"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.solidapollo.com/24V-150W-LED-Power-Supply.html"
+   }
+  ],
+  "product_page": "https://www.solidapollo.com/24V-150W-LED-Power-Supply.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

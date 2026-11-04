@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/ae3000",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AE3000",
+ "name": "Audio-Technica AE3000",
+ "description": "The AE3000 is a large-diaphragm electret condenser microphone with a fixed cardioid pickup pattern. It is intended as an instrument mic, designed for applications such as guitar cabinets, toms, snare, timpani and overheads.\nThe capsule is a large-diaphragm electret model, edge-terminated, with a single-diaphragm construction rather than the more familiar Braunmühl Weber design.\nThe headbasket is large and features an open grille design, which reduces the coloration of reflected sound within the capsule area.\nIt has a 10dB pad and a high pass filter (-12dB/octave @ 80 Hz), switchable from the mic body.\nThe circuit is built with surface-mount components, and features a large output transformer.\nMic photos by DJS-NJ The Audio-Technica AE3000 is also known as: AE-3000. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (7.0 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 100 Ohms (Low) Max SPL: 148 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 170g (6.00oz) 115mm (4.53'') 48mm (1.89'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.17,
+  "depth_mm": 115,
+  "width_mm": 48
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00001/Audio-Technica/AE3000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AE3000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "electret",
+    "transformer-coupled",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/7050cpm",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "7050CPM",
+ "name": "Genelec 7050CPM",
+ "description": "Genelec 7050C compact active subwoofer with 8\" driver and 130W Class D amplifier. Provides bass management with 5.1 balanced XLR inputs/outputs and dedicated LFE in/out.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "IN-L",
+    "IN-R",
+    "IN-C",
+    "IN-Ls",
+    "IN-Rs",
+    "IN-LFE"
+   ]
+  },
+  {
+   "group": "OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 5,
+   "labels": [
+    "OUT-L",
+    "OUT-R",
+    "OUT-C",
+    "OUT-Ls",
+    "OUT-Rs"
+   ]
+  },
+  {
+   "group": "LFE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.genelec.com/7050c"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

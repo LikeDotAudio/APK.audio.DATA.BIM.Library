@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canare/can-1749",
+ "manufacturer": "Canare",
+ "maker": "canare",
+ "model": "CAN-1749",
+ "name": "Canare CAN-1749",
+ "description": "12-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canare",
+   "type": "Jack",
+   "portCount": 12,
+   "portPitchMm": 11.18,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 153.51,
+   "retaining": "direct_adhesive",
+   "index": 1749
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

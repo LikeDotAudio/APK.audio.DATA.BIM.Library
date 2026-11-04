@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sm-pro-audio/mc04",
+ "manufacturer": "SM Pro Audio",
+ "maker": "sm-pro-audio",
+ "model": "MC04",
+ "name": "SM Pro Audio MC04",
+ "description": "The MC04 is passive ribbon microphone, made in China.\nIt is a large-geometry design, with a ribbon measuring approximately 50mm by 5mm, made of 2-micron aluminum.\nThe mic ships with:\nPermalink: SM Pro Audio MC04 Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (1.5849 mV/Pa; 20 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise Length: 50.8mm Gauge: 2 microns 600 Ohms (Low) Max SPL: 165 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 1230g (43.39oz) 185mm (7.28'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.23,
+  "depth_mm": 185
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01481/SM/MC04.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SM/MC04"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "yoke-mount",
+    "passive-ribbon"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1615-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1615-01",
+ "name": "Extron 60-1615-01",
+ "description": "Eight-input 4K/60 (4:4:4) presentation switcher/scaler with HDMI and DTP2 inputs and mirrored HDMI/DTP2 outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "group": "DTP2 IN 7",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DTP2 IN 8",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "100-240V~ 50-60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

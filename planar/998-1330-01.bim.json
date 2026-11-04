@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/998-1330-01",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "998-1330-01",
+ "name": "Planar 998-1330-01",
+ "description": "24-inch Full HD LED LCD desktop monitor with narrow bezels, HDMI and VGA inputs, IEC C14 AC inlet. No VGA cable included.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "salamander-designs/fpsa-cr-cat6",
+ "manufacturer": "Salamander Designs",
+ "maker": "salamander-designs",
+ "model": "FPSA/CR/CAT6",
+ "name": "Salamander Designs FPSA/CR/CAT6",
+ "description": "CAT6 Ethernet cable reel accessory with 20-foot payout and 36-inch pigtail, intended for Salamander Designs FPS systems.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CAT 6 (20' PAYOUT)",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CAT 6 (36\" PIGTAIL)",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

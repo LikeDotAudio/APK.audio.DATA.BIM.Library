@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/tly-txp16",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "TLY-TXP16",
+ "name": "Ross Video TLY-TXP16",
+ "description": "Tally Expansion Panel with 16 front panel user configurable I/O; includes two external power supplies.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USER CONFIGURABLE I/O",
+   "block": "Tally",
+   "side": "connection",
+   "domain": "control",
+   "count": 16,
+   "labels": [
+    "IO-1",
+    "IO-2",
+    "IO-3",
+    "IO-4",
+    "IO-5",
+    "IO-6",
+    "IO-7",
+    "IO-8",
+    "IO-9",
+    "IO-10",
+    "IO-11",
+    "IO-12",
+    "IO-13",
+    "IO-14",
+    "IO-15",
+    "IO-16"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "DC-IN-1",
+    "DC-IN-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

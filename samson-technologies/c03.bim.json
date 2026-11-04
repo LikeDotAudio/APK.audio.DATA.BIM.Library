@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/c03",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "C03",
+ "name": "Samson C03",
+ "description": "Samson C03 is a multi-pattern side-address condenser.\nThe mic uses a capsule system described as “dual 19mm capsules,” which is unusual for a side-address multipattern microphone. Also unusual is the choice of patterns, with Supercardioid rather than Cardioid (in addition to Omni and Figure-8). The pattern is selected via a small switch on the mic body, below the grille.\nThe published polar pattern shows only one frequency, presumably 1kHz. In Supercardioid mode, the side rejection is indeed greater than one would expect from a Cardioid mic: closer to 10dB attenuation, rather than 6dB.\nTwo other switches below the grille independently enable a pad (-10dB) and a high-pass filter (-12dB/octave @ 100Hz).\nVisually the mic is very similar to the entry-level C01. Internally the mics are very different, the C01 using a single electret capsule, and the C03 using a dual-diaphragm true condenser capsule.\nThe C03 has relatively high self-noise of 23dBA.\nIt ships with a hard mount and a carrying case (type not specified). The SP01 shockmount is available separately.\nPermalink: Samson C03 The mic was released in 2003. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (10 mV/Pa; 40 - 18,000 Hz) CHART Bidirectional\n                                             (10 mV/Pa; 40 - 18,000 Hz) CHART Supercardioid\n                                             (10 mV/Pa; 40 - 18,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF: -12dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 19mm Diaphragm gauge: 3 microns 350 Ohms (Low) Max SPL: 142 dB Self-noise: 23.0 dB(A) Weight Length Max Diameter Interface(s) 460g (16.23oz) 180mm (7.09'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 36–52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.46,
+  "depth_mm": 180,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01509/Samson/C03.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/C03"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Bidirectional",
+    "Supercardioid"
+   ],
+   "tags": [
+    "side-address",
+    "multipattern",
+    "condenser",
+    "hpf",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

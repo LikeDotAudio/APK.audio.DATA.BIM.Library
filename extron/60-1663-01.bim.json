@@ -1,0 +1,172 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1663-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1663-01",
+ "name": "Extron 60-1663-01",
+ "description": "Six-input 4K/60 seamless presentation switcher with Vector 4K scaling and transition effects; four HDMI and two DisplayPort inputs with dual HDMI outputs and a DTP2 twisted‑pair output for long-distance extension.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "INPUT 1",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "INPUT 2",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "INPUT 3",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "INPUT 4",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "INPUT 5",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "INPUT 6",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT 1",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT 2",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE 1",
+   "block": "Preamp/Line",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE 2",
+   "block": "Preamp/Line",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Preamp/Line",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://media.extron.com/public/images/products/in1806/in1806_front.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://media.extron.com/public/images/products/in1806/in1806_back.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/in1806"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/brochures/in1806_series_ds.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/userman/in1806_ug.pdf"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

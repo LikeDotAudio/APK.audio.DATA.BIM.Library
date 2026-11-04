@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "warm-audio/wa-47",
+ "manufacturer": "Warm Audio",
+ "maker": "warm-audio",
+ "model": "WA-47",
+ "name": "Warm Audio WA-47",
+ "description": "Recreation of the historic U47 tube condenser mic using TAB-Funkenwerk transformer and custom k47 capsule.",
+ "category": "Microphones",
+ "class": "Large Diaphragm Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.9,
+  "depth_mm": 254,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "7-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Warm Audio/WA-47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Multipattern"
+   ],
+   "tags": [
+    "condenser",
+    "multipattern",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2017,
+   "impedance_ohm": 200,
+   "max_spl_db": 140,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

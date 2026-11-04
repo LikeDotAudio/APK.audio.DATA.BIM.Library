@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arthur-holm/ah-ert-30",
+ "manufacturer": "Arthur Holm",
+ "maker": "arthur-holm",
+ "model": "AH-ERT 30",
+ "name": "Arthur Holm AH-ERT 30",
+ "description": "RS-422 control module for up to 3 Arthur Holm motorized monitors.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "RS422-1",
+    "RS422-2",
+    "RS422-3"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

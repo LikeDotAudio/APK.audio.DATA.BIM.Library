@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "precision-optical/pre-sfp-tmi-univ",
+ "manufacturer": "Precision Optical",
+ "maker": "precision-optical",
+ "model": "PRE-SFP-TMI-UNIV",
+ "name": "Precision Optical PRE-SFP-TMI-UNIV",
+ "description": "SFP copper transceiver module with RJ45 interface supporting 10/100/1000M Ethernet up to 100m over Cat5e or better; industrial temperature; MSA compliant.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ45",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP EDGE",
+   "block": "Card",
+   "card": "SFP HOST INTERFACE",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "geo-vision/gv-pa903bt",
+ "manufacturer": "GEO VISION",
+ "maker": "geo-vision",
+ "model": "GV-PA903BT",
+ "name": "GEO VISION GV-PA903BT",
+ "description": "Gigabit BT PoE++ midspan injector adapter providing IEEE 802.3bt power over Ethernet for high‑power PDs.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PoE OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

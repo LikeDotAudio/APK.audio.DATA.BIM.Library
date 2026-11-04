@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "high-end-systems/6115a1001",
+ "manufacturer": "High End Systems",
+ "maker": "high-end-systems",
+ "model": "6115A1001",
+ "name": "High End Systems 6115A1001",
+ "description": "Portable DMX lighting controller in the High End Systems Hog family.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DMX 512 OUT",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

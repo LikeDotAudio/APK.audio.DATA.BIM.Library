@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1890-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1890-01",
+ "name": "Extron 60-1890-01",
+ "description": "AC+USB 244 US power module with cord (US): (2) AC outlets and (2) USB-A charging ports accessible, integrated power supply with 12 A circuit breaker, plus (2) under-table AC convenience outlets.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC OUTLETS",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-TOP-1",
+    "AC-TOP-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB CHARGING",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC IN (CORD)",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "CONVENIENCE OUTLETS (UNDER)",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-UNDER-1",
+    "AC-UNDER-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

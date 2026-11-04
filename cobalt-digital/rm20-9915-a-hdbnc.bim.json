@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/rm20-9915-a-hdbnc",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "RM20-9915-A-HDBNC",
+ "name": "Cobalt Digital RM20-9915-A-HDBNC",
+ "description": "20-Slot Frame Rear I/O Module (Standard Width) with (4) 12G/3G/HD/SD-SDI inputs and (16) 12G/3G/HD/SD-SDI outputs on high-density HD-BNC connectors.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G/3G/HD/SD-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "12G/3G/HD/SD-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

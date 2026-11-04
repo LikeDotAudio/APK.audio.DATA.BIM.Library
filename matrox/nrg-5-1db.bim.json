@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "matrox/nrg-5-1db",
+ "manufacturer": "Matrox",
+ "maker": "matrox",
+ "model": "NRG-5-1DB",
+ "name": "Matrox NRG-5-1DB",
+ "description": "Redundant rack-mounted power supply unit pre-installed on rack tray; provides multiple DC outputs for Matrox devices.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 5,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

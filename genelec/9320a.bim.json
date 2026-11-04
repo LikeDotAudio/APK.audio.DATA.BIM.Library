@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/9320a",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "9320A",
+ "name": "Genelec 9320A",
+ "description": "Compact SAM reference controller for Genelec UNIO/GLM systems providing monitor control, reference level management, GLM network integration, AES/EBU digital I/O, USB connectivity, and headphone monitoring.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "GLM NETWORK",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "GLM-NET-A",
+    "GLM-NET-B"
+   ]
+  },
+  {
+   "group": "AES/EBU IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AES/EBU OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.genelec.com/9320a-sam-reference-controller"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-mpas-ish-3s",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-MPAS-ISH-3S",
+ "name": "Clark Wire & Cable X-MPAS-ISH-3S",
+ "description": "2RU MOD 3 POS SMPTE SKT SPL ENC — modular rack front panel with three SMPTE hybrid fiber sockets and integrated splice enclosure.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "SMPTE SKT",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 3,
+   "labels": [
+    "POS-1",
+    "POS-2",
+    "POS-3"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

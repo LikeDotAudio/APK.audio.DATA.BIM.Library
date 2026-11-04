@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lynx-technik-inc/spg-1708",
+ "manufacturer": "LYNX Technik Inc",
+ "maker": "lynx-technik-inc",
+ "model": "SPG 1708",
+ "name": "LYNX Technik Inc SPG 1708",
+ "description": "Tri-/Bi-Level Sync Pulse Generator module with Genlock for the LYNX Technik Series 5000 frames. Provides multiple 75Ω BNC sync outputs configurable for bi-level (SD) or tri-level (HD) operation and accepts external black burst/tri-level reference for genlock.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GENLOCK IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "SYNC OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

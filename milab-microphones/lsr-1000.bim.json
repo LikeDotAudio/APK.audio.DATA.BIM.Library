@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "milab-microphones/lsr-1000",
+ "manufacturer": "Milab Microphones",
+ "maker": "milab-microphones",
+ "model": "LSR-1000",
+ "name": "Milab Microphones LSR-1000",
+ "description": "The LSR-1000 is a second-generation handheld condenser microphone, designed for onstage use. It introduced Milab’s “Live Sound Reinforcement” series in the early 2000s, and is still made today.\nThe mic uses a shockmounted electret condenser element, and is said to be insensitive to mechanical noise.\nIt differs from its predecessor, the LC-25, in several ways:\nThe electret capsule in these two mics is the same.\nIt ships with a foam windscreen and a standard mic clip. A shockmount clip (Milab p/n 3227) is available separately. Permalink: Milab Microphones LSR-1000 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (7 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 132 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 295g (10.41oz) 185mm (7.28'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12–52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.295,
+  "depth_mm": 185
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01191/Milab/LSR-1000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Milab/LSR-1000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "handheld",
+    "lsr-series"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

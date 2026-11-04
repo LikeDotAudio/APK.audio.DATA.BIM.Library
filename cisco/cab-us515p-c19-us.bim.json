@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cab-us515p-c19-us",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CAB-US515P-C19-US",
+ "name": "Cisco CAB-US515P-C19-US",
+ "description": "NEMA 5-15P to IEC C19 power cord, 13 ft (US).",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15P",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "IEC C19",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C19",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

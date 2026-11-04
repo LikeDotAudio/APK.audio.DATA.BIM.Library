@@ -1,0 +1,84 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/hi5-4k-plus",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "HI5-4K-PLUS",
+ "name": "AJA HI5-4K-PLUS",
+ "description": "4K/UltraHD 4 x 3G‑SDI to HDMI 2.0 converter with up to 60p support; also supports HD‑SDI to HD HDMI and de‑embeds to 2‑channel analog audio.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI IN 1",
+    "SDI IN 2",
+    "SDI IN 3",
+    "SDI IN 4"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "5–20V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/hi5-4k-plus"
+   },
+   {
+    "type": "Support/Downloads",
+    "url": "https://www.aja.com/support/mini-converters/hi5-4k-plus"
+   },
+   {
+    "type": "AJA Mini-Config (Configuration Utility)",
+    "url": "https://www.aja.com/support/mini-config"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1282482-REG/aja_hi5_4k_plus_3g_sdi_to_hdmi.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

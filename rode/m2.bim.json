@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/m2",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "M2",
+ "name": "RØDE M2",
+ "description": "Rode’s M2 is a condenser vocal mic intended for handheld or stage use.\nThe condenser capsule is shockmounted to reduce handling noise. It produces a supercardioid pickup pattern to help eliminate off-axis sound and reduce feedback.\nAn on/off switch on the mic’s body can be locked in the “on” position.\nThe M2 includes a mic clip (Rode p/n RM1) and a “zip pouch” (p/n ZP1).\nPermalink: RØDE M2 The mic was released in 2008. Specifications Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Supercardioid\n                                             (6.3 mV/Pa; 35 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 50 Ohms (Low) Max SPL: 141 dB Self-noise: 23.0 dB(A) Weight Length Max Diameter Interface(s) 308g (10.86oz) 187mm (7.36'') 47mm (1.85'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24-48v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.308,
+  "depth_mm": 187,
+  "width_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00781/Rode/M2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/M2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 141.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

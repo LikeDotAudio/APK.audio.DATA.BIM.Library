@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convcmic-hs12g-wpsu",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVCMIC/HS12G/WPSU",
+ "name": "Black Magic CONVCMIC/HS12G/WPSU",
+ "description": "Compact HDMI to SDI 12G converter with dual 12G‑SDI outputs, USB‑C power input, and included 5V PSU.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "USB",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

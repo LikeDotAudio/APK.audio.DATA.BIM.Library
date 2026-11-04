@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "beyerdynamic/mc-837",
+ "manufacturer": "Beyerdynamic",
+ "maker": "beyerdynamic",
+ "model": "MC 837",
+ "name": "beyerdynamic MC 837",
+ "description": "The MC 837 is Beyerdynamic’s “long shotgun” mic — an extremely directional end-address condenser intended for film and location recording where the elimination of ambient noise is a concern.\nLike the shorter MC 836, the 837 has a switchable high-pass filter that operates at 90Hz. The two mics’ frequency-response graphs are nearly identical. The beyerdynamic MC 837 is also known as: MC837. Specifications Frequency Response - Shotgun Click Graph to Compare! Pickup Patterns Pads & Filters Shotgun\n                                             (30 mV/Pa; 40 - 20,000 Hz) Filter: HPF: 90Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 180 Ohms (Low) Max SPL: 130 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 218g (7.69oz) 516mm (20.31'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.218,
+  "depth_mm": 516,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00800/beyerdynamic/MC-837.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/beyerdynamic/MC-837"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "end-address",
+    "condenser",
+    "shotgun"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

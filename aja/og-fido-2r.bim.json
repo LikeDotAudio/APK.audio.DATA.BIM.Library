@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-fido-2r",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-FIDO-2R",
+ "name": "AJA OG-FIDO-2R",
+ "description": "2-Channel single-mode LC fiber to 3G-SDI receiver openGear module with DashBoard support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL IN",
+   "block": "Card",
+   "card": "OG-FiDO-2R",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OPT-IN-1",
+    "OPT-IN-2"
+   ]
+  },
+  {
+   "group": "3G-SDI OUT",
+   "block": "Card",
+   "card": "OG-FiDO-2R",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2",
+    "SDI-OUT-3",
+    "SDI-OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

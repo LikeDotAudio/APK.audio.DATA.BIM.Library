@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "zap-tech/40-422-001",
+ "manufacturer": "ZAP-TECH",
+ "maker": "zap-tech",
+ "model": "40-422-001",
+ "name": "ZAP-TECH 40-422-001",
+ "description": "Interface protector for Trimble Acutime GPS smart antenna cabling to protect connected equipment from electrical surges and lightning transients.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ACUTIME GPS ANTENNA INTERFACE",
+   "block": "Antenna",
+   "side": "connection",
+   "domain": "rf",
+   "count": 2,
+   "labels": [
+    "ANTENNA",
+    "INTERFACE"
+   ]
+  },
+  {
+   "group": "GROUND",
+   "block": "Ground",
+   "side": "input",
+   "connector": "Spade",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

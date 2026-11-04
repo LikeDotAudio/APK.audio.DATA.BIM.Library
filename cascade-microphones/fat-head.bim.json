@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cascade-microphones/fat-head",
+ "manufacturer": "Cascade Microphones",
+ "maker": "cascade-microphones",
+ "model": "Fat Head",
+ "name": "Cascade Microphones Fat Head",
+ "description": "The Cascade Fat Head is an upgraded Alctron HRM-15 / ShuaiYin SYR-30 ribbon microphone.\nThe Cascade website used to make the following distinctions between the FAT HEAD and “similar competitive models:”\nThe specs follow the  model of Nady’s RSM-4 in that the ribbon is quoted at a length of 45mm and the SPL at 165dB. Note that the Fat Head (and all lookalike lollipop-style ribbons) follow the “medium ribbon/long path” architecture described by Michael Joly here .\nCascade offers two upgraded versions of this mic:\nSee the Frequency Analysis links in the sidebar for 3rd-party frequency and polar-response plots for both the stock and Lundahl-upgraded models.\nThe mic ships in three colors (black body with silver grill, brown body with gold grill) in a wooden storage box with a suspension shockmount and a microfiber polishing cloth, all fitted into an aluminum flight case.\nNote that early manufacturing runs of the Fat Head microphone employed an offset-ribbon design. Current production runs have a symmetrical ribbon placement. The Cascade Microphones Fat Head is also known as: Fat Head. The mic was released in 2006. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (1.6 mV/Pa; 60 - 8,000 Hz) Ribbon Construction Impedance SPL/Noise Length: 45mm Width: 5mm Gauge: 2.5 microns 200 Ohms (Low) Max SPL: 165 dB Weight Length Max Diameter Interface(s) n/a 165mm (6.50'') 76mm (2.99'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 165,
+  "width_mm": 76
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00528/Cascade/Fathead.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Cascade/Fathead"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "symmetrical",
+    "lundahl",
+    "cinemag",
+    "ll2912",
+    "cm-9888"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

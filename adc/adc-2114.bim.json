@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adc/adc-2114",
+ "manufacturer": "ADC",
+ "maker": "adc",
+ "model": "ADC-2114",
+ "name": "ADC ADC-2114",
+ "description": "24-point jack patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "ADC",
+   "type": "Jack",
+   "portCount": 24,
+   "portPitchMm": 15.75,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 33.88,
+   "retaining": "direct_adhesive",
+   "index": 2114
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

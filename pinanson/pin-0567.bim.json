@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pinanson/pin-0567",
+ "manufacturer": "Pinanson",
+ "maker": "pinanson",
+ "model": "PIN-0567",
+ "name": "Pinanson PIN-0567",
+ "description": "12-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Pinanson",
+   "type": "Video",
+   "portCount": 12,
+   "portPitchMm": 8.38,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 168.91,
+   "retaining": "snap_in",
+   "index": 567
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

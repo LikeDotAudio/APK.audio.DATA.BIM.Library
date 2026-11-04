@@ -1,0 +1,80 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convmcauds4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVMCAUDS4K",
+ "name": "Black Magic CONVMCAUDS4K",
+ "description": "Mini Converter that embeds balanced analog or AES/EBU digital audio into an SDI video signal. 6G‑SDI capable up to 4K30 with dual SDI outputs, four 1/4-inch TRS audio inputs (switchable between analog mono channels or AES/EBU pairs), USB for setup/updates, and 12V DC power.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI OUT 1",
+    "SDI OUT 2"
+   ]
+  },
+  {
+   "group": "ANALOG / AES/EBU IN",
+   "block": "Preamp/Line",
+   "side": "input",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "IN 1",
+    "IN 2",
+    "IN 3",
+    "IN 4"
+   ]
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Installation & Operation Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/Blackmagic_Mini_Converters_Manual.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/miniconverters"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/miniconverters"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

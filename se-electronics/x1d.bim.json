@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/x1d",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "X1D",
+ "name": "SE Electronics X1D",
+ "description": "The X1D is a large-diaphragm cardioid condenser microphone designed specifically for kick drum. The front diaphragm of its capsule is metallized with titanium rather than the more typical gold or gold/aluminum alloy, in order to give the microphone better transient response.\nSwitches on the microphone body independently enable a -10dB pad and high-pass filter.\nAlthough nominally part of the X1 mic series, the X1I uniquely does not share the same body as the X1, X1R, and X1T microphones. The X1D has a more cylindrical grille, with radiused rather than sharp corners.\nThe sensitivity specification has not been provided, although sE has claimed a max SPL of 170dB (presumably with pad enabled). The SE Electronics X1D is also known as: X1-D. The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (3.55 mV/Pa; n/a) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 150 dB Self-noise: 28.0 dB(A) Weight Length Max Diameter Interface(s) 450g (15.87oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01678/SE-Electronics/X1D.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/X1D"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "kick-drum",
+    "condenser",
+    "titanium-diaphragm"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

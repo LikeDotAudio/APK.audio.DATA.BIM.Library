@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ihse/r481-bhhc",
+ "manufacturer": "IHSE",
+ "maker": "ihse",
+ "model": "R481-BHHC",
+ "name": "IHSE R481-BHHC",
+ "description": "Draco vario plug-in main board (Remote unit) with HDMI video, 2x USB-HID, Cat-X copper link up to 140 m. Supports resolutions up to 1080p (DVI up to 1920x1200). Single-slot module; cables included.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-HID",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "CAT-X LINK",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

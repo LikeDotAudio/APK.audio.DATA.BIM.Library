@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/9w1a6aa-ac3",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "9W1A6AA#AC3",
+ "name": "Keysight 9W1A6AA#AC3",
+ "description": "Smart PTZ conferencing camera (No Localization AC3 variant) under HP Poly.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C (SERVICE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

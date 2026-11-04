@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/a2x-panel",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "A2X-PANEL",
+ "name": "Ross Video A2X-PANEL",
+ "description": "Ross Video Acuity 2X production switcher control surface panel.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PANEL ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

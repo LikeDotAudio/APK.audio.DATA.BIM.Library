@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-766-43",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-766-43",
+ "name": "Extron 70-766-43",
+ "description": "HDMI, USB, and Network pass-through wallplate, Decorator-style insert; white variant (part no. 70-766-43).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/wpd160"
+   },
+   {
+    "type": "Cut Sheet",
+    "url": "https://www.extron.com/download/files/brochure/wpd160_ds.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/wpd160"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

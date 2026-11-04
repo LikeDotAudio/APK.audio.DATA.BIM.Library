@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fiberlc-2-tx-r0",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FIBERLC-2-TX-R0",
+ "name": "AJA FIBERLC-2-TX-R0",
+ "description": "Dual LC 3G-SDI fiber transmitter SFP set for AJA devices. Provides two singlemode LC optical outputs supporting SD/HD/3G-SDI over fiber.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LC OPTICAL TX",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX-1",
+    "TX-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

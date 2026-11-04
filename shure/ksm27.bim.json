@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ksm27",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "KSM27",
+ "name": "Shure KSM27",
+ "description": "The Shure KSM27 is a side-address condenser microphone with a fixed cardioid polar pattern. It has a 1-inch, edge-terminated capsule whose single diaphragm is made of 2.5 micron Mylar.\nThe electronics are Class A. The preamp is discrete and  transformerless, designed to minimize harmonic and intermodulation distortions. Internal and external connectors are gold plated.\nA subsonic filter eliminates rumble from mechanical vibration below 17 Hz. An internal 3-stage pop filter reduces breath and wind noise. An internal shock mount reduces handling noise. In addition, a 15dB pad switch is available on the mic body, as well as a 3-position high pass filter:\nThe mic ships with a “ShureLock” shockmount and a soft storage pouch.\nHow is the KSM27 different from the KSM44?\nThe KSM27 and KSM44 offer similar features; the primary difference is that the KSM44 has a dual-diaphragm capsule and offers 3 pickup patterns (omni, bidirectional, and cardioid).\nThe KSM27 is tuned for a brighter sound, and offers somewhat less protection from plosives than the KSM44. Finally, the proximity effect differs between these mics, due to the dual-diaphragm design of the KSM44 * .\nHow is the KSM27 different from the KSM32?\nThe Shure KSM27 is also known as: KSM-27. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Pad: -15dB (Via Switch) Filter: HPF: -6dB @ 115 Hz (Via Switch) Filter: HPF: -18dB @ 80 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 2.5 microns 140 Ohms (Low) Max SPL: 152 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 642g (22.65oz) 156mm (6.14'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.642,
+  "depth_mm": 156,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00219/Shure/KSM27.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/KSM27"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "hpf",
+    "ksm",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 152.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

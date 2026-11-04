@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "josephson-engineering/e22s",
+ "manufacturer": "Josephson Engineering",
+ "maker": "josephson-engineering",
+ "model": "e22S",
+ "name": "Josephson Engineering e22S",
+ "description": "The Josephson e22S cardioid condenser was designed at the request of Steve Albini.\nThe side-address design facilitates placement; the long body can reach over the rim of a drum, and the capsule can face the head directly.\nThe mic’s capsule, model number KA22S, is manufactured by Josephson. The diaphragm measures 16mm in diameter. MIX describes it as a derivation of the company’s Series Six capsules, “with a 5/8-inch diameter, gold-evaporated polyester diaphragm.” Reviewers note its uniform cardioid pattern and good rear rejection.\nThe FET amplifier circuit, “a C609 Class-A discrete FET cascode front end,” is combined with a custom Lundahl output transformer. The electronics were designed to interface easily with either transformer or direct coupled mic preamps.\nThe mic’s frequency graph shows the low-frequency -3dB point at 45Hz. A +3dB presence peak is centered at 8kHz, falling gradually to -2dB@20kHz.\nThe mic has low self-noise, so it delivers low level detail, and handles high sound pressure levels well.\nThe microphone housing is very rugged, with a precision machined, satin black chrome finish.\nPermalink: Josephson Engineering e22S Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (3.0 mV/Pa; 45 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 16mm 200 Ohms (Low) Max SPL: 144 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 180g (6.35oz) 190mm (7.48'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.18,
+  "depth_mm": 190,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00268/Josephson/e22S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Josephson/e22S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformer-coupled",
+    "condenser",
+    "lundahl"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

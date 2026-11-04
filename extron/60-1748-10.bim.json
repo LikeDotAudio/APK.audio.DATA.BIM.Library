@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1748-10",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1748-10",
+ "name": "Extron 60-1748-10",
+ "description": "Compact TouchLink Control Adapter that adds control ports to compatible Extron TouchLink panels. Provides LAN/PoE network connection, bidirectional RS‑232, IR/Serial, digital I/O, and relays for device control.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "IR/S",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL I/O",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "I/O 1",
+    "I/O 2"
+   ]
+  },
+  {
+   "group": "RELAYS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 6-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "RELAY 1",
+    "RELAY 2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/tlca1"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/tlca1"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

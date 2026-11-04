@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/185",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "185",
+ "name": "Apex Electronics 185",
+ "description": "The Apex 185 is a detachable-capsule FET condenser microphone. As with the Apex 180, it includes both Cardioid and Omnidirectional capsules, which can be interchanged. Onboard switches provide a -10dB pad and a high-pass filter (slope and cutoff frequency not specified). The capsules are believed to be identical to those used on the Apex 180. The 185 is sold in matched pairs; the kit inludes “windsocks” (presumably this means foam windscreens), low-profile elastic shockmounts, and a hardshell case. Permalink: Apex Electronics 185 Specifications Compatible Capsules Apex Electronics 180 Cardioid Cardioid capsule Sensitivity: 14 mV/Pa Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.144,
+  "depth_mm": 151,
+  "width_mm": 25
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00890/Apex-Electronics/185.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/185"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

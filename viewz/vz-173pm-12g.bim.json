@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "viewz/vz-173pm-12g",
+ "manufacturer": "ViewZ",
+ "maker": "viewz",
+ "model": "VZ-173PM-12G",
+ "name": "ViewZ VZ-173PM-12G",
+ "description": "17.3-inch professional broadcast monitor with support for 12G-SDI, Quad SDI, and HDMI signals, HDR capable; IPS panel, 330 cd/m² brightness, accepts 4K UHD sources and provides monitoring on a 1920x1080 display.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "QUAD SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "QUAD-A",
+    "QUAD-B",
+    "QUAD-C",
+    "QUAD-D"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

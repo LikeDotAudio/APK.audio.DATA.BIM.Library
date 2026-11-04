@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/hd5da",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "HD5DA",
+ "name": "AJA HD5DA",
+ "description": "HD/SD-SDI distribution amplifier/repeater, 1 x 4, equalized/reclocked, 143 Mb to 1.5 Gb, RoHS compliant.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HD/SD-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HD/SD-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/hd5da"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/271049-REG/AJA_HD5DA_HD_SD_SDI_Distribution_Amplifier.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

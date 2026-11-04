@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "schoeps-mikrofone/cmc-1",
+ "manufacturer": "Schoeps Mikrofone",
+ "maker": "schoeps-mikrofone",
+ "model": "CMC 1",
+ "name": "Schoeps Mikrofone CMC 1",
+ "description": "Ultra-compact miniature Colette modular microphone amplifier body compatible with all Colette capsules.",
+ "category": "Microphones",
+ "class": "Miniature Colette Microphone Amplifier Body",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://schoeps.de/CMC-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Modular"
+   ],
+   "tags": [
+    "condenser",
+    "modular"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

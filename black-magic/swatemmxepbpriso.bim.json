@@ -1,0 +1,88 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swatemmxepbpriso",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWATEMMXEPBPRISO",
+ "name": "Black Magic SWATEMMXEPBPRISO",
+ "description": "4-input 3G‑SDI live production switcher with ISO recording, 2x 3G‑SDI outputs (program/aux or multiview), USB‑C for webcam/recording, and Ethernet for control/streaming.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI IN 1",
+    "SDI IN 2",
+    "SDI IN 3",
+    "SDI IN 4"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI OUT 1",
+    "SDI OUT 2"
+   ]
+  },
+  {
+   "group": "MIC",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "MIC 1",
+    "MIC 2"
+   ]
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "ATEM Switchers Operation Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Switchers/ATEM_Switchers_Operation_Manual.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1725860-REG/blackmagic_design_swatemmxepbpriso_atem_sdi_pro_iso.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

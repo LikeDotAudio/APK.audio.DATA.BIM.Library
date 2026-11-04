@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ksm141",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "KSM141",
+ "name": "Shure KSM141",
+ "description": "The Shure KSM141 is an end-addressed electret condenser microphone with a medium diaphragm and mechanically switched pattern control.\nIs is nearly identical to Shure’s KSM137, which has a fixed cardioid pattern. The two mics have identical capsules; the KSM141 achieves an omnidirectional pattern by closing the acoustic vents at the rear of the mic capsule.\nLike the KSM137, the KSM141 has a 3-way pad switch (0dB, -15dB, -25dB) and a max SPL (at -25dB) of 170dB into a 5kOhm load. The mic’s self-noise rating is 14dBA.\nA second 3-way switch controls the high-pass filter, which provides two levels of LF attenuation: -6dB/octave at 115Hz, or -18dB/octave at 80Hz. In addition, a nonswitched subsonic filter in the amp circuit attenuates sound below 17Hz.\nPermalink: Shure KSM141 Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Pad: -25 dB (Via Switch) Pad: -15 dB (Via Switch) Filter: -6 dB @ 115 Hz (Via Switch) Filter: -18 dB @ 80 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm Diaphragm gauge: 2.5 microns 150 Ohms (Low) Max SPL: 159 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 156g (5.50oz) 146mm (5.75'') 20mm (0.79'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.156,
+  "depth_mm": 146,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00224/Shure/KSM141.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/KSM141"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "multipattern",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "hpf",
+    "ksm",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 159.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

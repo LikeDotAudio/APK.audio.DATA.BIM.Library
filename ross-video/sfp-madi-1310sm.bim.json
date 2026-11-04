@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/sfp-madi-1310sm",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "SFP-MADI-1310SM",
+ "name": "Ross Video SFP-MADI-1310SM",
+ "description": "Fiber 1310nm Single Mode MADI transceiver SFP for Ross Video systems.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI OPTICAL 1310nm SM",
+   "block": "Madi",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-3gda-1x9",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-3GDA-1X9",
+ "name": "AJA OG-3GDA-1X9",
+ "description": "openGear 1x9 3G-SDI reclocking distribution amplifier with DashBoard support.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 9,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

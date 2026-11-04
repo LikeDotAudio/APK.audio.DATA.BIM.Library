@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cs-mic-array-t",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CS-MIC-ARRAY-T",
+ "name": "Cisco CS-MIC-ARRAY-T",
+ "description": "Cisco Table Microphone Pro (array microphone) for Cisco Room Systems. Designed for conferencing applications with directional audio pickup and integrated mute/LED controls; interfaces with compatible Cisco collaboration endpoints.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MICROPHONE OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

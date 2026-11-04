@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/p-4",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "P 4",
+ "name": "AKG Acoustics P 4",
+ "description": "The AKG P 4 is a compact cardioid dynamic instrument microphone.\nIt features an all-metal body, integrated stand mount, and a humbucking coil to reduce EMI/RFI noise.\nThe P4 appears to be identical to the discontinued AKG D 22. The frequency response and polar pattern charts are identical; however, this appears to be due to a shortcut by the marketing team, as AKG claims the P4 has a different moving-coil cartridge than the D22.\nThe P4 ships with an H440 drum rim mount and carrying case. The AKG Acoustics P 4 is also known as: P4. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (2.4 mV/Pa; 60 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 2000 Ohms (Medium) SPL n/a Weight Length Max Diameter Interface(s) 200g (7.05oz) 110mm (4.33'') 44mm (1.73'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.2,
+  "depth_mm": 110,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01365/AKG-Acoustics/P4.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/P4"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "humbucking-coil",
+    "perception-live"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

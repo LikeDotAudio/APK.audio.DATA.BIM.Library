@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/cmh8c",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "CMH8C",
+ "name": "Superlux CMH8C",
+ "description": "The CMH8C is a multipattern large-diaphragm FET condenser. It is the tripolar version of the company’s CMH8A/CMH8B.\nLike the other mics in this series, it uses a one-inch, 3-micron capsule, FET circuitry, and a transformer-coupled output. It retains the pad and high-pass filter switches of the CMH8B, and adds a third switch for pattern selection (Omni, Fig-8, Cardioid).\nA dual-layer mesh protects the capsule. The aluminum body has a “champagne silver” finish.\nThe mic ships with HM8 hardmount and A3 plastic hardcase. Permalink: Superlux CMH8C Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (17 mV/Pa; 30 - 20,000 Hz) CHART Cardioid\n                                             (28 mV/Pa; 30 - 20,000 Hz) Bidirectional\n                                             (17 mV/Pa; 30 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 200 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 142 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 565g (19.93oz) 193mm (7.60'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.565,
+  "depth_mm": 193,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01514/Superlux/CMH8C.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/CMH8C"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "draper/121226",
+ "manufacturer": "Draper",
+ "maker": "draper",
+ "model": "121226",
+ "name": "Draper 121226",
+ "description": "Wireless Radio Frequency handheld transmitter (UP/STOP/DOWN) for Draper projection screens and shades; used with Draper RF receivers (e.g., WRR).",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BUTTONS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 3,
+   "labels": [
+    "UP",
+    "STOP",
+    "DOWN"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "RF TRANSMITTER",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

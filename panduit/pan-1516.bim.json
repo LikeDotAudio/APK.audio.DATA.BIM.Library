@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panduit/pan-1516",
+ "manufacturer": "Panduit",
+ "maker": "panduit",
+ "model": "PAN-1516",
+ "name": "Panduit PAN-1516",
+ "description": "12-point bantam patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Panduit",
+   "type": "Bantam",
+   "portCount": 12,
+   "portPitchMm": 10.92,
+   "labelWindowHeightMm": 10.67,
+   "stripWidthMm": 430.0,
+   "datumMm": 154.94,
+   "retaining": "direct_adhesive",
+   "index": 1516
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/cx-212b",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "CX-212B",
+ "name": "Audix CX-212B",
+ "description": "The Audix CX-212B is a large diaphragm, multipattern condenser. It is essentially a tripolar version of the CX-112B, as well as a revision of the original CX-212.\nThe mic features 27.5mm diaphragm (35mm capsule), switchable gentle low roll-off and -10dB pad. The polar pattern can be set to Cardioid, Omni, or Figure-8 via a switch on the microphone body.\nThe “B” improves upon the CX-212 with better specifications and lighter weight. The B revision uses a center-terminated capsule design, unlike the edge-term capsule in the original.\nThe CX-212B ships with:\nThe Audix CX-212B is also known as: CX212B. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (10 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (10 mV/Pa; 20 - 20,000 Hz) Pad: -10dB Pad (Via Switch) Filter: low rolloff @ 300 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27.5mm Capsule diameter: 35mm 120 Ohms (Low) Max SPL: 143 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) n/a 165mm (6.50'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 165,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01416/Audix/CX-212B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/CX-212B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 143.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

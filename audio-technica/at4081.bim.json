@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at4081",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT4081",
+ "name": "Audio-Technica AT4081",
+ "description": "The AT4081 is the less-expensive of of a pair of new phantom-powered ribbon microphones from Audio-Technica.\nIntroduced in 2009, the AT4080 and AT4081 feature several new ribbon-motor developments. Audio-Technica claims to have 18 patents pending for these new mics.\nThe motor is a dual-ribbon design. The use of two ribbons can increase the sensitivity of the transducer, as they are wired in series. The two ribbons are mounted front-to-back, with one slightly in front of the magnetic pole and one slightly behind it.\nThe ribbon motor is mounted behind a resonator plate — a perforated metal plate that is in a sense a hardware EQ device. It is likely responsible for raising the mic’s HF response. Presumably, both sides of the ribbon motor are capped with identical resonators.\nAs in all modern ribbon mics, the magnets are Neodymium.\nAudio-Technica’s “MicroLinear™ ribbon imprint” is claimed to increase ribbon durability. We speculate that the process behind this feature is described within one or both of the following patent applications:\nThe ribbon is connected to a transformer, which in turn feeds an amplifier circuit fed by +48V phantom power. The amp’s self-noise rating, 25dBA, is fully 3dB noisier than the AT4080. It is the noisiest active ribbon mic we’ve seen.\n(To be sure, passive ribbon mics connected to low-fi mic pres may well exhibit extraordinary levels of (preamp) noise when gained up to usable levels.)\nThe output circuit is transformerless.\nThe AT4081’s frequency response is flatter in both the lows and highs than is the AT4080. -3dB points are 40hZ and ~16kHz.\nThe mic’s response to closer sources (proximity effect) is unknown.\nThe AT4081 ships with an “isolation clamp” (aka mic clip), a soft pouch, and a padded storage case.\nHow do the AT4080 and AT4081 differ?\nThis list is not comprehensive, but we note the following differences:\nThe AT4081 won a Reader’s Choice award from ProSoundWeb in 2010.\nPermalink: Audio-Technica AT4081 The mic was released in 2009. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (7.9 mV/Pa; 40 - 17,000 Hz) Ribbon Construction Impedance SPL/Noise dual 55mm x 5mm x 2micron ribbons 100 Ohms (Low) Max SPL: 150 dB Self-noise: 25.0 dB(A) Weight Length Max Diameter Interface(s) 152g (5.36oz) 155mm (6.10'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.152,
+  "depth_mm": 155,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00920/Audio-Technica/AT4081.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT4081"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "transformerless",
+    "dual-ribbon",
+    "neodymium",
+    "microlinear",
+    "40-series"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

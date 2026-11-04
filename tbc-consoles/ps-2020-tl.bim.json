@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tbc-consoles/ps-2020-tl",
+ "manufacturer": "TBC CONSOLES",
+ "maker": "tbc-consoles",
+ "model": "PS-2020-TL",
+ "name": "TBC CONSOLES PS-2020-TL",
+ "description": "Rack power strip with 20 outlets and a 20A twist-lock input.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "20A T-L",
+   "block": "Power",
+   "side": "input",
+   "connector": "L5-20P/R",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 20,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16",
+    "OUT-17",
+    "OUT-18",
+    "OUT-19",
+    "OUT-20"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

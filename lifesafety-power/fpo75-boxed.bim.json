@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lifesafety-power/fpo75-boxed",
+ "manufacturer": "LifeSafety Power",
+ "maker": "lifesafety-power",
+ "model": "FPO75-BOXED",
+ "name": "LifeSafety Power FPO75-BOXED",
+ "description": "FPO Series smart DC power supply and charger in boxed enclosure with 120/230 VAC input and 75W DC output.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "120/230VAC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "BATTERY",
+   "block": "Power",
+   "side": "connection",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1262-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1262-01",
+ "name": "Extron 70-1262-01",
+ "description": "Four-input HDMI 8K board for Extron XTP II CrossPoint matrix switchers, providing four 8K HDMI inputs with associated balanced/unbalanced stereo audio inputs for embedding and routing within the XTP system.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "AUDIO INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AUDIO 1",
+    "AUDIO 2",
+    "AUDIO 3",
+    "AUDIO 4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/xtpiicp4ihd8k"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/xtpiicp4ihd8k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

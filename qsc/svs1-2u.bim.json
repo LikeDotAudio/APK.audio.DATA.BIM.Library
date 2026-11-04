@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/svs1-2u",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "SVS1-2U",
+ "name": "QSC SVS1-2U",
+ "description": "Seervision Base Processing appliance providing computer vision/AI acceleration for Q-SYS autonomous camera tracking. Includes SDI capture card. 2RU form factor. Supports one camera tracking/analysis channel.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Card",
+   "card": "SDI Capture Card",
+   "side": "input",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

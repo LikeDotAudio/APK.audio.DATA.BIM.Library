@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pinanson/pin-0477",
+ "manufacturer": "Pinanson",
+ "maker": "pinanson",
+ "model": "PIN-0477",
+ "name": "Pinanson PIN-0477",
+ "description": "64-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Pinanson",
+   "type": "Video",
+   "portCount": 64,
+   "portPitchMm": 14.99,
+   "labelWindowHeightMm": 7.87,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.5,
+   "retaining": "slide_in",
+   "index": 477
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

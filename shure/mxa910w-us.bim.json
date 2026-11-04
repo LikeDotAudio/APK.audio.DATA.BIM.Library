@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/mxa910w-us",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "MXA910W-US",
+ "name": "Shure MXA910W-US",
+ "description": "New Version Microflex Advance Ceiling Array Microphone (24\" US ceiling tile) with IntelliMix DSP, Dante/AES67 networked audio, white finish.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK AUDIO",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NETWORK A",
+    "NETWORK B"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (EN)",
+    "url": "https://pubs.shure.com/guide/MXA910/en-US"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/microphones/mxa910"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

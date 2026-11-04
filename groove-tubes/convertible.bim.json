@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "groove-tubes/convertible",
+ "manufacturer": "Groove Tubes",
+ "maker": "groove-tubes",
+ "model": "Convertible",
+ "name": "Groove Tubes Convertible",
+ "description": "The GT Convertible was a stage condenser microphone with a removable ball mesh grille. It was intended to be used either as an instrument mic, with ball grill removed, or as a handheld vocal microphone with the grille installed. The circuit was transformerless, and was based on the popular Schoeps design. The capsule had a hypercardioid polar pattern, to aid with rejection and feedback issues in a stage setting. This capsule, unlike in the GT-44, was not removable. It was mounted on rubber shockmount posts to reduce mechanical noise. The Groove Tubes Convertible is also known as: GT Convertible. The mic was released in 2005. Specifications Pickup Patterns Pads & Filters Hypercardioid                                              (5 mV/Pa; 20 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm Capsule diameter: 21mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 146 dB Self-noise: 28.0 dB(A) Weight Length Max Diameter Interface(s) 400g (14.11oz) 190mm (7.48'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Hypercardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.4,
+  "depth_mm": 190,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01700/groovetubes/Convertible.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/groovetubes/Convertible"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 146.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

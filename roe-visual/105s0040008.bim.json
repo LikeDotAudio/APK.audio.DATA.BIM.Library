@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "roe-visual/105s0040008",
+ "manufacturer": "ROE Visual",
+ "maker": "roe-visual",
+ "model": "105S0040008",
+ "name": "ROE Visual 105S0040008",
+ "description": "ROE Visual BM4 triangular TL LED panel tile configured with Nationstar 1921 white LEDs, Brompton receiver, matte PC mask.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

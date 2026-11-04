@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/d-40",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "D 40",
+ "name": "AKG Acoustics D 40",
+ "description": "AKG’s D 40 is a compact dynamic mic for drums, percussion, wind instruments and guitar amps. The mic has a cardioid polar pattern and uses AKG’s Varimotion multiple-thickness diaphragm.\nAlthough nominally Cardioid, the mic’s polar pattern tends toward a wide cardioid profile, without a distinct 180° null point.\nThe mic ships with the H 440 Drum rim mount and a storage pouch.\nThe AKG D 40 is not to be confused with the D 40 S, an entry-level handheld dynamic vocal microphone. The AKG Acoustics D 40 is also known as: D40. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (4 mV/Pa; 75 - 20,000) Coil Diameter Impedance SPL/Noise n/a 200 Ohms (Low) Max SPL: 144 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 245g (8.64oz) 104mm (4.09'') 44mm (1.73'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.245,
+  "depth_mm": 104,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01343/AKG-Acoustics/D-40.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/D-40"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "varimotion",
+    "rim-mount"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

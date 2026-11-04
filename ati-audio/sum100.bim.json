@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ati-audio/sum100",
+ "manufacturer": "ATI Audio",
+ "maker": "ati-audio",
+ "model": "SUM100",
+ "name": "ATI Audio SUM100",
+ "description": "Mono summing amplifier that combines left and right audio inputs into a single mono output for distribution.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LEFT IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "RIGHT IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MONO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/pmd-pr-dynamic",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "PMD / PR Dynamic",
+ "name": "Reslo PMD / PR Dynamic",
+ "description": "Reslo earliest dynamic model dating back to 1937.",
+ "category": "Microphones",
+ "class": "Early Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.4,
+  "depth_mm": 140,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Screw Terminal",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/PMD---PR-Dynamic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "reslo",
+    "dynamic",
+    "cardioid",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Handheld Dynamic",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1937,
+   "impedance_ohm": 250,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

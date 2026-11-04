@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/cl7",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "CL7",
+ "name": "Samson CL7",
+ "description": "The CL7 is a large-diaphragm side-address condenser with fixed-cardioid pattern.\nAlthough other Samson models use electret capsules, the CL7 uses a 1.1-inch, 3 micron true condenser capsule.\nTwo switches on the front of the mic body activate a high-pass filter (rolloff below 100Hz) and -10dB pad.\nPermalink: Samson CL7 The mic was released in 2003. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 100Hz, 12dB/Oct (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27.9mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 147 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 175mm (6.89'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 32-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 175,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01507/Samson/CL7.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/CL7"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

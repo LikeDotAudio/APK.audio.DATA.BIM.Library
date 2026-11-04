@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/t2",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "T2",
+ "name": "SE Electronics T2",
+ "description": "The T2 is a second-generation titanium-diaphragm FET condenser microphone from sE Electronics. It replaced the Titan in sE’s product lineup.\nThe T2 is essentially an sE 4400a with the dual-diaphragm titanium capsule from the Titan in place of the 4400a capsule. As sE states, the T2 and 4400a share the same chassis. The electronic controls are the same: both mics are 4-pattern mics, offering Cardioid, Hypercardioid, Figure of 8 and Omni, switched from the front of the microphone body. Pattern selection is accomplished via two of the switches on the mic; one switch allows selection of Cardioid, Omni, or Figure-of-8, while a second switch determines whether the Cardioid mode is Hypercardioid or not.\nA three-way high-pass filter offers bass cuts at 60Hz and 120Hz. A three-way pad offers 10dB or 20dB of attenuation, with a maximum SPL of 140dB.\nThe body is small, facilitating placement in tight spots.\nsE presents the mic as capable of detailed high-frequency reproduction, due to the responsiveness of the titanium diaphragm.\nIt ships with a shockmount and a “road case.”\nPermalink: SE Electronics T2 The mic was released in 2009. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (28 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (28 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (28 mV/Pa; 20 - 20,000 Hz) Supercardioid\n                                             (28 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF @ 60Hz (Via Switch) Filter: HPF @ 120Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 50 Ohms (Low) Max SPL: 140 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00869/SE-Electronics/T2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/T2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional",
+    "Supercardioid"
+   ],
+   "tags": [
+    "side-address",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "titanium-diaphragm"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

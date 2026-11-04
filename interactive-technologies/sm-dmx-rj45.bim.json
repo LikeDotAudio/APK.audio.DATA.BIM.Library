@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "interactive-technologies/sm-dmx-rj45",
+ "manufacturer": "Interactive Technologies",
+ "maker": "interactive-technologies",
+ "model": "SM-DMX-RJ45",
+ "name": "Interactive Technologies SM-DMX-RJ45",
+ "description": "DMX512-A Smart Module providing DMX In/Out via Neutrik etherCON RJ45 connectors.",
+ "category": "Video",
+ "class": "Lighting",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DMX IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DMX OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/sr20",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "SR20",
+ "name": "Earthworks Audio SR20",
+ "description": "The SR20, formerly known as the SR69, is a cardioid FET condenser microphone with Earthworks’ characteristic 9mm electret capsule and transformerless amplifier circuitry. With its detachable blast filter in place, it is intended for use as a vocal microphone.\nThe mic’s physical housing, particularly the internal components engineered to produce a Cardioid polar response, are covered by patent #6,091,829 (July, 2000). The patent describes a conical, tapered structure behind the capsule, which serves multiple benefits to the mic’s polar response.\nThe SR69/SR20 has very similar specs to the newer SR25:\nNonetheless, the SR20 was designed primarily for vocal applications, rather than drums. The SR20 includes a clip-on pop filter.\nAccording to Daniel Blackmer, all of the Cardioid microphones from Earthworks use a 9mm electret capsule. The extended frequency response of the higher-end models is created by proprietary combinations of mechanical (acoustic) and electronic equalization devices.\nThe published frequency-response graph of the SR20 (and SR25) shows a nominally flat line from 30Hz (SR20) or 25Hz (SR25) through 10kHz, but users should note that this measurement was made at a distance of 30cm from the sound source — not 1m, as is more typically the case.\nIn distant-miking applications, both mics roll off about 1.5dB/octave below 300Hz, and as a result will sound brighter and possibly thinner than typical Cardioid microphones, whose responses tend to be flatter at 1m. However, unlike most Cardioid microphones — which become omnidirectional at low frequencies — the SR-series microphones are much better able to maintain their Cardioid pattern at low frequencies.\nIn 2011, the SR20’s slip-on foam windscreen (designed as a blast filter to make the microphone useful for vocal applications) was replaced by a metal-mesh grille as is typical of handheld vocal microphones.\nFor a limited time, existing SR20 owners are eligible to receive one of these windscreens for free; the windscreen screws onto the SR20 body without modification.\nThe Earthworks Audio SR20 is also known as: SR69. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (10 mV/Pa; 50 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 9mm 100 Ohms (Low) Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 135g (4.76oz) 212mm (8.35'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.135,
+  "depth_mm": 212
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01110/Earthworks/SR20.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/SR20"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "made-in-usa"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/ft2a-pwr-us-1",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "FT2A-PWR-US-1",
+ "name": "Crestron FT2A-PWR-US-1",
+ "description": "AC Power Outlet Module for FT2 Series, Single, US NEMA 5, Type B",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC OUTLET (US NEMA 5 Type B)",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.crestron.com/Products/Workspace-Solutions/Connectivity/FT2-Accessories/FT2A-PWR-US-1"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Products/Workspace-Solutions/Connectivity/FT2-Accessories/FT2A-PWR-US-1"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

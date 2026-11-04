@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "appsys-proaudio/aux-madi-coax",
+ "manufacturer": "Appsys ProAudio",
+ "maker": "appsys-proaudio",
+ "model": "AUX-MADI COAX",
+ "name": "Appsys ProAudio AUX-MADI COAX",
+ "description": "64-channel coaxial MADI auxiliary card for Appsys Flexiverter converters, providing MADI I/O over 75 Ω BNC.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI COAX IN",
+   "block": "Card",
+   "card": "AUX-MADI COAX",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI COAX OUT",
+   "block": "Card",
+   "card": "AUX-MADI COAX",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/solocast",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "SoloCast",
+ "name": "HyperX / HP SoloCast",
+ "description": "Easy-to-use plug-and-play USB condenser microphone for streamers and gamers.",
+ "category": "Microphones",
+ "class": "Compact USB Gaming Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.261,
+  "depth_mm": 140,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://hyperx.com/SoloCast"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "usb",
+    "compact",
+    "gaming"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2021,
+   "impedance_ohm": 32,
+   "max_spl_db": 115,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

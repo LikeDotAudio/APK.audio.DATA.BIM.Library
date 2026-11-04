@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ua874us",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "UA874US",
+ "name": "Shure UA874US",
+ "description": "Active directional UHF antenna with gain switch covering 470–698 MHz (US region). Designed for Shure wireless microphone systems; integrates an RF preamplifier for improved reception.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RF OUTPUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

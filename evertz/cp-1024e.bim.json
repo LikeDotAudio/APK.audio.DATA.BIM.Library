@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/cp-1024e",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "CP-1024E",
+ "name": "Evertz CP-1024E",
+ "description": "Router control panel, shallow depth 1RU with 3 TFT LCD screens, 5 clickable rotary encoders, and 24 backlit buttons (key cap only). Connects via Ethernet and requires MAGNUM-Router control system.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.evertz.com/products/CP-1024E"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

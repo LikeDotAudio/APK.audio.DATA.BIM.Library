@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/c03u",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "C03U",
+ "name": "Samson C03U",
+ "description": "The Samson C03U is a side-address USB condenser with three polar patterns.\nThe C03U uses the same dual 19mm diaphragm capsule and body as the C03. A green LED indicates computer connection.\nThe mic’s polar pattern is selectable via a switch: Supercardioid, Omni, and Figure-8 are available. Two additional switches independently enable a -10dB pad and high-pass filter.\nThe onboard ADC operates at 16 bit, 48kHz max. It does not have a separate analog output.\nThe mic ships with a swivel stand mount and 10ft USB cable. Permalink: Samson C03U Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 - 18,000 Hz) Bidirectional\n                                             (20 - 18,000 Hz) Supercardioid\n                                             (20 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 200Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm Diaphragm gauge: 3 microns n/a Max SPL: 136 dB Weight Length Max Diameter Interface(s) 480g (16.93oz) 180mm (7.09'') 54mm (2.13'') USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.48,
+  "depth_mm": 180,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01517/Samson/C03U.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/C03U"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Bidirectional",
+    "Supercardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "multipattern",
+    "condenser",
+    "16-bit",
+    "48-khz"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 136.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8330ap",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8330AP",
+ "name": "Genelec 8330AP",
+ "description": "5\" LF / 50 W and 0.75\" HF / 50 W bi-amplified SAM studio monitor with balanced analog XLR input, AES/EBU digital input and THRU, and GLM control network (Producer Finish).",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONTROL NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NET-1",
+    "NET-2"
+   ]
+  },
+  {
+   "group": "ANALOG INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL IN AES/EBU",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL THRU AES/EBU",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT 100–240 V~ 50/60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

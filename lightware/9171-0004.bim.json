@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lightware/9171-0004",
+ "manufacturer": "Lightware",
+ "maker": "lightware",
+ "model": "9171 0004",
+ "name": "Lightware 9171 0004",
+ "description": "SDVoE-compatible HDMI 2.0 AV-over-IP receiver endpoint.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDVoE NETWORK",
+   "block": "Networking-Media",
+   "side": "connection",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://lightware.com/hdmi-tpn-rx107"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

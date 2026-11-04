@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/cx-212",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "CX-212",
+ "name": "Audix CX-212",
+ "description": "The Audix CX-212 is the three-pattern version of the CX-112 large-diaphragm condenser.\nLike the 112, it uses an edge-terminated capsule design with a 6-micron, 28mm-diameter diaphragm. Capsule polarization voltage is approximately 60V, via a DC-DC converter. The output circuitry is transformerless.\nThe mic body is brass, with a two-layer steel mesh grille.\nTwo switches on the mic body control the high-pass filter and polar pattern (Cardioid, Omni, Figure-8). Note that the sensitivity for Omni and Figure-8 patterns is lower, 11mV/Pa, than the sensitivity for Cardioid (16mV/Pa).\nThe mic shipped with a hard mount (p/n MC-112), elastic shockmount (p/n SMT-CX112), and an aluminum roadcase (CASE-CX). It was also available as a matched stereo pair (CX-212 MP).\nThe CX-212 has been discontinued and replaced with CX-212B, which has higher sensitivity and lower self-noise, and uses a center-terminated capsule. The Audix CX-212 is also known as: CX212. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (11 mV/Pa; 30 - 20,000 Hz) Cardioid\n                                             (16 mV/Pa; 30 - 20,000 Hz) Bidirectional\n                                             (11 mV/Pa; 30 - 20,000 Hz) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 132 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 480g (16.93oz) 172mm (6.77'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48-52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.48,
+  "depth_mm": 172,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01419/Audix/CX-212.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/CX-212"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

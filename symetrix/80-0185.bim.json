@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "symetrix/80-0185",
+ "manufacturer": "Symetrix",
+ "maker": "symetrix",
+ "model": "80-0185",
+ "name": "Symetrix 80-0185",
+ "description": "Single-gang Bluetooth audio interface wall module with Dante networking (PoE), US standard, white finish.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.symetrix.co/wp-content/uploads/xIO-Bluetooth-Datasheet.pdf"
+   },
+   {
+    "type": "Installation Guide",
+    "url": "https://www.symetrix.co/wp-content/uploads/xIO-Bluetooth-Installation-Guide.pdf"
+   }
+  ],
+  "product_page": "https://www.symetrix.co/products/xio-bluetooth/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

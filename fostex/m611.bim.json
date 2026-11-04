@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/m611",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "M611",
+ "name": "Fostex M611",
+ "description": "1980s vintage cardioid dynamic microphone.",
+ "category": "Microphones",
+ "class": "Unidirectional Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.27,
+  "depth_mm": 160,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/M611"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "fostex",
+    "dynamic",
+    "cardioid",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1984,
+   "impedance_ohm": 250,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "haivision/3501011",
+ "manufacturer": "Haivision",
+ "maker": "haivision",
+ "model": "3501011",
+ "name": "Haivision 3501011",
+ "description": "24-inch touchscreen control point for Haivision CineNet video wall systems; provides a dedicated user interface to manage sources, layouts, and system operations.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Overview",
+    "url": "https://www.haivision.com/products/cinenet/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

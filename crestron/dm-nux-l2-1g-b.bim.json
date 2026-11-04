@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/dm-nux-l2-1g-b",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "DM-NUX-L2-1G-B",
+ "name": "Crestron DM-NUX-L2-1G-B",
+ "description": "DM NUX USB over Network Wall Plate with Routing, Local, Black; 1-gang wall plate with two local USB device ports and 1GbE network connectivity for USB-over-IP routing.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/7800srg-ip-plus-3ru",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "7800SRG-IP+3RU",
+ "name": "Evertz 7800SRG-IP+3RU",
+ "description": "PTP slave referenced sync generator module integrated in a 3RU 7800 series frame. Receives network-based PTP timing and generates baseband reference signals for broadcast infrastructure.",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PTP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (7800SRG-IP)",
+    "url": "https://evertz.com/products/7800SRG-IP"
+   },
+   {
+    "type": "Frame Product Page (7800FR 3RU)",
+    "url": "https://evertz.com/products/7800FR"
+   }
+  ],
+  "product_page": "https://evertz.com/products/7800FR"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

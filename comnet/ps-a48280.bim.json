@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comnet/ps-a48280",
+ "manufacturer": "Comnet",
+ "maker": "comnet",
+ "model": "PS-A48280",
+ "name": "Comnet PS-A48280",
+ "description": "48VDC/240W (5A) hardened DIN rail power supply with screw terminals, -25° to +70°C operating temperature.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "L",
+    "N",
+    "PE"
+   ]
+  },
+  {
+   "group": "DC OUTPUT 48V",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "+V",
+    "-V"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

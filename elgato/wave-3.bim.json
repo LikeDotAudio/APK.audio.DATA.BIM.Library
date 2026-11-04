@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elgato/wave-3",
+ "manufacturer": "Elgato",
+ "maker": "elgato",
+ "model": "Wave:3",
+ "name": "Wave:3",
+ "description": "The Elgato Wave:3 is a premium USB-C microphone with proprietary Clipguard anti-distortion technology and Wave Link digital mixing.",
+ "category": "Microphones",
+ "class": "USB-C Condenser Microphone with Clipguard",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.28,
+  "depth_mm": 153,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Elgato/Wave:3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 0,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

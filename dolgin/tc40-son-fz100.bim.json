@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dolgin/tc40-son-fz100",
+ "manufacturer": "Dolgin",
+ "maker": "dolgin",
+ "model": "TC40-SON-FZ100",
+ "name": "Dolgin TC40-SON-FZ100",
+ "description": "4-Position battery charger for Sony NP-FZ100 batteries.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BATTERY CHARGING SLOTS",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "BAY-1",
+    "BAY-2",
+    "BAY-3",
+    "BAY-4"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

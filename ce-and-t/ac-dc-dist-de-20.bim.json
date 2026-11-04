@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ce-and-t/ac-dc-dist-de-20",
+ "manufacturer": "CE&T",
+ "maker": "ce-and-t",
+ "model": "AC/DC Dist-DE-20",
+ "name": "CE&T AC/DC Dist-DE-20",
+ "description": "AC and DC Distribution Panel; AC Bus: 120/208VAC 3PH 4W+G; Top Cable Entry, 84”H x 24”W x 31.5”D, NEMA 1 Cabinet",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 609.6,
+  "height_mm": 2133.6,
+  "depth_mm": 800.1
+ },
+ "ports": [
+  {
+   "group": "AC BUS 120/208VAC 3PH 4W+G",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC DISTRIBUTION",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC DISTRIBUTION",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "GROUND BUS",
+   "block": "Ground",
+   "side": "input",
+   "connector": "Spade",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

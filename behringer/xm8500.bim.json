@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "behringer/xm8500",
+ "manufacturer": "Behringer",
+ "maker": "behringer",
+ "model": "XM8500",
+ "name": "Behringer XM8500",
+ "description": "The Behringer XM8500 is a low cost dynamic for live applications, with a body style copied directly from the Shure SM58.\nThe mic features a shock mounted moving-coil capsule with cardioid pattern, and rugged wire-mesh ball windscreen.\nThe frequency response is 50 - 15kHz with a nearly 10dB spike at 4kHz and a second spike at 10kHz.\nThe mic includes a clip. Permalink: Behringer XM8500 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (0.3 mV/Pa; 50 - 15,000 Hz) Coil Diameter Impedance SPL/Noise n/a 150 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 240g (8.47oz) n/a n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01225/Behringer/XM8500.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Behringer/XM8500"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

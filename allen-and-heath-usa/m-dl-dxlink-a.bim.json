@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/m-dl-dxlink-a",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "M-DL-DXLINK-A",
+ "name": "Allen & Heath USA M-DL-DXLINK-A",
+ "description": "dLive I/O Port card providing four DX ports, each carrying 32×32 channels of 96kHz audio; supports parallel or redundant connection modes for DX expanders.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DX",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "DX 1",
+    "DX 2",
+    "DX 3",
+    "DX 4"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.allen-heath.com/io/dx-link-card/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

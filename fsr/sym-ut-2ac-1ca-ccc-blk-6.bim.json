@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fsr/sym-ut-2ac-1ca-ccc-blk-6",
+ "manufacturer": "FSR",
+ "maker": "fsr",
+ "model": "SYM-UT-2AC-1CA-CCC-BLK-6",
+ "name": "FSR SYM-UT-2AC-1CA-CCC-BLK-6",
+ "description": "FSR Symphony Under-Table box configuration with 2 AC outlets, 1 dual USB charger, black finish, aluminum housing kit, and 6' attached power cord.",
+ "category": "Infrastructure",
+ "class": "Furniture",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC OUTLETS",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "DUAL USB CHARGER",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DUAL USB CHARGER",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AC MAINS (6' CORD)",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

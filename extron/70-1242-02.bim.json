@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1242-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1242-02",
+ "name": "Extron 70-1242-02",
+ "description": "Single-space MAAP plate, black, with one USB-C female on the front connected to a USB-C male pigtail for pass-through.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C PIGTAIL",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

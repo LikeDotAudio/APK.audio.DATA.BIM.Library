@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/x1",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "X1",
+ "name": "SE Electronics X1",
+ "description": "The capsule is described as “hand-built.” It is a large-diaphragm, center-terminated design with at outside diameter of 32mm. Based on photos we’ve seen, the capsule has two backplates, and the characteristic K67 drilling pattern. The rear diaphragm is clear (not metallized). The circuit is transformerless, and is built with a combination of surface-mount and through-hole parts. The headbasket grille is a dual layer of metal mesh (previously reported here, incorrectly, as a single layer) — a fine mesh screen lines the inside of the grille. The face of the grille is sloped to reduce standing-wave coloration. Switches on the front of the mic body provide a -10dB pad and a high-pass filter. The filter appears to operate at a higher cutoff frequency (approximately 500Hz), and with a milder slope (4dB/octave) than is typical. The mic’s frequency response is nominally flat from 30Hz–3kHz, and has a smoothly rising presence peak (+3dB) around 12kHz. At 25.1mV/Pa, the mic’s sensitivity is higher than many competitive models. Its self-noise (16dBA) is relatively low, making the mic suitable for recording quiet sources. The body of the X1 is finished in a non-glare, slightly rubberized paint, which likely reduces body resonance. The mic ships with a mic clip only. It attaches via a tight plastic collar that snaps around the stem housing the XLR jack. A flight case and shockmount are available separately. Permalink: SE Electronics X1 The mic was released in 2010. Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (25.1 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -4dB/octave @ 500Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 125 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 460g (16.23oz) 170mm (6.69'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.46,
+  "depth_mm": 170
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01085/SE-Electronics/X1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/X1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

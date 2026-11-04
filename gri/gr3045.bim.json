@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "gri/gr3045",
+ "manufacturer": "GRI",
+ "maker": "gri",
+ "model": "GR3045",
+ "name": "GRI GR3045",
+ "description": "Panic Switch with screw terminals for alarm/security systems; passive contact closure device.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SCREW TERMINALS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "C",
+    "NO",
+    "NC"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

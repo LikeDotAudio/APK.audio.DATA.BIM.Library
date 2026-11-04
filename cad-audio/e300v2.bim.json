@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/e300v2",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "e300v2",
+ "name": "CAD Audio e300v2",
+ "description": "The e300 2 is a dual-diaphragm multipattern condenser microphone with CAD’s unique Equitek amplifier circuit.\nThe current shipping version, the e300 2 , is a second-generation design manufactured to CAD’s specs overseas. The original e300 was manufactured in the US and had slightly different specifications, such as the HPF (which moved from 80Hz to 135Hz). There are likely other changes we have not identified.\nThe mic can be powered by either phantom power or by two 9V batteries. Unusually, phantom power is not used to drive the microphone’s amplifier circuit directly; rather, it charges two built-in rechargeable batteries, which are capable of driving the high current needs of the output circuit’s opamps during high-SPL transients.\nThe capsule is a large-diaphragm true condenser, presumably a K67 style. According to measurements submitted by an E300S owner, the capsule’s outside diameter is 33.6mm; the suspended area of the diaphragm has a diameter of 26.3mm.\nAccording to CAD, the impedance conversion circuitry is linear with respect to frequency response; there is no fixed EQ within the circuitry.\nSwitches on the front of the microphone body provide power cutoff (for optional 9V batteries), a high-pass filter (135Hz), a -20dB pad, and pattern selection: cardioid, figure-of-8, or omnidirectional.\nPermalink: CAD Audio e300 Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 mV/Pa; 10 Hz - 20 kHz) Cardioid\n                                             (20 mV/Pa; 10 Hz - 20 kHz) Bidirectional\n                                             (20 mV/Pa; 10 Hz - 20 kHz) Pad: -20 dB (Via Switch) Filter: HPF: -6dB/octave @ 135Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.3mm Capsule diameter: 33.6mm 200 Ohms (Low) Max SPL: 145 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 510g (17.99oz) 190mm (7.48'') 77mm (3.03'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24-52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.51,
+  "depth_mm": 190,
+  "width_mm": 77
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00265/CAD/e300.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/e300"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "equitek"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

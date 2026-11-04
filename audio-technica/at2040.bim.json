@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at2040",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT2040",
+ "name": "Audio-Technica AT2040",
+ "description": "Hypercardioid dynamic vocal microphone designed specifically for podcasters and streamers.",
+ "category": "Microphones",
+ "class": "Hypercardioid Dynamic Podcast Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://audio-technica.com/AT2040"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "hypercardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2021,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

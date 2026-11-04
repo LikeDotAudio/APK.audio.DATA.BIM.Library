@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cascade-microphones/elroy",
+ "manufacturer": "Cascade Microphones",
+ "maker": "cascade-microphones",
+ "model": "Elroy",
+ "name": "Cascade Microphones Elroy",
+ "description": "The Cascade Elroy is a 3-pattern, dual-large-diaphragm tube mic based on the 6J1 tube. It appears to be a first cousin to CAD’s Trion 8000, and is possibly a rebadged ShuaiYin SYT-3000.\nThe dual diaphragms measure 32mm in diameter and support three pickup patterns, switched from the mic body (as on the Trion 8000). Omni, Cardioid, and Figure-of-8 pickup patterns are supported.\nA “dual-position” switch on the back of the mic body provides access to either the high pass filter or the -10dB pad.\nThe mic body incorporates a yoke mount; Cascade claims that internal shockmounting of the capsule makes the use of an external shockmount unnecessary.\nThe mic ships in a padded bag, with a power supply and cable, microfiber cleaning cloth, and an aluminum flight case. Permalink: Cascade Microphones Elroy The mic was released in 2008. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm 250 Ohms (Low) Max SPL: 133 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00529/Cascade/Elroy.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Cascade/Elroy"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "6j1",
+    "condenser",
+    "yoke-mount",
+    "hpf",
+    "bottle",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 133.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/c-usb-lan-rx-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "C-USB-LAN-RX-US",
+ "name": "Adder C-USB-LAN-RX-US",
+ "description": "ADDERLink C-USB LAN USB 2.0 extender over Gigabit Ethernet LAN (Receiver).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 2.0",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "USB-1",
+    "USB-2",
+    "USB-3",
+    "USB-4"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

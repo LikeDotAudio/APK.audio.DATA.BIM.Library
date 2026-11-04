@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/cmh8d",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "CMH8D",
+ "name": "Superlux CMH8D",
+ "description": "The Superlux CMH8D is a dual-pattern large-diaphragm tube condenser.\nAs part of the CMH8 series, it uses a one-inch, 3 micron true condenser capsule and identical exterior metalwork. The circuitry uses a hard-wired (not socketed) Nuvistor-type tube, with a transformer-coupled output.\nA two-position polar pattern switch provides Cardioid or Omnidirectional patterns. Two other switches independently enable a high-pass filter (200Hz) or -10dB attenuation pad.\nThe CMH8D includes its dedicated power supply (Superlux p/n PS1), HM8 adapter, YA2 threaded adapter, S65 windscreen, HM7C shock mount, and the necessary cables. The Superlux CMH8D is also known as: CM-H8D. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (25 mV/Pa; 30 - 20,000 Hz) CHART Cardioid\n                                             (40 mV/Pa; 30 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 200 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 146 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 560g (19.75oz) 200mm (7.87'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.56,
+  "depth_mm": 200,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01515/Superlux/CMH8D.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/CMH8D"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 146.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "juice-goose/cq-pd1-4",
+ "manufacturer": "Juice Goose",
+ "maker": "juice-goose",
+ "model": "CQ-PD1-4",
+ "name": "Juice Goose CQ-PD1-4",
+ "description": "Four-circuit 20A sequential power distribution unit intended for behind-rack installation. Provides four independently sequenced 20A circuits for staged power-up/down of connected equipment.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "SEQUENCE 1 (20A)",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "SEQUENCE 2 (20A)",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "SEQUENCE 3 (20A)",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "SEQUENCE 4 (20A)",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

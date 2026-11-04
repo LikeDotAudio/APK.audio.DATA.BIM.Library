@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/be6k-psu-m6",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "BE6K-PSU-M6",
+ "name": "Cisco BE6K-PSU-M6",
+ "description": "Cisco UCS 1050W AC hot-swappable power supply module for UCS C-Series rack servers used in Business Edition 6000 M6 deployments.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (UCS C-Series Rack Servers)",
+    "url": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-c-series-rack-servers/index.html"
+   },
+   {
+    "type": "Product Page (Business Edition 6000)",
+    "url": "https://www.cisco.com/c/en/us/solutions/collaboration/business-edition-6000/index.html"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

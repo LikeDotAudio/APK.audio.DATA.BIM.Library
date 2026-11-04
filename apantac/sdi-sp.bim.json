@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apantac/sdi-sp",
+ "manufacturer": "Apantac",
+ "maker": "apantac",
+ "model": "SDI-SP",
+ "name": "Apantac SDI-SP",
+ "description": "SDI surge protector for 75Ω SDI video lines. Protects equipment from high voltage surges such as lightning; supports bandwidth up to 1.5 Gbps (HD-SDI). Passive inline device.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI-SP",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-1",
+    "SDI-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "m-audio/sputnik",
+ "manufacturer": "M-Audio",
+ "maker": "m-audio",
+ "model": "Sputnik",
+ "name": "M-Audio Sputnik",
+ "description": "The M-Audio Sputnik is a large diaphragm tube condenser with three switchable polar patterns. The mic uses an American-made 6205M pentode vacuum tube wired as a triode. The capsule consists of two 1-inch evaporated gold coated Mylar diaphragms with a brass backplate for each. The diaphragm thickness is 3 microns. The non-resonant body is machined from solid brass and finished with hand polished nickel. M-Audio claim every Sputnik is manufactured to be within a 1.5dB tolerance of the published specifications and that any two Sputnik microphones could be considered a matched pair. The Sputnik is packaged in a foam-lined metal briefcase with a shockmount; 7-pin cable; power supply; and cloth bag. Permalink: M-Audio sputnik The mic was released in 2006. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional                                              (30 mV/Pa; 20-20,000 Hz) CHART Cardioid                                              (30 mV/Pa; 20-20,000 Hz) CHART Bidirectional                                              (30 mV/Pa; 20-20,000 Hz) Pad: -10dB (Via Switch) Filter: 80Hz HPF (12dB/octave) (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 142 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01201/M-Audio/sputnik.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/M-Audio/sputnik"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "bottle",
+    "6205"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 142.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

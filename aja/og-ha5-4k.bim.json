@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-ha5-4k",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-HA5-4K",
+ "name": "AJA OG-HA5-4K",
+ "description": "openGear 4K HDMI to 4x 3G-SDI converter card. Converts HDMI up to UHD/4K to Quad 3G-SDI, supports HD HDMI to HD-SDI, embedded audio, and DashBoard control via openGear frames.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI OUT-1",
+    "SDI OUT-2",
+    "SDI OUT-3",
+    "SDI OUT-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/og-ha5-4k"
+   },
+   {
+    "type": "Data Sheet",
+    "url": "https://www.aja.com/assets/documents/OG-HA5-4K_Datasheet.pdf"
+   },
+   {
+    "type": "User/Installation Guide",
+    "url": "https://www.aja.com/assets/support/files/OG-HA5-4K/OG-HA5-4K_Manual.pdf"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/og-ha5-4k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

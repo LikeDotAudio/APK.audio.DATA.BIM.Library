@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "yamaha/vxl1b-16",
+ "manufacturer": "Yamaha",
+ "maker": "yamaha",
+ "model": "VXL1B-16",
+ "name": "Yamaha VXL1B-16",
+ "description": "Slim column loudspeaker with 16 x 1.5-inch full-range drivers, nominal 16Ω impedance, approximately 40W program power handling. Black finish.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "INPUT +",
+    "INPUT -"
+   ]
+  },
+  {
+   "group": "LINK OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "LINK OUT +",
+    "LINK OUT -"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

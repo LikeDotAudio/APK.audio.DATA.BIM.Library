@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/vhub-wmstrcrl-pro",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "VHUB/WMSTRCRL/PRO",
+ "name": "Black Magic VHUB/WMSTRCRL/PRO",
+ "description": "1RU hardware control panel for Blackmagic Videohub routers featuring an LCD with label display and a rotary control for fast routing selection and control over Ethernet.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/videohub"
+   },
+   {
+    "type": "Support/Downloads (Videohub family)",
+    "url": "https://www.blackmagicdesign.com/support/family/routers-and-switchers"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/videohub"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

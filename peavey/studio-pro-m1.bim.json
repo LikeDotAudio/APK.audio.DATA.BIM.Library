@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/studio-pro-m1",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "Studio Pro M1",
+ "name": "Peavey Studio Pro M1",
+ "description": "Studio-focused large diaphragm cardioid condenser microphone.",
+ "category": "Microphones",
+ "class": "Large Diaphragm Studio Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/Studio-Pro-M1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "condenser",
+    "cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "impedance_ohm": 200,
+   "max_spl_db": 136,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

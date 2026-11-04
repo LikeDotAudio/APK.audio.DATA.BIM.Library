@@ -1,0 +1,78 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/cineursanwfrcam",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CINEURSANWFRCAM",
+ "name": "Black Magic CINEURSANWFRCAM",
+ "description": "SMPTE 311M hybrid fiber camera converter for URSA Broadcast/Studio cameras. Provides power, talkback, program return, tally, camera control, and B4 lens control over a single SMPTE hybrid fiber cable.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SMPTE FIBER",
+   "block": "Smpte Hybrid Fiber",
+   "side": "connection",
+   "connector": "HFOS",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "PROGRAM RETURN IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "PGM-RET-1",
+    "PGM-RET-2"
+   ]
+  },
+  {
+   "group": "HEADSET",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LENS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "HR12S",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "output",
+   "connector": "XLR-4 F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Installation and Operation Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicStudioFiberConverterManual.pdf"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/blackmagicstudiofiberconverter"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

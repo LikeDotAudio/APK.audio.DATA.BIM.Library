@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sterling-audio/st79-fet",
+ "manufacturer": "Sterling Audio",
+ "maker": "sterling-audio",
+ "model": "ST79 FET",
+ "name": "Sterling Audio ST79 FET",
+ "description": "The Sterling Audio ST79 is a 3-pattern large-diaphragm FET condenser.\nThe ST77 and ST79 use a different capsule than the other FET mics in Sterling’s line, with a thicker 8-micron diaphragm. We believe this mic does not use a “disk resonator,” as do most of the large-diaphragm mics.\nSee also the ST77, a fixed-cardioid, single diaphragm version of the ST79. The ST77 and ST79 do not appear to be adaptations of previous Groove Tubes models.\nThe ST79 ships in a wooden storage case with an elastic shockmount (p/n SM7) and a foam windscreen. Permalink: Sterling Audio ST79 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (28 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (28 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (28 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 8 microns 200 Ohms (Low) Max SPL: 134 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 907g (31.99oz) 241mm (9.49'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.907,
+  "depth_mm": 241,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01445/Sterling/ST79.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sterling/ST79"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "class-a",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

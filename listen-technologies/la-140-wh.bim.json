@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "listen-technologies/la-140-wh",
+ "manufacturer": "Listen Technologies",
+ "maker": "listen-technologies",
+ "model": "LA-140-WH",
+ "name": "Listen Technologies LA-140-WH",
+ "description": "ListenIR infrared radiator, white finish. Used with the LT-84 Transmitter/Processor to extend IR coverage for assistive listening systems.",
+ "category": "Audio",
+ "class": "Communications",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "UPLINK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DOWNLINK",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

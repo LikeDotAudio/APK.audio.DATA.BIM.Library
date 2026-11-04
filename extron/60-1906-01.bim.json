@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1906-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1906-01",
+ "name": "Extron 60-1906-01",
+ "description": "IP Link Pro expansion interface providing five bidirectional serial control ports to extend Extron Pro Series control systems. Network-connected expansion, typically PoE-powered.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 5-pin",
+   "domain": "control",
+   "count": 5,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/iplexps5"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/iplexps5"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

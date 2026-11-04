@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canford/can-0591",
+ "manufacturer": "Canford",
+ "maker": "canford",
+ "model": "CAN-0591",
+ "name": "Canford CAN-0591",
+ "description": "64-point bantam patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canford",
+   "type": "Bantam",
+   "portCount": 64,
+   "portPitchMm": 9.14,
+   "labelWindowHeightMm": 10.67,
+   "stripWidthMm": 430.0,
+   "datumMm": 4.57,
+   "retaining": "direct_adhesive",
+   "index": 591
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

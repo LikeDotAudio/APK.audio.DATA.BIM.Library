@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telestream/pwr-cord-nas15",
+ "manufacturer": "Telestream",
+ "maker": "telestream",
+ "model": "PWR-CORD-NAS15",
+ "name": "Telestream PWR-CORD-NAS15",
+ "description": "North America Power Cord, Straight 15A.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15P",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "IEC EQUIPMENT END",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

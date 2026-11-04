@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "antelope-audio/edge-duo",
+ "manufacturer": "Antelope Audio",
+ "maker": "antelope-audio",
+ "model": "Edge Duo",
+ "name": "Antelope Audio Edge Duo",
+ "description": "Dual-capsule modeling condenser microphone enabling multi-pattern and 3D mic modeling.",
+ "category": "Microphones",
+ "class": "Dual-Capsule Modeling Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://antelopeaudio.com/Edge-Duo"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Multi-Pattern"
+   ],
+   "tags": [
+    "condenser",
+    "multi-pattern"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2018,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wave-central/fibtac-2-base",
+ "manufacturer": "Wave Central",
+ "maker": "wave-central",
+ "model": "FIBTAC-2-BASE",
+ "name": "Wave Central FIBTAC-2-BASE",
+ "description": "DBS Branded RF over Fiber Base Unit - Supports 2 Antennas (Remote Units Not Included)",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ANT 1 FIBER",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ANT 2 FIBER",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RF OUT 1",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "RF OUT 2",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

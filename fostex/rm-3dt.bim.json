@@ -1,0 +1,94 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/rm-3dt",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "RM-3DT",
+ "name": "Fostex RM-3DT",
+ "description": "1U rack-mount stereo monitor with Dante audio networking, supporting analog (balanced/unbalanced) and digital (AES/EBU, S/PDIF) inputs.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DANTE PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL AUDIO IN AES/EBU",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL AUDIO IN COAXIAL (S/PDIF)",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "SPDIF",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "ANALOG IN (BALANCED)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "ANALOG IN (UNBALANCED)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

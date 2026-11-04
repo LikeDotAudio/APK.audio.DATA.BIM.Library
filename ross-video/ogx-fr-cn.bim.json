@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ogx-fr-cn",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "OGX-FR-CN",
+ "name": "Ross Video OGX-FR-CN",
+ "description": "openGear OGX 2RU frame with high-capacity cooling and Advanced Networking Controller for DashBoard/SNMP management. Supports up to 20 openGear cards with redundant power.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NET-1",
+    "NET-2"
+   ]
+  },
+  {
+   "group": "AC 1",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC 2",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.rossvideo.com/wp-content/uploads/ogx-front.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.rossvideo.com/wp-content/uploads/ogx-rear.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Product Page (Ross Video)",
+    "url": "https://www.rossvideo.com/products-services/routing-signal-management/opengear/frames/ogx/"
+   },
+   {
+    "type": "Product Page (openGear)",
+    "url": "https://www.opengear.tv/products/ogx/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

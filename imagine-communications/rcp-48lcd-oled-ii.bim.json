@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "imagine-communications/rcp-48lcd-oled-ii",
+ "manufacturer": "Imagine Communications",
+ "maker": "imagine-communications",
+ "model": "RCP-48LCD-OLED-II",
+ "name": "Imagine Communications RCP-48LCD-OLED-II",
+ "description": "2RU router control panel with 48 Wideview LCD buttons and central OLED display for operational control within Imagine Communications routing systems.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

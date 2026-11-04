@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/scm-800",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "SCM-800",
+ "name": "Nady SCM-800",
+ "description": "The SCM-800 is a small-diaphragm condenser with a transformerless impedance conversion circuit.\nThe circuit is a derivation of the Schoeps circuit used in many transformerless Chinese-made microphones. In this implementation, a pushbutton switch on the circuit board (not accessible from outside the microphone) enables a high-pass filter, specified as -6dB/octave @ 100Hz.\nThe product package proclaims that the SCM-800 delivers “the superb sound of a classic high-end large-diaphragm studio microphone.” Nonetheless, this is not a large-diaphragm microphone.\nThe mic ships in a storage pouch. No mount is included. Optional accessories include a shockmount (p/n SSM-3), aluminum flight case (p/n SMCC-2), and foam windscreen (p/n FW-2). The Nady SCM-800 is also known as: SCM800. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 30 - 20,000 Hz) Filter: HPF: -6dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 17mm 250 Ohms (Low) Max SPL: 128 dB Weight Length Max Diameter Interface(s) 335g (11.82oz) 151mm (5.94'') 44mm (1.73'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.335,
+  "depth_mm": 151,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00643/Nady/SCM-800.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/SCM-800"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 128.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

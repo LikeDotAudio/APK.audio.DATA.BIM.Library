@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-563-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-563-02",
+ "name": "Extron 60-563-02",
+ "description": "Four-channel compact power amplifier delivering 100 W per channel into 8 Ω (200 W per channel into 4 Ω). XTRA Series energy-efficient, convection-cooled Class D design.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Audio (Analog)",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "INPUT 1",
+    "INPUT 2",
+    "INPUT 3",
+    "INPUT 4"
+   ]
+  },
+  {
+   "group": "SPEAKER OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "OUTPUT 1",
+    "OUTPUT 2",
+    "OUTPUT 3",
+    "OUTPUT 4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/xpa2004"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

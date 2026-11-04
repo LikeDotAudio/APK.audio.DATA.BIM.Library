@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elite-core/pc12-ab-50",
+ "manufacturer": "Elite Core",
+ "maker": "elite-core",
+ "model": "PC12-AB-50",
+ "name": "Elite Core PC12-AB-50",
+ "description": "Neutrik PowerCon A-to-B power extension cable, 12 AWG, 50 ft length. One end PowerCon 20A blue (A) plug, other end PowerCon 20A gray (B) plug.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "POWERCON A (BLUE)",
+   "block": "Cable Ends",
+   "side": "input",
+   "connector": "PC20BP",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWERCON B (GRAY)",
+   "block": "Cable Ends",
+   "side": "input",
+   "connector": "PC20GP",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

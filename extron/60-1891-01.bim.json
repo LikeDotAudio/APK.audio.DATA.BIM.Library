@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1891-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1891-01",
+ "name": "Extron 60-1891-01",
+ "description": "AC+USB power module with US cord providing two US AC outlets, one USB-C charging port, one USB-A charging port, integrated power supply, and 12A breaker.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 120,
+  "current_a": 12
+ },
+ "ports": [
+  {
+   "group": "AC OUTLETS (US)",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "BREAKER 12A",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "US CORD (AC IN)",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

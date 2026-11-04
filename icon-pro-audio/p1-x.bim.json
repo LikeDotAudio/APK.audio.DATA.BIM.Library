@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "icon-pro-audio/p1-x",
+ "manufacturer": "Icon Pro Audio",
+ "maker": "icon-pro-audio",
+ "model": "P1-X",
+ "name": "Icon Pro Audio P1-X",
+ "description": "DAW control expander module for the ICON Pro Audio P1-M. Adds additional control surface functionality via expansion link to the main P1-M unit.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "EXPANSION PORT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

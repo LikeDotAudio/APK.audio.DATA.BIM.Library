@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/rm20-9904-d-hdbnc",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "RM20-9904-D-HDBNC",
+ "name": "Cobalt Digital RM20-9904-D-HDBNC",
+ "description": "D‑HD‑BNC rear I/O module for Cobalt Digital 9904 series openGear cards, providing high-density 12G/3G/HD‑SDI connections via HD‑BNC.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

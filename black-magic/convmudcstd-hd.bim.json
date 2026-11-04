@@ -1,0 +1,90 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convmudcstd-hd",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVMUDCSTD/HD",
+ "name": "Black Magic CONVMUDCSTD/HD",
+ "description": "Compact broadcast-grade up/down/cross converter supporting SD and HD formats with simultaneous 3G‑SDI and HDMI I/O and external reference (black burst/tri‑level) input. Designed for professional AV workflows.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Tech Specs (Blackmagic Design)",
+    "url": "https://www.blackmagicdesign.com/products/miniconverters"
+   },
+   {
+    "type": "Product Page (B&H Photo)",
+    "url": "https://www.bhphotovideo.com/c/product/1316889-REG/blackmagic_design_convmudcstd_hd_mini_converter_updowncross_hd.html"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1316889-REG/blackmagic_design_convmudcstd_hd_mini_converter_updowncross_hd.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

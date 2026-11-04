@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sm81",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SM81",
+ "name": "Shure SM81",
+ "description": "The Shure SM81 is a cardioid condenser microphone characterized by wide frequency response, low noise characteristics, and low RF susceptibility. It is furnished with a swivel adapter, attenuator-switch lock, foam windscreen, and case for carrying and storage. Other accessories are available. The body diameter is 20mm. See the sidebar link to mic expert Scott Dorsey’s SM81 mod, which involves removing the windscreen that sits in front of the mic’s capsule. This article was originally published in Recording Magazine. The Shure SM81 is also known as: SM-81. The mic was released in 1978. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (5.6 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave (Via Switch) Filter: HPF: -18dB/octave (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 85 Ohms (Low) Max SPL: 146 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 230g (8.11oz) 212mm (8.35'') 24mm (0.94'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.23,
+  "depth_mm": 212,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00242/Shure/SM81.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/SM81"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "transformer-coupled",
+    "end-address",
+    "condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1978,
+   "max_spl_db": 146.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

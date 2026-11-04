@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-d",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-D",
+ "name": "Nemal PANEL-D",
+ "description": "12 x 12 inch fiber I/O panel with 2 x MTP12 (MPO-12) receptacles.",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 304.8,
+  "height_mm": 304.8
+ },
+ "ports": [
+  {
+   "group": "MTP12",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "MP12/S",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "MTP12-1",
+    "MTP12-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

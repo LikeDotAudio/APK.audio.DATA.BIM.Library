@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pearl-microphone-laboratory/tl-4",
+ "manufacturer": "Pearl Microphone Laboratory",
+ "maker": "pearl-microphone-laboratory",
+ "model": "TL 4",
+ "name": "Pearl Microphone Laboratory TL 4",
+ "description": "The TL4 is a high-output version of the Pearl TL44. Both are 180-degree “stereo” FET condenser microphones with Pearl’s proprietary Model 2800 rectangular capsule.\nThe TL4 shares the TL44’s capsule, body, and amplifier circuitry, with the following differences:",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.26,
+  "depth_mm": 145,
+  "width_mm": 31
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00937/Pearl/TL-4.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Pearl/TL-4"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "stereo",
+    "multipattern",
+    "transformerless",
+    "condenser",
+    "rectangular-diaphragm",
+    "multitrack",
+    "model-2800",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "max_spl_db": 126.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

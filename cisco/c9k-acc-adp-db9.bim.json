@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/c9k-acc-adp-db9",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "C9K-ACC-ADP-DB9",
+ "name": "Cisco C9K-ACC-ADP-DB9",
+ "description": "Adapter for DB9 female to RJ45 used for Cisco Catalyst 9400 Series console (RS-232). Passive adapter enabling connection between a DB9F serial interface and an RJ45 console port.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ45",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DB9F",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

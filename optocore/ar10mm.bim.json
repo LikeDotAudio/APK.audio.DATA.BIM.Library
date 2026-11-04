@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "optocore/ar10mm",
+ "manufacturer": "Optocore",
+ "maker": "optocore",
+ "model": "AR10MM",
+ "name": "Optocore AR10MM",
+ "description": "AutoRouter with 20 multimode SFP cages enabling 10 duplex optical connections. Redundant PSU.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MM SFP PORTS",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 20,
+   "labels": [
+    "SFP-1",
+    "SFP-2",
+    "SFP-3",
+    "SFP-4",
+    "SFP-5",
+    "SFP-6",
+    "SFP-7",
+    "SFP-8",
+    "SFP-9",
+    "SFP-10",
+    "SFP-11",
+    "SFP-12",
+    "SFP-13",
+    "SFP-14",
+    "SFP-15",
+    "SFP-16",
+    "SFP-17",
+    "SFP-18",
+    "SFP-19",
+    "SFP-20"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-PRI",
+    "AC-SEC"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

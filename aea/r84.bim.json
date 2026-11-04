@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aea/r84",
+ "manufacturer": "AEA",
+ "maker": "aea",
+ "model": "R84",
+ "name": "AEA R84",
+ "description": "The R84 is a large-geometry ribbon microphone with a bidirectional pickup pattern, inspired by RCA’s classic ribbon, the RCA 44.\nThe ribbon in the R84 is a 1.8-micron thick piece of pure aluminum measuring 4.7mm by 60mm. The same basic design was copied by various manufacturers in China, and as a result can be found in numerous imported low-cost ribbons — although the quality control (such as ribbon tension) and the quality of individual components (such as the transformer) are inferior to AEA’s products. Further, the ribbon material is often heavier in imported mics, which affect’s the mic’s sound.\nAlthough the ribbon is centered in the magnetic gap, the front and rear of the R84 produce slightly different sounds, due to differences in the blast protection. The change was intentional, and provides two subtly different sonic colors within one microphone. Also, the rear of the microphone affords slightly better plosive handling than the front, according to Wes Dooley.\nThis mic is available in several configurations:\nPermalink: AEA R84 The mic was released in 2003. Specifications Frequency Response - Bidirectional (Front side) Click Graph to Compare! Frequency Response - Bidirectional (Rear side) Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (2.5 mV/Pa; 20 - 10,000 Hz) Bidirectional\n                                             (2.5 mV/Pa; 20 - 10,000 Hz) Ribbon Construction Impedance SPL/Noise Front side 270 Ohms (Low) Max SPL: 165 dB Weight Length Max Diameter Interface(s) 1360g (47.97oz) 295mm (11.61'') 64mm (2.52'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.36,
+  "depth_mm": 295,
+  "width_mm": 64
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00401/AEA/R84.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AEA/R84"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "symmetrical",
+    "passive-ribbon",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

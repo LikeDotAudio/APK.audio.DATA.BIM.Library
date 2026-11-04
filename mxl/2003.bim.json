@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/2003",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "2003",
+ "name": "MXL 2003",
+ "description": "The MXL 2003 is a large-diaphragm, fixed-cardioid transformerless FET condenser mic. It is equipped with a high pass filter and -10dB pad. The capsule uses a 3-micron diaphragm measuring 27mm in diameter, and is believed to have been made by 797 Audio. The three circuit boards used “through-hole” components, and appear to have been built in the US (based on the silkscreened legend on each board, e.g. “USA NO.1”, “USA NO.2”, etc. The components are of generally high quality, including Wima film capacitors and a Siliconix J305 JFET. The use of a trimpot on the PCB suggests that the circuit was tuned and optimized after construction. The circuit appears to be a derivative of the Schoeps transformerless design, with the familiar transistor output stage (2N5401), plus the DC oscillator circuit that shows up on most imported transformerless condensers. It is worth noting that the DC board has room for a second voltage doubler, suggesting that it was borrowed from a 3-pattern mic (as the second doubler is required to provide the +120VDC feed for Fig-8). In the sample 2003 that we inspected, the front diaphragm is grounded. The backplate is polarized to +40VDC — somewhat low for the LDC capsule. The MXL 2003 comes with an elastic shock mount (MXL 56). The MXL 2003 was replaced in 2009 with the 2003A , which uses a different capsule and upgraded electronics. Permalink: MXL 2003 The mic was released in 2002. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (16 mV/Pa; 20 - 23,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF: -6 dB @ 150 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Diaphragm gauge: 3 microns 150 Ohms (Low) Max SPL: 140 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 590g (20.81oz) 195mm (7.68'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 5v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.59,
+  "depth_mm": 195,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00408/MXL/2003.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/2003"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

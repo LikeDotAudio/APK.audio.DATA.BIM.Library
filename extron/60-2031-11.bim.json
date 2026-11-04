@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-2031-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-2031-11",
+ "name": "Extron 60-2031-11",
+ "description": "Modular digital matrix switcher frame for Extron XTP Systems, configurable from 4x4 up to 16x16, featuring redundant power supply (RPS) and SpeedSwitch technology. Frame provides controller, front USB CONFIG, LAN and serial control; video/audio/control I/O provided by modular input/output boards.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/RS-422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC IN 1",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC IN 2",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canare/can-0414",
+ "manufacturer": "Canare",
+ "maker": "canare",
+ "model": "CAN-0414",
+ "name": "Canare CAN-0414",
+ "description": "12-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canare",
+   "type": "Jack",
+   "portCount": 12,
+   "portPitchMm": 12.45,
+   "labelWindowHeightMm": 9.91,
+   "stripWidthMm": 430.0,
+   "datumMm": 146.53,
+   "retaining": "direct_adhesive",
+   "index": 414
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

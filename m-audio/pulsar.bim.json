@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "m-audio/pulsar",
+ "manufacturer": "M-Audio",
+ "maker": "m-audio",
+ "model": "Pulsar",
+ "name": "M-Audio Pulsar",
+ "description": "The Pulsar was a small-diaphragm FET condenser with a fixed Cardioid polar pattern.\nThe Pulsar shipped with a hard mount, a pop filter, and a storage pouch. Permalink: M-Audio Pulsar Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (13.8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 19mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 134 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 115g (4.06oz) 132mm (5.20'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.115,
+  "depth_mm": 132
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01578/M-Audio/Pulsar.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/M-Audio/Pulsar"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

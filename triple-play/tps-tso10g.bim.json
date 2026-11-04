@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "triple-play/tps-tso10g",
+ "manufacturer": "Triple Play",
+ "maker": "triple-play",
+ "model": "TPS_TSO10G",
+ "name": "Triple Play TPS_TSO10G",
+ "description": "10GbE interface option for DL380 combi server used in Triple Play systems; provides SFP+ 10 Gigabit Ethernet connectivity.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP+ 10G",
+   "block": "Networking (Control, Management, Media)",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

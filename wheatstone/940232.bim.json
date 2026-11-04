@@ -1,0 +1,143 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/940232",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "940232",
+ "name": "Wheatstone 940232",
+ "description": "Cisco Catalyst 9300L fixed 48-port 10/100/1000 switch with 4x 1G SFP uplinks, Network Essentials licensing.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "10/100/1000",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 48,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48"
+   ]
+  },
+  {
+   "group": "SFP",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "SFP-1",
+    "SFP-2",
+    "SFP-3",
+    "SFP-4"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Hardware Installation Guide",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/hardware/guide/b_c9300_hig.html"
+   },
+   {
+    "type": "Data Sheet (Series)",
+    "url": "https://www.cisco.com/c/en/us/products/switches/catalyst-9300-series-switches/datasheet-c78-739133.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/switches/catalyst-9300-series-switches/index.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

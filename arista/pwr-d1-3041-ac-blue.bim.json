@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/pwr-d1-3041-ac-blue",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "PWR-D1-3041-AC-BLUE#",
+ "name": "Arista PWR-D1-3041-AC-BLUE#",
+ "description": "Arista PSU, ATS, 1RU, AC, 3KW, BLUE (ships in chassis). Color-coded blue handle module; intended as a chassis-installed AC power supply.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

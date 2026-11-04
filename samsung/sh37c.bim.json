@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/sh37c",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "SH37C",
+ "name": "Samsung SH37C",
+ "description": "37-Inch Commercial LED LCD Half-Height Display, 700 NIT",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

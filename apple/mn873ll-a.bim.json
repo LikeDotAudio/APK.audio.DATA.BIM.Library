@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mn873ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MN873LL/A",
+ "name": "Apple MN873LL/A",
+ "description": "Streaming media player with HDMI output, Wi‑Fi networking, and Siri Remote. 2022 model (3rd generation) Wi‑Fi version with 64GB storage; no Ethernet port on this variant.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

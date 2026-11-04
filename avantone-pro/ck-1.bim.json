@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "avantone-pro/ck-1",
+ "manufacturer": "Avantone Pro",
+ "maker": "avantone-pro",
+ "model": "CK-1",
+ "name": "Avantone Pro CK-1",
+ "description": "The Avant CK-1 is an inexpensive pencil condenser microphone that ships with three interchangeable capsules, providing three polar patterns: cardioid, omnidirectional, hypercardioid. Swapping capsules on the CK-1 is slightly different than on many competing mics, because only the internal capsule assembly is included. To change the CK-1’s capsule, first detach the chromed brass head, then swap the internal capsule assembly, then replace the brass head. Avant’s tube SDC, the CV-28, utilizes the same approach. The CK-1 body is machined from brass, and is finished in the company’s trademark “cabernet” red, with polished nickel trim. The CK-1 ships in a padded wooden box with a an elastic shockmount (p/n SSM) and the three capsules described above (omni, cardioid, hyper). All Avant mics are tested by hand (and ear) in California prior to shipment. The Avantone Pro CK-1 is also known as: CK1. Specifications Compatible Capsules Avantone Pro CK-1-Cardioid 19mm Cardioid capsule Sensitivity: 15 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.142,
+  "depth_mm": 153,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00702/Avant/CK-1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Avant/CK-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "externally-biased",
+    "detachable-capsule",
+    "end-address",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

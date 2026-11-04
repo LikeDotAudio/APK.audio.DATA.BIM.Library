@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/cm-100",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "CM 100",
+ "name": "Nady CM 100",
+ "description": "The CM 100 is an omnidirectional electret condenser mic in the traditional measurement-mic form factor.\nThe published frequency graph shows less than 1dB of deviation from 30Hz to 20kHz. The mic’s low-end frequency response is at -2dB @ 20Hz.\nThe mic’s polar plot shows a decay in off-axis response at high frequencies. For example, at 4kHz the response is nearly omni, whereas at 8kHz the response is down 5dB at 180°. At 16kHz, the off-axis (180°) response is down nearly 15dB.\nThe mic ships with a plastic mic clip, a foam windscreen (p/n FW-1/100), and a foam-lined plastic carrying case (p/n SMCC-1). The Nady CM 100 is also known as: CM100. The mic was released in 2003. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (10 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 600 Ohms (Low) Max SPL: 120 dB Weight Length Max Diameter Interface(s) 120g (4.23oz) 190mm (7.48'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 15-48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.12,
+  "depth_mm": 190
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00825/Nady/CM-100.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/CM-100"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "measurement",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 120.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

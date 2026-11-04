@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "argosy/arg-1768",
+ "manufacturer": "Argosy",
+ "maker": "argosy",
+ "model": "ARG-1768",
+ "name": "Argosy ARG-1768",
+ "description": "24-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Argosy",
+   "type": "Termination Panel",
+   "portCount": 24,
+   "portPitchMm": 9.91,
+   "labelWindowHeightMm": 8.13,
+   "stripWidthMm": 430.0,
+   "datumMm": 101.03,
+   "retaining": "slide_in",
+   "index": 1768
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

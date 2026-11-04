@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peluso-microphone-lab/22-251",
+ "manufacturer": "Peluso Microphone Lab",
+ "maker": "peluso-microphone-lab",
+ "model": "22 251",
+ "name": "Peluso Microphone Lab 22 251",
+ "description": "The Peluso 22 251 is a large-diaphragm tube condenser designed to emulate the character of the vintage Telefunken Ela M 251 microphone.\nThe original Ela M 251 used an AKG CK-12 capsule, a dual-diaphragm, dual-backplate, edge-terminated design. Peluso’s 22 251 uses a similar capsule, model CEK-12. Like the original, the CEK-12 is a dual-diaphragm, dual-backplate, edge-terminated capsule. The backplates are imported from a Far East manufacturer, QC’d in Virginia, then skinned with 6-micron German Mylar.\nThe amplifier circuit is a copy of the AKG circuit from the Ela M 251, modified to function with a PSU-based pattern control switch. Switching patterns from the power supply is more common and simpler than the original 251’s implementation, which altered the pickup pattern through a somewhat complex switching mechanism on the microphone body.\nNote too that the Ela M 251 was a 3-pattern mic, whereas the 22 251 provides 9 patterns.\nAlthough earlier runs of the mic used a CineMag transformer, current production mics use an output transformer built to Peluso’s specs by Tamura. It is a copy of AKG’s T14 transformer, based on original design papers provided by AKG.\nThe vacuum tube is a 6072, inverted (as in the Ela M 251) to keep the wires to the capsule as short as possible. All Peluso’s tube mics use point-to-point wiring for the capsule and tube leads.\nThe microphone is packaged in a wood box and shipped with its power supply, power cable, and shock mount in a flight case. The mic is built by hand in the US, and like all Peluso mics, carries a 3 year limited warranty. Permalink: Peluso Microphone Lab 22-251 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (14 mV/Pa; 20 - 24,000 Hz) Cardioid\n                                             (14 mV/Pa; 20 - 24,000 Hz) Bidirectional\n                                             (14 mV/Pa; 20 - 24,000 Hz) Wide Cardioid\n                                             (14 mV/Pa; 20 - 24,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 34mm Capsule diameter: 28mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 138 dB Weight Length Max Diameter Interface(s) 620g (21.87oz) 225mm (8.86'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.62,
+  "depth_mm": 225,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00446/Peluso-Microphone-Lab/22-251.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Peluso-Microphone-Lab/22-251"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "6072",
+    "ck12",
+    "condenser",
+    "tamura",
+    "cek12"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

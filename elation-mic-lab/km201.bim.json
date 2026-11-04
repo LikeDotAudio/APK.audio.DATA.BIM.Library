@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elation-mic-lab/km201",
+ "manufacturer": "Elation Mic Lab",
+ "maker": "elation-mic-lab",
+ "model": "KM201",
+ "name": "Elation Mic Lab KM201",
+ "description": "Elation’s KM201 is a small-diaphragm “pencil” condenser with interchangeable capsule heads. The mic ships with a cardioid head; omni and hypercardioid are available separately. A photo of the circuit, provided by Elation, shows a very simple single-FET design, built with through-hole components. The KM201 appears to have been redesigned in 2011-2012; the current production mic is lighter weight but longer than previously. The model number did not change. Elation has not described the changes that were made in this revision. The Elation Mic Lab KM201 is also known as: KM-201. Specifications Compatible Capsules Elation Mic Lab KM201-Cardioid Cardioid capsule Sensitivity: 15 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.12,
+  "depth_mm": 130,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00550/Elation/KM201.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Elation/KM201"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Supercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/6060b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "6060B",
+ "name": "HP 6060B",
+ "description": "Electronic load — 300 W, 3 to 60 V",
+ "category": "Test & Measurement",
+ "class": "Load",
+ "symbol": "🪫",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "mount": "rack",
+  "height_mm": 133.35
+ },
+ "ports": [
+  {
+   "group": "LOAD IN +",
+   "terminal": "LOAD IN +",
+   "side": "input",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "what the load draws from the device under test",
+   "count": 1
+  },
+  {
+   "group": "LOAD IN -",
+   "terminal": "LOAD IN -",
+   "side": "input",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "the return leg",
+   "count": 1
+  },
+  {
+   "group": "SENSE +",
+   "terminal": "SENSE +",
+   "side": "input",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense, taken at the load rather than at the post",
+   "count": 1
+  },
+  {
+   "group": "SENSE -",
+   "terminal": "SENSE -",
+   "side": "input",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense return",
+   "count": 1
+  },
+  {
+   "group": "ANALOG PROG IN",
+   "terminal": "ANALOG PROG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "terminal strip",
+   "signal": "analogue programming — external control of the draw",
+   "count": 1
+  },
+  {
+   "group": "TTL TRIG",
+   "terminal": "TTL TRIG",
+   "side": "connection",
+   "domain": "control",
+   "connector": "terminal strip",
+   "signal": "trigger and status lines",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC C13",
+   "signal": "what the instrument draws from the wall",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/20240616/hp-6060b-programmable-dc-load/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2024/06/image-5.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKei1TOGhjYjZDVHc"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKakdVTnlQcWNvbDQ"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent Technologies",
+  "HEWLETT-PACKARD",
+  "HP"
+ ],
+ "sources": [
+  "os-bim"
+ ],
+ "note": "6060B operating manual, rear terminals — declared, not measured"
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "modular-frame-systems/mod-frame-4u",
+ "manufacturer": "Modular Frame Systems",
+ "maker": "modular-frame-systems",
+ "model": "MOD-FRAME-4U",
+ "part_number": "MOD-FRAME-4U",
+ "name": "Modular Frame Systems Modular Card Frame 4U",
+ "category": "Audio",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 4,
+  "depth_mm": 400,
+  "mount": "rack",
+  "height_mm": 177.8
+ },
+ "power": {
+  "watts": 50,
+  "btu_hr": 170
+ },
+ "ports": [
+  {
+   "group": "Mains AC Power",
+   "side": "input",
+   "connector": "IEC-C14",
+   "signal": "AC Power",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "slots": [
+  {
+   "slot": 1,
+   "card": "8-Ch Mic/Line Analog Input Card"
+  },
+  {
+   "slot": 2,
+   "card": "8-Ch Line Analog Output Card"
+  },
+  {
+   "slot": 3,
+   "card": "32x32 Dante/AES67 Network Card"
+  },
+  {
+   "slot": 4
+  }
+ ],
+ "sources": [
+  "device-editor"
+ ]
+}

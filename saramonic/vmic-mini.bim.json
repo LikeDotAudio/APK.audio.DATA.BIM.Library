@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "saramonic/vmic-mini",
+ "manufacturer": "Saramonic",
+ "maker": "saramonic",
+ "model": "Vmic Mini",
+ "name": "Saramonic Vmic Mini",
+ "description": "Lightweight directional shotgun microphone for DSLR cameras and smartphones.",
+ "category": "Microphones",
+ "class": "Ultra-Compact On-Camera Shotgun Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://saramonic.com/Vmic-Mini"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

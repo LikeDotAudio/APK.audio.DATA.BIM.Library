@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "van-damme/van-1750",
+ "manufacturer": "Van Damme",
+ "maker": "van-damme",
+ "model": "VAN-1750",
+ "name": "Van Damme VAN-1750",
+ "description": "64-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Van Damme",
+   "type": "Data",
+   "portCount": 64,
+   "portPitchMm": 13.97,
+   "labelWindowHeightMm": 7.87,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.99,
+   "retaining": "slide_in",
+   "index": 1750
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/mv7-plus",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "MV7+",
+ "name": "Shure MV7+ Podcast Microphone",
+ "description": "The Shure MV7+ is an updated hybrid XLR/USB-C dynamic microphone optimized for podcasting, streaming, and music recording. Featuring Shure Voice Isolation Technology, customizable LED touch panel with mute functionality, real-time DSP denoiser, Digital Popper Stopper, and onboard reverb via MOTIV Desktop & Mobile apps.",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic USB-C / XLR Hybrid Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.573,
+  "depth_mm": 164,
+  "width_mm": 90
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male (1)",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C (1)",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3.5mm Headphone Jack (1)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.shure.com/en-US/products/microphones/mv7plus"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "usb-c",
+    "xlr",
+    "hybrid",
+    "dsp",
+    "rgb",
+    "podcasting",
+    "vocal"
+   ],
+   "form_factor": "End-address Yoke Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2024,
+   "impedance_ohm": 350,
+   "max_spl_db": 128,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "josephson-engineering/c700a",
+ "manufacturer": "Josephson Engineering",
+ "maker": "josephson-engineering",
+ "model": "C700A",
+ "name": "Josephson Engineering C700A",
+ "description": "The Josephson C700A is a unique dual-capsule FET condenser microphone. The body contains two separate capsules, FET amplifiers, and output circuits. By recording both capsules’ signals individually, engineers can vary the resulting pickup pattern from omni to Figure-of-8 at mixdown, by adjusting the relative levels of these two signals.\nThe smaller of the two capsules is an omnidirectional design with a 16mm-diameter diaphragm, physically similar to Josephson’s KA11 capsule. It has a single 5-micron diaphragm, and is David Josephson’s own design.\nThe larger capsule is a 34mm, dual-backplate design, based on the later versions of AKG’s CK12 capsule. It has dual edge-terminated 26mm diaphragms made of 5-micron Mylar.\nThe capsules are internally shock-mounted, avoiding the need for a separate external shockmount.\nThe mic contains two separate amplifiers, one for each capsule. The output circuits are transformerless.\nThe C700A has a single 5-pin XLR output connector, but is shipped with a breakout adapter that splits into two standard XLR jacks.\nThe Josephson Engineering C700A is also known as: C700. The mic was released in 2004. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (9 mV/Pa; 20-20,000 Hz) Bidirectional\n                                             (9 mV/Pa; 20-20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 34mm Diaphragm gauge: 5 microns n/a Max SPL: 142 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 1905g (67.20oz) 328mm (12.91'') 100mm (3.94'') 3-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.905,
+  "depth_mm": 328,
+  "width_mm": 100
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00266/Josephson/C700A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Josephson/C700A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformerless",
+    "edge-terminated",
+    "ck12",
+    "condenser",
+    "dual-capsule",
+    "yoke-mount",
+    "ka11",
+    "multitrack"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2004,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

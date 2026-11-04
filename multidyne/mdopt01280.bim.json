@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multidyne/mdopt01280",
+ "manufacturer": "Multidyne",
+ "maker": "multidyne",
+ "model": "MDOPT01280",
+ "name": "Multidyne MDOPT01280",
+ "description": "SFP, 3G CWDM Dual Transmitter, Non-MSA, 1590 & 1610nm for singlemode fiber transport of 3G-SDI video.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CWDM DUAL TX 1590/1610 nm",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX-1590",
+    "TX-1610"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

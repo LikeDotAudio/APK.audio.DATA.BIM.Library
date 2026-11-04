@@ -1,0 +1,100 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/cineursamwc6kg2-xa20sx8-5berm-kit",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CINEURSAMWC6KG2-XA20sX8.5BERM-Kit",
+ "name": "Black Magic CINEURSAMWC6KG2-XA20sX8.5BERM-Kit",
+ "description": "Blackmagic Design URSA Broadcast G2 2/3\" B4‑mount broadcast camera bundled with Fujinon XA20x8.5BERM-K3 servo zoom lens and MS‑01 semi‑servo rear control accessory kit. Camera provides 12G‑SDI video I/O, genlock/reference, timecode, balanced audio inputs, 12V DC XLR power, front 12‑pin Hirose lens remote, and headphone monitoring.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LENS REMOTE 12-PIN",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HR12S",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HEADPHONE",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN 1",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN 2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "DC 12-20V",
+   "block": "Power",
+   "side": "input",
+   "connector": "X4P/S",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

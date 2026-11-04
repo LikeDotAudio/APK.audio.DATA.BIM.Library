@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "timax/timax-d4-shadow",
+ "manufacturer": "TiMax",
+ "maker": "timax",
+ "model": "TiMax d4 Shadow",
+ "name": "TiMax TiMax d4 Shadow",
+ "description": "TiMax TrackerD4 Shadow integration device for ArtNet and sACN lighting control and VISCA camera control; provides real-time positional tracking output for lighting and PTZ cameras.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

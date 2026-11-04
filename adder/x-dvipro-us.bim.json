@@ -1,0 +1,93 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/x-dvipro-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "X-DVIPRO-US",
+ "name": "Adder X-DVIPRO-US",
+ "description": "Single-link DVI, USB (HID) and analog audio CATx KVM extender kit (US). Extends DVI video plus keyboard/mouse USB and stereo audio up to 50 meters over CATx.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "LINK",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LINK-TX",
+    "LINK-RX"
+   ]
+  },
+  {
+   "group": "DVI-D IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DVI-D OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "5V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PWR-TX",
+    "PWR-RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

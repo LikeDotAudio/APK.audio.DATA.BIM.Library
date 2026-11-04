@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/pw-2407wu",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "PW-2407WU",
+ "name": "Crestron PW-2407WU",
+ "description": "Wall-mount universal power pack providing 24 VDC at 0.75 A via 2.1 mm coaxial DC plug; accepts 100–240 V~ 50/60 Hz AC input.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "100–240V~ 50/60 Hz",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "24VDC 0.75A (2.1 mm)",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin M",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.crestron.com/Products/Accessories/Power/PW-2407WU"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

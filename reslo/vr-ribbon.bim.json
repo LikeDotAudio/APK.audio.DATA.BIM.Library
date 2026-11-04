@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/vr-ribbon",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "VR Ribbon",
+ "name": "Reslo VR Ribbon",
+ "description": "Ribbon model produced from the mid-1950s into the 1970s.",
+ "category": "Microphones",
+ "class": "Vintage Studio Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.44,
+  "depth_mm": 145,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Reslo 3-pin / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/VR-Ribbon"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "reslo",
+    "ribbon",
+    "figure-8",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Vintage Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1956,
+   "impedance_ohm": 30,
+   "max_spl_db": 134,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

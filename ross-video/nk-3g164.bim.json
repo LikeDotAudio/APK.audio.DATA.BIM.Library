@@ -1,0 +1,73 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/nk-3g164",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "NK-3G164",
+ "name": "Ross Video NK-3G164",
+ "description": "16x4 3G/HD/SD reclocking SDI routing system.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12",
+    "IN-13",
+    "IN-14",
+    "IN-15",
+    "IN-16"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

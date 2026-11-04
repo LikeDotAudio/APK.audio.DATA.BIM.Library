@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-692-20",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-692-20",
+ "name": "Extron 60-692-20",
+ "description": "Da 6A, Six Output Stereo Audio Distribution Amplifier",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "group": "100-240V~ 50-60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/da6a"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

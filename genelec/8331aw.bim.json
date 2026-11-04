@@ -1,0 +1,93 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8331aw",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8331AW",
+ "name": "Genelec 8331AW",
+ "description": "Active 3‑way coaxial studio monitor from Genelec 'The Ones' series in white finish. Features dual Acoustic Woofers (LF amplifiers 72 W total), MDC coaxial driver with 3.5\" midrange (36 W) and 0.75\" HF (36 W). SAM-compatible with GLM control network.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 189,
+  "height_mm": 299,
+  "depth_mm": 178,
+  "weight_kg": 6.7
+ },
+ "ports": [
+  {
+   "group": "GLM NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NETWORK-1",
+    "NETWORK-2"
+   ]
+  },
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL THRU",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT 100–240 V~ 50/60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.genelec.com/sites/default/files/styles/product_image/public/8331A-white-front.png"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.genelec.com/sites/default/files/styles/product_image/public/8331A-white-back.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Operating Manual (EN)",
+    "url": "https://www.genelec.com/sites/default/files/media/Studio/Monitoring%20systems/SAM%20Monitors/8331A/8331A_Operating%20Manual_EN.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.genelec.com/documents/datasheets/8331A_datasheet.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.genelec.com/8331a"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

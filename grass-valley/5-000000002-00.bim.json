@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "grass-valley/5-000000002-00",
+ "manufacturer": "Grass Valley",
+ "maker": "grass-valley",
+ "model": "5-000000002-00",
+ "name": "Grass Valley 5-000000002-00",
+ "description": "12G-SDI baseband output module for Grass Valley XCU UNIVERSE and ENTERPRISE UXF camera base stations, providing single-link UHD/4K SDI outputs.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

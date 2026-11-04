@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "radial-engineering/js2",
+ "manufacturer": "Radial Engineering",
+ "maker": "radial-engineering",
+ "model": "JS2",
+ "name": "Radial Engineering JS2",
+ "description": "Passive microphone splitter with 1 XLR input, 2 direct XLR outs, and 1 Jensen transformer-isolated XLR output.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIRECT OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "DIRECT-1",
+    "DIRECT-2"
+   ]
+  },
+  {
+   "group": "ISOLATED OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://radialeng.com/product/js2"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

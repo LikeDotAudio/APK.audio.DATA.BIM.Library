@@ -1,0 +1,81 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1224-21",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1224-21",
+ "name": "Extron 70-1224-21",
+ "description": "FOX3 SR 201 PC MM — Lossless 4K/60 scaling receiver (multimode fiber).",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "FIBER OPTIC INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "LCM4D",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LINK-A",
+    "LINK-B"
+   ]
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "milab-microphones/embla",
+ "manufacturer": "Milab Microphones",
+ "maker": "milab-microphones",
+ "model": "EMBLA",
+ "name": "Milab Microphones EMBLA",
+ "description": "The Milab EMBLA is a multipattern FET condenser utilizing Milab’s unique rectangular diaphragm capsule design.\nThe side-address EMBLA can be switched among five polar patterns; Cardioid, Wide Cardioid, Hypercardioid, Figure-8, Omni.\nResponse charts show nearly flat response from 20Hz to 20kHz with a slight bump around 12kHz in Cardioid mode. Each EMBLA ships with its own graph for the Cardioid setting.\nThe EMBLA is discontinued but can be manufactured upon request. See Milab Historic Mic List link in sidebar. Permalink: Milab Microphones EMBLA Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) CHART Hypercardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) CHART Wide Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 114 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 360g (12.70oz) 198mm (7.80'') 30mm (1.18'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 40-52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.36,
+  "depth_mm": 198,
+  "width_mm": 30
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01279/Milab/EMBLA.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Milab/EMBLA"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "dual-diaphragm",
+    "multipattern",
+    "condenser",
+    "rectangular-diaphragm"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 114.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

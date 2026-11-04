@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/1000a",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "1000a",
+ "name": "SE Electronics 1000a",
+ "description": "The 1000a is sE’s entry-level cardioid FET condenser mic.\nIt looks like a large-diaphragm mic, but has a half-inch capsule said to be tuned to sound fuller in the low end. The published frequency response chart shows a -3dB point at 20Hz, and a flat response from 50Hz to 5kHz. There is a +2dB peak centered at 10-12k.\nThe mic was discontinued in 2010. Permalink: SE Electronics 1000a Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 12.5mm Capsule diameter: 12.5mm 50 Ohms (Low) Max SPL: 135 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00714/SE-Electronics/1000a.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/1000a"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "condenser",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

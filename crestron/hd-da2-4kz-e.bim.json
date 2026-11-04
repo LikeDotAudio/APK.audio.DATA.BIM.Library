@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/hd-da2-4kz-e",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "HD-DA2-4KZ-E",
+ "name": "Crestron HD-DA2-4KZ-E",
+ "description": "1:2 HDMI distribution amplifier supporting 4K60 4:4:4 and HDR (HDCP 2.3) with EDID management, equalization, and reclocking.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI OUT 1",
+    "HDMI OUT 2"
+   ]
+  },
+  {
+   "group": "24VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Specification Sheet",
+    "url": "https://www.crestron.com/Spec%20Sheets/HD-DA2-4KZ-E.pdf"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Spec%20Sheets/HD-DA2-4KZ-E.pdf"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

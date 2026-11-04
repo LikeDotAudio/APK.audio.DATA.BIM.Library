@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "optical-cable-corp/rc2u8mlpiscspp52a-11110001",
+ "manufacturer": "Optical Cable Corp",
+ "maker": "optical-cable-corp",
+ "model": "RC2U8MLPISCSPP52A-11110001",
+ "name": "Optical Cable Corp RC2U8MLPISCSPP52A-11110001",
+ "description": "Enclosure assembly for SMPTE broadcast: 2U rack chassis with 8 MID positions, 5 SMPTE FXW hybrid fiber camera connectors, splice tray, and two 6.35mm–12.0mm cable glands.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "SMPTE FXW",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HFOP",
+   "domain": "signal",
+   "count": 5,
+   "labels": [
+    "FXW-1",
+    "FXW-2",
+    "FXW-3",
+    "FXW-4",
+    "FXW-5"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "MID",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 8,
+   "labels": [
+    "MID-1",
+    "MID-2",
+    "MID-3",
+    "MID-4",
+    "MID-5",
+    "MID-6",
+    "MID-7",
+    "MID-8"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "GLAND 6.35MM–12.0MM",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "GLAND-1",
+    "GLAND-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

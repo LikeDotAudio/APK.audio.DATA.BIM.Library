@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/p200-parabolic",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "P200 Parabolic",
+ "name": "Reslo P200 Parabolic",
+ "description": "Specialized dynamic microphone engineered for parabolic dish acoustic capture.",
+ "category": "Microphones",
+ "class": "Parabolic Dish Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.25,
+  "depth_mm": 120,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Cable output",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/P200-Parabolic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "reslo",
+    "dynamic",
+    "omnidirectional",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Handheld Dynamic",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1965,
+   "impedance_ohm": 250,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

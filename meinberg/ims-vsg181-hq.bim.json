@@ -1,0 +1,82 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meinberg/ims-vsg181-hq",
+ "manufacturer": "Meinberg",
+ "maker": "meinberg",
+ "model": "IMS-VSG181-HQ",
+ "name": "Meinberg IMS-VSG181-HQ",
+ "description": "Meinberg IMS Video Sync Generator module with OCXO-HQ oscillator providing Blackburst/Tri-Level video sync, Word Clock, DARS (AES11) and LTC outputs for broadcast and pro audio/video timing.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BLACK BURST / TRI-LEVEL SYNC OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 8,
+   "labels": [
+    "SYNC-1",
+    "SYNC-2",
+    "SYNC-3",
+    "SYNC-4",
+    "SYNC-5",
+    "SYNC-6",
+    "SYNC-7",
+    "SYNC-8"
+   ]
+  },
+  {
+   "group": "WORD CLOCK OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 4,
+   "labels": [
+    "WC-1",
+    "WC-2",
+    "WC-3",
+    "WC-4"
+   ]
+  },
+  {
+   "group": "DARS OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 4,
+   "labels": [
+    "DARS-1",
+    "DARS-2",
+    "DARS-3",
+    "DARS-4"
+   ]
+  },
+  {
+   "group": "LTC OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 2,
+   "labels": [
+    "LTC-1",
+    "LTC-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.meinberg.de/english/products/ims-vsg.htm"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

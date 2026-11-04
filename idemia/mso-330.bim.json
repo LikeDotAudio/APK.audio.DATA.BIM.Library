@@ -1,0 +1,27 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "idemia/mso-330",
+ "manufacturer": "Idemia",
+ "maker": "idemia",
+ "model": "MSO-330",
+ "name": "Idemia MSO-330",
+ "description": "USB fingerprint enrollment scanner (MorphoSmart 300 Series) used for finger scan enrollment.",
+ "category": "Other",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 5
+ },
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

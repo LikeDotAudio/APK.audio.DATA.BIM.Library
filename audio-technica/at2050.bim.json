@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at2050",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT2050",
+ "name": "Audio-Technica AT2050",
+ "description": "The AT2050 is a medium-diaphragm multipattern FET condenser microphone with transformer-coupled output.\nThe capsule has two gold-sputtered diaphragms and is externally biased. Although described by A-T as a large-diaphragm design, the active diaphragm area measures just 20.4mm across. Backplate diameter is also shy of the traditional “large” cutoff, at 24.3mm.\nThe mic has unusually high SPL handling capabilities, spec’d at 149dB without the pad or 159dB with the pad engaged.\nAt 7.9mV/Pa, the AT2050 is much less sensitive than its single-pattern lookalike sibling, the AT2035 (22 mV/Pa), due to the need to accommodate the signal of the rear capsule in all modes but Cardioid.\nA switch on the mic body allows selection of Cardioid, Omni, or Figure-of-8 pickup patterns.\nThe mic’s stated frequency range is 20-20,000Hz, but the frequency plots show a HF -3dB point closer to 16kHz.\nThe AT2050 ships with a shock mount (p/n AT8458) and a storage pouch.\nThe Audio-Technica AT2050 is also known as: AT-2050. The mic was released in 2008. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (7.9 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (7.9 mV/Pa; 20 - 16,000 Hz) Bidirectional\n                                             (7.9 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 20.4mm Capsule diameter: 24.3mm 120 Ohms (Low) Max SPL: 159 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 412g (14.53oz) 170mm (6.69'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.412,
+  "depth_mm": 170,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00726/Audio-Technica/AT2050.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT2050"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "externally-polarized",
+    "dual-backplate",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 159.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "logitech/989-000430",
+ "manufacturer": "Logitech",
+ "maker": "logitech",
+ "model": "989-000430",
+ "name": "Logitech 989-000430",
+ "description": "Table microphone pod for Logitech Rally systems with integrated mute button and LED status ring; supports daisy-chain connectivity via proprietary mic pod ports.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC POD PORTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

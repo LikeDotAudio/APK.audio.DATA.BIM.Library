@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ihse/r474-bxe",
+ "manufacturer": "IHSE",
+ "maker": "ihse",
+ "model": "R474-BXE",
+ "name": "IHSE R474-BXE",
+ "description": "Option card for IHSE Draco KVM remote units providing USB 2.0E device connectivity.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 2.0E",
+   "block": "Card",
+   "card": "USB 2.0E",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

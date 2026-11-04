@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-hi5-4k-plus",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-HI5-4K-PLUS",
+ "name": "AJA OG-HI5-4K-PLUS",
+ "description": "openGear 4x 3G-SDI to HDMI 2.0 converter card supporting up to UltraHD/4K 60p, HD-SDI to HD HDMI, HDR signaling, with DashBoard support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI IN 1",
+    "SDI IN 2",
+    "SDI IN 3",
+    "SDI IN 4"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

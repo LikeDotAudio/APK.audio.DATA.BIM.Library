@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amx/hpx-n100-rj45",
+ "manufacturer": "AMX",
+ "maker": "amx",
+ "model": "HPX-N100-RJ45",
+ "name": "AMX HPX-N100-RJ45",
+ "description": "Single Ethernet module for AMX HydraPort touch panel connectivity. Passive RJ-45 feed-through with front and rear RJ45 sockets.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RJ-45",
+   "block": "Back Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

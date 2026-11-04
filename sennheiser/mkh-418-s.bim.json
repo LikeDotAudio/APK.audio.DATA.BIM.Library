@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mkh-418-s",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKH 418-S",
+ "name": "Sennheiser Electronics Corporation MKH 418-S",
+ "description": "The Sennheiser MKH 418 S is a Mid-Side Stereo shotgun microphone. At 280mm, it can be considered a medium length shotgun.\nTwo condenser capsules are used in the 418 S. The Mid capsule is similar to the MKH 416, which has a supercardioid pickup at low frequencies and narrow lobar pickup above 4kHz.\nThe Side signal is a bidirectional capsule with the positive side directed to the left of the microphone.\nBoth capsules use Sennheiser’s RF Condenser technology, which uses a relatively loose diaphragm tension and low polarization voltage. Benefits include low self-noise and better performance in changing weather conditions.\n“TOP” is labelled on the microphone to aid in correct positioning.\nThe microphone has a 5-pin XLR jack, which provides the separate Mid and Side output channels. The microphone does not decode the MS signal to XY; the user would have to construct a mid-side matrix in an analog console or DAW to produce a LR stereo signal. (Read more about mid-side , or watch a mid-side demo video .)\nOddly, the necessary Y cable to separate the mic’s two output channels does not appear to be an included accessory (although it is available separately; see p/n Y-Cable AC 20 XLR-5F / 2 x XLR-3M).\nSee also the Sennheiser MZAMS-1, an external power supply and mid-side decoder. It provides a 5-pin XLRF input, a line/mic output level switch, a high-pass filter, a phase-reverse switch for the “side” channel, and adjustable level/width controls (which affect the relative gain levels of M and S channels). Presumably this box has dual XLR3M output jacks. The Sennheiser Electronics Corporation MKH 418-S is also known as: MKH418. Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (10 mV/Pa; 40 - 20,000 Hz) CHART Shotgun\n                                             (25 mV/Pa; 40 - 20,000 Hz) Mid-Side Stereo\n                                             (n/a mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 25 Ohms (Low) Max SPL: 130 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 220g (7.76oz) 280mm (11.02'') 19mm (0.75'') 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.22,
+  "depth_mm": 280,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01344/Sennheiser/MKH-418-S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKH-418-S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Bidirectional",
+    "Shotgun",
+    "Mid-Side Stereo"
+   ],
+   "tags": [
+    "stereo",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "mid-side",
+    "shotgun",
+    "rf-condenser",
+    "eng",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

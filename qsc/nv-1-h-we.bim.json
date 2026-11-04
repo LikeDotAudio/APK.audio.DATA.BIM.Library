@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/nv-1-h-we",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "NV-1-H-WE",
+ "name": "QSC NV-1-H-WE",
+ "description": "4K60 4:4:4 HDMI Encoder for in-wall applications, interoperable with NV-32-H and NV-21-HU. 1 HDMI 2.0 input, PoE+ powered, White finish.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN / PoE+",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

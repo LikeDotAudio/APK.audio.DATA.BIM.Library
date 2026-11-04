@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tbc-consoles/ac-pd",
+ "manufacturer": "TBC CONSOLES",
+ "maker": "tbc-consoles",
+ "model": "AC-PD",
+ "name": "TBC CONSOLES AC-PD",
+ "description": "Power/data module, track mount, with (2). Accessory for TBC Consoles accessory track providing AC outlets and data ports.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "DATA-1",
+    "DATA-2"
+   ]
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

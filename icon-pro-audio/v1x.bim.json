@@ -1,0 +1,24 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "icon-pro-audio/v1x",
+ "manufacturer": "Icon Pro Audio",
+ "maker": "icon-pro-audio",
+ "model": "V1X",
+ "name": "Icon Pro Audio V1X",
+ "description": "DAW control expander for the Icon Pro Audio V1-M, providing additional controls to extend the main V1-M controller.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

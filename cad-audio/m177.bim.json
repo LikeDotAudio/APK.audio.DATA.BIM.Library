@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/m177",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "M177",
+ "name": "CAD Audio M177",
+ "description": "The M177 is a large diaphragm condenser with a fixed cardioid pickup pattern and switchable 20dB pad and HPF. (See the M179 for a dual-diaphragm, multipattern version of the same basic design.)\nSee the SOS review for a detailed discussion of the M177’s phantom-power requirements. The mic demands high current, prompting Hugh Robjohns to warn against using multiple M177/M179 mics on long cable runs from a single preamp. Permalink: CAD Audio M177 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: -20dB (Via Switch) Pad: flat (Via Switch) Filter: HPF @ 100 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm 200 Ohms (Low) Max SPL: 143 dB Weight Length Max Diameter Interface(s) n/a 178mm (7.01'') 57mm (2.24'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24, 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 178,
+  "width_mm": 57
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00460/CAD/M177.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/M177"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 143.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

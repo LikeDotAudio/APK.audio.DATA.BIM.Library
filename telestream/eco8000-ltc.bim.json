@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telestream/eco8000-ltc",
+ "manufacturer": "Telestream",
+ "maker": "telestream",
+ "model": "ECO8000 LTC",
+ "name": "Telestream ECO8000 LTC",
+ "description": "Option for ECO8000 automatic changeover system adding 4 Linear Timecode output channels.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LTC OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 4,
+   "labels": [
+    "LTC-OUT-1",
+    "LTC-OUT-2",
+    "LTC-OUT-3",
+    "LTC-OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

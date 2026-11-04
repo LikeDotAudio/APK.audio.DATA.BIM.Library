@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telefunken-elektroakustik/tf47",
+ "manufacturer": "Telefunken Elektroakustik",
+ "maker": "telefunken-elektroakustik",
+ "model": "TF47",
+ "name": "Telefunken Elektroakustik TF47",
+ "description": "Tube condenser microphone inspired by the legendary U47 sound with punchy low end and smooth highs.",
+ "category": "Microphones",
+ "class": "U47-Style Large Diaphragm Tube Condenser",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://telefunken-elektro.com/TF47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Multi-Pattern"
+   ],
+   "tags": [
+    "condenser",
+    "multi-pattern"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2019,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

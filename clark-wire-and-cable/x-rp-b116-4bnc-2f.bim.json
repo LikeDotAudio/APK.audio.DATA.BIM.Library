@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-rp-b116-4bnc-2f",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-RP-B116-4BNC-2F",
+ "name": "Clark Wire & Cable X-RP-B116-4BNC-2F",
+ "description": "1RU loaded rack panel with 4 BNC and 2 F bulkhead connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "I/O Panel",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3",
+    "BNC-4"
+   ]
+  },
+  {
+   "group": "F",
+   "block": "I/O Panel",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 2,
+   "labels": [
+    "F-1",
+    "F-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

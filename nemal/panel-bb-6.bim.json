@@ -1,0 +1,76 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb-6",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB-6",
+ "name": "Nemal PANEL-BB-6",
+ "description": "2RU rack panel preloaded with 6 SMPTE 311M hybrid fiber camera sockets (FXW modules).",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "SMPTE FXW",
+   "block": "Card",
+   "card": "SMPTE FXW Module",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SMPTE FXW",
+   "block": "Card",
+   "card": "SMPTE FXW Module",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SMPTE FXW",
+   "block": "Card",
+   "card": "SMPTE FXW Module",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SMPTE FXW",
+   "block": "Card",
+   "card": "SMPTE FXW Module",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SMPTE FXW",
+   "block": "Card",
+   "card": "SMPTE FXW Module",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SMPTE FXW",
+   "block": "Card",
+   "card": "SMPTE FXW Module",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

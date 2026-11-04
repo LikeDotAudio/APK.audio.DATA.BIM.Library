@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvi-2",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVi 2",
+ "name": "Peavey PVi 2",
+ "description": "Popular live dynamic microphone available in custom finishes like Gold and White.",
+ "category": "Microphones",
+ "class": "Handheld Dynamic Vocal Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.29,
+  "depth_mm": 170,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVi-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "impedance_ohm": 500,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

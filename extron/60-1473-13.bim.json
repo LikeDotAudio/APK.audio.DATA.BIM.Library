@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1473-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1473-13",
+ "name": "Extron 60-1473-13",
+ "description": "USB Extender Plus D T – Decorator-style wallplate transmitter for extending USB 2.0 over a single twisted-pair cable.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LINK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

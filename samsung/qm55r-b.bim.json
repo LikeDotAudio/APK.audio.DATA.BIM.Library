@@ -1,0 +1,108 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/qm55r-b",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "QM55R-B",
+ "name": "Samsung QM55R-B",
+ "description": "55-inch commercial 4K UHD LED LCD signage display (QMR-B series), 500 nit, Tizen-based smart signage with HDMI and DisplayPort I/O, USB media, LAN, RS232C control, and 3.5mm audio out.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS232C IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "RS232C OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "HDMI IN 1",
+    "HDMI IN 2",
+    "HDMI IN 3"
+   ]
+  },
+  {
+   "group": "DISPLAYPORT IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Series/Product Page",
+    "url": "https://displaysolutions.samsung.com/products/smart-signage/qmr-b"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

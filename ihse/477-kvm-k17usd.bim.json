@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ihse/477-kvm-k17usd",
+ "manufacturer": "IHSE",
+ "maker": "ihse",
+ "model": "477-KVM-K17USD",
+ "name": "IHSE 477-KVM-K17USD",
+ "description": "Rackmount LCD monitor drawer: 17-inch 4K (3840x2160) display, 1U, integrated 104-key keyboard, DisplayPort video input, built-in speakers, front USB port, short-depth chassis.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

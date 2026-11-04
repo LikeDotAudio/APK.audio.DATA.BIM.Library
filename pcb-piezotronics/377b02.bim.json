@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pcb-piezotronics/377b02",
+ "manufacturer": "PCB Piezotronics",
+ "maker": "pcb-piezotronics",
+ "model": "377B02",
+ "name": "PCB Piezotronics 377B02",
+ "description": "Precision 1/2 inch prepolarized free-field condenser microphone capsule for noise measurement.",
+ "category": "Microphones",
+ "class": "1/2 inch Precision Acoustic Measurement Capsule",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.03,
+  "depth_mm": 50,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Prepolarized 1/2 inch mount",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://pcb.com/377B02"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "measurement",
+    "acoustic",
+    "piezotronics"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "impedance_ohm": 50,
+   "max_spl_db": 146,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

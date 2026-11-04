@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "grass-valley/8926-590-30001",
+ "manufacturer": "Grass Valley",
+ "maker": "grass-valley",
+ "model": "8926 590 30001",
+ "name": "Grass Valley 8926 590 30001",
+ "description": "Grass Valley AC-to-DC external power supply rated 45 Watts at 12 VDC for powering OCP/MCP camera control panels.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 12,
+  "current_a": 3.75,
+  "watts": 45,
+  "btu_hr": 154
+ },
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT 12V 45W",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

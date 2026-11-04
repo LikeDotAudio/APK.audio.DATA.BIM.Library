@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cs-brd55p-k9",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CS-BRD55P-K9",
+ "name": "Cisco CS-BRD55P-K9",
+ "description": "Cisco Webex Board Pro 55 is an all-in-one 55-inch interactive collaboration device with integrated codec, 4K touch display, cameras, microphones, speakers, and wired I/O for network, HDMI, and USB-C connectivity.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

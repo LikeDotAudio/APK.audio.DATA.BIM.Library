@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/p220",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "P220",
+ "name": "AKG Acoustics P220",
+ "description": "The P220 appears to be a reissue of the popular Perception 220. Both are fixed Cardioid condensers with solid-state, transformer-coupled circuits, and switchable pad and filter.\nThe Perception 220 / P220 circuit is identical to that of the Neumann U87, albeit implemented primarily via surface-mount components.\nThe specifications for the P220 differ from the older Perception 220 in two respects:\nAccording to AKG, the P220’s capsule and transformer are identical to those found in the Perception 220. Some components in the circuit have changed, and the factory has been able to improve tolerances.\nIn the sample microphone we inspected, two differences from the Perception 220 were evident:\nPermalink: AKG Acoustics P220 The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 40 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: HPF: -12dB/octave @ 300Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.7mm Capsule diameter: 34mm n/a Max SPL: 155 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 525g (18.52oz) 165mm (6.50'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.525,
+  "depth_mm": 165,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01681/AKG-Acoustics/P220.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/P220"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "surface-mount",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "max_spl_db": 155.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

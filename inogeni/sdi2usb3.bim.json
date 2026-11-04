@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "inogeni/sdi2usb3",
+ "manufacturer": "Inogeni",
+ "maker": "inogeni",
+ "model": "SDI2USB3",
+ "name": "Inogeni SDI2USB3",
+ "description": "SD/HD/3G-SDI to USB 3.0 video capture converter. UVC compliant, driverless operation on Windows, macOS, Linux. SDI loop-through for monitoring.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 3.0",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "MI-U3B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI LOOP",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://inogeni.com/products/sdi2usb3/"
+   }
+  ],
+  "product_page": "https://inogeni.com/products/sdi2usb3/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

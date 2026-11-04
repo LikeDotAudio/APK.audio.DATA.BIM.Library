@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vitec-video-innovation/18341-us",
+ "manufacturer": "Vitec Video Innovation",
+ "maker": "vitec-video-innovation",
+ "model": "18341-US",
+ "name": "Vitec Video Innovation 18341-US",
+ "description": "Avedia platform server appliance for IPTV/Signage management, 1U with 1TB storage, supplied with US power cord.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-FR-1",
+    "USB-FR-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN1",
+    "LAN2"
+   ]
+  },
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leviton/lev-1802",
+ "manufacturer": "Leviton",
+ "maker": "leviton",
+ "model": "LEV-1802",
+ "name": "Leviton LEV-1802",
+ "description": "24-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Leviton",
+   "type": "Video",
+   "portCount": 24,
+   "portPitchMm": 14.99,
+   "labelWindowHeightMm": 9.14,
+   "stripWidthMm": 430.0,
+   "datumMm": 42.62,
+   "retaining": "slide_in",
+   "index": 1802
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

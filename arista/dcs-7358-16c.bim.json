@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7358-16c",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7358-16C",
+ "name": "Arista DCS-7358-16C",
+ "description": "Arista 7358X-16C line card module providing 16 x 100GbE QSFP ports; compatible with Arista 7358X, 7368X and 7289R Series systems. Spare/field-replaceable module.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QSFP 100G",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 16,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

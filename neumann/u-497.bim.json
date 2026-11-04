@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/u-497",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "U 497",
+ "name": "Neumann U 497",
+ "description": "The U 497 was a limited edition FET condenser microphone commissioned by the French broadcasting network, ORTF.\nIt is a hybrid of existing Neumann parts and technologies, in that it incorporates the K47/K49 single-backplate capsule of the U47/U48/Fet47 microphones with the multipattern FET amplifier circuitry of the U89 into a U67 body.\nDue to the broadcast company’s requirements, the U 497 is powered by 12V phantom power. The mic incorporates a DC-DC converter, presumably to generate sufficient voltage to polarize the capsule.\nA switch on the front of the microphone allowed selection from among three polar patterns: Cardioid, Omnidirectional, and Figure-of-8.\nTwo switches on the rear of the mic body enabled a -10dB pad and a high-pass filter (slope and frequency not specified).\nThe mic was manufactured in limited quantities from 1975–1985.\nThe circuit photos on this page were taken from an Ebay auction; they depict a mic modified for P48 by Peter Defahl. This circuit may therefore exhibit differences from stock U 497 microphones. The Neumann U 497 is also known as: U497. The mic was released in 1975. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (5.5 mV/Pa; 40 - 16,000 Hz) Cardioid\n                                             (7 mV/Pa; 40 - 16,000 Hz) Bidirectional\n                                             (8 mV/Pa; 40 - 16,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 144 dB Weight Length Max Diameter Interface(s) 500g (17.64oz) 200mm (7.87'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 200
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01066/Neumann/U-497.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/U-497"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "k47",
+    "tripolar",
+    "k49"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1975,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

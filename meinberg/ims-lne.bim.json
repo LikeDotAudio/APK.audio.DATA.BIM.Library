@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meinberg/ims-lne",
+ "manufacturer": "Meinberg",
+ "maker": "meinberg",
+ "model": "IMS-LNE",
+ "name": "Meinberg IMS-LNE",
+ "description": "LAN Expansion Module providing four dedicated Gigabit Ethernet ports for NTP service on Meinberg IMS LANTIME systems.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "LAN-1",
+    "LAN-2",
+    "LAN-3",
+    "LAN-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.meinbergglobal.com/english/products/ims-lne.htm"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.meinbergglobal.com/download/datasheets/ims-lne-datasheet.pdf"
+   }
+  ],
+  "product_page": "https://www.meinbergglobal.com/english/products/ims-lne.htm"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

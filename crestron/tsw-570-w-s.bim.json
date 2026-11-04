@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/tsw-570-w-s",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "TSW-570-W-S",
+ "name": "Crestron TSW-570-W-S",
+ "description": "5 in. Wall Mount Touch Screen (White Smooth) from Crestron 70 Series, PoE-powered networked control touch panel for Crestron systems.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.crestron.com/Products/Control-Hardware-Software/Touch-Screens/Wall-Mount-Touch-Screens/TSW-570-W-S"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Products/Control-Hardware-Software/Touch-Screens/Wall-Mount-Touch-Screens/TSW-570-W-S"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

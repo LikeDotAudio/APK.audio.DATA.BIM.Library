@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "m-audio/luna",
+ "manufacturer": "M-Audio",
+ "maker": "m-audio",
+ "model": "Luna",
+ "name": "M-Audio Luna",
+ "description": "The Luna was a large-diaphragm FET condenser with a transformer-coupled output.\nIt was replaced in the M-Audio product line in 2008 by the Luna II, which added a switchable pad and high-pass filter.\nThe Luna shipped with a shockmount (p/n SM-4) and an aluminum flightcase. Permalink: M-Audio Luna The mic was released in 2003. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 650g (22.93oz) 210mm (8.27'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.65,
+  "depth_mm": 210
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01577/M-Audio/Luna.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/M-Audio/Luna"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "class-a"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2003,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

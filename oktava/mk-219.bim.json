@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "oktava/mk-219",
+ "manufacturer": "Oktava",
+ "maker": "oktava",
+ "model": "MK-219",
+ "name": "Oktava MK-219",
+ "description": "The MK-219 is a popular large-diaphragm condenser, designed and produced in JSC Oktava’s factory in Tula, Russia. Magnetic reed switching is provided for both the 10dB pad and high-pass filter switches built into the mic. The MK-219’s large-diaphragm capsule can also be found in the MK-319 ; both are single-sided condenser capsules. The MK-219 capsule assembly includes a “resonator disk” that extends the high frequency of the capsule (+4dB @ 10Hz). Some modders claim this resonator reduces impulse response accuracy and smoothness. Scott Dorsey’s June, 2005 article on MK-219 mods from Recording Magazine has recently been published online; see the link in the sidebar. In it, Dorsey presents the following modifications: The mic dates to 1989, and possibly earlier, although it was not exported until the early to mid 1990s. See photos and details of early MK-219s, circa 1989 . Matched stereo pairs are available. (Black MK-219 photo credit: George White) As of August, 2013, the MK-219 has been discontinued. Some inventory remains at distributors, but the microphone will no longer be produced, according to Oktava. The Oktava MK-219 is also known as: MK219, 219. The mic was released in 1986. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (40 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF, 20-500Hz cut (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Capsule diameter: 34.5mm 200 Ohms (Low) Max SPL: 122 dB Weight Length Max Diameter Interface(s) 340g (11.99oz) 202mm (7.95'') 48mm (1.89'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.34,
+  "depth_mm": 202,
+  "width_mm": 48
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00448/Oktava/MK-219.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Oktava/MK-219"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1986,
+   "max_spl_db": 122.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

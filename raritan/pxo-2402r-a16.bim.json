@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "raritan/pxo-2402r-a16",
+ "manufacturer": "Raritan",
+ "maker": "raritan",
+ "model": "PXO-2402R-A16",
+ "name": "Raritan PXO-2402R-A16",
+ "description": "Compact PDU, 4 x NEMA 5-20R Outlets, 100-120V",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-20P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-20R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

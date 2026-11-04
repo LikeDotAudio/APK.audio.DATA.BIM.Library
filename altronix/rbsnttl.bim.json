@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "altronix/rbsnttl",
+ "manufacturer": "Altronix",
+ "maker": "altronix",
+ "model": "RBSNTTL",
+ "name": "Altronix RBSNTTL",
+ "description": "Ultra Sensitive relay interface module with 1mA trigger input for low-current activation.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TRIGGER INPUT",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "TRIG+",
+    "TRIG-"
+   ]
+  },
+  {
+   "group": "RELAY CONTACTS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "N.O.",
+    "COM",
+    "N.C."
+   ]
+  },
+  {
+   "group": "DC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "+V",
+    "GND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

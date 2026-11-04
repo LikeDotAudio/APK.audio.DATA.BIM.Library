@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "axis/5900-334",
+ "manufacturer": "Axis",
+ "maker": "axis",
+ "model": "5900-334",
+ "name": "Axis 5900-334",
+ "description": "1-port High PoE midspan injector (60 W) compliant with IEEE 802.3at and IEEE 802.3af.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "P+DATA OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

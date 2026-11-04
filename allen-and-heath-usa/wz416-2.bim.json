@@ -1,0 +1,198 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/wz416-2",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "WZ416:2",
+ "name": "Allen & Heath USA WZ416:2",
+ "description": "16 Mic Line + 2 Stereo Rack Mount Mixer, 6 Aux Sends, 4 Band EQ With Dual Swept Mids, Dual FX Engines, Rack Mount",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MIC INPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8",
+    "CH-9",
+    "CH-10",
+    "CH-11",
+    "CH-12",
+    "CH-13",
+    "CH-14",
+    "CH-15",
+    "CH-16"
+   ]
+  },
+  {
+   "group": "LINE INPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "LINE-1",
+    "LINE-2",
+    "LINE-3",
+    "LINE-4",
+    "LINE-5",
+    "LINE-6",
+    "LINE-7",
+    "LINE-8",
+    "LINE-9",
+    "LINE-10",
+    "LINE-11",
+    "LINE-12",
+    "LINE-13",
+    "LINE-14",
+    "LINE-15",
+    "LINE-16"
+   ]
+  },
+  {
+   "group": "STEREO INPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "ST1-L",
+    "ST1-R",
+    "ST2-L",
+    "ST2-R"
+   ]
+  },
+  {
+   "group": "INSERT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "INS-1",
+    "INS-2",
+    "INS-3",
+    "INS-4",
+    "INS-5",
+    "INS-6",
+    "INS-7",
+    "INS-8",
+    "INS-9",
+    "INS-10",
+    "INS-11",
+    "INS-12",
+    "INS-13",
+    "INS-14",
+    "INS-15",
+    "INS-16"
+   ]
+  },
+  {
+   "group": "DIRECT OUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "DIR-1",
+    "DIR-2",
+    "DIR-3",
+    "DIR-4",
+    "DIR-5",
+    "DIR-6",
+    "DIR-7",
+    "DIR-8",
+    "DIR-9",
+    "DIR-10",
+    "DIR-11",
+    "DIR-12",
+    "DIR-13",
+    "DIR-14",
+    "DIR-15",
+    "DIR-16"
+   ]
+  },
+  {
+   "group": "AUX OUTPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "AUX-1",
+    "AUX-2",
+    "AUX-3",
+    "AUX-4",
+    "AUX-5",
+    "AUX-6"
+   ]
+  },
+  {
+   "group": "MAIN MIX L/R",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "2-TRACK IN",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "2TRK-L",
+    "2TRK-R"
+   ]
+  },
+  {
+   "group": "2-TRACK OUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "2TRK-OUT-L",
+    "2TRK-OUT-R"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/c-2000-b",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "C 2000 B",
+ "name": "AKG Acoustics C 2000 B",
+ "description": "The C2000B is a fixed-cardioid electret condenser mic with a roughly half-inch diameter capsule.\nAspects of the mic’s capsule design are covered by patent 6,510,231, “Electroacoustic transducer.”\nBy pinning the center of the diaphragm to an uncharged, raised central area on the backplate, the voltage of the circuit can be increased without risking that the diaphragm “sticks” to the backplate. This has the beneficial effect of increasing the mic’s sensitivity.\nPushing the diaphragm into a “truncated cone” shape, in which the central part is closer to the backplate than the perimeter, is said to increase the capsule’s low-frequency response — although the published response shows the mic at -6dB @ 50Hz, a response easily bested by the MK-012 .\nThe AKG Acoustics C 2000 B is also known as: C2000B, C2000, C 2000 B. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 30 - 20,000 Hz) Pad: -10 dB pad (Via Switch) Filter: HPF: -6 dB/octave @ 500Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 13mm 200 Ohms (Low) Max SPL: 140 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 325g (11.46oz) 159mm (6.26'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9 to 52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.325,
+  "depth_mm": 159,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00273/AKG-Acoustics/C-2000-B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/C-2000-B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "back-electret",
+    "condenser",
+    "hpf",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

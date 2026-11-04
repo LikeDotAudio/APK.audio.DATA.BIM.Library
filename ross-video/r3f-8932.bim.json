@@ -1,0 +1,79 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/r3f-8932",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "R3F-8932",
+ "name": "Ross Video R3F-8932",
+ "description": "Rear module for SHC-8932-F single-height openGear card.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 32,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16",
+    "OUT-17",
+    "OUT-18",
+    "OUT-19",
+    "OUT-20",
+    "OUT-21",
+    "OUT-22",
+    "OUT-23",
+    "OUT-24",
+    "OUT-25",
+    "OUT-26",
+    "OUT-27",
+    "OUT-28",
+    "OUT-29",
+    "OUT-30",
+    "OUT-31",
+    "OUT-32"
+   ]
+  },
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "SHC-8932 Series Card User Guide",
+    "url": "https://www.rossvideo.com/support/docs/"
+   },
+   {
+    "type": "openGear Rear Modules Overview",
+    "url": "https://www.rossvideo.com/products-services/opengear/rear-modules/"
+   }
+  ],
+  "product_page": "https://www.rossvideo.com/products-services/opengear/rear-modules/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

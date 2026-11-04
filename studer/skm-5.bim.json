@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "studer/skm-5",
+ "manufacturer": "Studer",
+ "maker": "studer",
+ "model": "SKM 5",
+ "name": "Studer SKM 5 (Schoeps CMC 5 OEM)",
+ "description": "The Studer SKM 5 is a vintage high-end modular small-diaphragm condenser microphone manufactured for Studer by Schoeps (OEM version of the Schoeps CMC 5 U preamplifier body). Compatible with all Schoeps Colette MK series capsules.",
+ "category": "Microphones",
+ "class": "Small Diaphragm Modular Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.075,
+  "depth_mm": 116,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Studer/SKM 5"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid / Modular"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid / modular",
+    "studio",
+    "pro-audio",
+    "vintage"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1974,
+   "impedance_ohm": 50,
+   "max_spl_db": 132,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

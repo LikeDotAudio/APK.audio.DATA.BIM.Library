@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adc/adc-2084",
+ "manufacturer": "ADC",
+ "maker": "adc",
+ "model": "ADC-2084",
+ "name": "ADC ADC-2084",
+ "description": "48-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "ADC",
+   "type": "Jack",
+   "portCount": 48,
+   "portPitchMm": 18.54,
+   "labelWindowHeightMm": 6.35,
+   "stripWidthMm": 430.0,
+   "datumMm": 9.27,
+   "retaining": "direct_adhesive",
+   "index": 2084
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

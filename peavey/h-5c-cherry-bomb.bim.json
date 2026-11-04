@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/h-5c-cherry-bomb",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "H-5C Cherry Bomb",
+ "name": "Peavey H-5C Cherry Bomb",
+ "description": "Cupped bullet-style dynamic harmonica microphone in bright red finish.",
+ "category": "Microphones",
+ "class": "Harmonica Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.32,
+  "depth_mm": 90,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Attached Cable / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/H-5C-Cherry-Bomb"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "omnidirectional",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "impedance_ohm": 500,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

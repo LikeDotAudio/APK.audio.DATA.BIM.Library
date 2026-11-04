@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mediavue/acc-003",
+ "manufacturer": "MediaVue",
+ "maker": "mediavue",
+ "model": "ACC-003",
+ "name": "MediaVue ACC-003",
+ "description": "Video adaptor: mini DisplayPort plug to HDMI receptacle.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "mDP",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

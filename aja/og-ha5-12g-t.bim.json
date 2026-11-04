@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-ha5-12g-t",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-HA5-12G-T",
+ "name": "AJA OG-HA5-12G-T",
+ "description": "openGear HDMI 2.0 to 12G-SDI conversion card with installed LC fiber transmitter module for 12G-SDI over optical.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "12G-SDI FIBER OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/og-ha5-12g"
+   },
+   {
+    "type": "Support/Downloads",
+    "url": "https://www.aja.com/products/og-ha5-12g#support"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1490104-REG/aja_og_ha5_12g_t_opengear_hdmi_2_0_to.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

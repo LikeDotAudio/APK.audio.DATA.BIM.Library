@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-2040-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-2040-02",
+ "name": "Extron 60-2040-02",
+ "description": "NAV SD 121, 1G Pro AV over IP Compact Scaling Decoder - HDMI",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

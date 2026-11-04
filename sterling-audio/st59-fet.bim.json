@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sterling-audio/st59-fet",
+ "manufacturer": "Sterling Audio",
+ "maker": "sterling-audio",
+ "model": "ST59 FET",
+ "name": "Sterling Audio ST59 FET",
+ "description": "The Sterling ST59 is a multipattern FET condenser with a transformer-coupled output.\nThe features for the ST59 and Groove Tubes GT57 are identical, as are the published specs for sensitivity and self-noise. However, the microphones are not identical; the bodies and grilles differ, and the ST59 has a flatter frequency response.\nLike most of the Groove Tubes and Sterling LDCs, the ST59 uses a 32mm brass capsule with Aspen Pittman’s disk resonator diaphragm design. Sterling capsules are baked to remove residual moisture, helping the capsules’ stability over time.\nSwitches on the front of the mic enable a -10dB pad and High Pass Filter (75Hz, 12dB/Octave). A switch on the rear of the mic body allows selection of Cardioid, Omni, or Figure-8 polar patterns.\nThe mic body is made from brass with stainless steel head and grille.\nThe ST59 ships with a hardmount (p/n HM-2) and a zippered storage pouch. The SM-4 elastic shockmount is available separately. Permalink: Sterling Audio ST59 Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (32 mV/Pa; 20 - 18,000 Hz) Cardioid\n                                             (32 mV/Pa; 20 - 18,000 Hz) Bidirectional\n                                             (32 mV/Pa; 20 - 18,000 Hz) Pad: -10dB Pad (Via Switch) Filter: HPF: -12dB/octave @ 75 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 144 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 680g (23.99oz) 190mm (7.48'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.68,
+  "depth_mm": 190,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01443/Sterling/ST59.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sterling/ST59"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "class-a",
+    "tripolar",
+    "disk-resonator"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

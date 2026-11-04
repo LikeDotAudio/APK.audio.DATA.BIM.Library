@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mackie/em-89d",
+ "manufacturer": "Mackie",
+ "maker": "mackie",
+ "model": "EM-89D",
+ "name": "Mackie EM-89D",
+ "description": "Handheld dynamic vocal microphone designed for live stage and studio use.",
+ "category": "Microphones",
+ "class": "Dynamic Vocal Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://mackie.com/EM-89D"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

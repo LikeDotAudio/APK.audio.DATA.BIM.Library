@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/um-930-twin",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "UM 930 Twin",
+ "name": "Microtech Gefell UM 930 Twin",
+ "description": "The UM 930 Twin is a special version of the UM 930 multipattern FET condenser. Both mics have twin large-diaphragm “M930” capsules; the difference is that the Twin provides a separate output (via 5-pin XLR) for each. Therefore, the UM930 can be switched among five pickup patterns, whereas the UM930 Twin can output two pickup patterns at once. The output from the front capsule is always a Cardioid pattern. The output from the back capsule has a selectable pattern — but the pattern is as seen from the front of the mic. As Gefell states, this microphone can record the same source with two pickup patterns, simultaneously, much like the Josephson C700A . The behavior of the pattern-selection switch for the rear capsule is unusual, in that for four of its five patterns, it causes the output of the “rear” channel to be a mix of the front and back capsules. For example, when set to Omni, the “rear” channel would output the in-phase combination of the front and rear capsules’ outputs. When set to Figure-8, the “rear” channel would output the out-of-phase combination of the two capsules. Hypercardioid and wide-cardioid patterns can be achieved by similar combinations of the two capsules’ outputs, although the level of the rear capsule’s output is lowered — implying the presence of some sort of mixing circuitry within the Twin. For the fifth pickup pattern (Cardioid), the “rear” output will deliver only the output of the rear capsule. Curiously, this mode allows the engineer to produce any of the mic’s five pickup patterns in post-production — simply by combining the two capsules’ tracks at varying volumes and phase settings. For example, according to the Twin manual, a wide cardioid pattern can be produced by mixing the front capsule’s track at 0dB (unity) with the rear capsule’s track, in phase, at -10dB. The Twin documentation contains a graphic guide to reproducing all pickup patterns via the console. The approach of recording both Cardioid outputs separately actually provides more versatility than choosing a pattern via the mic’s selection switch, as infinite pickup patterns can be produced at the console by making slight adjustments to the relative volumes of the two capsules. The Microtech Gefell UM 930 Twin is also known as: UM930-Twin. The mic was released in 2006. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Frequency Response - Wide Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional                                              (20 mV/Pa; 40 - 18,000 Hz) Cardioid                                              (20 mV/Pa; 40 - 18,000 Hz) Hypercardioid                                              (20 mV/Pa; 40 - 18,000 Hz) Bidirectional                                              (20 mV/Pa; 40 - 18,000 Hz) Wide Cardioid                                              (20 mV/Pa; 40 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Capsule diameter: 32mm 100 Ohms (Low) Max SPL: 142 dB Weight Length Max Diameter Interface(s) 930g (32.80oz) 158mm (6.22'') 65mm (2.56'') 3-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.93,
+  "depth_mm": 158,
+  "width_mm": 65
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00626/Microtech-Gefell/UM-930-Twin.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/UM-930-Twin"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "pressure-gradient",
+    "multitrack"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

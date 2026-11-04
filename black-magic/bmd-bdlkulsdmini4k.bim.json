@@ -1,0 +1,153 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-bdlkulsdmini4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-BDLKULSDMINI4K",
+ "name": "Black Magic BMD-BDLKULSDMINI4K",
+ "description": "Thunderbolt 3 capture and playback interface with 12G‑SDI, HDMI 2.0, balanced analog audio, timecode, reference, and RS‑422 deck control.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HEADPHONE",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "THUNDERBOLT 3",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "TB3-1",
+    "TB3-2"
+   ]
+  },
+  {
+   "group": "RS-422",
+   "block": "Networking (Control, Management, Media)",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AN-IN-L",
+    "AN-IN-R"
+   ]
+  },
+  {
+   "group": "ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AN-OUT-L",
+    "AN-OUT-R"
+   ]
+  },
+  {
+   "group": "AES/EBU IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AES/EBU OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC 100–240V~",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

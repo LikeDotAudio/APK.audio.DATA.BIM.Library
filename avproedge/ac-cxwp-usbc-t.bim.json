@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "avproedge/ac-cxwp-usbc-t",
+ "manufacturer": "AVProEdge",
+ "maker": "avproedge",
+ "model": "AC-CXWP-USBC-T",
+ "name": "AVProEdge AC-CXWP-USBC-T",
+ "description": "ConferX USB-C & HDMI Single Gang, Decora Style Wall Plate HDBaseT Transmitter ONLY (100M HD, 70M 4K). Transmits video from USB-C or HDMI over HDBaseT to a compatible receiver.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDBaseT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multidyne/v4-3912-2x2-xxx2a-st",
+ "manufacturer": "Multidyne",
+ "maker": "multidyne",
+ "model": "V4-3912-2X2-XXX2A-ST",
+ "name": "Multidyne V4-3912-2X2-XXX2A-ST",
+ "description": "Fiber transport unit, A-side configuration, providing 2x2 12G-SDI, DATA, and 2x 1GbE over ST fiber.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA",
+   "block": "Networking-Control",
+   "side": "connection",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "1GbE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "1GbE-1",
+    "1GbE-2"
+   ]
+  },
+  {
+   "group": "12G SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "12G SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "ST FIBER",
+   "block": "Fiber",
+   "side": "connection",
+   "connector": "STS-S",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ST-1",
+    "ST-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

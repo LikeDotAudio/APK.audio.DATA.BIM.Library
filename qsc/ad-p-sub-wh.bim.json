@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/ad-p-sub-wh",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "AD-P.SUB-WH",
+ "name": "QSC AD-P.SUB-WH",
+ "description": "6.5\" dual voice-coil pendant subwoofer that provides high-pass outputs for up to four satellite speakers; includes 70/100V transformer with 4 ohm bypass; White finish.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AMPLIFIER INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "HIGH-PASS OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "SAT-1",
+    "SAT-2",
+    "SAT-3",
+    "SAT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

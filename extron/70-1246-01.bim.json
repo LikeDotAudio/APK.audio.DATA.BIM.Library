@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1246-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1246-01",
+ "name": "Extron 70-1246-01",
+ "description": "12 V, 4.2 A external power supply featuring ZipClip mounting and a 2‑pole captive screw DC output.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "12 V OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "+",
+    "-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

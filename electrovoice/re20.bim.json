@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "electrovoice/re20",
+ "manufacturer": "Electrovoice",
+ "maker": "electrovoice",
+ "model": "RE20",
+ "name": "Electro-Voice RE20",
+ "description": "The RE20 is an industry-standard large-diaphragm dynamic microphone, used worldwide on applications ranging from broadcast/VO to kick drum.\nIt uses Electro-Voice’s patented Variable D design to control the microphone’s proximity effect. This allows the microphone to be used very close to a source without losing clarity, as can happen to other microphones due to the increase of bass response from proximity effect.\nA switch on the mic body provides a high-pass filter, aka a “bass tilt-down switch,” which drops the low-frequency response by approximately 2.25dB/octave below 400Hz. (By comparison, the HPF on most studio condensers operates at a lower range but more aggressively, -3 to -6dB/octave below 75-150Hz.)\nThe Electro-Voice RE20 and Electro-Voice PL-20 microphones are identical. The PL series was simply a rebranding of selected RE-series models.\nUnlike the newer broadcast dynamics, the RE27N/D and RE320, the RE20 does use an output transformer.\nIn a blind listening test, the RE20 was crowed the winner of the Ultimate Podcast Mic Shootout . The Electro-Voice RE20 is also known as: RE-20, PL20, PL-20. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (1.5 mV/Pa; 45 - 18,000 Hz) Filter: HPF: -2.25dB/oct @ 400Hz (Via Switch) Coil Diameter Impedance SPL/Noise n/a 150 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 737g (26.00oz) 217mm (8.54'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.737,
+  "depth_mm": 217,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00388/Electro-Voice/RE20.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Electro-Voice/RE20"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformer-coupled",
+    "end-address",
+    "kick-drum",
+    "hpf",
+    "variable-d",
+    "acoustalloy",
+    "broadcast"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

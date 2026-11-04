@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/um-92-1-s",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "UM 92.1 S",
+ "name": "Microtech Gefell UM 92.1 S Tube Microphone",
+ "description": "Studio tube condenser microphone utilizing the original Gefell M7 PVC diaphragm capsule and EF86 tube.",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.43,
+  "depth_mm": 197,
+  "width_mm": 42
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00599/Microtech-Gefell/UM-92.1-S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/UM-92.1-S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "pressure-gradient",
+    "ef86",
+    "m7",
+    "pvc",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "impedance_ohm": 200,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

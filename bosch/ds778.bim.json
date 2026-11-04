@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bosch/ds778",
+ "manufacturer": "Bosch",
+ "maker": "bosch",
+ "model": "DS778",
+ "name": "Bosch DS778",
+ "description": "Long‑range pointable PIR motion detector with up to 200 ft coverage for corridors and long‑throw applications.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ALARM RELAY",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "NC",
+    "C",
+    "NO"
+   ]
+  },
+  {
+   "group": "TAMPER",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "T",
+    "T"
+   ]
+  },
+  {
+   "group": "12 VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "+",
+    "-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

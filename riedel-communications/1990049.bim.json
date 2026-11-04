@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "riedel-communications/1990049",
+ "manufacturer": "Riedel Communications",
+ "maker": "riedel-communications",
+ "model": "1990049",
+ "name": "Riedel Communications 1990049",
+ "description": "MN-Z-SFP-MADI-BNC-125Mbps -- SFP Module BNC; Coaxial MADI module for MediorNet with 2 75Ohm HD- BNC connectors for input and output.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Madi",
+   "side": "output",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

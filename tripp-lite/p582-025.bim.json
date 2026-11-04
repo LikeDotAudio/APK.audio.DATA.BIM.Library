@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/p582-025",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "P582-025",
+ "name": "Tripp Lite P582-025",
+ "description": "DisplayPort to HDMI Audio/Video Adapter Cable, Male-to-Male, 1080p, 25 ft",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

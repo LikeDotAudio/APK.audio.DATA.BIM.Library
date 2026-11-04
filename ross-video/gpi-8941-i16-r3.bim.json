@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/gpi-8941-i16-r3",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "GPI-8941-I16-R3",
+ "name": "Ross Video GPI-8941-I16-R3",
+ "description": "GPI I/O card providing 16 GPI inputs with rear module R3 for the Ross 8900 series frame.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GPI IN",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "D37S",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12",
+    "IN-13",
+    "IN-14",
+    "IN-15",
+    "IN-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

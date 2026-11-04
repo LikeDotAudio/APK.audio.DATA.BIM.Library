@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nti/rackmux-4k17-n",
+ "manufacturer": "NTI",
+ "maker": "nti",
+ "model": "RACKMUX-4K17-N",
+ "name": "NTI RACKMUX-4K17-N",
+ "description": "1U 17-inch 4K rackmount KVM console drawer with HDMI video input and USB keyboard/mouse interface.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

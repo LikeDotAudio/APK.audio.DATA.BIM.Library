@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-t",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FIDO-T",
+ "name": "AJA FIDO-T",
+ "description": "Single-channel 3G-SDI to optical fiber transmitter with looping 3G-SDI output.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "STS-S",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "5–20 VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

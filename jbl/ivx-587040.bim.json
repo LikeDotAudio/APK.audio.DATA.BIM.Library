@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jbl/ivx-587040",
+ "manufacturer": "JBL",
+ "maker": "jbl",
+ "model": "IVX-587040",
+ "name": "JBL IVX-587040",
+ "description": "Digitally steerable column loudspeaker with integrated amplifier pack located at the bottom module.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-485",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINK",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

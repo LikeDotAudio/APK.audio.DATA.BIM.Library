@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1891-20",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1891-20",
+ "name": "Extron 60-1891-20",
+ "description": "In‑table AC + USB power/charging module with US (2) NEMA 5‑15 AC receptacles and (1) USB‑A, (1) USB‑C charging ports, integrated power supply, 12 A circuit breaker, and 6 ft (1.83 m) hardwired conduit whip.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC OUTLETS",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB-A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AC MAINS (CONDUIT)",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "CIRCUIT BREAKER 12 A",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

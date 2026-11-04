@@ -1,0 +1,159 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/ccs-720xp-48txh-2c-s-2f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "CCS-720XP-48TXH-2C-S-2F",
+ "name": "Arista CCS-720XP-48TXH-2C-S-2F",
+ "description": "Arista Cognitive Campus 720XP PoE switch with 48 x 10GBASE-T high-power 90W PoE ports, 4 x 25G SFP28 uplinks, and 2 x 100G QSFP uplinks. Front-to-rear airflow, AC power.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "10GBASE-T POE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 48,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48"
+   ]
+  },
+  {
+   "group": "SFP28 25G",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "SFP28-1",
+    "SFP28-2",
+    "SFP28-3",
+    "SFP28-4"
+   ]
+  },
+  {
+   "group": "QSFP28 100G",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "QSFP-1",
+    "QSFP-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.arista.com/assets/images/products/ccs-720xp-front.png"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.arista.com/assets/images/products/ccs-720xp-rear.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Datasheet (720X/720XP Series)",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/720X_720XP_Datasheet.pdf"
+   },
+   {
+    "type": "Installation Guide (720X/720XP)",
+    "url": "https://www.arista.com/assets/data/pdf/Manuals/CCS-720X-720XP_Installation_Guide.pdf"
+   },
+   {
+    "type": "Product Page (720XP Series)",
+    "url": "https://www.arista.com/en/products/720xp-series"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

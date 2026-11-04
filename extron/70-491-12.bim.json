@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-491-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-491-12",
+ "name": "Extron 70-491-12",
+ "description": "Extron AAP single-space module with two RJ-45 female jacks on the front and 110-style punchdown terminations for Cat 6 on the rear (AMP/Tyco style), black finish.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "RJ-45-1",
+    "RJ-45-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "110 PUNCHDOWN",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "110 Punch-down",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "IDC-1",
+    "IDC-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

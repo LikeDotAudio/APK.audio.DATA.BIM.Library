@@ -1,0 +1,108 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1583-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1583-01",
+ "name": "Extron 60-1583-01",
+ "description": "8x2 seamless 4K scaling presentation matrix switcher with four DTP twisted pair inputs, four HDMI inputs, two mirrored HDMI/DTP outputs, and preamplifier line-level audio outputs. Configuration without integrated power amplifier and without integrated control processor.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "DTP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "DTP IN 1",
+    "DTP IN 2",
+    "DTP IN 3",
+    "DTP IN 4"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN 5",
+    "IN 6",
+    "IN 7",
+    "IN 8"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI OUT 1",
+    "HDMI OUT 2"
+   ]
+  },
+  {
+   "group": "DTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "DTP OUT 1",
+    "DTP OUT 2"
+   ]
+  },
+  {
+   "group": "AUDIO OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUT 1",
+    "OUT 2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/dtpcp82-4k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

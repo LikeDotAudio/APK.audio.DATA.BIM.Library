@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/z5600",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "Z5600",
+ "name": "SE Electronics Z5600",
+ "description": "The Z5600 was one of sE’s first multipattern tube mics. It had a large-diaphragm (27mm), dual-sided capsule with a 9-way pattern-selection switch on the power supply. The tube was a socketed 12AT7 (or 12AX7 by some reports).\nBased on photos we’ve seen, the capsule is a K67 design, with dual backplates. This is the most common capsule design found in Chinese-manufactured condenser microphones, especially in the early years (prior to 2010).\nIt was replaced by the Z5600a.\nThe SE Electronics Z5600 is also known as: Z-5600. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm n/a Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) n/a 205mm (8.07'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 205,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00739/SE-Electronics/Z5600.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/Z5600"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "socketed",
+    "12at7"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

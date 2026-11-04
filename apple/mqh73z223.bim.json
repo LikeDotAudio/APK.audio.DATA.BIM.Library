@@ -1,0 +1,108 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mqh73z223",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MQH73Z223",
+ "name": "Apple MQH73Z223",
+ "description": "Apple Mac Studio desktop computer configured with 64GB unified memory and 2TB storage.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-C-FRONT-1",
+    "USB-C-FRONT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "SDXC",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "10Gb ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "THUNDERBOLT 4 (USB-C)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "TB4-1",
+    "TB4-2",
+    "TB4-3",
+    "TB4-4"
+   ]
+  },
+  {
+   "group": "USB-A",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3.5 mm HEADPHONE JACK",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Tech Specs",
+    "url": "https://www.apple.com/mac-studio/specs/"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://support.apple.com/guide/mac-studio/welcome/mac"
+   }
+  ],
+  "product_page": "https://www.apple.com/mac-studio/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

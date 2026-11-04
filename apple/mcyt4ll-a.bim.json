@@ -1,0 +1,73 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mcyt4ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MCYT4LL/A",
+ "name": "Apple MCYT4LL/A",
+ "description": "Apple Mac mini with M4 chip (10‑core CPU, 10‑core GPU, 16‑core Neural Engine), 24GB unified memory, 512GB SSD, Gigabit Ethernet.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GIGABIT ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-A",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "THUNDERBOLT 4 (USB-C)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "TB4-1",
+    "TB4-2"
+   ]
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3.5 mm HEADPHONE",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "C8",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

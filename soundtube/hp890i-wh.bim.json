@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "soundtube/hp890i-wh",
+ "manufacturer": "SoundTube",
+ "maker": "soundtube",
+ "model": "HP890I-WH",
+ "name": "SoundTube HP890I-WH",
+ "description": "8\" 2-way high-SPL pendant loudspeaker in white for hanging applications. Commercial/architectural speaker for distributed audio.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "+",
+    "-"
+   ]
+  },
+  {
+   "group": "THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "+",
+    "-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

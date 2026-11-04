@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "marshall-electronics/ar-am4-bg-2",
+ "manufacturer": "Marshall Electronics",
+ "maker": "marshall-electronics",
+ "model": "AR-AM4-BG-2",
+ "name": "Marshall Electronics AR-AM4-BG-2",
+ "description": "4x1 stereo analog audio monitoring system with four selectable stereo inputs, rackmount loudspeakers, front-panel headphone monitoring, and level metering.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "STEREO INPUTS 1–4",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "IN-1-L",
+    "IN-1-R",
+    "IN-2-L",
+    "IN-2-R",
+    "IN-3-L",
+    "IN-3-R",
+    "IN-4-L",
+    "IN-4-R"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

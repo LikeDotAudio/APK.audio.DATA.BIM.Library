@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "electrovoice/nd66",
+ "manufacturer": "Electrovoice",
+ "maker": "electrovoice",
+ "model": "ND66",
+ "name": "Electro-Voice ND66",
+ "description": "The ND66 is, unusually for Electro-Voice, a condenser microphone. It is part of EV’s “ND” series of microphones, designed for both live and studio use. The ND66 is the lone condenser microphone in the ND line.\nThe ND66, like its sibling ND46, has a locking, pivoting head. The head of the ND66 pivots to seven positions when the lock button on the shank is depressed. Release the lock, and the head stays in place.\nThe mic has two switchable pads, at -10db and -20db. The pad switch is located on the head of the microphone.\nThere is also a two-position low cut filter, accessible with a switch on the body of the microphone. The low cut can be set to either 75Hz or 150Hz.\nThe frequency chart indicates a substantial rise in the upper midrange, with a large peak of approximately 7db at 5kHz. This peak may be balanced out with closer positioning to the source, taking advantage of the large proximity boost at 100Hz.\nThe ND66 is sold with a mic clip, a foam windscreen (WSND-1), and a cloth bag. The Electro-Voice ND66 is also known as: ND 66, ND-66. The mic was released in 2016. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (10 mV/Pa; 50 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: 75Hz low cut (Via Switch) Filter: 150hZ low cut (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 146 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 179g (6.31oz) 143mm (5.63'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.179,
+  "depth_mm": 143
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01783/Electro-Voice/ND66.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Electro-Voice/ND66"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "end-address",
+    "condenser",
+    "small-diaphragm",
+    "swivel-head",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2016,
+   "max_spl_db": 146.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

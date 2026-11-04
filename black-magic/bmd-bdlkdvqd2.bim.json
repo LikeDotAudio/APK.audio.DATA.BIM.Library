@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-bdlkdvqd2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-BDLKDVQD2",
+ "name": "Black Magic BMD-BDLKDVQD2",
+ "description": "PCIe capture/playback card featuring eight independent 3G‑SDI connectors configurable per channel as input or output. Supports SD/HD formats up to 1080p60 and 2K DCI. Includes reference/tri-sync/black burst input.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI",
+   "block": "Video",
+   "side": "connection",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4",
+    "SDI-5",
+    "SDI-6",
+    "SDI-7",
+    "SDI-8"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Desktop Video Manual (EN)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/DesktopVideoManual.pdf"
+   },
+   {
+    "type": "DeckLink Quad 2 Tech Specs",
+    "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+   },
+   {
+    "type": "Support - Capture & Playback",
+    "url": "https://www.blackmagicdesign.com/support/family/capture-and-playback"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1185022-REG/blackmagic_design_bdlkdvqd2_decklink_quad_2.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

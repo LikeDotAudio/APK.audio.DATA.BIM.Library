@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stc/4038",
+ "manufacturer": "STC",
+ "maker": "stc",
+ "model": "4038",
+ "name": "STC 4038 (BBC PGS/1)",
+ "description": "Designed by the BBC in 1953 (BBC PGS/1 design) and manufactured by STC (Standard Telephones and Cables), the 4038 waffle-iron ribbon mic is legendary for drum overheads, brass, and vocals. Manufacturing was subsequently taken over by Coles Electroacoustics in 1974.",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Studio Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.08,
+  "depth_mm": 197,
+  "width_mm": 80
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Western Electric 4069 / 3-pin XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/STC/4038"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "ribbon",
+    "figure-8",
+    "bbc",
+    "vintage",
+    "british",
+    "stc"
+   ],
+   "form_factor": "Broadcast Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1953,
+   "impedance_ohm": 300,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-item-8",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-ITEM-8",
+ "name": "Clark Wire & Cable X-ITEM-8",
+ "description": "1RU rack I/O panel configured with two Neutrik NL4MPXX SpeakON 4-pole chassis sockets.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "NL4MPXX",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "speakON NL4 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "NL4MPXX-1",
+    "NL4MPXX-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/ad-s6t-bk",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "AD-S6T-BK",
+ "name": "QSC AD-S6T-BK",
+ "description": "6.5-inch two-way surface-mount loudspeaker with 70/100 V transformer and 8 Ω bypass, 105° conical DMT coverage, includes X-Mount and weather-resistant input cup. Black.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "INPUT +",
+    "INPUT -"
+   ]
+  },
+  {
+   "group": "THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "THRU +",
+    "THRU -"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-accessories-inc/aud-0623",
+ "manufacturer": "Audio Accessories",
+ "maker": "audio-accessories-inc",
+ "model": "AUD-0623",
+ "name": "Audio Accessories AUD-0623",
+ "description": "64-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Audio Accessories",
+   "type": "Termination Panel",
+   "portCount": 64,
+   "portPitchMm": 12.45,
+   "labelWindowHeightMm": 10.92,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.22,
+   "retaining": "slide_in",
+   "index": 623
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jz-microphones/dmk1",
+ "manufacturer": "JZ Microphones",
+ "maker": "jz-microphones",
+ "model": "DMK1",
+ "name": "JZ Microphones DMK1",
+ "description": "The JZ DMK1 is a set of three BT 201 condensers, two with Wide Cardioid capsules and one with the -20dB padded Wide Cardioid capsule (for kick drum).\nThe three mics and capsules ship in a padded aluminum flightcase. Permalink: JZ Microphones DMK1 Included Accessories Stereo Bar: No Drum Rim Clamps: None Case Style: Aluminum Flight Case Included Microphones JZ BT201 Detachable-Capsule Pencil Condenser Microphone Quantity in set: 3 Includes hard mounts: Yes Includes shockmounts: No Includes foam windscreens: No",
+ "category": "Microphones",
+ "class": "3-Mic Set",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.14,
+  "depth_mm": 161,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://cdn.recordinghacks.com/images/sets/00024/00024_172.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/JZ/DMK1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "pressure-gradient",
+    "end-address",
+    "aluminum-diaphragm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

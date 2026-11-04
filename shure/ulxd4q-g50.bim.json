@@ -1,0 +1,77 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ulxd4q-g50",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "ULXD4Q=-G50",
+ "part_number": "ULXD4Q=-G50",
+ "name": "Shure ULXD4Q Quad Digital Wireless Receiver",
+ "description": "Quad Digital Wireless Receiver with internal power supply, 1/2 Wave Antenna and Rack Mounting Hardware",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "depth_mm": 274,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "power": {
+  "watts": 32,
+  "btu_hr": 109
+ },
+ "ports": [
+  {
+   "group": "XLR Analog Output 1-4",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 4,
+   "domain": "audio"
+  },
+  {
+   "group": "Dante Primary / Secondary",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Network",
+   "count": 2,
+   "domain": "network"
+  },
+  {
+   "group": "RF Antenna A/B Inputs",
+   "side": "input",
+   "connector": "BNC",
+   "signal": "RF Antenna",
+   "count": 2,
+   "domain": "rf"
+  },
+  {
+   "group": "RF Antenna Cascade A/B",
+   "side": "output",
+   "connector": "BNC",
+   "signal": "RF Antenna",
+   "count": 2,
+   "domain": "rf"
+  },
+  {
+   "group": "Ethernet Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Network",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Mains AC Power",
+   "side": "input",
+   "connector": "IEC-C14",
+   "signal": "AC Power",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "device-editor",
+  "symbols-stub"
+ ]
+}

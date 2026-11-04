@@ -1,0 +1,85 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-dx168",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-DX168",
+ "name": "Allen & Heath USA AH-DX168",
+ "description": "16-in/8-out portable DX expander stagebox for Allen & Heath SQ, Avantis, and dLive systems. Provides 16 remote-controlled mic/line XLR inputs and 8 XLR line outputs over DX Link at 96kHz.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DX IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DX OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12",
+    "IN-13",
+    "IN-14",
+    "IN-15",
+    "IN-16"
+   ]
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

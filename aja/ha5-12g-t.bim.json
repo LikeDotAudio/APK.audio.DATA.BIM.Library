@@ -1,0 +1,86 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/ha5-12g-t",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "HA5-12G-T",
+ "name": "AJA HA5-12G-T",
+ "description": "HDMI 2.0 to 12G‑SDI mini‑converter with dual 12G‑SDI BNC outputs and integrated single 12G‑SDI fiber transmitter SFP. Supports up to 4K/UltraHD 60p, HDMI audio embedding, and USB configuration via AJA Mini-Config.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/ha5-12g"
+   },
+   {
+    "type": "Support Page",
+    "url": "https://www.aja.com/support/mini-converters/ha5-12g"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1429536-REG/aja_ha5_12g_t_hdmi_2_0_to_12g_sdi.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

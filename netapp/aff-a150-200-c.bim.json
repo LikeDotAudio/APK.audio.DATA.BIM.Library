@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "netapp/aff-a150-200-c",
+ "manufacturer": "NetApp",
+ "maker": "netapp",
+ "model": "AFF-A150-200-C",
+ "name": "NetApp AFF-A150-200-C",
+ "description": "NetApp AFF A150 all-flash array base system bundle code (AFF A150, ZERO DRIVE, -C). Enterprise storage system; not AV equipment.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-A",
+    "PSU-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

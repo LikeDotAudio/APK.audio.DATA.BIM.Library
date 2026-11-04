@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/c400s",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "C400S",
+ "name": "CAD Audio C400S",
+ "description": "The C400S is a Cardioid condenser microphone with a transformer-based circuit. It is very similar to the Apex 430 and the original Nady SCM-900; the circuit  boards and capsule designs of these three mics are nearly identical.\nA pushbutton switch on the PCB enables a high-pass filter (-6dB/octave @ 100Hz).\nThe capsule is a 32mm K67 type, common to most low-cost condenser microphones.\nThe mic’s rated noise floor, 26dBA, places it among the noisiest microphones we’ve seen. To be fair, however, at the time this mic was manufactured, 26dBA was not remarkably high; microphone construction techniques and component quality have improved in the past 10 years, to the point where modern condensers are commonly rated between 4–15dBA. Permalink: CAD Audio C400S Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (11.9 mV/Pa; 30 - 16,000 Hz) Filter: HPF: -6dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Self-noise: 26.0 dB(A) Weight Length Max Diameter Interface(s) 510g (17.99oz) 198mm (7.80'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.51,
+  "depth_mm": 198,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01727/CAD/C400S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/C400S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

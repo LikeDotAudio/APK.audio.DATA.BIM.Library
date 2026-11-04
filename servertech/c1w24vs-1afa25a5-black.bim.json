@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "servertech/c1w24vs-1afa25a5-black",
+ "manufacturer": "ServerTech",
+ "maker": "servertech",
+ "model": "C1W24VS-1AFA25A5/BLACK",
+ "name": "ServerTech C1W24VS-1AFA25A5/BLACK",
+ "description": "Sentry PRO1 Switched 0U vertical PDU with PIPS (Per Input Power Sensing), 24 x NEMA 5-20R outlets, 100–120V 20A IEC C20 inlet, bottom/front cord entry, black finish. Includes an input LED amp meter at the middle.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IEC C20 INLET",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-20R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 24,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16",
+    "OUT-17",
+    "OUT-18",
+    "OUT-19",
+    "OUT-20",
+    "OUT-21",
+    "OUT-22",
+    "OUT-23",
+    "OUT-24"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

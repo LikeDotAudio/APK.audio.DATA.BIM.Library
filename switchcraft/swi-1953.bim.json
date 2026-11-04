@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "switchcraft/swi-1953",
+ "manufacturer": "Switchcraft",
+ "maker": "switchcraft",
+ "model": "SWI-1953",
+ "name": "Switchcraft SWI-1953",
+ "description": "48-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Switchcraft",
+   "type": "Termination Panel",
+   "portCount": 48,
+   "portPitchMm": 12.19,
+   "labelWindowHeightMm": 8.38,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.09,
+   "retaining": "slide_in",
+   "index": 1953
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

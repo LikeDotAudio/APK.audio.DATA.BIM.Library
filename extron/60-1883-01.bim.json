@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1883-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1883-01",
+ "name": "Extron 60-1883-01",
+ "description": "USB‑C to HDMI interface that converts USB‑C (DisplayPort Alt Mode) video to HDMI.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/usbchd101"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

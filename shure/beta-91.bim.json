@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/beta-91",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "Beta 91",
+ "name": "Shure Beta 91",
+ "description": "The Beta 91 is a boundary mic intended for use inside a kick drum. It uses the mic capsules from the Beta 98; the RPM108 cardioid capsule provides a half-cardioid response in the Beta 91. Presumably the RPM110 provides a half-supercardioid response. The case is metal (zinc alloy). The grille is steel, finished in matte black. It ships with an inline preamplifier (p/n RPM626), soft case and a 15' detachable mic cable. The jack on the mic case appears to be a 4-pin TA4M; the supplied cable is a TA4F to TA4F (mini-XLR female). The RPM626 preamp has a TA4M on one side and XLR on the other, for use with standard mic cables. The Beta 91 was discontinued in 2010, with the release of the Beta 91A. The Shure Beta 91 is also known as: Beta91, Beta 91. Specifications Compatible Capsules Shure RPM108 Cardioid capsule Sensitivity: 1 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Boundary Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.382,
+  "depth_mm": 129,
+  "width_mm": 95
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00213/Shure/Beta-91.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/Beta-91"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "boundary",
+   "patterns": [
+    "Cardioid",
+    "Supercardioid"
+   ],
+   "tags": [
+    "electret",
+    "detachable-capsule",
+    "kick-drum",
+    "boundary",
+    "wireless-capsule"
+   ],
+   "form_factor": "boundary",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 156.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

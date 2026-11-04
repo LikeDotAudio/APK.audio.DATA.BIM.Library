@@ -1,0 +1,98 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/axt630us",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "AXT630US",
+ "name": "Shure AXT630US",
+ "description": "Shure Axient Antenna Distribution System (US version). Diversity wideband antenna distribution for UHF wireless microphone receivers, providing two antenna inputs and multiple distributed outputs with cascade.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ANTENNA A IN",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "ANTENNA B IN",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "ANTENNA A OUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 4,
+   "labels": [
+    "A-OUT-1",
+    "A-OUT-2",
+    "A-OUT-3",
+    "A-OUT-4"
+   ]
+  },
+  {
+   "group": "ANTENNA B OUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 4,
+   "labels": [
+    "B-OUT-1",
+    "B-OUT-2",
+    "B-OUT-3",
+    "B-OUT-4"
+   ]
+  },
+  {
+   "group": "CASCADE A OUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "CASCADE B OUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (EN)",
+    "url": "https://pubs.shure.com/guide/AXT630/en-US"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.shure.com/en-US/products/accessories/axt630"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/accessories/axt630"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

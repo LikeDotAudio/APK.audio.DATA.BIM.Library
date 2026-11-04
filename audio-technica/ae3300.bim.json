@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/ae3300",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AE3300",
+ "name": "Audio-Technica AE3300",
+ "description": "The AE3300 is a handheld electret condenser microphone with a fixed cardioid pickup pattern.\nSwitches on the mic body provide access to a high-pass filter (80Hz) and a -10dB pad.\nPermalink: Audio-Technica AE3300 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (7.9 mV/Pa; 30 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: 12db @ 80Hz HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 147 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 300g (10.58oz) 179mm (7.05'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11–52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 179,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00005/Audio-Technica/AE3300.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AE3300"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "end-address",
+    "condenser",
+    "handheld",
+    "hpf"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

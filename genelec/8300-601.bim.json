@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8300-601",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8300-601",
+ "name": "Genelec 8300-601",
+ "description": "GLM Genelec Loudspeaker Manager User Kit for SAM series monitors/subwoofers. Supports GLM V2 and V3 software, providing a USB-to-Genelec control network adapter and measurement microphone for system setup, calibration, and control.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NETWORK-1",
+    "NETWORK-2"
+   ]
+  },
+  {
+   "group": "MIC",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

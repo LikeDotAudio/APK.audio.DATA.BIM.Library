@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1531-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1531-13",
+ "name": "Extron 60-1531-13",
+ "description": "Decorator-style DTP receiver for HDMI; White finish. Receives HDMI over Extron DTP Twisted Pair up to 230 feet (70 m) at 1080p with support for 4K signals. Provides HDMI output at the wallplate and RS‑232/IR pass-through for display control.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DTP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtprhwp4k231d"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtprhwp4k231d"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

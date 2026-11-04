@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/fireball",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "FireBall",
+ "name": "Audix FireBall",
+ "description": "The Audix FireBall is a compact handheld dynamic mic designed for harmonica and beatbox. Like Audix’ D-series mics, it uses Audix’ VLM (Very Low Mass) moving-coil cartridge.\nThe published frequency-response graph shows a rolled-off low end below 100Hz, and a +5dB presence boost from 2kHz to 15kHz. According to Audix, this measurement was taken at 2 inches, which is the intended working distance for the microphone.\nThe mic body is made of aluminum, with a unique 3-stage marble anodized finish. The grille is made of steel mesh.\nFor use with guitar amplifiers, the T50k Impedance matching transformer is recommended.\nPermalink: Audix fireball The mic was released in 2005. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (1.5 mV/Pa; 50 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 250 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 128g (4.52oz) 78mm (3.07'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.128,
+  "depth_mm": 78,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01395/Audix/fireball.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/fireball"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "harmonica",
+    "vlm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

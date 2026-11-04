@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb4-7",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB4-7",
+ "name": "Nemal PANEL-BB4-7",
+ "description": "2RU panel with 6 SMPTE FXW modules.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SMPTE FXW",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 6,
+   "labels": [
+    "FXW-1",
+    "FXW-2",
+    "FXW-3",
+    "FXW-4",
+    "FXW-5",
+    "FXW-6"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

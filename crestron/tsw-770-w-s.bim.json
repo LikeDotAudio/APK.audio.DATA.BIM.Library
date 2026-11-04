@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/tsw-770-w-s",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "TSW-770-W-S",
+ "name": "Crestron TSW-770-W-S",
+ "description": "7 in. Wall Mount Touch Screen, White Smooth finish",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.crestron.com/Products/Room-Control/Touch-Screens/TSW-770"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cs-cam-ptz4k-plus",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CS-CAM-PTZ4K+",
+ "name": "Cisco CS-CAM-PTZ4K+",
+ "description": "Cisco PTZ 4K camera with 12x optical zoom for conferencing systems; provides 4K video output and network-based control integration with Cisco Webex Room devices.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN (PoE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet",
+    "url": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/ptz-4k-camera/index.html"
+   },
+   {
+    "type": "Data Sheet (PDF)",
+    "url": "https://www.cisco.com/c/dam/en/us/products/collateral/collaboration-endpoints/ptz-4k-camera/ptz-4k-camera-datasheet.pdf"
+   },
+   {
+    "type": "Installation Guide",
+    "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/ptz-4k-camera/series.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/ptz-4k-camera/index.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

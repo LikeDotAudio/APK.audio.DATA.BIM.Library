@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt2",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT2",
+ "name": "RØDE NT2",
+ "description": "The Rode NT2 was a large-diaphragm FET condenser. The most common version of the NT2 used a transformerless circuit adapted from the Schoeps design by Jim Williams, The NT1 and NT2 were companion microphones with similar circuits and similar sound; the primary difference was that the NT2 had an Omni/Cardioid polar pattern switch.\nAccording to Jim Williams, both circuits used high-quality components, including Hitachi transistors, a JFET from Siliconix, Röderstein metal-film resistors and Wima polypropylene film caps. Every component on the circuit board was handpicked; as Williams describes them, the NT1 and NT2 were “pre-modded.”\nNonetheless, Williams later posted to public DIY forums about some perceived shortcomings of the NT2. For example, the capsule polarization voltage was too low on most of the microphones. A noise filtering capacitor within the oscillator circuit was not grounded properly. The high-pass filter switch on the NT2 was not designed well, resulting in a very high noise floor when engaged.\nThe specs for the mic changed over its lifetime; for example, the self-noise ranged from “<14dBA” to 17dBA. Max SPL ranged from 130 dB to 135 dB (or 145 with the pad). Whether these changes were due to circuitry improvements or test methodology changes is unknown.\nThe capsule in both the NT1 and NT2 appear to be derivatives of the Neumann K67; both are center-terminated, and the photos we’ve seen  reveal the characteristic K67 backplate drilling pattern. The NT2 version would have been a dual-diaphragm capsule, to enable the mic’s omnidirectional pattern.\nA switch on the mic body enabled either a high-pass filter, or a -10dB pad, or neither. The HPF is reportedly noisy, due to the way it is implemented.\nPictured at right is what we believe to be one of the first generation Rode NT2 microphones. Note the output transformer. We believe this microphone was designed by Rode prior to 1995. It has been described by Jim Williams as having been based on the U87 circuit. Jim’s revised NT2 design used a transformerless circuit based on the Schoeps design.\nThe mic’s pad and HPF features are built on a small round PCB with the switches. The image at right identifies the capsule wire connection points.\nThe NT2 body was made of nickel-plated brass. The mic was sold in two configurations:\nNT2/U87 photos and history contributed by Steve Puntolillo of Mastercraft Recordings The RØDE NT2 is also known as: NT-2, NT2-NC. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (16 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 40 Ohms (Low) Max SPL: 130 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 530g (18.70oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00967/Rode/NT2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "k67",
+    "transformerless",
+    "center-terminated"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

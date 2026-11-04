@@ -1,0 +1,131 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7050sx3-48yc8-f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7050SX3-48YC8-F",
+ "name": "Arista DCS-7050SX3-48YC8-F",
+ "description": "Arista 7050X3 series 1RU data center Ethernet switch with 48x 25GbE SFP28 and 8x 100GbE QSFP ports, front-to-rear airflow, dual hot-swap AC power supplies; includes two C13–C14 cords.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP28 25G PORTS 1–48",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 48,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "QSFP100 100G PORTS 49–56",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "MANAGEMENT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU1-AC-IN",
+    "PSU2-AC-IN"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

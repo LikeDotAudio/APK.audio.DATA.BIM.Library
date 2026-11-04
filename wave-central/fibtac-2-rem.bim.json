@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wave-central/fibtac-2-rem",
+ "manufacturer": "Wave Central",
+ "maker": "wave-central",
+ "model": "FIBTAC-2-REM",
+ "name": "Wave Central FIBTAC-2-REM",
+ "description": "DBS Branded RF over Fiber Remote Units - Supports 2 Antennas (Fiber Base Unit Not Included)",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ANTENNA",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "N",
+   "domain": "rf",
+   "count": 2,
+   "labels": [
+    "ANT-1",
+    "ANT-2"
+   ]
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SCA-S",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OPT-1",
+    "OPT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

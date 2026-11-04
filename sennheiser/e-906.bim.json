@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-906",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 906",
+ "name": "Sennheiser Electronics Corporation e 906",
+ "description": "The e906 is a dynamic microphone with an unusual side-address form factor. It has a supercardioid pickup pattern, and a sensitivity rating (2.2 mV/Pa) slightly hotter than the Shure SM57 (1.9 mV/Pa).\nThe side-address design makes the e906 much easier to use on its intended application, guitar cabinet, than traditional choices such as the SM57; the e906 can be draped over a cabinet and hung by its cord.\nThe mic has a built-in EQ switch with three positions. In the “flat” position, the mic’s LF rolloff is about 120Hz. The mic’s response is flat through the mids to 2500Hz, then peaks at +5dB around 4200Hz. With the EQ switch in the “presence boost” position, the peak climbs to +7dB; in the “presence cut” position, the peak flattens to about +2dB. The high end rolls off rapidly above 10kHz.\nBy contrast, the SM57’s presence peak happens at a higher frequency, around 6kHz.\nThe e906 shares a basic exterior design with the e606, aka the “e609 Silver.” But these two mics produce different frequency responses, despite whatever physical and stylistic similarities they share. For example, the e606 has a more-pronounced presence peak, a fuller HF response, and an extended LF response (rolling off at 80Hz rather than the e906’s 150Hz). The graph suggests that the e606, especially when used for close-miking (such as laying its face against a speaker cab), would produce a much more scooped sound than the newer e906.\nThe e906 ships with a mic clip (Sennheiser p/n MZQ 100) and a storage pouch. The Sennheiser Electronics Corporation e 906 is also known as: e-906, e906, evolution 906. The mic was released in 2004. Specifications Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Supercardioid\n                                             (2.2 mV/Pa; 40 - 18,000 Hz) Filter: 4.2 kHz presence boost (Via Switch) Filter: 4 kHz presence cut (Via Switch) Filter: flat response (Via Switch) Coil Diameter Impedance SPL/Noise n/a 350 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 140g (4.94oz) 134mm (5.28'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.14,
+  "depth_mm": 134,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00904/Sennheiser/e906.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/e906"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "side-address",
+    "humbucking-coil",
+    "evolution"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2004,
+   "phantom": false,
+   "impedance_ohm": 200,
+   "max_spl_db": 135
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mm-435-wireless-capsule",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MM 435 Wireless Capsule",
+ "name": "Sennheiser MM 435 Dynamic Capsule Head",
+ "description": "High-end dynamic wireless capsule head with lightweight aluminum-copper voice coil for Sennheiser handheld transmitters.",
+ "category": "Other",
+ "class": "Wireless Wireless Capsule",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Threaded Mount",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Sennheiser/MM-435-Wireless-Capsule"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "wireless_capsule",
+    "Sennheiser-Evolution-Thread",
+    "Threaded Mount",
+    "transmitter",
+    "wireless-capsule"
+   ],
+   "form_factor": "wireless_capsule",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2024,
+   "impedance_ohm": 0,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

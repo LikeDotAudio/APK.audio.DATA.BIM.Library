@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/m11rp",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "M11RP",
+ "name": "Fostex M11RP",
+ "description": "Vintage Fostex Regular Phase (RP) printed ribbon microphone offering high durability and smooth cardioid response.",
+ "category": "Microphones",
+ "class": "Unidirectional Printed Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.32,
+  "depth_mm": 170,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/M11RP"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "fostex",
+    "ribbon",
+    "cardioid",
+    "rp-series"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1983,
+   "impedance_ohm": 250,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

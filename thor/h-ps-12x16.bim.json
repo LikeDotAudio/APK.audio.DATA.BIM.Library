@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "thor/h-ps-12x16",
+ "manufacturer": "Thor",
+ "maker": "thor",
+ "model": "H-PS-12X16",
+ "name": "Thor H-PS-12X16",
+ "description": "Universal 16 Port 12V DC Power Supply",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC 12V OUTPUTS",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 16,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

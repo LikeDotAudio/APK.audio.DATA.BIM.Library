@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "austrian-audio/oc818",
+ "manufacturer": "Austrian Audio",
+ "maker": "austrian-audio",
+ "model": "OC818",
+ "name": "Austrian Audio OC818",
+ "description": "The OC818 is Austrian Audio’s flagship large diaphragm condenser microphone with microprocessor-controlled analog technology to remotely control the pad and high-pass filter, and to finely tune the directionality of the pickup pattern. Designed and built completely in Austria, the OC818 ships as a ‘studio set’ that includes one OC818, a custom OCS shock mount, a mic clip, a foam windscreen and a mini 5-pin xlr cable (more on this later). A ‘live set’ is also available that includes two OC818s, and skips the shock mounts. At the heart of this microphone is the edge-terminated CKR12 capsule, newly engineered and hand-built by Austrian Audio but modelled after the famous CK12 capsules manufactured by AKG in Vienna through the 1950s and 1960s. On the back of the OC818 is a mini 5-pin XLR connector that serves two purposes. When partnered with the optional OCR8 Bluetooth dongle the polar patterns, pads and high pass filters can be remotely controlled using the open-source Polar-Pilot app available for iOS and Android. Alternatively, by using the supplied OCC8 mini 5-pin XLR to 3-pin XLR connector, the signal from both the front and back of the capsule can be recorded separately to a stereo track in a DAW. This allows for post-recording manipulation of the polar pattern, proximity and other attributes of the captured audio using AA’s PolarDesigner plugin. The Austrian Audio OC818 is also known as: OC 818, OC-818. The mic was released in 2019. Specifications Pickup Patterns Pads & Filters Omnidirectional                                              (13 mV/Pa; 20-20000 Hz) Cardioid                                              (13 mV/Pa; 20-20000 Hz) Bidirectional                                              (13 mV/Pa; 20-20000 Hz) Supercardioid                                              (13 mV/Pa; 20-20000 Hz) Pad: -10 dB (Via Switch) Pad: -20 dB (Via Switch) Filter: 40 Hz (Via Switch) Filter: 80 Hz (Via Switch) Filter: 160 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 34mm 275 Ohms (Low) Max SPL: 148 dB Self-noise: 9.0 dB(A) Weight Length Max Diameter Interface(s) 335g (11.82oz) 35mm (1.38'') n/a 3-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.335,
+  "depth_mm": 35
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01839/Austrian-Audio/OC818.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Austrian-Audio/OC818"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "multipattern",
+    "ck12",
+    "condenser"
+   ],
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2019,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

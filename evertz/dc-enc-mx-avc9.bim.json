@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/dc-enc-mx-avc9",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "DC-ENC-MX-AVC9",
+ "name": "Evertz DC-ENC-MX-AVC9",
+ "description": "Hardware/software option for the Evertz DreamCatcher platform adding nine AVC‑I Ultra Class 100 encoder channels.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AVC-I Ultra Class 100 Encoder Outputs",
+   "block": "Card",
+   "card": "DC-ENC-MX-AVC9",
+   "side": "output",
+   "domain": "signal",
+   "count": 9,
+   "labels": [
+    "ENC-1",
+    "ENC-2",
+    "ENC-3",
+    "ENC-4",
+    "ENC-5",
+    "ENC-6",
+    "ENC-7",
+    "ENC-8",
+    "ENC-9"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

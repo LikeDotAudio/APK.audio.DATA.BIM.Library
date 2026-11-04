@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "analog-way/opt-alta4k-dante",
+ "manufacturer": "ANALOG WAY",
+ "maker": "analog-way",
+ "model": "OPT-ALTA4K-DANTE",
+ "name": "ANALOG WAY OPT-ALTA4K-DANTE",
+ "description": "Optional 32x32 Dante audio networking card for Alta 4K series presentation switchers. Provides redundant Dante Primary/Secondary network ports and integrates 32x32 audio channels with the Alta 4K internal audio mixer.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

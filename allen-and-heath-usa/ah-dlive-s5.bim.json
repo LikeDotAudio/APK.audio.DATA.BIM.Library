@@ -1,0 +1,155 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-dlive-s5",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-DLIVE-S5",
+ "name": "Allen & Heath USA AH-DLIVE-S5",
+ "description": "Allen & Heath dLive S-Class mixing surface with 28 faders and dual 12\" touchscreens. Provides local audio I/O, control/network ports, and two I/O Port expansion slots. Operates with a dLive MixRack via GigaACE.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIDI IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "DIN5S",
+   "domain": "midi",
+   "count": 1
+  },
+  {
+   "group": "MIDI OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "DIN5S",
+   "domain": "midi",
+   "count": 1
+  },
+  {
+   "group": "FOOTSWITCH",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "GIGAACE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "GIGAACE-A",
+    "GIGAACE-B"
+   ]
+  },
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "AES IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AES-IN-1",
+    "AES-IN-2"
+   ]
+  },
+  {
+   "group": "AES OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AES-OUT-1",
+    "AES-OUT-2"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "S-Class Surfaces User Guide (EN)",
+    "url": "https://www.allen-heath.com/media/dLive-S-Class-Surfaces-User-Guide-AP10874.pdf"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/dlive/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

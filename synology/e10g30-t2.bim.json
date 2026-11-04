@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "synology/e10g30-t2",
+ "manufacturer": "Synology",
+ "maker": "synology",
+ "model": "E10G30-T2",
+ "name": "Synology E10G30-T2",
+ "description": "Dual-port 10GBASE-T RJ45 PCIe 3.0 network adapter card providing two 10‑gigabit Ethernet interfaces for Synology NAS systems.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10G RJ45",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.synology.com/en-global/products/accessories/E10G30-T2"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

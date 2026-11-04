@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/h1",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "H1",
+ "name": "SE Electronics H1",
+ "description": "The H1 is a handheld condenser mic, designed for stage vocal use. A 5-layer mesh screen (no foam) protects the capsule from plosives. Internal shockmounting reduces handling noise. The mic has a true-condenser capsule and requires a full 48V phantom power. Nonetheless it is among the least sensitive condensers on the market; it measures just 2mV/Pa, scarcely more sensitive than the SM58 (a moving-coil dynamic). Permalink: SE Electronics H1 The mic was released in 2006. Specifications Pickup Patterns Pads & Filters Cardioid                                              (2 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm 200 Ohms (Low) Max SPL: 145 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00662/SE-Electronics/H1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/H1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "externally-biased",
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "grass-valley/5-000000005-01",
+ "manufacturer": "Grass Valley",
+ "maker": "grass-valley",
+ "model": "5-000000005-01",
+ "name": "Grass Valley 5-000000005-01",
+ "description": "External AC/DC power supply providing 15 V DC for Grass Valley LDX 100 Series cameras.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT 15V",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/cab-ac-20a-sg-c20-4m",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "CAB-AC-20A-SG-C20-4M",
+ "name": "Arista CAB-AC-20A-SG-C20-4M",
+ "description": "Power Cord AC 20A SAF-D-GRID to C20 (4m)",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SAF-D-GRID",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "C20",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8040bpm",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8040BPM",
+ "name": "Genelec 8040BPM",
+ "description": "Active 2-way studio monitor with 6.5\" LF (90 W) and 0.75\" HF (90 W) amplifiers, featuring ISS (Intelligent Signal Sensing) power management.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

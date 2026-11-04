@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt-usb-mini",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT-USB Mini",
+ "name": "Røde Microphones NT-USB Mini",
+ "description": "Compact desktop USB condenser microphone with magnetic desk stand and headphone amp.",
+ "category": "Microphones",
+ "class": "Compact USB Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://rode.com/NT-USB-Mini"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

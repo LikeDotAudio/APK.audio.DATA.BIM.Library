@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shuaiyin/syt-2000",
+ "manufacturer": "ShuaiYin",
+ "maker": "shuaiyin",
+ "model": "SYT-2000",
+ "name": "ShuaiYin SYT-2000",
+ "description": "The SYT-2000 tube mic provides three pickup patterns, controlled via a switch on the microphone body. We speculate that internally it is very similar to the SYT-3000, which also has a pattern-selection switch on the front, and HPF and pad switches on the rear. Capsule details are forthcoming, unless this is a Chinese holiday weekend.\nThe tube is a “specially selected low-noise pentode vacuum tube (6J1),” wired as a triode. The ShuaiYin SYT-2000 is also known as: SYT2000. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 32mm 200 Ohms (Low) Max SPL: 148 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00541/ShuaiYin/SYT-2000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ShuaiYin/SYT-2000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "multipattern",
+    "6j1",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

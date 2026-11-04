@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "golden-age-project/fc-2",
+ "manufacturer": "Golden Age Project",
+ "maker": "golden-age-project",
+ "model": "FC 2",
+ "name": "Golden Age Project FC 2",
+ "description": "The GAP FC2 is a large-diaphragm cardioid condenser. According to the manufacturer, it is essentially the same as the FC1 MKII, with a pad (-10dB) and high-pass filter.\nBoth mics use a low-noise FET amplifier circuit and transformer balanced output. The Golden Age Project FC 2 is also known as: FC2. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (15 mV/Pa; 20 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 100 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Diaphragm gauge: 6 microns 250 Ohms (Low) Max SPL: 140 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 470g (16.58oz) 190mm (7.48'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.47,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01485/GoldenAge/FC2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/GoldenAge/FC2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

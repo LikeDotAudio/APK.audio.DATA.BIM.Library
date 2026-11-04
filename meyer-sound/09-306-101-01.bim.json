@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-306-101-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.306.101.01",
+ "name": "Meyer Sound 09.306.101.01",
+ "description": "Compact point-source loudspeaker variant powered via Meyer Sound IntelligentDC (XP). Standard cabinet with Phoenix terminal connections for combined audio and DC from MPS-488HP. ULTRA-X22 coverage/voicing family; Phoenix connector option.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AUDIO/POWER IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AUDIO/POWER LOOP OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 5-pin",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "INTELLIGENTDC DC POWER IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

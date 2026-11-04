@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "united-studio-tech/ut-twin87",
+ "manufacturer": "United Studio Tech",
+ "maker": "united-studio-tech",
+ "model": "UT Twin87",
+ "name": "United Studio Tech UT Twin87",
+ "description": "Unique condenser mic providing both authentic Vintage 87 and Modern 87 topologies in a single housing.",
+ "category": "Microphones",
+ "class": "Dual-Circuit Large Diaphragm FET Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.65,
+  "depth_mm": 200,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://unitedstudiotech.com/UT-Twin87"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid, Omnidirectional, Figure-8"
+   ],
+   "tags": [
+    "condenser",
+    "fet",
+    "87-style",
+    "vintage-modern",
+    "twin"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2022,
+   "impedance_ohm": 150,
+   "max_spl_db": 132,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

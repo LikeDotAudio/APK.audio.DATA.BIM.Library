@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/gxl3000",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "GXL3000",
+ "name": "CAD Audio GXL3000",
+ "description": "The GXL3000 is a multipattern FET condenser, offering three pickup patterns via a switch on the mic body: cardioid, omni, figure-of-8.\nThe capsule in the mic we’ve seen is a copy of the Neumann K67. This variant has a 35mm outside diameter, 28mm diaphragm diameter, and we assume it has 6-micron diaphragms. This mic uses a dual-diaphragm capsule, as the rear diaphragm is required to produce Figure-8 and Omnidirectional patterns.\nThe amplifier circuit offers a high-pass filter (cutting the LF response by 6dB/octave below 100Hz when engaged) and a -10dB pad. In all the mics we’ve seen, this circuit is implemented with through-hole components.\nThe FET is another Chinese standard, the 2SK170.\nThe voltage multiplier supplies the capsule with 0V, 60V, and 120V, selectively (depending on pattern). The audio circuit is a 2-stage design, with the 2SK170 JFET feeding an emitter follower — a second transistor stage — that allows the use of a very low-ratio output transformer, in the neighborhood of 2:1.\nThe mic has three metal switches arranged around the bottom of the headbasket. The front switch controls polar pattern: Cardioid, Figure 8, Omni. One of the rear switches enables a -10dB pad, via a ~330pF capacitor mounted to the switch PCB. The second switch on the rear of the body enables a high-pass filter.\nThe mic includes an elastic shockmount and a storage pouch.\nThe CAD Audio GXL3000 is also known as: GXL-3000. The mic was released in 2005. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (13 mV/Pa; 35 - 20,000 Hz) Cardioid\n                                             (13 mV/Pa; 35 - 20,000 Hz) Bidirectional\n                                             (13 mV/Pa; 35 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Capsule diameter: 35mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 135 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 550g (19.40oz) 194mm (7.64'') 45mm (1.77'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.55,
+  "depth_mm": 194,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00752/CAD/GXL3000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/GXL3000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "2sk170",
+    "center-terminated",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

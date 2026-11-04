@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wohler/iam-12g-sdi",
+ "manufacturer": "Wohler",
+ "maker": "wohler",
+ "model": "iAM-12G-SDI",
+ "name": "Wohler iAM-12G-SDI",
+ "description": "2 RU 4K/12G-SDI video and audio monitor with on-screen monitoring and metering. Includes 2 x 12G-SDI inputs on BNC.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

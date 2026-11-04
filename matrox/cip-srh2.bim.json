@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "matrox/cip-srh2",
+ "manufacturer": "Matrox",
+ "maker": "matrox",
+ "model": "CIP-SRH2",
+ "name": "Matrox CIP-SRH2",
+ "description": "Matrox ConvertIP appliance with HDMI input/output and 1x RJ45 network port. External power supply required (sold separately).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.matrox.com/en/video/products/convertip"
+   },
+   {
+    "type": "Online Documentation",
+    "url": "https://docs.matrox.com/convertip/en/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

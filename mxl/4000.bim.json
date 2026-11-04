@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/4000",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "4000",
+ "name": "MXL 4000",
+ "description": "The MXL 4000 is a large-diaphragm multipattern FET condenser mic. The “900 Series” is manufactured by MXL exclusively for Guitar Center and its various online sales divisions, including Musicians Friend, Music 123, and the Woodwind and Brasswind. The mic has a single dual-sided, large-diaphragm, K67-style capsule measuring 25mm in diameter. It provides 3 pickup patterns, selectable via a switch on the mic body beneath the headbasket. Additional switches on the rear of the mic body enable a pad (-10dB) and high-pass filter (-6dB/octave @ 150Hz). The mic ships with an elastic shockmount (MXL p/n MXL-60) and a foam windscreen (p/n MXL WS-002). Permalink: MXL 4000 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional                                              (15 mV/Pa; 20 - 20,000 Hz) Cardioid                                              (15 mV/Pa; 20 - 20,000 Hz) Bidirectional                                              (15 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 725g (25.57oz) 240mm (9.45'') 59mm (2.32'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.725,
+  "depth_mm": 240,
+  "width_mm": 59
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00814/MXL/4000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/4000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "k67",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "mogami",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

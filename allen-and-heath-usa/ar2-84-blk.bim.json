@@ -1,0 +1,79 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ar2-84-blk",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AR2-84-BLK",
+ "name": "Allen & Heath USA AR2-84-BLK",
+ "description": "8×4 remote AudioRack for Allen & Heath dSNAKE systems. 1RU, 48 kHz operation, providing 8 mic/line XLR inputs and 4 line XLR outputs over Cat5.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "dSNAKE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "MAINS IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.allen-heath.com/ahproducts/ar84/"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/ahproducts/ar84/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

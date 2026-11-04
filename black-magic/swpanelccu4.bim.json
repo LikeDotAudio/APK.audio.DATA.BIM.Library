@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swpanelccu4",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWPANELCCU4",
+ "name": "Black Magic SWPANELCCU4",
+ "description": "Hardware camera control panel for Blackmagic ATEM switchers that provides CCU-style control for up to 4 cameras, including iris, gain, shutter, color adjustment and tally, with Ethernet connectivity to the ATEM system.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.bhphotovideo.com/c/product/1133896-REG/blackmagic_design_swpanelccu4_atem_camera_control_panel.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

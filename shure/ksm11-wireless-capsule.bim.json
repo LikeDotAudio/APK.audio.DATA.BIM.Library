@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ksm11-wireless-capsule",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "KSM11 Wireless Capsule",
+ "name": "Shure KSM11 Wireless Condenser Capsule",
+ "description": "Flagship wireless cardioid condenser microphone capsule head featuring a 3/4-inch gold-sputtered diaphragm for Shure handheld transmitters.",
+ "category": "Other",
+ "class": "Wireless Wireless Capsule",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Threaded Mount",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Shure/KSM11-Wireless-Capsule"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "wireless_capsule",
+    "1.25-28-thread",
+    "Threaded Mount",
+    "transmitter",
+    "wireless-capsule"
+   ],
+   "form_factor": "wireless_capsule",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2024,
+   "impedance_ohm": 0,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

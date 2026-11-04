@@ -1,0 +1,87 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1761-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1761-01",
+ "name": "Extron 60-1761-01",
+ "description": "Two-channel power amplifier delivering 2 x 100 W into 8 Ω or 4 Ω. Balanced/unbalanced line-level inputs on captive screw, speaker outputs on captive screw, remote volume/mute control port, universal AC input.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT 1",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 3,
+   "labels": [
+    "+",
+    "-",
+    "G"
+   ]
+  },
+  {
+   "group": "INPUT 2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 3,
+   "labels": [
+    "+",
+    "-",
+    "G"
+   ]
+  },
+  {
+   "group": "REMOTE",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 3,
+   "labels": [
+    "10V",
+    "V",
+    "G"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 4-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "1 +",
+    "1 -",
+    "2 +",
+    "2 -"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/xpau1002"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/xpau1002"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

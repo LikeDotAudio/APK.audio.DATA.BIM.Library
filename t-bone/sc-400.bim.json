@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "t-bone/sc-400",
+ "manufacturer": "t.bone",
+ "maker": "t-bone",
+ "model": "SC 400",
+ "name": "t.bone SC 400",
+ "description": "The t.bone SC 400 is a large-diaphragm condenser with a switchable high-pass filter and transformerless output.\nIt uses the same circuit as several other microphones:\nThe mic’s capsule is a 32mm K67 style, with one diaphragm metallized.\nA switch on the circuit board enables a high-pass filter. The body sleeve must be removed to access this switch; it does not protrude through the body.\nt.bone’s specification sheet gives the mic’s self-noise at 6.7dBA, which is incorrect. The mic’s self-noise is closer to 20dBA.\nUnlike other vendors of this microphone, Thomann cites the mic’s polar pattern as supercardioid rather than cardioid; the published polar chart shows a lobe of sensitivity behind the mic, with nulls offset from 180°. Permalink: t.bone SC-400 Specifications Pickup Patterns Pads & Filters Supercardioid\n                                             (23.3 mV/Pa; 20 - 20,000 Hz) Filter: HPF: -6dB/octave @ 100 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 120 Ohms (Low) Max SPL: 132 dB Weight Length Max Diameter Interface(s) n/a 152mm (5.98'') 44mm (1.73'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 152,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01653/t.bone/SC-400.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/t.bone/SC-400"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

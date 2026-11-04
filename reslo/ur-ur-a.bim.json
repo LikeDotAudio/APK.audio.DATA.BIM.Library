@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/ur-ur-a",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "UR / UR-A",
+ "name": "Reslo UR / UR-A",
+ "description": "Unidirectional ribbon mic with rear-mounted acoustic transformer blocking sound from the rear for cardioid pickup.",
+ "category": "Microphones",
+ "class": "Unidirectional Cardioid Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.52,
+  "depth_mm": 155,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Reslo 3-pin / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/UR---UR-A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "reslo",
+    "ribbon",
+    "cardioid",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Vintage Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1950,
+   "impedance_ohm": 30,
+   "max_spl_db": 132,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

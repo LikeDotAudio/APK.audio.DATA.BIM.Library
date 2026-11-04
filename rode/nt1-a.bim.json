@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt1-a",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT1-A",
+ "name": "RØDE NT1-A",
+ "description": "The NT1-A is a revision to the company’s NT1, a fixed-cardioid, large-diaphragm FET condenser. The original NT1 was was designed by Jim Williams of Audio Upgrades, and employed high-grade through-hole components. The NT1-A was described as an “Anniversary” edition, but is essentially an entirely new microphone design. How did the NT1-A differ from the NT1? Perhaps most significantly, the NT1-A employs surface-mount components on the circuit board. The surface-mount PCB design for the NT1-A was adapted from the company’s NT1000, according to MIX, although it boasted superior specifications to the NT1000 (as well as the NT1). To be clear, the integrated circuit on the NT1-A board is not part of the audio circuit; it is simply a voltage multiplier feeding DC voltage to power the capsule. In the sample microphone we tested, the backplate was polarized to +75VDC — which is high for a condenser capsule, but is presumably part of the reason the mic has such a low noise floor. For example, the NT1-A’s self-noise is just 5dBA, whereas its predecessor produced 13–17dBA of self-noise (reports vary). The newer mic was billed as “The World’s Quietest Studio Condenser Microphone,” and although quieter mics have since been produced, the NT1-A remains among the lowest noise condensers we’ve seen. The grille of the NT1-A is slightly larger than on the NT1, according to Audio Technology, and the exterior finish changed from “hospital blue” to satin nickel. The capsule in the NT1-A is said to have been retained from the original mic, but reports from mic owners suggest that some production runs utilized alternative capsules. Our best information is that the NT1-A uses a 34mm edge-terminated capsule (28mm diaphragm), whereas photos of the NT-1 show what appears to be a typical China-supplied K67 derivative (center-terminated). Photo: Mike Rooke The NT1-A is supplied with a shock mount and zip pouch. The NT1-A is also available in a factory-matched pair. The RØDE NT1-A is also known as: NT1A. The mic was released in 2004. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (25 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Capsule diameter: 34mm 100 Ohms (Low) Max SPL: 137 dB Self-noise: 5.0 dB(A) Weight Length Max Diameter Interface(s) 326g (11.50oz) 190mm (7.48'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24-48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.326,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00348/Rode/NT1-A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT1-A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "edge-terminated",
+    "pressure-gradient",
+    "condenser",
+    "surface-mount",
+    "lowest-noise"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2004,
+   "max_spl_db": 137.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

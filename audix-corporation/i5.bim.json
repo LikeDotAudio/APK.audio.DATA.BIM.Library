@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/i5",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "i5",
+ "name": "Audix i5 Multipurpose Dynamic Instrument Microphone",
+ "description": "Industry-standard cardioid dynamic instrument microphone engineered with VLM (Very Low Mass) diaphragm for snare, guitar cabs, and horns.",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.183,
+  "depth_mm": 142,
+  "width_mm": 38
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00754/Audix/i5.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/i5"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2004,
+   "impedance_ohm": 280,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

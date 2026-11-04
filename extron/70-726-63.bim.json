@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-726-63",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-726-63",
+ "name": "Extron 70-726-63",
+ "description": "Decorator-style HDMI and stereo audio pass-through wallplate (white). Provides female-to-female feed-through for HDMI video and 3.5 mm stereo audio; no active electronics, no power.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AUDIO",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

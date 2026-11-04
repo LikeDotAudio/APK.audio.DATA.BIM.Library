@@ -1,0 +1,81 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/xdip-poe",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "XDIP-POE",
+ "name": "Adder XDIP-POE",
+ "description": "Single-link HDMI and USB extender over IP with Power over Ethernet (PoE). Can be configured as a computer (TX) or user (RX) endpoint on a 1GbE network. No PSU included with this POE variant.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "USB (PERIPHERALS)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "USB (HOST)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.adder.com/en/products/adderlink-xdip"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

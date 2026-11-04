@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/assy-audio-024392-1",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "ASSY-AUDIO-024392-1",
+ "name": "Nemal ASSY-AUDIO-024392-1",
+ "description": "Audio assembly: 16 ft 2-pair audio trunk, EDAC-terminated with sleeve, fan-out 6 inches on each side.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "EDAC",
+   "block": "Audio Analog",
+   "side": "connection",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "FANOUT SIDE A (6 INCHES)",
+   "block": "Audio Analog",
+   "side": "connection",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "PAIR-1-A +",
+    "PAIR-1-A -",
+    "PAIR-2-A +",
+    "PAIR-2-A -"
+   ]
+  },
+  {
+   "group": "FANOUT SIDE B (6 INCHES)",
+   "block": "Audio Analog",
+   "side": "connection",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "PAIR-1-B +",
+    "PAIR-1-B -",
+    "PAIR-2-B +",
+    "PAIR-2-B -"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "van-damme/van-1870",
+ "manufacturer": "Van Damme",
+ "maker": "van-damme",
+ "model": "VAN-1870",
+ "name": "Van Damme VAN-1870",
+ "description": "24-point data patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Van Damme",
+   "type": "Data",
+   "portCount": 24,
+   "portPitchMm": 18.54,
+   "labelWindowHeightMm": 9.91,
+   "stripWidthMm": 430.0,
+   "datumMm": 1.79,
+   "retaining": "slide_in",
+   "index": 1870
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

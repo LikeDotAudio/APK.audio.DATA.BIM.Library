@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blue-microphones/reactor",
+ "manufacturer": "Blue Microphones",
+ "maker": "blue-microphones",
+ "model": "Reactor",
+ "name": "Blue Microphones Reactor",
+ "description": "The Reactor is a multipattern large-diaphragm condenser microphone with a unique and visually distinctive design.\nThe large-diaphragm capsule is based on Blue’s B6 capsule. The B6 is a center-terminated 34mm (outside diameter) capsule with dual 6-micron Mylar diaphragms. For use in the Reactor, the capsule design has been simplified, although details have not been released.\nThe capsule head swivels up to 90° to facilitate positioning.\nThe provides three selectable polar patterns: Cardioid, Omnidirectional, and Figure-of-8. Unusually, the pattern switch is noiseless, suggesting that the mic’s circuitry slowly ramps up the polarization voltage to the rear diaphragm when the mic is switched from Cardioid to either Omni or Fig-8.\nThe pattern switch is incorporated into the center of the microphone body. The selected pattern is indicated by a backlit symbol behind a magnifying lens.\nThe mic’s self-noise is very low, at 9.3dBA, making the Reactor suitable for quiet acoustic sources and ambient miking.\nThe Reactor includes a shockmount, pop filter, and storage case.\nIt is scheduled to ship in the Spring of 2011.\nWe will update this profile with fuller specifications once they become available.\nPermalink: Blue Microphones Reactor The mic was released in 2011. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (19 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (19 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (19 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 34mm Diaphragm gauge: 6 microns 50 Ohms (Low) Max SPL: 135 dB Self-noise: 9.3 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01117/Blue-Microphones/Reactor.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Blue-Microphones/Reactor"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "multipattern",
+    "transformerless",
+    "b6",
+    "swivel-head",
+    "tripolar"
+   ],
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

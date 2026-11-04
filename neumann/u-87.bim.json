@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/u-87",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "U 87",
+ "name": "Neumann U 87",
+ "description": "The U 87 was designed as a solid-state version of the U 67 tube microphone. It retained the K67-style capsule of the U67, but replaced the tube amplifier circuit with a FET/transformer design.\nIn short, the U87 was a tripolar FET condenser with a transformer-coupled output. A switch below the headbasket allowed selection of Cardioid, Omni, or Figure-8 patterns.\nThe mic’s capsule, called the K87, was a center-terminated, dual-backplate, dual-diaphragm 34mm design, like the K67. It differed from the K67 in three acoustically-transparent respects:\nThese changes were required to support the Figure-8 polar pattern, which otherwise would have required more power than the 48V phantom power supply could provide (without a DC-DC converter).\nNote that both the K67 and K87 capsules used a 40-micron spacer between the two backplate halves. In the K67, the spacer is aluminum. In the K87, the spacer is made of (non-conductive) plastic. The K67 (now called K870/67) and K87 capsules are said to be mechanically and acoustically identical.\nThe K87 capsule was designed for a 60V polarization voltage, but was run in the U87(i) at ~46V; as a result, the U87(i) had ~10mV/Pa lower sensitivity, and 3dB lower signal-to-noise ratio than the AB-powered U77 or the revised U87, called the U87A(i), both of which employed a DC-DC converter to produce a ±60V supply for the capsule.\nThe body of the U87(i) housed an optional pair of 22.5V batteries. This space was repurposed to store a DC-DC converter when the U87A(i) was developed in 1986.\nThe mic’s output impedance was 200Ω. It could be changed to 50Ω by the user; this modification required a solder gun, according to Neumann literature.\nFour versions of the U87 were initially released by Neumann:\nAccording to Klaus Heyne, over 20 variants of the U87(i) circuit were created by Neumann. These changes did not affect or alter the sound of the circuit, even if the components and layout of the PCB changed over time. Curiously, some of the very early U87 microphones even lacked a battery compartment.\nDoes the vintage U87(i) sound different from today’s U87A(i)?\nU87 circuitry photo credit: Ashley Styles, Saturn-Sound.com The Neumann U 87 is also known as: U87, U87i, U-87i, U 87 i. The mic was released in 1967. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (8 mV/Pa; 40 - 16,000 Hz) Cardioid\n                                             (8 mV/Pa; 40 - 16,000 Hz) Bidirectional\n                                             (8 mV/Pa; 40 - 16,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 34mm 200 Ohms (Low) Weight Length Max Diameter Interface(s) 500g (17.64oz) 200mm (7.87'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 200,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01112/Neumann/U-87.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/U-87"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "dual-capsule",
+    "battery-power",
+    "k87",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1967,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

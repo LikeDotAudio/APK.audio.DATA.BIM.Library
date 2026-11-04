@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/p018-003-awh",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "P018-003-AWH",
+ "name": "Tripp Lite P018-003-AWH",
+ "description": "3 ft heavy-duty power extension cord, 15A, 14 AWG, IEC 60320 C14 plug to IEC 60320 C15 socket, white.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IEC 60320 C14 PLUG",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "IEC 60320 C15 SOCKET",
+   "block": "Power",
+   "side": "output",
+   "connector": "C15",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

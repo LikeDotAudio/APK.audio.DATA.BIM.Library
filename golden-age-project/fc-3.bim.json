@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "golden-age-project/fc-3",
+ "manufacturer": "Golden Age Project",
+ "maker": "golden-age-project",
+ "model": "FC 3",
+ "name": "Golden Age Project FC 3",
+ "description": "The FC 3 is a side-address, 3-pattern FET condenser with a transformer-coupled output circuit.\nAlthough previously reported here (based on statements from GAP) to use a 34mm, 3-micron capsule, the sample FC3 microphone we purchased contained a 32mm capsule. This capsule almost certainly has a 6-micron diaphragm. It is a center-terminated K67 type.\nThree switches on the mic body enable pattern selection (Cardioid, Omni, Figure-8), a switchable pad (-10dB), and a switchable high-pass filter (cutoff at ~80Hz).\nThe circuit is a two-stage transistor design, with an emitter follower driving a low-ratio output transformer. This circuit is linear — it does not apply any frequency-dependent corrective filtering to the capsule’s signal, unless the high-pass filter is engaged.\nThe DC circuit board contains a voltage multiplier that is capable of polarizing the capsule at +60VDC. Individual samples we’ve seen vary from 50–63VDC. Note that in Figure-8, the rear diaphragm is at double this voltage (+120V), while the backplate is at +60.\nThe FC3 is nearly identical to the CAD GXL3000, although the GXL3000 comes with a higher-quality, larger capsule (35mm O.D., 6 micron diaphragms). The Golden Age Project FC 3 is also known as: FC 3. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (14.5 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14.5 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14.5 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 250 Ohms (Low) Max SPL: 140 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 470g (16.58oz) 190mm (7.48'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.47,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01446/GoldenAge/FC3.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/GoldenAge/FC3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

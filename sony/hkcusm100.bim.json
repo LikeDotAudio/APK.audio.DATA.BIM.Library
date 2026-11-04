@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/hkcusm100",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "HKCUSM100",
+ "name": "Sony HKCUSM100",
+ "description": "SMPTE to Single Mode conversion unit option for Sony camera control systems. Intended to interface SMPTE 311M hybrid fiber camera connections with single-mode optical fiber infrastructure.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SMPTE HYBRID FIBER",
+   "block": "Card",
+   "card": "SMPTE to Single Mode Conversion Unit",
+   "side": "connection",
+   "connector": "HFOS",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SINGLE MODE OPTICAL",
+   "block": "Card",
+   "card": "SMPTE to Single Mode Conversion Unit",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OPTICAL-A",
+    "OPTICAL-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

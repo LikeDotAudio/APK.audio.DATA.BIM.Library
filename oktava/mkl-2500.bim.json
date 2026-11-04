@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "oktava/mkl-2500",
+ "manufacturer": "Oktava",
+ "maker": "oktava",
+ "model": "MKL-2500",
+ "name": "Oktava MKL-2500",
+ "description": "The MKL-2500 is a fixed-cardioid, large-diaphragm tube condenser mic. The power supply and tube circuit were engineered to introduce third-harmonic distortion, with the intent of enhance the mic’s sound in a musical way. The 2500 circuit design changed at some point, from a “cathode follower” design to a “plate loaded” design. Like the MK-012, the MKL-2500 was produced for a short time in China under the direction of Oktava’s UK-based distributor. During this time (mid-2005), some Russian-made mics were shipped with Chinese power supplies, and some Chinese-made mics were shipped with Russian power supplies, and sometimes the entire package came from China. The Chinese version differed from the Russian in numerous details, including its physical dimensions; see image at right. Additional information is available here . The Chinese power supplies have a design flaw that causes an audible hum; it can be mitigated by grounding the XLR cable shield to the XLR connector . The Oktava MKL-2500 is also known as: MKL2500, MKL-100. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (13 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 33mm 500 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) 300g (10.58oz) 15mm (0.59'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 15,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00515/Oktava/MKL-2500.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Oktava/MKL-2500"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformer-coupled",
+    "condenser",
+    "ef95",
+    "6Ж1П"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

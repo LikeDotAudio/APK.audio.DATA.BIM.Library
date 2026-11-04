@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "karma-audio/k10",
+ "manufacturer": "Karma Audio",
+ "maker": "karma-audio",
+ "model": "K10",
+ "name": "Karma Audio K10",
+ "description": "The K-10 is a cardioid pencil condenser microphone with detachable capsules and a transformer-coupled circuit. No alternative capsules have been made available, but likely will be in the future, as it is a simple screw-off design that lends itself easily to expansion. The amplifier circuit is built with surface-mount components. It uses the 2SK170 JFET that is common to most Chinese-made microphones. The mics are sold in matched pairs, and ship in a padded hard-shell case with plastic mic clips. All Karma mics carry a 2-year warranty. K10 schematic drawn by Lee Hutchinson The Karma Audio K10 is also known as: K-10. Specifications Compatible Capsules Karma Audio K10 Cardioid capsule Sensitivity: 14 mV/Pa Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.14,
+  "depth_mm": 163,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00434/Karma/K10.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Karma/K10"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "condenser",
+    "surface-mount"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

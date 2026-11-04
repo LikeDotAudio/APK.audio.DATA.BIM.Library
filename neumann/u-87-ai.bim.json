@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/u-87-ai",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "U 87 Ai",
+ "name": "Neumann U 87 Ai",
+ "description": "The U 87 Ai is Neumann’s latest version of the classic large-diaphragm, tripolar FET condenser.\nThe mic offers three pickup patterns via a switch mounted below the headbasket. Cardioid, Omni, and Figure-8 patterns are supported.\nThe mic has a version of Neumann’s K67 large-diaphragm capsule. It uses two 34mm backplates, separated by a thin aluminum spacer. Each half of the capsule has a 26mm, center-terminated, gold-plated Mylar diaphragm, mounted with plastic rings onto the brass backplates. The model number for this capsule is “K870/K67”; the part number is 53225. It attaches to the amplifier circuit with 3 wires: front, back, and ground.\nWhat is the difference between the U-87i and U-87Ai microphones? The ‘A’ version of the U-87 was introduced in 1986, although the basic U-87 design dates to 1967.\nThe comment above that “the capsule remains unchanged” presumably refers to the acoustic behavior and sound of the capsule, which did change with the ‘A’ revision of the U87. According to Roessler, the original U87(i) used a 4-wire version of the K67, in which the two backplate halves were isolated from one another through the use of a plastic shim. With the ‘A’ revision, the original 3-wire K67 capsule — renamed K870/67 — was restored to the microphone.\nWhat is the significance of the “U 89” legend on the U-87Ai circuit board?\nWhat is the history of U-87 capsules?\nU87 exploded view: photo courtesy Hansén Audio, Sweden The Neumann U 87 Ai is also known as: U87Ai. The mic was released in 1986. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (28 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (22 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 34mm 200 Ohms (Low) Max SPL: 127 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 200mm (7.87'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 200,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00689/Neumann/U-87-Ai.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/U-87-Ai"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "dual-diaphragm",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "dual-capsule",
+    "k870",
+    "k87",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1986,
+   "max_spl_db": 127.0,
+   "phantom": true,
+   "impedance_ohm": 200
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

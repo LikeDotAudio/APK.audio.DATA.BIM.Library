@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/dp25-c",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "DP25/C",
+ "name": "Earthworks Audio DP25/C",
+ "description": "The Earthworks DP25/C is an electret gooseneck condenser with extended frequency response. It is intended for close miking snare drum.\nThe mic uses a 9mm Cardioid electret capsule mounted on a flexible mini-gooseneck, allowing unobtrusive placement in difficult-to-reach positions, such as around a drum kit.\nThe DP25/C was discontinued in 2012, with the release of the DP30/C, which has a superior gooseneck and head design. The Earthworks Audio DP25/C is also known as: DP25. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 50 - 25,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 9mm 600 Ohms (Low) Max SPL: 145 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 100g (3.53oz) 275mm (10.83'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.1,
+  "depth_mm": 275,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01502/Earthworks/DP25-C.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/DP25-C"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "gooseneck",
+    "rim-mount"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

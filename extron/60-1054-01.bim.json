@@ -1,0 +1,80 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1054-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1054-01",
+ "name": "Extron 60-1054-01",
+ "description": "6x4 ProDSP digital matrix audio processor with six balanced mic/line inputs and four balanced line outputs, network/serial control, and USB configuration.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "100-240V ~ 50-60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1524-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1524-02",
+ "name": "Extron 60-1524-02",
+ "description": "XTP Systems scaling receiver that accepts XTP over twisted pair and provides an HDMI output with integrated 4K scaling, plus de-embedded audio and control breakouts.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "XTP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "12V 1.0A MAX",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/xtpsrhd4k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

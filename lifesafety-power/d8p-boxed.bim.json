@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lifesafety-power/d8p-boxed",
+ "manufacturer": "LifeSafety Power",
+ "maker": "lifesafety-power",
+ "model": "D8P-BOXED",
+ "name": "LifeSafety Power D8P-BOXED",
+ "description": "Auxiliary power distribution module with eight protected DC outputs, 2.5A per circuit (boxed).",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AUX OUTPUTS",
+   "block": "Power",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

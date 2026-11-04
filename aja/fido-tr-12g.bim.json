@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-tr-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FiDO-TR-12G",
+ "name": "AJA FiDO-TR-12G",
+ "description": "1-Channel 12G-SDI to Single-Mode LC Fiber and LC Fiber to 12G-SDI transceiver (bidirectional SDI over fiber).",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "5–20V DC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/fido-tr-12g"
+   },
+   {
+    "type": "FiDO Family Support/Manuals",
+    "url": "https://www.aja.com/products/fido#support"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/fido-tr-12g"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

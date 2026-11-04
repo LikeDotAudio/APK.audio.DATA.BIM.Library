@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "thor/h-8atsc-ip",
+ "manufacturer": "Thor",
+ "maker": "thor",
+ "model": "H-8ATSC-IP",
+ "name": "Thor H-8ATSC-IP",
+ "description": "8-channel ATSC/QAM to IP gateway for IPTV broadcast. Demodulates eight RF channels (over-the-air ATSC or cable QAM) and outputs transport streams over IP via Gigabit Ethernet with web-based management.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NMS",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ATSC/QAM RF IN",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 8,
+   "labels": [
+    "RF-IN-1",
+    "RF-IN-2",
+    "RF-IN-3",
+    "RF-IN-4",
+    "RF-IN-5",
+    "RF-IN-6",
+    "RF-IN-7",
+    "RF-IN-8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

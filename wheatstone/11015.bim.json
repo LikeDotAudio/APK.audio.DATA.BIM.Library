@@ -1,0 +1,91 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11015",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11015",
+ "name": "Wheatstone 11015",
+ "description": "Four-channel microphone processor BLADE with precision, square, transient‑accurate microphone preamplifiers; voice phase rotator; tunable high‑pass/low‑pass filters; and variable frequency de‑esser. Networked via WheatNet‑IP.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WheatNet-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MIC INPUTS",
+   "block": "Preamp/Line",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "MIC-1",
+    "MIC-2",
+    "MIC-3",
+    "MIC-4"
+   ]
+  },
+  {
+   "group": "GPI",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "DB-25 F",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "GPI-1",
+    "GPI-2",
+    "GPI-3",
+    "GPI-4",
+    "GPI-5",
+    "GPI-6",
+    "GPI-7",
+    "GPI-8"
+   ]
+  },
+  {
+   "group": "GPO",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "DB-25 F",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "GPO-1",
+    "GPO-2",
+    "GPO-3",
+    "GPO-4",
+    "GPO-5",
+    "GPO-6",
+    "GPO-7",
+    "GPO-8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

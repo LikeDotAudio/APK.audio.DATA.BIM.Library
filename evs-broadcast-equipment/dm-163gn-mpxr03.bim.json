@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evs-broadcast-equipment/dm-163gn-mpxr03",
+ "manufacturer": "EVS Broadcast Equipment",
+ "maker": "evs-broadcast-equipment",
+ "model": "DM-163GN-MPXR03",
+ "name": "EVS Broadcast Equipment DM-163GN-MPXR03",
+ "description": "EVS Cerebrum 2RU digital control panel utilizing a UReady X86 control surface; hardware control front-end for Cerebrum broadcast control.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

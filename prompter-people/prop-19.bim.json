@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "prompter-people/prop-19",
+ "manufacturer": "Prompter People",
+ "maker": "prompter-people",
+ "model": "PROP-19",
+ "name": "Prompter People PROP-19",
+ "description": "19-inch reversing teleprompter monitor with HDMI, VGA, and Composite video inputs; designed for Prompter People prompter systems.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "COMP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://prompterpeople.com/19-reversing-monitor/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

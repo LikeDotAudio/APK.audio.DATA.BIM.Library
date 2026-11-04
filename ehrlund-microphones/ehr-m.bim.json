@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ehrlund-microphones/ehr-m",
+ "manufacturer": "Ehrlund Microphones",
+ "maker": "ehrlund-microphones",
+ "model": "EHR-M",
+ "name": "Ehrlund Microphones EHR-M",
+ "description": "The EHR-M is the flagship condenser microphone from Swedish designer Göran Ehrlund. It is a fixed Cardioid microphone with a reputation for capturing a detailed, neutral/uncolored sound.\nIt uses a unique triangular capsule, developed by Ehrlund, which is said to have fewer problems with resonance than a traditional round capsule. The triangular design has been patented (see link in sidebar); the patent application claims to “solve the problems with non-linear frequency response for condenser microphones.”\nThe exploded view of the capsule shows the aluminum membrane (15), the active area of which is indicated by a dashed triangular line (20). The exterior clamping ring (50) holds the diaphragm under tension to the backplate assembly, such that the membrane is suspended just above the electrode surface (30).\nThe pattern of damping holes drilled in the backplate electrode is described in some detail in the patent.\nThe amplifier circuitry was designed to run at high sensitivity (23 mV/Pa) with very low self-noise (just 7dBA), at a surprisingly low power level (1.6mA). According to Ehrlund, it was designed to have very high phase coherency.\nThe microphone’s grille is constructed of a single layer of nickel-plated, hardened steel mesh. This material reduces or even eliminates sound reflections within the headbasket area. When using the microphone for vocals, the use of an external pop shield is likely required.\nPermalink: Ehrlund Microphones EHR-M Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (23 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 135 dB Self-noise: 7.0 dB(A) Weight Length Max Diameter Interface(s) 380g (13.40oz) 155mm (6.10'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 44–52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.38,
+  "depth_mm": 155,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01337/Ehrlund/EHR-M.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Ehrlund/EHR-M"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "condenser",
+    "aluminum-diaphragm",
+    "triangular-diaphragm"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

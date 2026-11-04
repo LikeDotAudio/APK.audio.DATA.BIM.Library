@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ge/45170",
+ "manufacturer": "GE",
+ "maker": "ge",
+ "model": "45170",
+ "name": "GE 45170",
+ "description": "6-outlet surge-protected power strip with integrated 2 ft cord.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTLETS",
+   "block": "Ac Outlets",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6"
+   ]
+  },
+  {
+   "group": "POWER CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

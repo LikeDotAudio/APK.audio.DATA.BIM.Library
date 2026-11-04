@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "barco/b620050",
+ "manufacturer": "Barco",
+ "maker": "barco",
+ "model": "B620050",
+ "name": "Barco B620050",
+ "description": "10GBASE-SR 850 nm multimode SFP+ transceiver module with LC duplex optical interface for Barco systems.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP+ 10GBASE-SR",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LC DUPLEX",
+   "block": "Networking-Media",
+   "side": "connection",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LC-1",
+    "LC-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

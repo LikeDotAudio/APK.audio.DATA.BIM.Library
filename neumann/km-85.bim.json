@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/km-85",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "KM 85",
+ "name": "Neumann KM 85",
+ "description": "The KM 85 is a Cardioid pencil mic, built from around 1966 to 1990. The capsule has a fixed high-pass filter that rolls off at 4dB/octave below 500Hz.\nIn a sense, the KM85 is a KM84 with a low rolloff. The two mics’ polar patterns are identical, and very consistently Cardioid across the full audible spectrum (narrowing just slightly above 12kHz).\nA switch on the rear of the microphone enables a -10dB pad.\nThe KM 85 was wired at the factory for an output impedance of 200Ω. This could be changed to 50Ω by modifying the jumpers that configure the output transformer.\nLike the other KM-8x microphones, the KM85 used Neumann’s innovative crossed-slit capsule backplace design, which contributes to the KM85’s excellent Cardioid pattern control.\nFour versions of the KM 85 were produced:\nThe Neumann KM 85 is also known as: KM 85i, KM85. The mic was released in 1966. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (9 mV/Pa; 40 - 20,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 20mm 200 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 80g (2.82oz) 100mm (3.94'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.08,
+  "depth_mm": 100,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01197/Neumann/KM-85.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/KM-85"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformer-coupled",
+    "end-address",
+    "condenser",
+    "crossed-slit"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1966,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

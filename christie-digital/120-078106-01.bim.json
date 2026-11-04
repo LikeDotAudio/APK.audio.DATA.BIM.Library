@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "christie-digital/120-078106-01",
+ "manufacturer": "Christie Digital",
+ "maker": "christie-digital",
+ "model": "120-078106-01",
+ "name": "Christie Digital 120-078106-01",
+ "description": "Christie Spyder X80 video processor chassis configured with 12 inputs and 4 outputs.",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Video",
+   "side": "input",
+   "domain": "video",
+   "count": 12,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

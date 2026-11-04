@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "unilumin/urmiii-2-6",
+ "manufacturer": "Unilumin",
+ "maker": "unilumin",
+ "model": "URMIII 2.6",
+ "name": "Unilumin URMIII 2.6",
+ "description": "Unilumin URMIII series indoor rental LED cabinet with 2.6 mm pixel pitch, 500 x 500 mm module size, 24-scan LED module driving. Rear panel provides power and signal daisy-chain via PowerCON and EtherCON.",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 500,
+  "height_mm": 500
+ },
+ "ports": [
+  {
+   "group": "SIGNAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SIGNAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

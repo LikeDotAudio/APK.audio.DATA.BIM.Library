@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "salamander-designs/sa-rm-pdu",
+ "manufacturer": "Salamander Designs",
+ "maker": "salamander-designs",
+ "model": "SA/RM/PDU",
+ "name": "Salamander Designs SA/RM/PDU",
+ "description": "Rack mount power distribution unit with 9 outlets.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "POWER CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 9,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

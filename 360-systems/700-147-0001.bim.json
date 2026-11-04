@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "360-systems/700-147-0001",
+ "manufacturer": "360 Systems",
+ "maker": "360-systems",
+ "model": "700-147-0001",
+ "name": "360 Systems 700-147-0001",
+ "description": "DigiCart 5 Networkable Recorder/Player Model DC-5000",
+ "category": "Video",
+ "class": "Player / Recorder",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

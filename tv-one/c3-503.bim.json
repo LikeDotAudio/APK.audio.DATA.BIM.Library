@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tv-one/c3-503",
+ "manufacturer": "TV One",
+ "maker": "tv-one",
+ "model": "C3-503",
+ "name": "TV One C3-503",
+ "description": "Compact modular video wall processor with CORIO architecture; control via Ethernet and RS-232. I/O depends on installed CORIO cards.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

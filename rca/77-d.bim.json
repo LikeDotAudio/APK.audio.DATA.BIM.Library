@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rca/77-d",
+ "manufacturer": "RCA",
+ "maker": "rca",
+ "model": "77-D",
+ "name": "RCA 77-D Polydirectional Ribbon Microphone",
+ "description": "The RCA 77-D was a revolutionary multi-pattern ribbon microphone featuring an acoustic shutter and labyrinth that allowed switching between omni, cardioid, and figure-8 polar patterns.",
+ "category": "Microphones",
+ "class": "Polydirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.35,
+  "depth_mm": 290,
+  "width_mm": 120
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR pigtail / 3-pin connector",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/RCA/77-D"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Polydirectional"
+   ],
+   "tags": [
+    "ribbon",
+    "vintage",
+    "polydirectional",
+    "broadcast",
+    "studio",
+    "rca"
+   ],
+   "form_factor": "Yoke Mount Studio",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1945,
+   "impedance_ohm": 250,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

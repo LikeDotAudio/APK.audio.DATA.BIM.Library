@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fs/135552",
+ "manufacturer": "FS",
+ "maker": "fs",
+ "model": "135552",
+ "name": "FS 135552",
+ "description": "Cisco QSFP-40G-SR-BD compatible 40GBASE-SR SWDM4 QSFP+ BiDi transceiver module with Duplex LC/UPC interface for MMF (OM3/OM4). Wavelength set 850/880/910/940 nm with DOM. Reach up to 150 m on OM3 and 300 m on OM4.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "40GBASE-SR-BD",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LCM4D",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LC-1",
+    "LC-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.fs.com/products/135552.html"
+   }
+  ],
+  "product_page": "https://www.fs.com/products/135552.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

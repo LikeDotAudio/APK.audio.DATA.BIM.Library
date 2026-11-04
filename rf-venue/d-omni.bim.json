@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rf-venue/d-omni",
+ "manufacturer": "RF VENUE",
+ "maker": "rf-venue",
+ "model": "D-OMNI",
+ "name": "RF VENUE D-OMNI",
+ "description": "Diversity omnidirectional antenna for UHF wireless microphone systems; passive dual-element antenna providing spatial and polarization diversity.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "A",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "B",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

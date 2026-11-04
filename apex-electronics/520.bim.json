@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/520",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "520",
+ "name": "Apex Electronics 520",
+ "description": "The Apex 520 is a low-cost multipattern condenser microphone with a large-diaphragm capsule.\nThe capsule appears to be a center-terminated design, but differs from most other Apex large-diaphragm condensers because it, along with the Apex 530, is sourced from a different provider.\nThe mic has three switches on the body, below the headbasket. One allows selection of three polar patterns: Cardioid, Omni, Figure-of-8. One enables a high-pass filter, which reduces the mic’s output below 80Hz. The third enables a -10dB pad.\nThe grille is comprised of three layers of low-carbon hardened steel mesh, intended to serve a a pop/blast filter. The microphone body is diecast metal.\nAt 20dBA, the microphone’s self-noise is relatively high for a solid-state condenser.\nThe amplifier circuit PCB is made with through-hole components, making this microphone a suitable candidate for aftermarket modification.\nThe mic includes an elastic shockmount and a carrying case. Permalink: Apex Electronics 520 Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (11.2 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (11.2 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (11.2 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 250 Ohms (Low) Max SPL: 134 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 476g (16.79oz) 190mm (7.48'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.476,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01135/Apex-Electronics/520.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/520"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

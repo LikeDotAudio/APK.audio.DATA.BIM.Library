@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hitomi/a3g-analyser",
+ "manufacturer": "Hitomi",
+ "maker": "hitomi",
+ "model": "A3G-Analyser",
+ "name": "Hitomi A3G-Analyser",
+ "description": "Hitomi MatchBox Analyser for 3G/HD/SD-SDI lip-sync and alignment analysis.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "3G/HD/SD-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.hitomi-broadcast.tv/products/matchbox-analyser/"
+   }
+  ],
+  "product_page": "https://www.hitomi-broadcast.tv/products/matchbox-analyser/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

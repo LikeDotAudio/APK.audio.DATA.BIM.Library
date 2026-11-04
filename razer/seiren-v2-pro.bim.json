@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "razer/seiren-v2-pro",
+ "manufacturer": "Razer",
+ "maker": "razer",
+ "model": "Seiren V2 Pro",
+ "name": "Razer Seiren V2 Pro",
+ "description": "Professional dynamic USB streaming mic featuring high-pass filter and analog gain limiter.",
+ "category": "Microphones",
+ "class": "Dynamic USB Streaming Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.42,
+  "depth_mm": 180,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C / 3.5mm Headphone",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://razer.com/Seiren-V2-Pro"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "usb",
+    "streaming",
+    "gaming",
+    "hpf"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2021,
+   "impedance_ohm": 16,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

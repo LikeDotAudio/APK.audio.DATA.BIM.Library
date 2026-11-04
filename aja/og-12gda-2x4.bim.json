@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-12gda-2x4",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-12GDA-2x4",
+ "name": "AJA OG-12GDA-2x4",
+ "description": "Dual 1x4 12G-SDI distribution amplifier openGear card with two inputs and four reclocked 12G-SDI outputs per input. DashBoard support via openGear frame.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN 1",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUT 1",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1-1",
+    "OUT-1-2",
+    "OUT-1-3",
+    "OUT-1-4"
+   ]
+  },
+  {
+   "group": "IN 2",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUT 2",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-2-1",
+    "OUT-2-2",
+    "OUT-2-3",
+    "OUT-2-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/og-12gda-2x4"
+   },
+   {
+    "type": "openGear Overview",
+    "url": "https://www.aja.com/products/opengear"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/og-12gda-2x4"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

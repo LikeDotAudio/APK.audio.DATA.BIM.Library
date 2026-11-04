@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amx/pr-wp-412",
+ "manufacturer": "AMX",
+ "maker": "amx",
+ "model": "PR-WP-412",
+ "name": "AMX PR-WP-412",
+ "description": "AMX Precis 4x1:2 4K60 HDMI windowing processor providing composited output from four HDMI inputs to two HDMI outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.amx.com/products/PR-WP-412"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

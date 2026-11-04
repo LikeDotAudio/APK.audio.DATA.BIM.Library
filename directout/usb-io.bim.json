@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/usb-io",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "USB.IO",
+ "name": "DirectOut USB.IO",
+ "description": "USB audio I/O module for DirectOut modular devices providing a USB connection to a host computer for audio interfacing.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.directout.eu/products/usb-io/"
+   }
+  ],
+  "product_page": "https://www.directout.eu/products/usb-io/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

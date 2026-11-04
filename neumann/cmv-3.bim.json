@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/cmv-3",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "CMV 3",
+ "name": "Neumann CMV 3 (The Neumann Bottle)",
+ "description": "The world first mass-produced condenser microphone, nicknamed for its bulky, bottle-like amplifier body. Interchangeable Parts: The system was defined by its swappable bayonet-mount capsules, allowing engineers to plug in the CM 7 (Figure-8), CM 8 (Cardioid), or CM 9 (Omnidirectional) heads depending on the recording situation.",
+ "category": "Microphones",
+ "class": "Tube Condenser Microphone with Interchangeable Bayonet Capsules",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.8,
+  "depth_mm": 330,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Proprietary multi-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.neumann.com/en-en/products/microphones/CMV-3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Figure-8"
+   ],
+   "tags": [
+    "neumann",
+    "tube",
+    "bottle",
+    "vintage",
+    "historic",
+    "bayonet-capsule"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1928,
+   "impedance_ohm": 150,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

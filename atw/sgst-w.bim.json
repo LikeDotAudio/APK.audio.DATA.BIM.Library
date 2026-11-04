@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "atw/sgst-w",
+ "manufacturer": "ATW",
+ "maker": "atw",
+ "model": "SGST-W",
+ "name": "ATW SGST-W",
+ "description": "Steady Tone Siren, Indoor Flush Mount (white). Two-wire DC siren for security/alarm applications.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SIREN INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "SIREN-PLUS",
+    "SIREN-MINUS"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audinate/adp-dai-au-1x0",
+ "manufacturer": "Audinate",
+ "maker": "audinate",
+ "model": "ADP-DAI-AU-1X0",
+ "name": "Audinate ADP-DAI-AU-1X0",
+ "description": "Audinate Dante AVIO 1-channel analog input adapter. Adds a single XLR analog input to a Dante network. PoE-powered via Ethernet.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.audinate.com/products/devices/dante-avio"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

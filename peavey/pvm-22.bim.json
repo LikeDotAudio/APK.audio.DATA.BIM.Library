@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvm-22",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVM 22",
+ "name": "Peavey PVM 22",
+ "description": "Vintage dynamic cardioid mic featuring neodymium magnet and Amorphous Diamond-Coated Diaphragm for crisp highs.",
+ "category": "Microphones",
+ "class": "Neodymium Dynamic Cardioid Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.31,
+  "depth_mm": 170,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVM-22"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1995,
+   "impedance_ohm": 250,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "karma-audio/k6",
+ "manufacturer": "Karma Audio",
+ "maker": "karma-audio",
+ "model": "K6",
+ "name": "Karma Audio K6",
+ "description": "The Karma K6 is a bidirectional ribbon mic with active electronics. The mic requires 48V phantom power, and provides significantly higher sensitivity (~9 mV/Pa) than do passive ribbons.\nThe circuit board is constructed with surface-mount components.\nThe mic’s output is transformerless; the transformer embedded in the PCB is between the ribbon and the amplifier circuit. The transformerless design contributes to the mic’s relatively low self-noise; in use, the K6 is likely to have a lower noise floor than the preamp signal chain required by a passive ribbon microphone.\nThe headbasket is chromed steel; it is lined with two layers of metal mesh to protect the ribbon from blasts. The inner layer of mesh is finer than the outer layer.\nThe ribbon transducer is covered front and back with a 3rd layer of metal mesh (note: it was removed for one of the pictures above), which is clipped to the sides of the motor assembly with spring-steel clips.\nThe single ribbon element measure approximately 36mm in length. It appears to be centered (front to back) between the magnets; this would lead to an equal figure-of-8 response, suitable for mid-side or Blumlein applications.\nThe magnet length is approximately 33mm. This motor design most closely resembles the “ medium ribbon, long path ” design documented by Michael Joly (but note that all the microphones discussed in that article are passive, not active).\nThe K6 has a reputation as a “color” mic rather than as a neutral-sounding or “pristine” mic; reviewers tend to use words like “dark,” “gritty,” even “low-fi.” It has been described as a useful addition to a well-stocked mic cabinet, but perhaps not as appropriate as a first mic or even a first ribbon.\nThe Karma Audio K6 is also known as: K-6. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (8.9 mV/Pa; 40 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 2-micron corrugated aluminum ribbon, 36mm long 200 Ohms (Low) Max SPL: 135 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) n/a 168mm (6.61'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 168,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00677/Karma/K6.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Karma/K6"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "transformerless",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

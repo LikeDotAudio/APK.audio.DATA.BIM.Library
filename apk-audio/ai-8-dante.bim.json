@@ -1,0 +1,129 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apk-audio/ai-8-dante",
+ "manufacturer": "APK.audio",
+ "maker": "apk-audio",
+ "model": "AI-8 Dante",
+ "name": "Analog inputs 9-16 Converter",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "Analog Ch 9 Line In",
+   "terminal": "ANALOG_IN_9",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Ch 10 Line In",
+   "terminal": "ANALOG_IN_10",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Ch 11 Line In",
+   "terminal": "ANALOG_IN_11",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Ch 12 Line In",
+   "terminal": "ANALOG_IN_12",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Ch 13 Line In",
+   "terminal": "ANALOG_IN_13",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Ch 14 Line In",
+   "terminal": "ANALOG_IN_14",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Ch 15 Line In",
+   "terminal": "ANALOG_IN_15",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Ch 16 Line In",
+   "terminal": "ANALOG_IN_16",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Dante Primary (1G)",
+   "terminal": "DANTE_PRI",
+   "side": "output",
+   "connector": "EtherCON",
+   "signal": "Dante / AES67",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Dante Secondary (Redun)",
+   "terminal": "DANTE_SEC",
+   "side": "output",
+   "connector": "EtherCON",
+   "signal": "Dante / AES67",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "WordClock Sync In",
+   "terminal": "WORD_CLOCK",
+   "side": "input",
+   "connector": "BNC",
+   "signal": "WordClock",
+   "count": 1,
+   "domain": "clock"
+  },
+  {
+   "group": "AC Mains 100-240V",
+   "terminal": "AC_POWER",
+   "side": "input",
+   "connector": "IEC",
+   "signal": "AC Mains 120/240V",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy"
+ ]
+}

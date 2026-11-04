@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "laguna-designs/ac-ld-1u-dist",
+ "manufacturer": "Laguna Designs",
+ "maker": "laguna-designs",
+ "model": "AC-LD 1U DIST",
+ "name": "Laguna Designs AC-LD 1U DIST",
+ "description": "1 RU Panel (2) Edison (2) USB Configurable",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "EDISON",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "EDISON-1",
+    "EDISON-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

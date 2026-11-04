@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8341ap",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8341AP",
+ "name": "Genelec 8341AP",
+ "description": "Three-way coaxial SAM studio monitor (The Ones) in Producer Finish with internal amplification: LF 250 W, MF 150 W, HF 150 W. Analog XLR and AES/EBU digital XLR I/O with GLM control network.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONTROL NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "IN",
+    "OUT"
+   ]
+  },
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL THRU",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.genelec.com/8341"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

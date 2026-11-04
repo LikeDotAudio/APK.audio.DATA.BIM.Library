@@ -1,0 +1,89 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/dsp-1281",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "DSP-1281",
+ "name": "Crestron DSP-1281",
+ "description": "Crestron Avia 12x8 Digital Signal Processor with Dante network audio.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

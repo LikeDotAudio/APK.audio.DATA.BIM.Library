@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/m-150-tube",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "M 150 Tube",
+ "name": "Neumann M 150 Tube",
+ "description": "Intended as a modern recreation of the classic spherical-capsule M 50, the M 150 is also a tube mic with a fixed omnidirectional pickup pattern, designed primarily for ambient sound applications.\nThe M 50 introduced an innovative capsule design — by mounting a small-diaphragm capsule onto the face of a 4cm sphere, the resulting frequency response showed a smoother rise with increasing directionality in the mid-to-high frequencies. The M 150 Tube retains this basic design, but changes all the elements:\nBoth the diaphragm and housing of the new K33TI capsule are constructed of titanium. Otherwise, the K33TI is identical to the earlier K33 capsule, which used a thinner (~2.5-micron) nickel membrane. For more information, see Martin Schneider’s AES presentation on omnidirectional spherical capsules (sidebar).\nThe M 150 Tube, like Neumann’s TLM series, has a transformerless (op-amp based) output circuit. Neumann engineers cite numerous advantages of this design: reduced noise, reduced harmonic distortion, transparent amplification, high current output (allowing cable runs of 300m without signal loss).\nThe tube in the M150, as in the M147 and M149, is a dual triode model 6111, described by Neumann’s Martin Schneider as “military grade.”\nThe front grille of the M 150 is sloped, as on numerous other Neumann microphones. This design has the benefit of preventing standing audio waves between the diaphragm and the inside of the grille.\nThe M 150 Tube mic ships with the external power supply, “8-core” cable (p/n KT 8), suspension shockmount (p/n EA 170), and an aluminum flight case. It is also available in a matched stereo pair kit, with two shockmounts in a large aluminum suitcase.\nThe mic won a TEC Award in 2002.\nSummary of distinguishing characteristics of Neumann’s spherical-capsule microphones\nThe Neumann M 150 Tube is also known as: M150. The mic was released in 2001. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 12mm 50 Ohms (Low) Max SPL: 114 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 800g (28.22oz) 165mm (6.50'') 78mm (3.07'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Omnidirectional Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 165,
+  "width_mm": 78
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00915/Neumann/M-150.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/M-150"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformerless",
+    "titanium-diaphragm",
+    "tec-award",
+    "spherical-capsule",
+    "6111",
+    "k33",
+    "k33ti"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2001,
+   "max_spl_db": 114.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

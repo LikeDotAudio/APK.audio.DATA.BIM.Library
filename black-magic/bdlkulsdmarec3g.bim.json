@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkulsdmarec3g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKULSDMAREC3G",
+ "name": "Black Magic BDLKULSDMAREC3G",
+ "description": "Portable Thunderbolt 3 capture interface with 3G‑SDI and HDMI inputs for ingest to macOS/Windows via Desktop Video.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Thunderbolt 3",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

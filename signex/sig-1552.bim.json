@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "signex/sig-1552",
+ "manufacturer": "Signex",
+ "maker": "signex",
+ "model": "SIG-1552",
+ "name": "Signex SIG-1552",
+ "description": "24-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Signex",
+   "type": "Video",
+   "portCount": 24,
+   "portPitchMm": 14.48,
+   "labelWindowHeightMm": 7.37,
+   "stripWidthMm": 430.0,
+   "datumMm": 48.48,
+   "retaining": "slide_in",
+   "index": 1552
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

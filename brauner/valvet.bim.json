@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brauner/valvet",
+ "manufacturer": "Brauner",
+ "maker": "brauner",
+ "model": "Valvet",
+ "name": "Brauner Valvet",
+ "description": "The Brauner Valvet is a dual-pattern, large diaphragm tube condenser that is based on the legendary VM1.\nThe Valvet features a satin-nickel body and uses a permanently attached EF732 vacuum tube and Lundahl transformer.\nThe Valvet ships with: Aluminum case, VOVOX Tubelink Cable, BMS-2 shockmount, and power supply.\nThe Valvet VPS1 power supply features polar pattern switch (omni or narrow cardioid), 3 position Ground lift, and polarity invert switch. A blue LED indicates power status.\nPermalink: Brauner Valvet Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (28 mV/Pa; 20 - 22,000 Hz) Cardioid\n                                             (28 mV/Pa; 20 - 22,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 142 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) n/a 160mm (6.30'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01229/Brauner/Valvet.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Brauner/Valvet"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "multipattern",
+    "ef732",
+    "transformer-coupled",
+    "center-terminated",
+    "ef86",
+    "condenser",
+    "lundahl"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

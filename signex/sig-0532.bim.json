@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "signex/sig-0532",
+ "manufacturer": "Signex",
+ "maker": "signex",
+ "model": "SIG-0532",
+ "name": "Signex SIG-0532",
+ "description": "48-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Signex",
+   "type": "Video",
+   "portCount": 48,
+   "portPitchMm": 14.99,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.5,
+   "retaining": "slide_in",
+   "index": 532
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

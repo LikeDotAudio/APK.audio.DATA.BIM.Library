@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvm-45",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVM 45",
+ "name": "Peavey PVM 45",
+ "description": "Hypercardioid dynamic mic with slim probe-style shape and hum compensation coil for instruments.",
+ "category": "Microphones",
+ "class": "Hypercardioid Probe Dynamic Instrument Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.24,
+  "depth_mm": 180,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVM-45"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "hypercardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1992,
+   "impedance_ohm": 250,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

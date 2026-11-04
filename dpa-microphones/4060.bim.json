@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dpa-microphones/4060",
+ "manufacturer": "DPA Microphones",
+ "maker": "dpa-microphones",
+ "model": "4060",
+ "name": "DPA Microphones 4060",
+ "description": "Industry-standard miniature omnidirectional lavalier microphone for theater, broadcast, and film.",
+ "category": "Microphones",
+ "class": "Omnidirectional Miniature Lavalier Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://dpamicrophones.com/4060"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "omnidirectional"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1996,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

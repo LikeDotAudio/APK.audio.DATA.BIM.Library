@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dmp/505-12a-g",
+ "manufacturer": "DMP",
+ "maker": "dmp",
+ "model": "505-12A-G",
+ "name": "DMP 505-12A-G",
+ "description": "12V 5A regulated power supply mounted in DMP 350A steel enclosure, grey finish.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ]
+  },
+  {
+   "group": "+12V DC OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "+12V",
+    "GND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

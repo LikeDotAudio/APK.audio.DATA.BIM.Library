@@ -1,0 +1,115 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1513-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1513-01",
+ "name": "Extron 60-1513-01",
+ "description": "12x8 ProDSP digital matrix processor with AEC and VoIP. Twelve mic/line inputs and eight line outputs on captive screw, built‑in Acoustic Echo Cancellation on input channels, VoIP interface, Ethernet control, and USB CONFIG.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "VOIP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE INPUTS",
+   "block": "Preamp/Line",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12"
+   ]
+  },
+  {
+   "group": "LINE OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dmp128pluscv"
+   },
+   {
+    "type": "Series Datasheet",
+    "url": "https://www.extron.com/download/files/brochure/dmp128plus_ds.pdf"
+   },
+   {
+    "type": "User Guide (Series)",
+    "url": "https://www.extron.com/download/files/userman/dmp128plus_64plus_ug.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dmp128pluscv"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

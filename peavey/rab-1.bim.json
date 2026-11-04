@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/rab-1",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "RAB-1",
+ "name": "Peavey RAB-1",
+ "description": "Dedicated ribbon microphone designed to bring vintage warm tones to studio recording.",
+ "category": "Microphones",
+ "class": "Studio Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 180,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/RAB-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "peavey",
+    "ribbon",
+    "figure-8",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2017,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

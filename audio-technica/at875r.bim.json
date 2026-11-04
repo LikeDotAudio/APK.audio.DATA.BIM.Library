@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at875r",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT875R",
+ "name": "Audio-Technica AT875R",
+ "description": "Ultra-compact short shotgun condenser microphone for video production and ENG.",
+ "category": "Microphones",
+ "class": "Short Line + Gradient Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://audio-technica.com/AT875R"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid/Lobar"
+   ],
+   "tags": [
+    "condenser",
+    "supercardioid/lobar"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb5-3",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB5-3",
+ "name": "Nemal PANEL-BB5-3",
+ "description": "1RU rack I/O panel with 14 RJ45 and 2 BNC bulkhead connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "RJ45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 14,
+   "labels": [
+    "RJ-1",
+    "RJ-2",
+    "RJ-3",
+    "RJ-4",
+    "RJ-5",
+    "RJ-6",
+    "RJ-7",
+    "RJ-8",
+    "RJ-9",
+    "RJ-10",
+    "RJ-11",
+    "RJ-12",
+    "RJ-13",
+    "RJ-14"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "BNC",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "BNC-1",
+    "BNC-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

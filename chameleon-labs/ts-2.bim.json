@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "chameleon-labs/ts-2",
+ "manufacturer": "Chameleon Labs",
+ "maker": "chameleon-labs",
+ "model": "TS-2",
+ "name": "Chameleon Labs TS-2",
+ "description": "The TS-2 is a large-diaphragm multipattern tube mic. Like its SDC brother (Chameleon’s TS-1), the TS-2 was designed by and named for Terry Setter , a faculty member of Evergreen State College and occasional writer for TapeOp. The mic’s one-inch capsule has two diaphragms; a switch on the power supply allows selection of an infinite number of polar patterns ranging from omni to figure-8. We have received conflicting data about the mic’s capsule, but based on its source we believe it to be a 34mm capsule with 27mm diaphragms. The diaphragm thickness is 3 microns. Like the TS-1, the TS-2 is manufactured in China, using locally-sourced parts — with the exception of a single “exotic” capacitor, used as the final decoupling cap before the transformer. Chameleon provides this capacitor to the Chinese factory. Also like the TS-1, the TS-2 includes an over-engineered tube power supply, designed by Terry Setter. Included: The TS-2 can be special ordered with a hand-selected tube (rather than the Chinese 12AT7). Chameleon Labs also offers “circuit changes to enhance [the mic’s] sonic character for discriminating users.” The Chameleon Labs TS-2 is also known as: TS2. Specifications Pickup Patterns Pads & Filters Omnidirectional                                              (17.8 mV/Pa; 20 - 20,000 Hz) Cardioid                                              (17.8 mV/Pa; 20 - 20,000 Hz) Bidirectional                                              (17.8 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 34mm Diaphragm gauge: 3 microns 160 Ohms (Low) Max SPL: 126 dB Self-noise: 18.5 dB(A) Weight Length Max Diameter Interface(s) 1361g (48.01oz) 171mm (6.73'') 76mm (2.99'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.361,
+  "depth_mm": 171,
+  "width_mm": 76
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00497/Chameleon-Labs/TS-2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Chameleon-Labs/TS-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "k67",
+    "center-terminated",
+    "condenser",
+    "12at7",
+    "variable-tube-voltage",
+    "dual-voice"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 126.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

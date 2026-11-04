@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/usb-nx2-remote-1g-w",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "USB-NX2-REMOTE-1G-W",
+ "name": "Crestron USB-NX2-REMOTE-1G-W",
+ "description": "USB over Ethernet Network Endpoint wall plate with routing, Remote endpoint, 1G, white. Enables connection of USB peripherals over a 1 Gb Ethernet network for extension and switching.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/hdl-smtv4k12g3",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "HDL-SMTV4K12G3",
+ "name": "Black Magic HDL-SMTV4K12G3",
+ "description": "6RU Ultra HD broadcast monitor with dual 12G‑SDI inputs and SMPTE‑2110 IP video inputs.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G‑SDI IN 1",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G‑SDI OUT 1",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G‑SDI IN 2",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G‑SDI OUT 2",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SMPTE‑2110 IP VIDEO",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "10G-A",
+    "10G-B"
+   ]
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

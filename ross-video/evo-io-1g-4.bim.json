@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/evo-io-1g-4",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "EVO-IO-1G-4",
+ "name": "Ross Video EVO-IO-1G-4",
+ "description": "Ross EVO 4x1G Ethernet Expansion module providing four 1 Gigabit RJ45 ports for control and management connectivity within EVO systems.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "ETH-1",
+    "ETH-2",
+    "ETH-3",
+    "ETH-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

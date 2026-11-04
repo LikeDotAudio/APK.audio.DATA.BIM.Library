@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/rm20-bidi-2h2s-b-hdbnc",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "RM20-BIDI-2H2S-B-HDBNC",
+ "name": "Cobalt Digital RM20-BIDI-2H2S-B-HDBNC",
+ "description": "20 Slot Frame Rear I/O Module (Standard Width) with two HDMI Inputs, two HDMI Outputs, two SDI Inputs and two SDI Outputs (SDI on HD-BNC).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-IN-1",
+    "HDMI-IN-2"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-OUT-1",
+    "HDMI-OUT-2"
+   ]
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

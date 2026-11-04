@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "phabrix/phsfp-rt30-1310",
+ "manufacturer": "Phabrix",
+ "maker": "phabrix",
+ "model": "PHSFP-RT30-1310",
+ "name": "Phabrix PHSFP-RT30-1310",
+ "description": "SFP optical transceiver module for 3G/HD/SD-SDI over singlemode fiber at 1310 nm; designed for PHABRIX instruments with SFP cages.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RX",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "TX 1310 nm",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

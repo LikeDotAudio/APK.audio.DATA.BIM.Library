@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/m3",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "M3",
+ "name": "RØDE M3",
+ "description": "Rode’s M3 is an electret condenser designed as a multipurpose mic for stage or studio use.\nIt has a permanently-polarized 19mm condenser capsule and a fixed cardioid pickup pattern.\nThe mic can be powered via phantom power (24-48V) or a 9V battery.\nAn unmarked switch on the mic body provides control over the high-pass filter (-12dB/octave @ 80Hz), which can be enabled or disabled; a third position on the switch will both power off the mic (when used on battery power) and mute the mic’s output (when on phantom power).\nThe mic has a 3-way pad (0, -10dB, -20dB); the switch is inside the microphone body. Unscrew the lower casing to access the switch, which can be toggled via a small screwdriver or the tip of a pen.\nThe M3 includes a rigid plastic “lunchbox” case, a mic clip (Rode p/n RM3) and a foam windscreen (p/n WSM3).\nThe mic’s standard 1 year warranty can be extended to 10 years by registering the product online.\nPermalink: RØDE M3 The mic was released in 2007. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (6.3 mV/Pa; 40 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm 200 Ohms (Low) Max SPL: 142 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 390g (13.76oz) 225mm (8.86'') 33mm (1.30'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (9V) Phantom voltage: 24-48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.39,
+  "depth_mm": 225,
+  "width_mm": 33
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00780/Rode/M3.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/M3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "end-address",
+    "condenser",
+    "hpf",
+    "battery-power",
+    "9v"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2007,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

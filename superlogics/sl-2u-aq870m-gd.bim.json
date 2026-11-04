@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlogics/sl-2u-aq870m-gd",
+ "manufacturer": "SuperLogics",
+ "maker": "superlogics",
+ "model": "SL-2U-AQ870M-GD",
+ "name": "SuperLogics SL-2U-AQ870M-GD",
+ "description": "2U rackmount PC featuring Intel Core Ultra 9 (24 cores), 64GB DDR5, 1TB PCIe 5.0 NVMe SSD, quad Gigabit Ethernet, 600W 80+ Gold PSU, Windows 11 Pro, Q870 chipset, long-life motherboard.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "LAN-1",
+    "LAN-2",
+    "LAN-3",
+    "LAN-4"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

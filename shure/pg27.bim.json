@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/pg27",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "PG27",
+ "name": "Shure PG27",
+ "description": "The PG27 is a low-cost, general-purpose studio or stage condenser microphone. It uses a center-terminated, large-diaphragm, true condenser capsule (externally biased) with a 6-micron, 27mm diaphragm (sputtered area 23.8mm). The capsule’s outside diameter is just under 35mm. Although described in the literature as having a “flat frequency response,” the published chart shows a pronounced dual presence peak, +4dB at 6kHz and +5dB at ~12kHz. At 22dBA, its self-noise is on the high range of comparable mics, making the PG27 best suited to loud sources. An onboard -20dB pad raises the mic’s max SPL to 154dB (1% THD), making the microphone suitable for nearly any source, including kick drums and brass instruments. (At the time of this writing, Shure’s website cites an incorrect value of 144dB SPL.) The mic includes a metal “ring mount” stand adapter and a zippered storage pouch. Optional accessories include the A32WS windscreen and A27SM “ShureLock” elastic shockmount. Shure’s PG-series microphones are manufactured in China to Shure’s strict specifications. The Shure PG27 is also known as: PG27-LC. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (8.9 mV/Pa; 20 - 20,000 Hz) Pad: -20dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 34.9mm Diaphragm gauge: 6 microns n/a Max SPL: 144 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 438g (15.45oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.438
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01157/Shure/PG27.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/PG27"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "surface-mount",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

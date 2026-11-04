@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "countryman-associates-inc/b3-lavalier",
+ "manufacturer": "Countryman Associates, Inc.",
+ "maker": "countryman-associates-inc",
+ "model": "B3 Lavalier",
+ "name": "Countryman Associates B3 Lavalier",
+ "description": "Waterproof miniature lavalier mic highly resistant to moisture, makeup, and sweat.",
+ "category": "Microphones",
+ "class": "Waterproof Subminiature Lavalier Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.002,
+  "depth_mm": 10,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "TA4F / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://countryman.com/B3-Lavalier"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "lavalier",
+    "subminiature",
+    "waterproof"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "impedance_ohm": 2000,
+   "max_spl_db": 150,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

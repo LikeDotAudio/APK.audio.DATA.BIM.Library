@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9910da-av",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9910DA-AV",
+ "name": "Cobalt Digital 9910DA-AV",
+ "description": "openGear analog composite video looping 1x8 distribution amplifier card with one 75Ω BNC input, passive loop-through, and eight 75Ω BNC outputs.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VIDEO IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LOOP",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "VIDEO OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://cobaltdigital.com/products/9910da-av/"
+   }
+  ],
+  "product_page": "https://cobaltdigital.com/products/9910da-av/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

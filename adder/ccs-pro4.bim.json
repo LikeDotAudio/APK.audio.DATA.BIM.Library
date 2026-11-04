@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/ccs-pro4",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "CCS-PRO4",
+ "name": "Adder CCS-PRO4",
+ "description": "Adder Command and Control Switch PRO 4-port. Enables control of up to four computers using a single keyboard and mouse with Free-Flow switching. Designed for command-and-control and multi-screen operator workflows.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HEADPHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "KEYBOARD",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MOUSE",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CPU",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "CPU-1",
+    "CPU-2",
+    "CPU-3",
+    "CPU-4"
+   ]
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

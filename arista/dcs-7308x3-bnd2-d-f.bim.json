@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7308x3-bnd2-d-f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7308X3-BND2-D-F",
+ "name": "Arista DCS-7308X3-BND2-D-F",
+ "description": "Arista 7308X3 chassis bundle including 7308X3 chassis, 4x 3kW power supplies, 4x 7300X3 fabric/fan modules, and 1x Supervisor2 with SSD; airflow Front-to-Rear (F-R).",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MGMT",
+   "block": "Card",
+   "card": "SUPERVISOR 2",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Card",
+   "card": "SUPERVISOR 2",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Card",
+   "card": "SUPERVISOR 2",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "POWER SUPPLY INLET",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "PS-1",
+    "PS-2",
+    "PS-3",
+    "PS-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.arista.com/en/products/7300x3-series"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.arista.com/assets/data/pdf/DS/Arista-7300X3-Datasheet.pdf"
+   },
+   {
+    "type": "Hardware Installation Guide",
+    "url": "https://www.arista.com/assets/data/pdf/UGD/Arista_7300X3_Series_UGD.pdf"
+   }
+  ],
+  "product_page": "https://www.arista.com/en/products/7300x3-series"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

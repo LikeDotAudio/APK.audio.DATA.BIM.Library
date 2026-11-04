@@ -1,0 +1,84 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8020-lseespresso",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8020.LSEEspresso",
+ "name": "Genelec 8020.LSEEspresso",
+ "description": "Producer Finish Espresso 5.1 system consisting of five 8020D active studio monitors and one 7050C active subwoofer with analog bass management.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "L",
+    "R",
+    "C",
+    "LS",
+    "RS",
+    "LFE"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 5,
+   "labels": [
+    "L",
+    "R",
+    "C",
+    "LS",
+    "RS"
+   ]
+  },
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 5,
+   "labels": [
+    "INPUT-1",
+    "INPUT-2",
+    "INPUT-3",
+    "INPUT-4",
+    "INPUT-5"
+   ]
+  },
+  {
+   "group": "MAINS INPUT (7050C)",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT (8020D)",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 5,
+   "labels": [
+    "MON-1-MAINS",
+    "MON-2-MAINS",
+    "MON-3-MAINS",
+    "MON-4-MAINS",
+    "MON-5-MAINS"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

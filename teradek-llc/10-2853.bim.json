@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "teradek-llc/10-2853",
+ "manufacturer": "Teradek, LLC",
+ "maker": "teradek-llc",
+ "model": "10-2853",
+ "name": "Teradek, LLC 10-2853",
+ "description": "4K 10-bit HEVC/AVC 12G-SDI Encoder Card for Teradek Prism rack systems.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

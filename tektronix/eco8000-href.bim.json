@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/eco8000-href",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "ECO8000 HREF",
+ "name": "Tektronix ECO8000 HREF",
+ "description": "Tektronix ECO8000 with HREF module adding 3 high-bandwidth BNC channels that accept 3G-SDI, HD-SDI, SD-SDI, black burst, HD tri-level sync, AES/DARS, and word clock reference signals.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HREF",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 3,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.tek.com/en/document/datasheet/spg8000a-and-eco8000-reference-switching-and-monitoring"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

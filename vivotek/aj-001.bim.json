@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vivotek/aj-001",
+ "manufacturer": "Vivotek",
+ "maker": "vivotek",
+ "model": "AJ-001",
+ "name": "Vivotek AJ-001",
+ "description": "USB joystick camera controller for PTZ operation with VIVOTEK software and systems.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.vivotek.com/aj-001"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

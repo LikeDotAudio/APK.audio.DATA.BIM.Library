@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mojave-audio/ma-100",
+ "manufacturer": "Mojave Audio",
+ "maker": "mojave-audio",
+ "model": "MA-100",
+ "name": "Mojave Audio MA-100",
+ "description": "Designed by David Royer, the MA-100 is a small diaphragm, tube condenser microphone with interchangeable cardioid and omnidirectional capsules. The MA-100 began life as a tube mod for the MXL 603 / ADK A-51SC; both are small-diaphragm FET condenser mics with decent capsules. David Royer published a tube mod for the ADK mic in Tape Op Magazine (see PDF here ). The concept of a cathode-follower tube SDC mod kit morphed into a commercial microphone with the advent of Mojave Audio. Its “cathode follower” design allows use on high-SPL instruments such as drums and guitar amplifiers, as well as the more common applications of a small diaphragm condenser. It also allows the output transformer to be located in the power supply rather than within the mic body itself. High-end components include: The MA-100 power supply can be set for either 115v or 230v via an external switch. Each MA-100 microphone, power supply and cable set is burned in for 24 hours, carefully tested and evaluated, then packaged in its protective case. The frequency response plot of the Cardioid capsule reveals a ~6dB boost around 5.5kHz. Coupled with the mic’s ability to withstand high SPL, this prompts Mojave Audio staff to describe the MA-100 as an “SM57 on steroids.” The mic can be used on snare drums and guitar cabinets, much like the SM57. On other sources, the strong high-mid boost from the Cardioid capsule colors the sound in ways that are not always flattering. David Royer recommends the Omni capsule, which has a flatter, broader presence boost, for recordings where a more neutral sound is required. The Mojave Audio MA-100 is also known as: MA100. Specifications Compatible Capsules Mojave Audio MA100 Cardioid 20.5mm Cardioid capsule Sensitivity: 14.1 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.181,
+  "depth_mm": 140,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00429/Mojave-Audio/MA-100.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mojave-Audio/MA-100"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "tube",
+    "pencil-mic",
+    "detachable-capsule",
+    "5840",
+    "transformer-coupled",
+    "condenser",
+    "jensen",
+    "cathode-follower"
+   ],
+   "form_factor": "pencil",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

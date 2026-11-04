@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/pwr-c6-600wac-2",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "PWR-C6-600WAC/2",
+ "name": "Cisco PWR-C6-600WAC/2",
+ "description": "600W AC Config 6 Power Supply module (secondary) for Cisco Catalyst 6000/6500 series chassis.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Catalyst 6500 Hardware Installation Guide – Power Supplies",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst6500/hardware/Chassis/Hardware_Installation/Guide/ps.html"
+   },
+   {
+    "type": "Catalyst 6500 Series Switches – Installation Guides (Index)",
+    "url": "https://www.cisco.com/c/en/us/support/switches/catalyst-6500-series-switches/products-installation-guides-list.html"
+   }
+  ],
+  "product_page": "https://www.router-switch.com/pwr-c6-600wac-2-p-4129.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

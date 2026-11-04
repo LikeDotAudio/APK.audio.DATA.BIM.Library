@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/sfp-catx-rj45",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "SFP-CATX-RJ45",
+ "name": "Adder SFP-CATX-RJ45",
+ "description": "1000BASE-T copper SFP transceiver module with RJ45 interface for Gigabit Ethernet over Category cabling.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ45 1000BASE-T",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/bp4002",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "BP4002",
+ "name": "Audio-Technica BP4002",
+ "description": "The BP4002 is an omnidirectional dynamic microphone, intended primarily for handheld broadcast/ENG use.\nThe mic’s long shaft was designed to accommodate media-company identification flags.\nThe mic’s polar pattern is nominally omnidirectional below 1kHz, narrowing progessively at higher frequencies — e.g. at 5kHz, the response is -5dB at 0°/90° and -10dB at 180°\nThe BP4002 ships with a foam windscreen, vinyl carrying case, soft protective pouch, and a stand clamp.\nA lookalike mic with a Cardioid polar pattern is also available; see the BP4001. Permalink: Audio-Technica BP4002 The mic was released in 2010. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (1.5 mV/Pa; 80 - 20,000 Hz) Coil Diameter Impedance SPL/Noise n/a 300 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 276g (9.74oz) 241mm (9.49'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Omnidirectional Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.276,
+  "depth_mm": 241
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01096/Audio-Technica/BP4002.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/BP4002"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-accessories-inc/aud-1988",
+ "manufacturer": "Audio Accessories",
+ "maker": "audio-accessories-inc",
+ "model": "AUD-1988",
+ "name": "Audio Accessories AUD-1988",
+ "description": "48-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Audio Accessories",
+   "type": "Termination Panel",
+   "portCount": 48,
+   "portPitchMm": 17.53,
+   "labelWindowHeightMm": 10.67,
+   "stripWidthMm": 430.0,
+   "datumMm": 8.77,
+   "retaining": "slide_in",
+   "index": 1988
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

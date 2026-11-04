@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/sbacus30",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "SBACUS30",
+ "name": "Sony SBACUS30",
+ "description": "SxS Memory Card USB 3.0 Reader/Writer. Single-slot bus-powered external reader for Sony SxS cards via SuperSpeed USB 3.0.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SxS",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB 3.0",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "U3B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://pro.sony/en/products/sxs-memory-card-readers/sbac-us30"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1066244-REG/sony_sbac_us30_sxs_memory_card_reader.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

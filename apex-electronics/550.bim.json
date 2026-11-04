@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/550",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "550",
+ "name": "Apex Electronics 550",
+ "description": "The Apex550 is a large-diaphragm FET condenser with a transformerless output. The mic has a large-diaphragm capsule that appears to be a standard K67 type, and a switchable pad (-10dB) and high-pass filter.\nThe mic ships with its proprietary shockmount, a foam windscreen, and a flightcase. Permalink: Apex Electronics Apex550 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (21 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 35mm 200 Ohms (Low) Max SPL: 145 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 494g (17.43oz) 160mm (6.30'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.494,
+  "depth_mm": 160,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01633/Apex-Electronics/Apex550.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/Apex550"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "center-terminated",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "countryman-associates-inc/e6-earset",
+ "manufacturer": "Countryman Associates, Inc.",
+ "maker": "countryman-associates-inc",
+ "model": "E6 Earset",
+ "name": "Countryman Associates E6 Earset",
+ "description": "Industry standard spring-steel earset microphone offering invisible appearance and pristine audio clarity for theater and broadcast.",
+ "category": "Microphones",
+ "class": "Subminiature Omnidirectional Earset Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.002,
+  "depth_mm": 15,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "TA4F / 3.5mm / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://countryman.com/E6-Earset"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "earset",
+    "headset",
+    "theater",
+    "broadcast"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1998,
+   "impedance_ohm": 2000,
+   "max_spl_db": 140,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt1000",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT1000",
+ "name": "RØDE NT1000",
+ "description": "The NT1000 is a fixed-cardioid, large-diaphragm FET condenser, described by some as the solid-state version of the NTK tube mic.\nThe 1'' capsule, known as the HF2, is an edge-terminated, true condenser (externally-biased) design. It has one metallized diaphragm. The rear half of the capsule is a drilled metal plate that serves as an acoustic delay network to create the capsule’s Cardioid polar pattern. The same capsule can be found in the NTK.\nThe capsule is mounted in a rubber harness that serves to provide some isolation from mechanical vibration.\nThe mic’s amplifier circuit is built using a mix of through-hole and surface-mount components: at least one capacitor is a through-hole film type, and several others are electrolytics. The output circuitry is transformerless.\nBuilt of a heavy-duty cast metal satin nickel body, the NT1000 incorporates a high-strength, heat-treated mesh head, and comes supplied in a zip pouch with a stand mount.\nPermalink: RØDE NT1000 The mic was released in 2001. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm 100 Ohms (Low) Max SPL: 140 dB Self-noise: 6.0 dB(A) Weight Length Max Diameter Interface(s) 682g (24.06oz) 209mm (8.23'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24, 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.682,
+  "depth_mm": 209,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00349/Rode/NT1000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT1000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "externally-polarized",
+    "hf2",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2001,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

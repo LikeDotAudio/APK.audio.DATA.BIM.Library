@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "monoprice/5308",
+ "manufacturer": "Monoprice",
+ "maker": "monoprice",
+ "model": "5308",
+ "name": "Monoprice 5308",
+ "description": "Passive power cord splitter cable with one NEMA 5-15P plug to two NEMA 5-15R receptacles. 16AWG conductors, 13A rated, 3-prong, black, 1.2 ft length.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15P",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-15R",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "5-15R-1",
+    "5-15R-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

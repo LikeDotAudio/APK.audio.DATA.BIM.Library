@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "eeg/henc-og1285-o-01g",
+ "manufacturer": "EEG",
+ "maker": "eeg",
+ "model": "HENC-OG1285-O-01G",
+ "name": "EEG HENC-OG1285-O-01G",
+ "description": "EEG OpenGear VANC Data Monitor card for SDI video within openGear frames.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/alpr110t-hm",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "ALPR110T-HM",
+ "name": "Adder ALPR110T-HM",
+ "description": "KVM over IP transmitter endpoint for HDMI sources in the ADDERLink Portal R110 system.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

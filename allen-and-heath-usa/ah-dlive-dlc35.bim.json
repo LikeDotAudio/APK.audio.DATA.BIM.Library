@@ -1,0 +1,184 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-dlive-dlc35",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-DLIVE-DLC35",
+ "name": "Allen & Heath USA AH-DLIVE-DLC35",
+ "description": "Allen & Heath dLive C3500 control surface featuring 24 motorized faders, dual 12-inch capacitive touchscreens, local analog and AES3 I/O, GigaACE MixRack link, dual control network ports, and dual modular I/O Port slots.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS M",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NETWORK-1",
+    "NETWORK-2"
+   ]
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "GIGAACE (MIXRACK LINK)",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "GIGAACE-PRIMARY",
+    "GIGAACE-SECONDARY"
+   ]
+  },
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "MIC-1",
+    "MIC-2",
+    "MIC-3",
+    "MIC-4",
+    "MIC-5",
+    "MIC-6",
+    "MIC-7",
+    "MIC-8"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "AES IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AESIN-1",
+    "AESIN-2"
+   ]
+  },
+  {
+   "group": "AES OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AESOUT-1",
+    "AESOUT-2"
+   ]
+  },
+  {
+   "group": "MIDI IN",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "DIN5S",
+   "domain": "midi",
+   "count": 1
+  },
+  {
+   "group": "MIDI OUT",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "DIN5S",
+   "domain": "midi",
+   "count": 1
+  },
+  {
+   "group": "FOOTSWITCH 1",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "FOOTSWITCH 2",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.allen-heath.com/dlive/c3500/"
+   },
+   {
+    "type": "dLive Reference Guide",
+    "url": "https://www.allen-heath.com/media/dLive-Reference-Guide.pdf"
+   },
+   {
+    "type": "dLive C Class Surfaces Datasheet",
+    "url": "https://www.allen-heath.com/media/dLive-C-Class-Surfaces-Data-Sheet.pdf"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/dlive/c3500/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

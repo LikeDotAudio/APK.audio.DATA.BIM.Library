@@ -1,0 +1,129 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swatemscn2-1me2-hd",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWATEMSCN2/1ME2/HD",
+ "name": "Black Magic SWATEMSCN2/1ME2/HD",
+ "description": "2 M/E 3G‑SDI live production switcher for HD workflows up to 1080p with extensive SDI I/O, dedicated multiview, genlock reference, and network control.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 20,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12",
+    "IN-13",
+    "IN-14",
+    "IN-15",
+    "IN-16",
+    "IN-17",
+    "IN-18",
+    "IN-19",
+    "IN-20"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 12,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12"
+   ]
+  },
+  {
+   "group": "MULTIVIEW",
+   "block": "Mv",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "MV-1",
+    "MV-2"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "MADI IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Madi",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

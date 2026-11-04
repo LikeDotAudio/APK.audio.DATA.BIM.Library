@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "listen-technologies/lw-110-02-01",
+ "manufacturer": "Listen Technologies",
+ "maker": "listen-technologies",
+ "model": "LW-110-02-01",
+ "name": "Listen Technologies LW-110-02-01",
+ "description": "Listen Technologies ListenWIFI server with integrated Wi‑Fi access point for streaming 2 audio channels to mobile devices.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AUDIO-L",
+    "AUDIO-R"
+   ]
+  },
+  {
+   "group": "OPTICAL IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "TOSLINK",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "ANT",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "SMA",
+   "domain": "rf",
+   "count": 2,
+   "labels": [
+    "ANT-1",
+    "ANT-2"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

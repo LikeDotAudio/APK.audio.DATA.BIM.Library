@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-m-dl-dante128-a",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-M-DL-DANTE128-A",
+ "name": "Allen & Heath USA AH-M-DL-DANTE128-A",
+ "description": "Dante 128x128 networking card for Allen & Heath dLive I/O Port; AES67 compatible; Dante Domain Manager (DDM) ready; supports 96kHz/48kHz operation.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.allen-heath.com/media/M-DL-DANTE64-128_UserGuide.pdf"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/dlive/io/m-dl-dante-128/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

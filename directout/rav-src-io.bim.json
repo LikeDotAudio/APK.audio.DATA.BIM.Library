@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/rav-src-io",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "RAV.SRC.IO",
+ "name": "DirectOut RAV.SRC.IO",
+ "description": "128ch RAVENNA / ST 2110-30/31 AoIP I/O module with onboard sample rate conversion for DirectOut PRODIGY series.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RAVENNA / AES67",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

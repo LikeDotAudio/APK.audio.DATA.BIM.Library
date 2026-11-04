@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tnc-audio/acm-200",
+ "manufacturer": "TNC Audio",
+ "maker": "tnc-audio",
+ "model": "ACM-200",
+ "name": "TNC Audio ACM-200",
+ "description": "The ACM-200 is a phantom-powered dual-ribbon microphone, most likely manufactured by ShuaiYin (see their model SYFR-1).\nFew specs are available at this time. (If you own one, feel free to send me the mic’s dimensions, weight, ribbon motor measurements, photos, etc.) The TNC Audio ACM-200 is also known as: ACM200. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (31 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 50 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00633/TnC-Audio/ACM-200.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/TnC-Audio/ACM-200"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "dual-ribbon",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

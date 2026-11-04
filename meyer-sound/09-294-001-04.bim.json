@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-294-001-04",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.294.001.04",
+ "name": "Meyer Sound 09.294.001.04",
+ "description": "Self-powered point-source loudspeaker in the ULTRA series with balanced analog XLR audio I/O and AC powerCON connectivity. This variant is the US region, 70° coverage, standard hardware, 3-pin XLR audio version.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC THRU",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

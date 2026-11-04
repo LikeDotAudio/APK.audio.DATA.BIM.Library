@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stellar-sounds/cm-4",
+ "manufacturer": "Stellar Sounds",
+ "maker": "stellar-sounds",
+ "model": "CM-4",
+ "name": "Stellar Sounds CM-4",
+ "description": "The CM-4 was an early multipattern tube microphone from Stellar Sounds. Based on a Chinese bottle-style body, the mic was a three-pattern, large-diaphragm condenser with a transformer-coupled output.\nThe tube amplifier circuit was based on the 6J1 vacuum tube, described as “specially selected.” The 6J1 is a pentode, manufactured in China, is equivalent to the EF95 and 6AK5.\nA switch on the front of the microphone body allowed selection of Cardioid, Omnidirectional, or Figure-8 polar patterns. Two switches on the rear optionally enable a high-pass filter or a -10dB pad.\nPhoto credit: Sacha Müller Permalink: Stellar Sounds CM-4 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 34mm 200 Ohms (Low) Max SPL: 148 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a 233mm (9.17'') 65mm (2.56'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 233,
+  "width_mm": 65
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01233/Stellar/CM-4.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Stellar/CM-4"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "6j1",
+    "center-terminated",
+    "condenser",
+    "yoke-mount",
+    "bottle",
+    "ef95",
+    "6ak5",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

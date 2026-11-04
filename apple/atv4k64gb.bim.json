@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/atv4k64gb",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "ATV4K64GB",
+ "name": "Apple ATV4K64GB",
+ "description": "Apple TV 4K (64GB) streaming media player with HDMI video/audio output, Gigabit Ethernet (2nd gen), Wi‑Fi, and built-in IR receiver.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 98,
+  "height_mm": 35,
+  "depth_mm": 98,
+  "weight_kg": 0.208
+ },
+ "ports": [
+  {
+   "group": "Ethernet",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (tvOS)",
+    "url": "https://support.apple.com/guide/tv/welcome/tvos"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.apple.com/apple-tv-4k/"
+   }
+  ],
+  "product_page": "https://www.apple.com/apple-tv-4k/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

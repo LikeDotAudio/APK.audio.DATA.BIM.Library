@@ -1,0 +1,70 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-roi-sdi",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-ROI-SDI",
+ "name": "AJA OG-ROI-SDI",
+ "description": "AJA openGear ROI scan converter card providing Region of Interest scaling from SDI input to 3G-SDI and HDMI outputs, with DashBoard control support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI KEY OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/og-roi-sdi"
+   },
+   {
+    "type": "DashBoard (Control Software)",
+    "url": "https://www.rossvideo.com/support/software/dashboard/"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/og-roi-sdi"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

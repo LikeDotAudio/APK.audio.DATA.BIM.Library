@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clockaudio/crm209",
+ "manufacturer": "Clockaudio",
+ "maker": "clockaudio",
+ "model": "CRM209",
+ "name": "Clockaudio CRM209",
+ "description": "Retractable through-table boundary microphone for boardrooms and conference tables.",
+ "category": "Microphones",
+ "class": "Boundary Through-Table Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.18,
+  "depth_mm": 75,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://clockaudio.com/CRM209"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "boundary",
+    "installation",
+    "table",
+    "conferencing"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "impedance_ohm": 200,
+   "max_spl_db": 125,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

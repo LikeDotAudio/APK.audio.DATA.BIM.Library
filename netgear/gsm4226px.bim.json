@@ -1,0 +1,93 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "netgear/gsm4226px",
+ "manufacturer": "Netgear",
+ "maker": "netgear",
+ "model": "GSM4226PX",
+ "name": "Netgear M4250-24G2F PoE+",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "Ports 1-8 1G PoE+ (30W)",
+   "terminal": "POE_P1_8",
+   "side": "connection",
+   "connector": "EtherCON",
+   "signal": "Gigabit PoE+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Ports 9-16 1G PoE+ (30W)",
+   "terminal": "POE_P9_16",
+   "side": "connection",
+   "connector": "EtherCON",
+   "signal": "Gigabit PoE+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Ports 17-24 1G PoE+ (30W)",
+   "terminal": "POE_P17_24",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Gigabit PoE+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "SFP+ 10G Uplink 25",
+   "terminal": "UPLINK_SFP_25",
+   "side": "connection",
+   "connector": "OpticalCON",
+   "signal": "10GbE SFP+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "SFP+ 10G Uplink 26",
+   "terminal": "UPLINK_SFP_26",
+   "side": "connection",
+   "connector": "OpticalCON",
+   "signal": "10GbE SFP+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "OOBM Mgmt Gigabit",
+   "terminal": "OOBM_MGMT",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Gigabit PoE+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Console USB-C / RJ45",
+   "terminal": "CONSOLE_USB",
+   "side": "connection",
+   "connector": "USB-C",
+   "signal": "RS-232 / 422",
+   "count": 1,
+   "domain": "usb"
+  },
+  {
+   "group": "AC Mains 100-240V 400W",
+   "terminal": "AC_POWER_IEC",
+   "side": "input",
+   "connector": "IEC",
+   "signal": "AC Mains 120/240V",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy"
+ ]
+}

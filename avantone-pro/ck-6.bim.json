@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "avantone-pro/ck-6",
+ "manufacturer": "Avantone Pro",
+ "maker": "avantone-pro",
+ "model": "CK-6",
+ "name": "Avantone Pro CK-6",
+ "description": "The CK-6 is an inexpensive large-diaphragm FET condenser microphone. It has a fixed-cardioid, 32mm capsule (27mm active diaphragm diameter). The CK6 capsule is a standard 32mm K67 type, with only the front diaphragm metallized (as is common on Cardioid microphones). Switches on the mic body provide a -10dB pad and a high-pass filter (a 6dB/octave roll-off below 80Hz). The stated frequency range is 35 - 20,000 Hz, but the included frequency plot shows a -3dB point around 45Hz. The output circuit is transformerless. It is a common Chinese copy of the Schoeps transformerless design. The CK6 is a strong DIY modification candidate. The two most useful modifications would be to raise the capsule polarization voltage, which on the sample mic we inspected was 47VDC, and to change the capsule — the latter being the most significant, and most audible opportunity. See the sidebar for replacement capsule options. The mic ships with an elastic shockmount, a padded wooden storage box, and an aluminum flight case. The Avantone Pro CK-6 is also known as: CK6. The mic was released in 2006. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (45 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 136 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 400g (14.11oz) 155mm (6.10'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.4,
+  "depth_mm": 155,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00710/Avant/CK-6.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Avant/CK-6"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 136.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

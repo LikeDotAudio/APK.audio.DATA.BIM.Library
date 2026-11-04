@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "densitron/ids-r7",
+ "manufacturer": "Densitron",
+ "maker": "densitron",
+ "model": "IDS-R7",
+ "name": "Densitron IDS-R7",
+ "description": "REMORA 7: Enhanced graphics display processor unit c/w IDS client software, external DC PSU and mounting plate.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/qio-psu",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "QIO-PSU",
+ "name": "QSC QIO-PSU",
+ "description": "Power supply accessory for Q-SYS QIO series. Provides external power for up to four QIO units.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "24 VDC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "24V-OUT-1",
+    "24V-OUT-2",
+    "24V-OUT-3",
+    "24V-OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

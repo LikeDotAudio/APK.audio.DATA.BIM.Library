@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/tri-0731",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "TRI-0731",
+ "name": "Tripp Lite TRI-0731",
+ "description": "24-point bantam patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Tripp Lite",
+   "type": "Bantam",
+   "portCount": 24,
+   "portPitchMm": 14.22,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 51.47,
+   "retaining": "direct_adhesive",
+   "index": 731
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

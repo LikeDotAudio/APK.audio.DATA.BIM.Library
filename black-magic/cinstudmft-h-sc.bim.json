@@ -1,0 +1,99 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/cinstudmft-h-sc",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CINSTUDMFT/H/SC",
+ "name": "Black Magic CINSTUDMFT/H/SC",
+ "description": "Rack-mount studio camera converter providing single-cable 10G Ethernet link with power, 12G‑SDI camera/program I/O, analog audio breakout, talkback and tally integration for Blackmagic Studio Camera systems.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10G ETHERNET",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI CAMERA OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "CAM-OUT-1",
+    "CAM-OUT-2"
+   ]
+  },
+  {
+   "group": "12G-SDI PROGRAM IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "PGM-IN-1",
+    "PGM-IN-2"
+   ]
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "A-IN-1",
+    "A-IN-2"
+   ]
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "A-OUT-1",
+    "A-OUT-2"
+   ]
+  },
+  {
+   "group": "HEADPHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS M",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicStudioConverterManual.pdf"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/blackmagicstudio/blackmagicstudioconverter"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

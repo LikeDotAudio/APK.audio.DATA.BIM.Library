@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "switchcraft/swi-0198",
+ "manufacturer": "Switchcraft",
+ "maker": "switchcraft",
+ "model": "SWI-0198",
+ "name": "Switchcraft SWI-0198",
+ "description": "96-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Switchcraft",
+   "type": "Termination Panel",
+   "portCount": 96,
+   "portPitchMm": 8.13,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 4.07,
+   "retaining": "slide_in",
+   "index": 198
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

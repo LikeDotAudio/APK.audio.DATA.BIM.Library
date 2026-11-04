@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bittree/bit-0980",
+ "manufacturer": "Bittree",
+ "maker": "bittree",
+ "model": "BIT-0980",
+ "name": "Bittree BIT-0980",
+ "description": "96-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Bittree",
+   "type": "Data",
+   "portCount": 96,
+   "portPitchMm": 9.4,
+   "labelWindowHeightMm": 8.13,
+   "stripWidthMm": 430.0,
+   "datumMm": 4.7,
+   "retaining": "slide_in",
+   "index": 980
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/hdl-multip3g-04hd",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "HDL-MULTIP3G/04HD",
+ "name": "Black Magic HDL-MULTIP3G/04HD",
+ "description": "Compact 4-input 3G‑SDI multiviewer with simultaneous SDI and HDMI outputs. Supports HD/SD formats up to 1080p60, with reference input and Ethernet control.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI IN 1",
+    "SDI IN 2",
+    "SDI IN 3",
+    "SDI IN 4"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "12V IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

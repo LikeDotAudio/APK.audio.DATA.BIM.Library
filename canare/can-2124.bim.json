@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canare/can-2124",
+ "manufacturer": "Canare",
+ "maker": "canare",
+ "model": "CAN-2124",
+ "name": "Canare CAN-2124",
+ "description": "24-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canare",
+   "type": "Jack",
+   "portCount": 24,
+   "portPitchMm": 12.7,
+   "labelWindowHeightMm": 7.87,
+   "stripWidthMm": 430.0,
+   "datumMm": 68.95,
+   "retaining": "direct_adhesive",
+   "index": 2124
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

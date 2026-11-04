@@ -1,0 +1,71 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/hd-rxc-4kz-101-1g-b",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "HD-RXC-4KZ-101-1G-B",
+ "name": "Crestron HD-RXC-4KZ-101-1G-B",
+ "description": "DM Lite 4K60 4:4:4 receiver wall plate for HDMI, RS‑232, and IR signal extension over CATx. 1‑gang Decora-style, black finish. Pairs with compatible Crestron DM Lite 4KZ transmitters.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "TX",
+    "RX",
+    "G"
+   ]
+  },
+  {
+   "group": "IR OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "IR",
+    "G"
+   ]
+  },
+  {
+   "group": "DM LITE",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "24V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1,
+   "labels": [
+    "24V",
+    "G"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

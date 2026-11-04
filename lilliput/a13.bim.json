@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lilliput/a13",
+ "manufacturer": "Lilliput",
+ "maker": "lilliput",
+ "model": "A13",
+ "name": "Lilliput A13",
+ "description": "13.3\" 4K HDMI/3G-SDI OLED Broadcast Monitor",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

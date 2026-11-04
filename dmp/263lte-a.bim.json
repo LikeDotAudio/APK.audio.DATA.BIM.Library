@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dmp/263lte-a",
+ "manufacturer": "DMP",
+ "maker": "dmp",
+ "model": "263LTE-A",
+ "name": "DMP 263LTE-A",
+ "description": "LTE Cellular Communicator module for DMP control panels (AT&T). Provides cellular signaling for alarm communication via the AT&T LTE network.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ANTENNA",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "SMA",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "traka/kd-9-00015",
+ "manufacturer": "Traka",
+ "maker": "traka",
+ "model": "KD-9-00015",
+ "name": "Traka KD-9-00015",
+ "description": "Touch Pro L key management cabinet with 180 locking iFob positions and capacitive touchscreen, configured for Microsoft integration.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

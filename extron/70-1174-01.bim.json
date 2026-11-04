@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1174-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1174-01",
+ "name": "Extron 70-1174-01",
+ "description": "12 VDC, 1.5 A external power supply with captive screw (Euroblock) output for Extron devices.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 12,
+  "current_a": 1.5
+ },
+ "ports": [
+  {
+   "group": "AC INPUT 100–240V~ 50/60Hz",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT 12 V 1.5 A (CAPTIVE SCREW)",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1,
+   "labels": [
+    "12V",
+    "GND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

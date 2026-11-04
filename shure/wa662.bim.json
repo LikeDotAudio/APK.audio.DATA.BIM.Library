@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/wa662",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "WA662",
+ "name": "Shure WA662",
+ "description": "In-Line Dual Bodypack Mute Switch for Shure wireless systems. Provides a user-operated mute that simultaneously affects two connected bodypack transmitters when used inline with a lavalier microphone.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "PACK A",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "PACK B",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/ravenna-aes67-ext-board",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "RAVENNA/AES67 EXT.BOARD",
+ "name": "DirectOut RAVENNA/AES67 EXT.BOARD",
+ "description": "128-channel RAVENNA/AES67/SMPTE ST 2110-30/31 audio-over-IP option board for compatible DirectOut devices.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RAVENNA/AES67",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

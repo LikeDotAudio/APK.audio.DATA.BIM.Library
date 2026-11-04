@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mwr63ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MWR63LL/A",
+ "name": "Apple MWR63LL/A",
+ "description": "11-inch iPad Pro (M4) Wi‑Fi-only tablet with nano‑texture glass and 1TB storage in Space Black. Features a Thunderbolt/USB 4 (USB‑C) port and Smart Connector for Magic Keyboard.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 178.5,
+  "height_mm": 247.6,
+  "depth_mm": 5.3,
+  "weight_kg": 0.444
+ },
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Smart Connector",
+   "block": "Front Panel",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C CHARGE",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (iPadOS)",
+    "url": "https://support.apple.com/guide/ipad/welcome/ipados"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.apple.com/ipad-pro/specs/"
+   },
+   {
+    "type": "Legal & Safety",
+    "url": "https://support.apple.com/manuals/ipad"
+   }
+  ],
+  "product_page": "https://www.apple.com/ipad-pro/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

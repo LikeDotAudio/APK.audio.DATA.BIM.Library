@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multidyne/sb2-12g-tx-13-st",
+ "manufacturer": "Multidyne",
+ "maker": "multidyne",
+ "model": "SB2-12G-TX-13-ST",
+ "name": "Multidyne SB2-12G-TX-13-ST",
+ "description": "SilverBullet 2 – 12G-SDI video fiber optic transmitter, 1310 nm, regular power (wide band), ST connector.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT (ST)",
+   "block": "Video",
+   "side": "output",
+   "connector": "STS-S",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.multidyne.com/product/silverbullet-2"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

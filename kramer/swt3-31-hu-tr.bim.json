@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "kramer/swt3-31-hu-tr",
+ "manufacturer": "Kramer",
+ "maker": "kramer",
+ "model": "SWT3-31-HU-TR",
+ "name": "Kramer SWT3-31-HU-TR",
+ "description": "3x1 4K60 USB-C/HDMI Switcher Extender",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-IN-1",
+    "HDMI-IN-2"
+   ]
+  },
+  {
+   "group": "USB-C IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDBT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.kramerav.com/product/SWT3-31-HU-TR"
+   }
+  ],
+  "product_page": "https://www.kramerav.com/product/SWT3-31-HU-TR"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

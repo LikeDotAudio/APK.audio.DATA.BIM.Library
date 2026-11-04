@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rf-venue/dfinb",
+ "manufacturer": "RF VENUE",
+ "maker": "rf-venue",
+ "model": "DFINB",
+ "name": "RF VENUE DFINB",
+ "description": "Passive cross‑polarized diversity receiving antenna for UHF wireless microphone systems (black finish). Provides two separate RF outputs for diversity receiver inputs; 50 Ω BNC sockets.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "A",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "B",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

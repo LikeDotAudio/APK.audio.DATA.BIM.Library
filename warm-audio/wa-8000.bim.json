@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "warm-audio/wa-8000",
+ "manufacturer": "Warm Audio",
+ "maker": "warm-audio",
+ "model": "WA-8000",
+ "name": "Warm Audio WA-8000",
+ "description": "Tube condenser microphone inspired by the classic Sony C-800G, featuring custom K-67 style capsule and NOS 6AU6 tube.",
+ "category": "Microphones",
+ "class": "Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.2,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "7-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Warm Audio/WA-8000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2021,
+   "impedance_ohm": 100,
+   "max_spl_db": 131,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

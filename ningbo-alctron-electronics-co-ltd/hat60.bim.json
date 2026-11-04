@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ningbo-alctron-electronics-co-ltd/hat60",
+ "manufacturer": "Ningbo Alctron Electronics Co., Ltd.",
+ "maker": "ningbo-alctron-electronics-co-ltd",
+ "model": "HAT60",
+ "name": "Ningbo Alctron Electronics Co., Ltd. HAT60",
+ "description": "The HAT60 is a large-diaphragm multipattern tube condenser mic.\nThe mic’s circuit incorporates a 6J1B tube. The dual-diaphragm capsule provides three pickup patterns (omni, cardioid, figure-of-8) that can be selected via a switch on the front of the microphone body.\nCAD’s lookalike mic, the Trion 8000, has a reputation for being easy to modify, and that seems applicable here. Note that the Trion 8000 uses a different tube, the 6J1 (different from the 6J1B). The Ningbo Alctron Electronics Co., Ltd. HAT60 is also known as: HAT-60, HST60, HST-60. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 134 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://recordinghacks.com/microphones/Alctron/HAT60"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "condenser",
+    "6j1b"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

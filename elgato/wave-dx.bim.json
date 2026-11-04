@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elgato/wave-dx",
+ "manufacturer": "Elgato",
+ "maker": "elgato",
+ "model": "Wave DX",
+ "name": "Elgato Wave DX",
+ "description": "The Elgato Wave DX is a speech-tuned dynamic XLR microphone engineered in collaboration with Lewitt for streaming and broadcasting.",
+ "category": "Microphones",
+ "class": "Dynamic Broadcast XLR Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.42,
+  "depth_mm": 146,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Elgato/Wave DX"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2022,
+   "impedance_ohm": 300,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

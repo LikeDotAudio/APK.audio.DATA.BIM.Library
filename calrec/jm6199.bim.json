@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "calrec/jm6199",
+ "manufacturer": "Calrec",
+ "maker": "calrec",
+ "model": "JM6199",
+ "name": "Calrec JM6199",
+ "description": "1 MADI Port Module",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI IN",
+   "block": "Card",
+   "card": "1 MADI Port Module",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Card",
+   "card": "1 MADI Port Module",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

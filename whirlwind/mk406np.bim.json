@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/mk406np",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "MK406NP",
+ "name": "Whirlwind MK406NP",
+ "description": "MK4-series microphone cable, 6 ft length, Accusonic+2, XLR female to XLR male, NP (no packaging).",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XLRF",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "XLRM",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/ntg-1",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NTG-1",
+ "name": "RØDE NTG-1",
+ "description": "The NTG-1 is a phantom-powered shotgun mic.\nIt is a low-noise, lightweight microphone intended for mounting directly to video cameras (with optional accessories) or a Boom pole.\nThe NTG-1 comes with a mount and foam windshield.\nShould you need a mic with battery power, see Rode’s NTG-2, which is otherwise the same as the NTG-1.\nBoth the NTG-1 and NTG-2 share a capsule design with the VideoMic. The RØDE NTG-1 is also known as: NTG1. Specifications Pickup Patterns Pads & Filters Shotgun\n                                             (15 mV/Pa; 20 - 20,000 Hz) Filter: HPF: -12dB/oct@80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 50 Ohms (Low) Max SPL: 139 dB Weight Length Max Diameter Interface(s) 105g (3.70oz) 217mm (8.54'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.105,
+  "depth_mm": 217,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00356/Rode/NTG-1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NTG-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "end-address",
+    "condenser",
+    "hpf",
+    "shotgun",
+    "video-camera"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 139.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

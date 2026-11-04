@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amx/amx-uhmf00c",
+ "manufacturer": "AMX",
+ "maker": "amx",
+ "model": "AMX-UHMF00C",
+ "name": "AMX AMX-UHMF00C",
+ "description": "HydraPort module providing one USB-C and one USB-A receptacle with charging capability; external power supply not included.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

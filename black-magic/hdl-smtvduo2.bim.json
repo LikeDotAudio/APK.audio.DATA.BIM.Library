@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/hdl-smtvduo2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "HDL-SMTVDUO2",
+ "name": "Black Magic HDL-SMTVDUO2",
+ "description": "Dual 8-inch 3RU rack-mounted SDI monitors with independent 3G-SDI inputs and loop outputs per screen, plus Ethernet for remote configuration.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "mount": "rack",
+  "height_mm": 133.35
+ },
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.blackmagicdesign.com/products/smartview"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

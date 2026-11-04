@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/dm-nux-l2",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "DM-NUX-L2",
+ "name": "Crestron DM-NUX-L2",
+ "description": "DM NUX USB over Network with Routing, Local endpoint for bridging a host computer to USB peripherals over Ethernet within the Crestron DM ecosystem.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-B HOST",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C HOST",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

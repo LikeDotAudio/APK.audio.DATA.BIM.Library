@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-accessories-inc/aud-1748",
+ "manufacturer": "Audio Accessories",
+ "maker": "audio-accessories-inc",
+ "model": "AUD-1748",
+ "name": "Audio Accessories AUD-1748",
+ "description": "12-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Audio Accessories",
+   "type": "Termination Panel",
+   "portCount": 12,
+   "portPitchMm": 14.99,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 132.56,
+   "retaining": "snap_in",
+   "index": 1748
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

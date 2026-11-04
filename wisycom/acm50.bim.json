@@ -1,0 +1,93 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wisycom/acm50",
+ "manufacturer": "Wisycom",
+ "maker": "wisycom",
+ "model": "ACM50",
+ "name": "Wisycom ACM50",
+ "description": "1RU 10-slot smart battery charger for Wisycom Li-ion battery packs, with removable charging slots, OLED display, Ethernet and USB service ports, and worldwide AC input.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OLED DISPLAY",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SEL",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MENU",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "BACK",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHARGING SLOTS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 10,
+   "labels": [
+    "SLOT-1",
+    "SLOT-2",
+    "SLOT-3",
+    "SLOT-4",
+    "SLOT-5",
+    "SLOT-6",
+    "SLOT-7",
+    "SLOT-8",
+    "SLOT-9",
+    "SLOT-10"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

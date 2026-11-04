@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/z15w-2002210407",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "Z15W-2002210407",
+ "name": "Apple Z15W-2002210407",
+ "description": "Apple MacBook Air 13.6-inch with M2 chip (8-core CPU, 8-core GPU), 16GB unified memory, 512GB SSD, Silver finish. Two Thunderbolt / USB 4 (USB‑C) ports, MagSafe 3 power connector, 3.5 mm headphone jack.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 304.1,
+  "height_mm": 11.3,
+  "depth_mm": 215,
+  "weight_kg": 1.24
+ },
+ "ports": [
+  {
+   "group": "3.5 mm headphone jack",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Thunderbolt / USB 4",
+   "block": "Video",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "TB4-1",
+    "TB4-2"
+   ]
+  },
+  {
+   "group": "MagSafe 3",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (Web)",
+    "url": "https://support.apple.com/guide/macbook-air/welcome/mac"
+   },
+   {
+    "type": "Tech Specs (Web)",
+    "url": "https://www.apple.com/macbook-air-m2/"
+   }
+  ],
+  "product_page": "https://www.apple.com/macbook-air-m2/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

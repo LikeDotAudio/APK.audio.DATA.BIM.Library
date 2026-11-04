@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "switchcraft/swi-2058",
+ "manufacturer": "Switchcraft",
+ "maker": "switchcraft",
+ "model": "SWI-2058",
+ "name": "Switchcraft SWI-2058",
+ "description": "24-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Switchcraft",
+   "type": "Termination Panel",
+   "portCount": 24,
+   "portPitchMm": 14.48,
+   "labelWindowHeightMm": 7.11,
+   "stripWidthMm": 430.0,
+   "datumMm": 48.48,
+   "retaining": "slide_in",
+   "index": 2058
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

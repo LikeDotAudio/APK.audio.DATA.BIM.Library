@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/6301dt",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "6301DT",
+ "name": "Fostex 6301DT",
+ "description": "Compact 4-inch powered confidence monitor loudspeaker with Dante network audio input.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.fostexinternational.com/docs/products/6301DT.shtml"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

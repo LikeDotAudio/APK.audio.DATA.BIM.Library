@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-colorbox-r0",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-COLORBOX-R0",
+ "name": "AJA OG-COLORBOX-R0",
+ "description": "AJA openGear in-line HDR/SDR algorithmic and LUT color transform processor card.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Card",
+   "card": "Rear Module R0",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Card",
+   "card": "Rear Module R0",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Card",
+   "card": "Rear Module R0",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/og-colorbox"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/og-colorbox"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

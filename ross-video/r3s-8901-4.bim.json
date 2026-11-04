@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/r3s-8901-4",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "R3S-8901-4",
+ "name": "Ross Video R3S-8901-4",
+ "description": "Split rear I/O module for the SRA-8901-4 SDI distribution amplifier card, providing one SDI input and four reclocked SDI outputs per split side.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-L",
+    "IN-R"
+   ]
+  },
+  {
+   "group": "OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "OUT-L-1",
+    "OUT-L-2",
+    "OUT-L-3",
+    "OUT-L-4",
+    "OUT-R-1",
+    "OUT-R-2",
+    "OUT-R-3",
+    "OUT-R-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

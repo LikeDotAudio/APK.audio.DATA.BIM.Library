@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/ixy",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "iXY",
+ "name": "RØDE iXY",
+ "description": "The iXY is a stereo recording solution for the iOS market. It is available in two versions, the iXY-30PIN for 30-pin connectors, and, as of 2014, the iXY-L for the lightning connector. It is the first 24-bit ADC mic solution for the iPhone. The iXY consists of two prepolarized half-inch condenser capsules in a fixed 90° XY array. The housing is metal, contributing both ruggedness and EMI shielding. A proprietary onboard ADC does analog to digital conversion at up to 24 bits of resolution, at a maximum sample rate of 96 kHz. The iPhone’s dock connector accepts the digital audio stream without additional conversion. Rode’s “Rode Rec” app, available via the App Store, comes in two versions. The free “LE” version offers basic mono or stereo recording (at up to 24/96), and export in multiple audio formats via FTP or SoundCloud. The full version offers additional output formats, editing, compression, and Dropbox integration. Both versions of the app can be used with the device’s built-in microphone, with the iXY, or with other 3rd-party microphone systems such as the Blue Mikey Digital. Is the iXY compatible with the Apple Lightning connector? According to RODE tech support, the iXY was tested extensively with the 30-pin to Lightning adapter. Officially, this usage is not recommended , presumably because cantilevering the 40g weight of the iXY at the end of the adapter creates a recording device that is not as stable or secure as the iXY was designed to be. The mic unit ships with a foam windscreen and a form-fitting storage pouch. It has no physical buttons or switches; all configuration is done via the Rode Rec app for iPhone/iPad. Permalink: RØDE iXY The mic was released in 2013. Specifications Pickup Patterns Pads & Filters CHART X/Y Stereo                                              (8.5 mV/Pa; 25 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 12.5mm n/a Max SPL: 120 dB Self-noise: 18.6 dB(A) Weight Length Max Diameter Interface(s) 40g (1.41oz) 46mm (1.81'') n/a Apple 30-pin (iPhone 4) (1) Power Specifications",
+ "category": "Microphones",
+ "class": "X/Y Stereo Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.04,
+  "depth_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple 30-pin (iPhone 4)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01567/Rode/iXY.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/iXY"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "electret",
+    "stereo",
+    "condenser",
+    "xy-stereo",
+    "24-bit",
+    "96-khz",
+    "iphone"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "release_year": 2013,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

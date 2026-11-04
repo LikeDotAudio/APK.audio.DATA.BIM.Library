@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "switchcraft/ptaesebu2db25",
+ "manufacturer": "Switchcraft",
+ "maker": "switchcraft",
+ "model": "PTAESEBU2DB25",
+ "name": "Switchcraft PTAESEBU2DB25",
+ "description": "Rack-mounted AES/EBU I/O breakout panel featuring 8 male XLR and 8 female XLR on the front, with dual DB25 on the rear for multi-channel AES/EBU connectivity.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AES/EBU XLR MALE",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "AES-IN-1",
+    "AES-IN-2",
+    "AES-IN-3",
+    "AES-IN-4",
+    "AES-IN-5",
+    "AES-IN-6",
+    "AES-IN-7",
+    "AES-IN-8"
+   ]
+  },
+  {
+   "group": "AES/EBU XLR FEMALE",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "AES-OUT-1",
+    "AES-OUT-2",
+    "AES-OUT-3",
+    "AES-OUT-4",
+    "AES-OUT-5",
+    "AES-OUT-6",
+    "AES-OUT-7",
+    "AES-OUT-8"
+   ]
+  },
+  {
+   "group": "AES/EBU DB25",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "DB25-1",
+    "DB25-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

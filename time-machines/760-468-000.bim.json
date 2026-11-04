@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "time-machines/760-468-000",
+ "manufacturer": "Time Machines",
+ "maker": "time-machines",
+ "model": "760-468-000",
+ "name": "Time Machines 760-468-000",
+ "description": "Network-synchronized 6-digit digital clock display with 4-inch RGB LED segments, single-sided, powered via PoE.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PoE",
+   "block": "Power",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

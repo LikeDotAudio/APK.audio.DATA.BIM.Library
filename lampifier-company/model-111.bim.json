@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lampifier-company/model-111",
+ "manufacturer": "Lampifier Company",
+ "maker": "lampifier-company",
+ "model": "Model 111",
+ "name": "Lampifier Company Model 111",
+ "description": "The Model 111 is a dynamic stage microphone with Lampifier’s unique, phantom-powered, programmable analog audio processing circuit.\nThe circuit, invented by Gary Osborne, provides compression and noise-gating capabilities. The parameters for the gate and compressor can be modified by repositioning jumpers on the circuit board built into the mic’s handle.\nThe following parameters can be combined into 308 different “programs,” to tailor the mic for a wide variety of applications — from quiet acoustic instruments to loud guitar cabinets, from spoken word to “extreme” vocals:\nThe audio-processing circuit consists of a pair of linear amplifiers, a resistor, and a light bulb.\nThe light bulb is not an optical compressor. Rather, the audio signal from the mic’s dynamic capsule flows through the bulb’s tungsten filament, which heats up with higher-gain signals, increasing the wire’s resistance. As resistance increases, output signal strength from the bulb decreases.\nWhen the lamp is under-driven, the compression effect of the lamp is minimal, Conversely, at higher gains, the compression effect of the lamp is more pronounced. Therefore, the amount of effective compression is adjusted by controlling the output gain of the amplifier at the front of the circuit.\nThe processing circuit is phantom-powered — unlike most dynamic vocal mics, the Model 111 requires +48V phantom power.\nThe dynamic capsule in the Model 111 has a supercardioid response, making the mic suitable for applications in which a high degree of feedback rejection is desired. The capsule is tuned to provide a presence peak in the vocal range; the published response curve shows a boost of +4–5dB from 1.2–6kHz, and a secondary +4dB boost centered at 12kHz.\nDespite the use of a glass bulb in the handle, the Model 111 microphone is built to withstand stage use.\nIn addition to the 308 different “programs” available, the Model 111 ships with a “bass boost” spacer ring that, when removed, allows the grille to be screwed down 7mm closer to the capsule. This effectively increases the amount of proximity effect available, because the mic’s capsule can be positioned closer to the sound source. Lampifier ships the Model 111 in any of the following nine preprogrammed flavors, which can be adjusted by the user to suit specific applications:\nThe Lampifier website contains detailed instructions on how to reprogram the microphone. Permalink: Lampifier Company Model-111 Specifications Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Supercardioid\n                                             (n/a mV/Pa; 100 - 20,000 Hz) Coil Diameter Impedance SPL/Noise n/a 300 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 298g (10.51oz) 187mm (7.36'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.298,
+  "depth_mm": 187,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00992/Lampifier/Model-111.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lampifier/Model-111"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

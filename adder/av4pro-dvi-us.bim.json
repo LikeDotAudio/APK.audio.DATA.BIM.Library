@@ -1,0 +1,128 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/av4pro-dvi-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "AV4PRO-DVI-US",
+ "name": "Adder AV4PRO-DVI-US",
+ "description": "AdderView Pro 4-port USB 2.0, DVI and audio KVM switch for switching keyboard/mouse, DVI video and stereo audio between four computers to a single user console.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "KEYBOARD",
+    "MOUSE"
+   ]
+  },
+  {
+   "group": "RS232 OPTIONS",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "REMOTE SWITCH",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "3.5 mm TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE DVI-D OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "COMPUTER DVI-D IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "CPU-1-DVI",
+    "CPU-2-DVI",
+    "CPU-3-DVI",
+    "CPU-4-DVI"
+   ]
+  },
+  {
+   "group": "AUDIO OUT (CONSOLE)",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN (CPU)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CPU-1-AUDIO-IN",
+    "CPU-2-AUDIO-IN",
+    "CPU-3-AUDIO-IN",
+    "CPU-4-AUDIO-IN"
+   ]
+  },
+  {
+   "group": "USB CPU",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "CPU-1-USB",
+    "CPU-2-USB",
+    "CPU-3-USB",
+    "CPU-4-USB"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/adderview-pro-dvi"
+   },
+   {
+    "type": "Installation & User Guide",
+    "url": "https://www.adder.com/en/resources/documentation/adderview-pro-dvi-installation-user-guide"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.adder.com/en/resources/datasheets/adderview-pro-dvi-kvm-switch"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/885337-REG/Adder_AV4PRO_DVI_US_AdderView_PRO_DVI.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

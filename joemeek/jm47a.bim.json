@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "joemeek/jm47a",
+ "manufacturer": "Joemeek",
+ "maker": "joemeek",
+ "model": "JM47a",
+ "name": "Joemeek JM47a",
+ "description": "The JM47 is a fixed-cardioid, large-diaphragm FET condenser mic with a switchable 10dB pad and high pass filter. It was reportedly designed by Ted Fletcher, although its similarity to the MXL 2001/V67 circuit raises questions about its origin. JM47 PCB photo credit: Barry Cox The original model is easily distinguished from subsequent versions by its tapered body style. Since PMI’s acquisition of the Joemeek product line in 2003, and subsequent re-introduction of the JM47 in 2004, the JM47 has been built into a cylindrical body. Alan Hyatt of PMI has described the JM47 as “a clone of the [MXL] V67 only with a pad and filter out of the Feilo factory where the V67 came from originally.” The Joemeek JM47a is also known as: JM47, JM-47. The mic was released in 1999. Specifications Pickup Patterns Pads & Filters Cardioid                                              (15.85 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 150 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm n/a Weight Length Max Diameter Interface(s) n/a 137mm (5.39'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 137,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00520/Joemeek/JM47.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Joemeek/JM47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1999,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

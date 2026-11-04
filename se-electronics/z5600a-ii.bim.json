@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/z5600a-ii",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "Z5600a II",
+ "name": "SE Electronics Z5600a II",
+ "description": "The Z5600a-II is the third-generation release of sE’s 5600 microphone, originally released as the Z5600 in 2003. All three versions have been multipattern tube mics, but improvements to the circuitry and power supply have improved the noise and sensitivity specs.\nThe tube is a 12AX7 or ECC83 dual-triode. The output circuit utilizes a transformer for impedance conversion. (Earlier version of the mic used a 12AT7/ECC81.)\nThe mic’s capsule is a large-diaphragm (27mm), dual-diaphragm design. A pattern selection switch on the power supply allows selection of any of 9 pickup patterns.\nSwitches on the mic body provide access to a pad (-10dB) and a high-pass filter (100Hz); these features are new for the ‘II’ version of the mic.\nOther differences from the Z5600a include: a new PSU, and improved (reduced) self-noise (from 16dBA to 12dBA).\nThe Z5600a II ships with a padded wooden storage case, an elastic suspension shockmount, tube power supply, power cable, and an aluminum flight case.\nPermalink: SE Electronics Z5600a-II Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Hypercardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm 200 Ohms (Low) Max SPL: 135 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00712/SE-Electronics/Z5600a-II.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/Z5600a-II"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "12ax7",
+    "center-terminated",
+    "condenser",
+    "ecc83"
+   ],
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

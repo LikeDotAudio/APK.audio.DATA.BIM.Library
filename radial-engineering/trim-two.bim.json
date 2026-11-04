@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "radial-engineering/trim-two",
+ "manufacturer": "Radial Engineering",
+ "maker": "radial-engineering",
+ "model": "Trim-Two",
+ "name": "Radial Engineering Trim-Two",
+ "description": "Passive 2-channel AV DI with level control and mono merge; interfaces consumer stereo sources (3.5mm TRS, RCA) to balanced mic-level XLR outputs.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3.5MM INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "RCA INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "RCA-L",
+    "RCA-R"
+   ]
+  },
+  {
+   "group": "BALANCED OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "XLR-L",
+    "XLR-R"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (EN)",
+    "url": "https://radialeng.com/wp-content/uploads/2018/06/Trim-Two-User-Guide.pdf"
+   }
+  ],
+  "product_page": "https://radialeng.com/product/trim-two"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

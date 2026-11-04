@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rca/bk-5a",
+ "manufacturer": "RCA",
+ "maker": "rca",
+ "model": "BK-5A",
+ "name": "RCA BK-5A Uniaxial Ribbon Microphone",
+ "description": "The RCA BK-5A was designed specifically for TV and film sound stages. Engineered with an axial blast filter to withstand high SPLs, gunshots, and boom swings without damaging the ribbon.",
+ "category": "Microphones",
+ "class": "Unidirectional Uniaxial Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.95,
+  "depth_mm": 210,
+  "width_mm": 120
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR pigtail",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/RCA/BK-5A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "ribbon",
+    "vintage",
+    "cardioid",
+    "broadcast",
+    "studio",
+    "rca"
+   ],
+   "form_factor": "Yoke Mount Studio",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1955,
+   "impedance_ohm": 250,
+   "max_spl_db": 150,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

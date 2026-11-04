@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pro-video-instruments/vecoder-ultra-ip-4h",
+ "manufacturer": "Pro Video Instruments",
+ "maker": "pro-video-instruments",
+ "model": "VECODER-ULTRA-IP-4H",
+ "name": "Pro Video Instruments VECODER-ULTRA-IP-4H",
+ "description": "VeCODER ULTRA-4 HDMI IPTV Encoder",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2",
+    "HDMI-3",
+    "HDMI-4"
+   ]
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

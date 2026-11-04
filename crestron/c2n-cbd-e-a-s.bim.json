@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/c2n-cbd-e-a-s",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "C2N-CBD-E-A-S",
+ "name": "Crestron C2N-CBD-E-A-S",
+ "description": "Wired Cresnet Cameo Express keypad, standard Decora-style mount, Almond Smooth finish. Provides 2–8 programmable buttons with LED feedback; powered and controlled via Cresnet (24, Y, Z, G) through a 4-position terminal block.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Terminal Block 4-pin",
+   "domain": "network",
+   "count": 1,
+   "labels": [
+    "24",
+    "Y",
+    "Z",
+    "G"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

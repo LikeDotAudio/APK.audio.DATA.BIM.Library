@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fluxlight/sfp-10-25g-lr-s-fl",
+ "manufacturer": "FluxLight",
+ "maker": "fluxlight",
+ "model": "SFP-10/25G-LR-S-FL",
+ "name": "FluxLight SFP-10/25G-LR-S-FL",
+ "description": "FluxLight brand Cisco-compatible 10/25GBase-LR-S SFP28 optical transceiver module. 1310 nm single-mode fiber, up to 10 km reach, dual LC optical interface, with DOM (Digital Optical Monitoring). Backward compatible with 10G.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DUAL LC OPTICAL 1310 nm SMF",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  },
+  {
+   "group": "SFP28 EDGE (HOST INTERFACE)",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

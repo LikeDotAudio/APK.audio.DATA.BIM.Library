@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "argosy/arg-0553",
+ "manufacturer": "Argosy",
+ "maker": "argosy",
+ "model": "ARG-0553",
+ "name": "Argosy ARG-0553",
+ "description": "32-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Argosy",
+   "type": "Termination Panel",
+   "portCount": 32,
+   "portPitchMm": 8.13,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 88.98,
+   "retaining": "slide_in",
+   "index": 553
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/m-149-tube",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "M 149 Tube",
+ "name": "Neumann M 149 Tube",
+ "description": "The M 149 Tube is one of Neumann’s flagship tube condenser microphones, with a large-diaphragm capsule, 9-way pattern-control switch, and very low self-noise.\nThe capsule is Neumann’s K47, a dual-diaphragm design with center-terminated membranes. This capsule is sometimes also known as the K49. Note that some printed documentation from Neumann states that this microphone uses an M7 capsule. We believe this to be a misprint. (The same mistake exists in the M147 manual.)\nThe K47/K49 capsule does not produce a pure Cardioid pickup pattern; its output becomes more directional at higher frequencies.\nThe amplifier circuit is similar to that of the M147 Tube; both realize 10dB of gain from the tube in the amplifier circuit, and both use a transformerless output stage.\nThe circuit design is among the quietest we’ve seen for a tube microphone. Self-noise varies with polar pattern; Neumann publishes the following measurements:\nIt should be noted that the M 149 amplifier circuit is extremely hot — it outputs much higher voltage than most condensers. Sensitivity, like self-noise, varies with pattern, but in all cases is among the highest-output condensers in our database:\nHighly sensitive (high-output) microphones can be useful for project studios that lack high-end preamps, because such mics need much less amplification and therefore can reduce or avoid preamp-based noise in the signal path. However, on loud sources, these mics might require the use of an attenuator, whether built into the mic, or into the console, or inline.\nThe M 149 has no built-in pad.\nA 7-position switch provides a highly variable high-pass filter, described as allowing for a -3dB cut at any of seven frequencies in half-octave steps between 20Hz and 160Hz.\nIn 2003, Neumann released a 75-year anniversary edition of the M149 called the M149 Jubilee. These microphones are distinguished by a “platinum-finish” grille and body and a 75th Anniversary engraved logo. 500 such microphones were made, with consecutive serial numbers from 1 to 500. Stereo pairs were available within this series.\nThe M 149 has a matte nickel finish, and includes a cloth dustcover, power cable, elastic suspension mount (Neumann p/n EA 170), power supply, and aluminum flight case. The Neumann M 149 Tube is also known as: M149, M149 Jubilee. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Frequency Response - Wide Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (34 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (47 mV/Pa; 20 - 20,000 Hz) Hypercardioid\n                                             (n/a mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (62 mV/Pa; 20 - 20,000 Hz) Wide Cardioid\n                                             (n/a mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 50 Ohms (Low) Max SPL: 120 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 730g (25.75oz) 201mm (7.91'') 70mm (2.76'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.73,
+  "depth_mm": 201,
+  "width_mm": 70
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00924/Neumann/M-149.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/M-149"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "k47"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mc9w4ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MC9W4LL/A",
+ "name": "Apple MC9W4LL/A",
+ "description": "Apple tablet (Wi‑Fi only) with USB‑C I/O and Smart Connector for keyboard accessories; supports Apple Pencil Pro, Wi‑Fi 6E, and Bluetooth 5.3.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 178.5,
+  "height_mm": 247.6,
+  "depth_mm": 6.1,
+  "weight_kg": 0.462
+ },
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Smart Connector",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C CHARGE",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "iPad User Guide (Web)",
+    "url": "https://support.apple.com/guide/ipad"
+   },
+   {
+    "type": "iPad Air Tech Specs",
+    "url": "https://www.apple.com/ipad-air/specs/"
+   }
+  ],
+  "product_page": "https://www.apple.com/ipad-air/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "heil-sound/handi-mic-pro-plus",
+ "manufacturer": "Heil Sound",
+ "maker": "heil-sound",
+ "model": "Handi Mic Pro Plus",
+ "name": "Heil Sound Handi Mic Pro Plus",
+ "description": "Intended as a small, general-purpose dynamic mic, the Handi Mic Pro Plus is the smallest and least expensive of Heil’s PR series of dynamic microphones. Suggested uses include:\nThe Handi mic follows the model of the other PR dynamics: relatively large, low-mass dynamic element whose magnet is constructed of a proprietary blend of neodymium, iron, and boron; excellent rejection of off-axis sound; consistent cardioid pattern; reduced proximity effect; high SPL capability . The Heil Sound Handi Mic Pro Plus is also known as: handi, handimic. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (80 - 15,000 Hz) Coil Diameter Impedance SPL/Noise n/a 600 Ohms (Low) Max SPL: 145 dB Weight Length Max Diameter Interface(s) 198g (6.98oz) 114mm (4.49'') 33mm (1.30'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.198,
+  "depth_mm": 114,
+  "width_mm": 33
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00442/Heil-Sound/Handi-Mic-Pro-Plus.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Heil-Sound/Handi-Mic-Pro-Plus"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld",
+    "neodymium"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

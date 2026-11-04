@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blue-microphones/omnimouse",
+ "manufacturer": "Blue Microphones",
+ "maker": "blue-microphones",
+ "model": "OmniMouse",
+ "name": "Blue Microphones OmniMouse",
+ "description": "Based on the design of the Mouse microphone, the OmniMouse is a small diaphragm condenser microphone featuring a rotating omnidirectional capsule enclosed within a spherical grille.\nThe capsule is the Blue B4, available separately in a bayonet-mount lollipop head for Blue’s Bottle and Bottle Rockets mics. The B4 uses a center-terminated, 18mm Mylar diaphragm sputtered with gold and covered with an aluminum grille, on a 24mm capsule. The voicing of the B4 is said to be modeled after the Neumann M50 .\nAlthough the lollipop B4 head can be fitted to at least three other Blue mics, none of them provide a transformer-coupled FET amplifier, making the OmniMouse a unique combination within Blue’s product line.\nThe Omni Mouse was discontinued in 2009. Permalink: Blue Microphones OmniMouse The mic was released in 2005. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 18mm Capsule diameter: 24mm Diaphragm gauge: 6 microns 150 Ohms (Low) Max SPL: 145 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 980g (34.57oz) 165mm (6.50'') 65mm (2.56'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.98,
+  "depth_mm": 165,
+  "width_mm": 65
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00262/Blue-Microphones/OmniMouse.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Blue-Microphones/OmniMouse"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "b4",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "single-diaphragm",
+    "swivel-head",
+    "spherical-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

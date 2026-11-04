@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/vga2hd2",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "VGA2HD2",
+ "name": "Startech VGA2HD2",
+ "description": "Component/VGA video and analog audio to HDMI converter with scaler up to 1920x1200/1080p. Embeds 2-channel analog audio into HDMI.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "VGA IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "COMPONENT IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "Y",
+    "Pb",
+    "Pr"
+   ]
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC 5V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

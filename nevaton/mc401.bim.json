@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nevaton/mc401",
+ "manufacturer": "Nevaton",
+ "maker": "nevaton",
+ "model": "MC401",
+ "name": "Nevaton MC401",
+ "description": "The MC401 is a shotgun condenser microphone.\nIts pickup pattern is described as “supercardioid (hypercardioid below 2kHz).”\nThe mic’s frequency response is generally flat (±1dB) from 40Hz - 5kHz. It has a +5dB presence peak centered at 10kHz. Its HF -3dB point is above 20kHz.\nThe mic ships in a padded hardwood box with a mic clip.\nAll Nevaton microphones are manufactured in St. Petersburg, Russia. The Nevaton MC401 is also known as: MK401. The mic was released in 2002. Specifications Frequency Response - Shotgun Click Graph to Compare! Pickup Patterns Pads & Filters Shotgun\n                                             (25 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 134 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 120g (4.23oz) 250mm (9.84'') 20mm (0.79'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.12,
+  "depth_mm": 250,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00827/Nevaton/MC401.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nevaton/MC401"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "transformerless",
+    "end-address",
+    "condenser",
+    "shotgun"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

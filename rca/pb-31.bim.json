@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rca/pb-31",
+ "manufacturer": "RCA",
+ "maker": "rca",
+ "model": "PB-31",
+ "name": "RCA PB-31 Velocity Microphone",
+ "description": "Introduced in 1931 by Harry F. Olson at RCA, the PB-31 was the worlds first commercially produced ribbon velocity microphone, laying the foundation for all modern ribbon mics.",
+ "category": "Microphones",
+ "class": "First Commercial Velocity Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 4.2,
+  "depth_mm": 320,
+  "width_mm": 120
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Terminal Screw Mount",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/RCA/PB-31"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "ribbon",
+    "vintage",
+    "figure-8",
+    "broadcast",
+    "studio",
+    "rca"
+   ],
+   "form_factor": "Yoke Mount Studio",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1931,
+   "impedance_ohm": 250,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

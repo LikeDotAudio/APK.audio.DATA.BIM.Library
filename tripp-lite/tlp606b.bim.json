@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/tlp606b",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "TLP606B",
+ "name": "Tripp Lite TLP606B",
+ "description": "Protect It! 6-outlet surge suppressor (black) with 6 ft cord, 790 J surge energy absorption, 120 V/15 A rating, NEMA 5-15P input plug and six NEMA 5-15R outlets; EMI/RFI filtering; LED indicators for protection and ground.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 120,
+  "current_a": 15
+ },
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "SURGE-PROTECTED OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://assets.tripplite.com/product-pdfs/en/tlp606b.pdf"
+   }
+  ],
+  "product_page": "https://www.tripplite.com/protect-it-6-outlet-surge-suppressor-black~TLP606B"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/uc-c100-t-wm",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "UC-C100-T-WM",
+ "name": "Crestron UC-C100-T-WM",
+ "description": "Crestron Flex Video Conference System Integrator Kit with a Wall Mounted Control Interface for Microsoft Teams Rooms. Kit includes UC Engine and a wall-mount touch interface; peripherals (camera, audio DSP, speakers, etc.) are provided by the integrator.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.crestron.com/Products/Workspace-Solutions/Unified-Communications/Crestron-Flex/UC-C100-T-WM"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Products/Workspace-Solutions/Unified-Communications/Crestron-Flex/UC-C100-T-WM"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

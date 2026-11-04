@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blackspade-acoustics/um25",
+ "manufacturer": "Blackspade Acoustics",
+ "maker": "blackspade-acoustics",
+ "model": "UM25",
+ "name": "Blackspade Acoustics UM25",
+ "description": "The UM25 is a multipattern condenser, modeled after the Telefunken Ela M 251E. Like the original, the UM25 is a large-diaphragm, tube-and-transformer-based microphone. Like most modern recreations of historical mics, it is built with a combination of vintage and modern components.\nThe hand-assembled, point-to-point wired amplifier circuit is an “exact replica” of the circuit in the 251. The T14 transformer from AMI is modeled after the Haufe transformer in the C12 and ElaM 251. The NOS Telefunken tube, whose model has not yet been revealed, is a dual-triode that is compatible with the GE 6072a used in the 250E/251E.\nThe capsule in AKG’s C12 and Telefunken’s ElaM 250/251 was AKG’s CK12 , an edge-terminated, large-diaphragm design with an internal resonating chamber. Manufacturing such a capsule today is prohibitively expensive — AKG’s contemporary version of the CK12 has been significantly simplified — and so the capsule in the UM25 has been designed to recreate the sonics of the original without replicating all its manufacturing complexities.\nThe UM25 is a multipattern microphone; a 3-way switch on the power supply allows selection of Omnidirectional, Cardioid, or Figure-of-8. The location of the switch on the PSU is a departure from the Ela M design, which located the switch on the microphone body.\nThe UM25 shares a 44mm-diameter body tube with the UM17, but its headbasket differs visually and acoustically: it is modeled after the headbasket of the Ela M 250/251. Permalink: Blackspade Acoustics UM25 The mic was released in 2011. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (n/a mV/Pa; n/a) Cardioid\n                                             (n/a mV/Pa; n/a) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 34mm 200 Ohms (Low) Weight Length Max Diameter Interface(s) n/a n/a 44mm (1.73'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01186/Blackspade/UM25.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Blackspade/UM25"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "ck12",
+    "condenser",
+    "ami",
+    "t14",
+    "telefunken",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2011,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

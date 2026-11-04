@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/mma10g-sfp2-tr13",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "MMA10G-SFP2-TR13",
+ "name": "Evertz MMA10G-SFP2-TR13",
+ "description": "10GE single-mode fiber SFP+ transceiver, 1310 nm, up to 10 km reach. LC duplex optical interface for Evertz MMA10G platforms.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TX",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RX",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

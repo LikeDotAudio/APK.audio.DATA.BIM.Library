@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "kramer/adc-dpm-hf",
+ "manufacturer": "Kramer",
+ "maker": "kramer",
+ "model": "ADC-DPM/HF",
+ "name": "Kramer ADC-DPM/HF",
+ "description": "DisplayPort (Male) to HDMI (Female) adapter cable, 1 ft (0.3 m).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DisplayPort (M)",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI (F)",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.kramerav.com/product/ADC-DPM/HF"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

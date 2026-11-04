@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "karma-audio/unity",
+ "manufacturer": "Karma Audio",
+ "maker": "karma-audio",
+ "model": "Unity",
+ "name": "Karma Audio Unity",
+ "description": "The Karma Unity is a large-diaphragm FET condenser microphone with a fixed Cardioid pickup pattern.\nIts capsule is a single-sided copy of the Neumann K67, with a center-terminated diaphragm. The capsule is shockmounted in an oversized headbasket with what appears to be a 2-layer metal mesh grille.\nThe domed face of the grille reduces the possibility of standing waves inside the headbasket.\nTwo switches at the top of the body enable individual selection of a -10dB pad or a high-pass filter (slope and corner frequency not specified).\nThe Unity ships in a padded flight case with an elastic shockmount. Permalink: Karma Audio Unity The mic was released in 2011. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01151/Karma/Unity.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Karma/Unity"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformer-coupled",
+    "condenser",
+    "hpf",
+    "bottle"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

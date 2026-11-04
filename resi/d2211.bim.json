@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "resi/d2211",
+ "manufacturer": "Resi",
+ "maker": "resi",
+ "model": "D2211",
+ "name": "Resi D2211",
+ "description": "Enterprise-Grade Single-Channel or Dual-Channel Decoder, includes Redundant Power Supply.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-IN-1",
+    "AC-IN-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

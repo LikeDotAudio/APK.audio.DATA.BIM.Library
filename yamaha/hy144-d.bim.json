@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "yamaha/hy144-d",
+ "manufacturer": "Yamaha",
+ "maker": "yamaha",
+ "model": "HY144-D",
+ "name": "Yamaha HY144-D",
+ "description": "Dante audio network interface card for Yamaha RIVAGE PM series providing multi-channel audio over IP with redundant Primary/Secondary network ports.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/x1t",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "X1T",
+ "name": "SE Electronics X1T",
+ "description": "The X1 T is a large-diaphragm Cardioid condenser microphone built into the case of the X1 fet condenser. It uses a tube circuit, no details of which have been published.\nThe capsule is the same as is found in the X1: a 32mm O.D. K67 derivative.\nTwo switches on the mic body independently enable a -10dB pad and a high-pass filter (described by musicradar.com as filtering frequencies below 80Hz).\nThe mic ships with its 7-pin cable, power supply and cord, and a hard mount. The SE Electronics X1T is also known as: X1-T. The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; n/a) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm n/a Weight Length Max Diameter Interface(s) n/a 170mm (6.69'') n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 170
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01677/SE-Electronics/X1T.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/X1T"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

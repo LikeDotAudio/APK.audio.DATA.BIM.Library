@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/750-2174",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "750-2174",
+ "name": "Planar 750-2174",
+ "description": "Planar video controller featuring 4 HDMI inputs and HSL HDBaseT connectivity for display/video wall applications.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "HSL HDBaseT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

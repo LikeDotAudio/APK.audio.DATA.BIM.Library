@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/ha5-plus",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "HA5-PLUS",
+ "name": "AJA HA5-PLUS",
+ "description": "HDMI to 3G-SDI mini-converter with DSLR format support; includes 1-meter HDMI cable.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT 1",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT 2",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

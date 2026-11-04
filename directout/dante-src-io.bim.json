@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/dante-src-io",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "DANTE.SRC.IO",
+ "name": "DirectOut DANTE.SRC.IO",
+ "description": "Dante audio-over-IP module with integrated sample rate conversion (SRC). Provides redundant Dante network connectivity (Primary/Secondary) for integration into DirectOut modular platforms.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.directout.eu/en/products/dante-src-io"
+   }
+  ],
+  "product_page": "https://www.directout.eu/en/products/dante-src-io"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

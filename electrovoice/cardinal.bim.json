@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "electrovoice/cardinal",
+ "manufacturer": "Electrovoice",
+ "maker": "electrovoice",
+ "model": "Cardinal",
+ "name": "Electro-Voice Cardinal",
+ "description": "The EV Cardinal is a cardioid electret FET condenser microphone built with Blue’s unique visual style.\nThe case design is similar to the Raven , a dynamic mic from the same EV/Blue series. Though in the case of the Cardinal, the body of the case is made of cherry stained hardwood (The Raven is metal).\nAccording to online reports from microphone builders, the capsule in the Cardinal is “visually identical” to the Transound TSB140.\nThis is not a flat-response microphone; there are numerous peaks between 1k and 15k, and a pronounced proximity effect — at 1cm, +15dB at 100Hz.\nThe mic has relatively high self-noise, at 24dBA. Its high SPL capability and exaggerated proximity effect suggests many applications around the drum kit.\nThe Cardinal was designed by Blue around the time that Telex Communications, parent of Electrovoice, signed a distribution deal with Blue . The original branding on this mic was “EV/Blue Cardinal.” Since Blue and Telex have parted ways, Electrovoice retained the rights to the Cardinal, and are updating the branding to reflect this (mid-2008). The new name is simply Cardinal.\nThe Electro-Voice Cardinal is also known as: EV Blue Cardinal, Blue Cardinal. The mic was released in 2005. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (10.6 mV/Pa; 35 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 14mm 50 Ohms (Low) Max SPL: 150 dB Self-noise: 24.0 dB(A) Weight Length Max Diameter Interface(s) 391g (13.79oz) 93mm (3.66'') 63mm (2.48'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12 - 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.391,
+  "depth_mm": 93,
+  "width_mm": 63
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00386/Electro-Voice/Cardinal.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Electro-Voice/Cardinal"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "condenser",
+    "yoke-mount",
+    "tsb140",
+    "wireless-capsule"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

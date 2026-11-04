@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/3g-ama",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "3G-AMA",
+ "name": "AJA 3G-AMA",
+ "description": "3G-SDI 4-channel analog audio embed/disembed mini-converter with balanced XLR via breakout, USB MiniConfig support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI In",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI Out",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "Analog Audio I/O",
+   "block": "Audio Analog",
+   "side": "connection",
+   "connector": "HD26S",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "5–20V DC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

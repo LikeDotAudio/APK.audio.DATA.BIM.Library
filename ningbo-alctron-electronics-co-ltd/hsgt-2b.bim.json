@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ningbo-alctron-electronics-co-ltd/hsgt-2b",
+ "manufacturer": "Ningbo Alctron Electronics Co., Ltd.",
+ "maker": "ningbo-alctron-electronics-co-ltd",
+ "model": "HSGT-2B",
+ "name": "Ningbo Alctron Electronics Co., Ltd. HSGT-2B",
+ "description": "The HSGT-2B is a large-diaphragm, multipattern tube mic, made in China by Alctron and sold under a variety of familiar brand names.\nThe specs claim the tube is a selected 6072/12AT7, but is more commonly a 12AX7 which has different characteristics and is arguably a poor fit for the mic’s schematic — leading to the common and easy mod of replacing the tube (assuming it’s socketed) with a true 6072/12AY7.\nThe mic ships with a power supply, 7-pin cable, spider shockmount, foam windscreen, and an aluminum road case.\nNote that Alctron’s published frequency-response graphs for this mic are identical to the HST-11A, and in fact to most of their large-diaphragm tube condensers. The Ningbo Alctron Electronics Co., Ltd. HSGT-2B is also known as: HST-2B, GT-2B, HSGT2B. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 118 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 800g (28.22oz) 180mm (7.09'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 180,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00511/Alctron/HSGT-2B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Alctron/HSGT-2B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "alctron",
+    "multipattern",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 118.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

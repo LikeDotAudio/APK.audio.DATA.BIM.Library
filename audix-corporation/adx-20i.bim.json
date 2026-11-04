@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/adx-20i",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "ADX-20i",
+ "name": "Audix ADX-20i",
+ "description": "The Audix ADX20i is a miniature electret condenser microphone designed to be clipped on to the bell of a saxophone or other brass instrument.\nThe mic’s frequency response is heavily sculpted; it is flat ±1dB from 1kHz–4kHz, with a smooth rolloff to -10dB at 40Hz on the low side, and a +5dB peak at 8kHz on the high side. The measurement distance is not specified; if taken at 1m (as is standard), then the actual use within 6 inches of the horn bell would produce a much flatter, fuller low-frequency response than is suggested by the published graph. At a distance, this mic would sound very bright and thin.\nThere are a few variations of the ADX20i available:\nA 6ft cable is permanently attached, terminating with a mini-XLR-F connector.\nThe mic ships with a gooseneck clip with integral shockmount (model MC-20i), WS-20 External foam windscreen, and P1 Carrying pouch. The Audix ADX-20i is also known as: ADX20iP-HC, ADX20iP, ADX20i. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (5.8 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 250 Ohms (Low) Max SPL: 135 dB Self-noise: 29.0 dB(A) Weight Length Max Diameter Interface(s) 48g (1.69oz) 29mm (1.14'') 12mm (0.47'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.048,
+  "depth_mm": 29,
+  "width_mm": 12
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01374/Audix/ADX-20i.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/ADX-20i"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "condenser",
+    "gooseneck",
+    "clip-mount"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

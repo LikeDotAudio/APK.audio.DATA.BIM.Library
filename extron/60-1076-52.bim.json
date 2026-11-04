@@ -1,0 +1,83 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1076-52",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1076-52",
+ "name": "Extron 60-1076-52",
+ "description": "Long distance DisplayPort twisted pair transmitter that sends DisplayPort video, embedded/analog audio, and RS‑232/IR control over a single DTP cable up to 330 feet (100 meters).",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (DTP 4K 330 Series)",
+    "url": "https://www.extron.com/download/files/userman/dtp4k330_ug.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.extron.com/download/files/brochure/dtptdp4k330_ds.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtptdp4k330"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtptdp4k330"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

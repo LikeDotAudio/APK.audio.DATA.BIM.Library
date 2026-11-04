@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "commscope/com-1995",
+ "manufacturer": "Commscope",
+ "maker": "commscope",
+ "model": "COM-1995",
+ "name": "Commscope COM-1995",
+ "description": "12-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "CommScope",
+   "type": "Data",
+   "portCount": 12,
+   "portPitchMm": 18.8,
+   "labelWindowHeightMm": 9.14,
+   "stripWidthMm": 430.0,
+   "datumMm": 111.6,
+   "retaining": "snap_in",
+   "index": 1995
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "grass-valley/ufp-2stsm",
+ "manufacturer": "Grass Valley",
+ "maker": "grass-valley",
+ "model": "UFP-2STSM",
+ "name": "Grass Valley UFP-2STSM",
+ "description": "Universal Fiber Plate with 2 STs both SingleMode",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ST SingleMode",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "STS-S",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "ST-1",
+    "ST-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

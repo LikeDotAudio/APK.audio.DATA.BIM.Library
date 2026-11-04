@@ -1,0 +1,100 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8030-lse-triple-play",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8030.LSE Triple Play",
+ "name": "Genelec 8030.LSE Triple Play",
+ "description": "2.1 active monitoring package comprising two Genelec 8030C powered studio monitors (8030CP pair) and one Genelec 7050C LSE subwoofer (7050CPM).",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "INPUT-1",
+    "INPUT-2"
+   ]
+  },
+  {
+   "group": "IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 5,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5"
+   ]
+  },
+  {
+   "group": "LFE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 5,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5"
+   ]
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-8030-1",
+    "AC-8030-2"
+   ]
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "8030C Product Page & Downloads",
+    "url": "https://www.genelec.com/8030c"
+   },
+   {
+    "type": "7050C Product Page & Downloads",
+    "url": "https://www.genelec.com/7050c"
+   }
+  ],
+  "product_page": "https://www.genelec.com/8030c"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/gator-mc1-2-r4",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "GATOR-MC1-2-R4",
+ "name": "Ross Video GATOR-MC1-2-R4",
+ "description": "MC1 Mixer/Keyer module on Ross Video Gator platform with R4 rear module providing SDI 6 inputs and 6 outputs on BNC.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page - Gator Platform",
+    "url": "https://www.rossvideo.com/products-services/signal-processing/gator/"
+   },
+   {
+    "type": "Product Page - MC1 Master Control",
+    "url": "https://www.rossvideo.com/products-services/master-control/mc1/"
+   }
+  ],
+  "product_page": "https://www.rossvideo.com/products-services/signal-processing/gator/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

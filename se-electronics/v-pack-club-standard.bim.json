@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/v-pack-club-standard",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "V-PACK-CLUB-STANDARD",
+ "name": "sE Electronics V-PACK-CLUB-STANDARD",
+ "description": "Drum microphone kit featuring V Kick, 2 × V Beat with V-Clamps, V7 X, and a matched pair of sE7, supplied with case.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "V KICK",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "V BEAT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "V-BEAT-1",
+    "V-BEAT-2"
+   ]
+  },
+  {
+   "group": "V7 X",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "sE7",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "SE7-1",
+    "SE7-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/tlm-102",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "TLM 102",
+ "name": "Neumann TLM 102",
+ "description": "The TLM 102 is a new compact FET condenser microphone, released at the AES show in October, 2009. The mic’s design goals were to provide a high-SPL, large-diaphragm, neutrally-voiced transducer in a very small physical package. The result measures just 52mm x 116mm (2'' by 4.5''). On first sight, the mic’s diminutive size is surprising. It is shorter than an SM57. Due to the mic’s ability to handle 144dB, Neumann positions the mic as suitable for loud sources such as percussion and amplifiers. The mic’s uncolored response and presence boost at 6kHz makes it suitable for broadcast use as well. The capsule in the TLM 102 is a new design. Further details are forthcoming. The mic ships with a metal ring mount, and is available in black or nickel finishes. We note some obvious similarities with the Gefell M930 , which is also a high-SPL, transformerless, FET condenser with a shockmounted large-diaphragm cardioid capsule in a small (and similarly-shaped) case. In fact, the frequency-response graphs of the two mics are nearly identical. The M930 beats the TLM 102 in its self-noise rating (6 dBA vs. 12dBA) and sensitivity (23 mV/Pa vs. The TLM 102 received a TEC award in 2010. The Neumann TLM 102 is also known as: TLM102. The mic was released in 2009. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (11 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 50 Ohms (Low) Max SPL: 144 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 260g (9.17oz) 116mm (4.57'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.26,
+  "depth_mm": 116,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00908/Neumann/TLM-102.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/TLM-102"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "broadcast"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

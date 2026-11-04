@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/tss-1070-t-b-s-lb-kit",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "TSS-1070-T-B-S-LB KIT",
+ "name": "Crestron TSS-1070-T-B-S-LB KIT",
+ "description": "10.1 in. Room Scheduling Touch Screen for Microsoft Teams Software, Black Smooth, includes one TSW-1070-LB-B-S light bar\n.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB (CONSOLE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (TSS-1070)",
+    "url": "https://www.crestron.com/Products/Control-Hardware-Software/Touch-Screens/Room-Scheduling-Touch-Screens/TSS-1070"
+   },
+   {
+    "type": "Product Page (TSW-1070-LB Light Bar)",
+    "url": "https://www.crestron.com/Products/Accessories/Touch-Screen-Accessories/TSW-1070-LB"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Products/Control-Hardware-Software/Touch-Screens/Room-Scheduling-Touch-Screens/TSS-1070"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

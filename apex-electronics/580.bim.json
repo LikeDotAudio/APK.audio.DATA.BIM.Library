@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/580",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "580",
+ "name": "Apex Electronics 580",
+ "description": "The Apex 580 is a multipattern large-diaphragm condenser. It appears to be identical to the Alctron BC400; see link in sidebar.\nThe mic’s capsule is described as a 35mm model, and is almost certainly a K67 type. It is a dual-diaphragm model, and provides multiple polar patterns.\nThree small switches on the front of the microphone body allow the following configuration options:\nThe mic’s published self-noise rating, 11dBA, is excellent.\nAlthough Apex has not specified the nature of the mic’s output circuit, we presume it is transformerless, based on the mic’s similarity to the Alctron BC400.\nAccording to the Apex website, the mic ships with an aluminum flightcase and a “widescreen.” We assume that means a foam shield, not a television. The microphone probably also includes a shockmount, as it is pictured as such by Apex dealers. The Apex Electronics 580 is also known as: Apex580. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (19.95 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (19.95 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (19.95 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -15dB (Via Switch) Filter: HPF: -6dB/octave @ 75Hz (Via Switch) Filter: HPF: -6dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 35mm 200 Ohms (Low) Max SPL: 148 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 880g (31.04oz) 193mm (7.60'') 74mm (2.91'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.88,
+  "depth_mm": 193,
+  "width_mm": 74
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01543/Apex-Electronics/580.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/580"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "transformerless",
+    "condenser",
+    "tripolar",
+    "multi-pattern"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

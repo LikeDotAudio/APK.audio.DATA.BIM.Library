@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt2-a",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT2-A",
+ "name": "RØDE NT2-A",
+ "description": "The NT2-A is a multipattern FET condenser. It represents a significant upgrade from its predecessor, RØDE’s NT2; it offers a 3rd pickup pattern, onboard pad and filters, and a nicer capsule.\nThe “HF1” capsule was designed and manufactured in Australia. It is a dual-diaphragm, 25mm edge-terminated design with gold-sputtered 5-micron membranes. (The same capsule is used in the K2 tube condenser .)\nThe NT2-A offers three pickup patterns, switched from the front of the microphone body: Omni, Figure 8, and Cardioid. A second 3-way switch enables a high-pass filter: flat, 80Hz, or 40Hz. A third 3-way switch engages the pad: 0dB, -5dB, -10dB.\nThe mic’s circuit was engineered to eliminate switch noise; the pattern, pad, and filter switches cause brief drops in output level, but no sudden pops or transients.\nThe NT2-A comes in a soft pouch with an M2 stand mount.\nThe RØDE NT2-A is also known as: NT2A, NT2. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (16 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: -5dB (Via Switch) Pad: -10dB (Via Switch) Filter: 40 Hz HPF (Via Switch) Filter: 80 Hz HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Diaphragm gauge: 5 microns 200 Ohms (Low) Max SPL: 147 dB Self-noise: 7.0 dB(A) Weight Length Max Diameter Interface(s) 860g (30.34oz) 209mm (8.23'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.86,
+  "depth_mm": 209,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00350/Rode/NT2-A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT2-A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "edge-terminated",
+    "condenser",
+    "hpf",
+    "hf1"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

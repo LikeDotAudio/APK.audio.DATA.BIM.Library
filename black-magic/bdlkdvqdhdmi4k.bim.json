@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkdvqdhdmi4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKDVQDHDMI4K",
+ "name": "Black Magic BDLKDVQDHDMI4K",
+ "description": "PCIe capture card with four independent HDMI inputs supporting up to 4K60 capture on each channel.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Desktop Video Manual",
+    "url": "https://www.blackmagicdesign.com/support"
+   },
+   {
+    "type": "Product Page (DeckLink family)",
+    "url": "https://www.blackmagicdesign.com/products/decklink"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1452862-REG/blackmagic_design_bdlkdvqdhdmi4k_decklink_quad_hdmi_recorder.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leviton/lev-0452",
+ "manufacturer": "Leviton",
+ "maker": "leviton",
+ "model": "LEV-0452",
+ "name": "Leviton LEV-0452",
+ "description": "32-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Leviton",
+   "type": "Video",
+   "portCount": 32,
+   "portPitchMm": 8.89,
+   "labelWindowHeightMm": 6.35,
+   "stripWidthMm": 430.0,
+   "datumMm": 77.2,
+   "retaining": "slide_in",
+   "index": 452
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

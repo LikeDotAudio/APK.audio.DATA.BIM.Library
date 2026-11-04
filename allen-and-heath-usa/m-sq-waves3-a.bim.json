@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/m-sq-waves3-a",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "M-SQ-WAVES3-A",
+ "name": "Allen & Heath USA M-SQ-WAVES3-A",
+ "description": "64x64 Waves SoundGrid audio networking card for Allen & Heath SQ series mixers. Switchable 48 kHz / 96 kHz operation for recording, plugin processing, and networked audio integration.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SOUNDGRID",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Reference Guide",
+    "url": "https://www.allen-heath.com/media/SQ-Waves-Card-Reference-Guide.pdf"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/ahproducts/sq-waves/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

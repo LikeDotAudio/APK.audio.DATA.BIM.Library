@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/rv-ribbon",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "RV Ribbon",
+ "name": "Reslo RV Ribbon",
+ "description": "One of Reslo early ribbon microphones dating back to the late 1940s and early 1950s using horseshoe magnets.",
+ "category": "Microphones",
+ "class": "Vintage Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 150,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Reslo 3-pin / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/RV-Ribbon"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "reslo",
+    "ribbon",
+    "figure-8",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Vintage Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1948,
+   "impedance_ohm": 30,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

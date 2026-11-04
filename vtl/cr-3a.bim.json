@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vtl/cr-3a",
+ "manufacturer": "VTL",
+ "maker": "vtl",
+ "model": "CR-3A",
+ "name": "VTL CR-3A",
+ "description": "The VTL CR-3A (aka Langevin CR-3A) is a large-diaphragm FET condenser.\nThe CR-3A was originally built in China by Feilo for a San Francisco-based importer called ASC. Manley Labs purchased the rights to it when ASC left the microphone business, around 1990. Manley improved component quality of the imported mics before eventually taking over complete assembly in the Manley factory in California, aside from the capsule and metalwork. Early models were black or silver with either white VTL or red Langevin logo. Later batches were silver with Langevin logo.\nThe mic features a 6-micron, 1'' diaphragm and very simple FET circuitry, with an output transformer.\nPermalink: VTL CR-3A The mic was released in 1990. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (40 - 16,000 Hz) Pad: -10dB (Via Switch) Filter: 6dB/octave @ 100Hz HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 132 dB Weight Length Max Diameter Interface(s) 510g (17.99oz) 196mm (7.72'') 41mm (1.61'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.51,
+  "depth_mm": 196,
+  "width_mm": 41
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01323/VTL/CR-3A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/VTL/CR-3A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1990,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

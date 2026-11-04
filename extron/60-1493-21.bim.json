@@ -1,0 +1,107 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1493-21",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1493-21",
+ "name": "Extron 60-1493-21",
+ "description": "4x4 HDMI matrix switcher supporting 4K/60 at 4:4:4 (18 Gbps), HDCP 2.2 compliant, with two analog stereo audio de-embedding outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN 1",
+    "IN 2",
+    "IN 3",
+    "IN 4"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4"
+   ]
+  },
+  {
+   "group": "AUDIO OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AUDIO OUT 1",
+    "AUDIO OUT 2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/userman/dxp_hd_4k_plus_series_ug.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/brochure/dxp_hd_4k_plus_ts.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dxp44hd4kplus"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dxp44hd4kplus"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

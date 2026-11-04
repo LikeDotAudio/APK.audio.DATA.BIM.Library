@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convcmic-sh03g-wpsu",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVCMIC/SH03G/WPSU",
+ "name": "Black Magic CONVCMIC/SH03G/WPSU",
+ "description": "Ultra-compact SDI to HDMI 3G converter with 3G‑SDI input and loop out, HDMI output, and USB‑C power/configuration. Supports 3G‑SDI Level A and B up to 1080p60. Includes locking power supply (WPSU).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Instruction Manual",
+    "url": "https://documents.blackmagicdesign.com/Manuals/BlackmagicMicroConvertersManual.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1535588-REG/blackmagic_design_convcmi_sh03g_wpsu_micro_converter_sdi_to.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

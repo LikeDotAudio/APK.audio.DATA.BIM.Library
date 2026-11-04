@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/920",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "920",
+ "name": "MXL 920",
+ "description": "The MXL 920 is a large-diaphragm FET condenser microphone, from MXL’s “900 series,” manufactured exclusively for Guitar Center and its affiliate brands.\nThe microphone is a hybrid of the MXL 990 and V63M/2006. It shares the transformerless JFET circuitry of all three microphones (derived from the Schoeps CMC-5), with a single-PCB, through-hole implementation like the older 990. It uses MXL’s standard 32mm 6-micron K67-style capsule, like the V63M and 2006.\nAs of January 2014, the 920’s in Guitar Center’s inventory retain the through-hole PCB pictured here.\nThe body is essentially a taller version of MXL’s popular 910, although the characteristic cylindrical, fine-mesh 990 headbasket is replaced in the 920 with a tapered, two-layer mesh grille using a coarser outer mesh. Permalink: MXL 920 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 150 Ohms (Low) Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 490g (17.28oz) 175mm (6.89'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.49,
+  "depth_mm": 175,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01640/MXL/920.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/920"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "center-terminated",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

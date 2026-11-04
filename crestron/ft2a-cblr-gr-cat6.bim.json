@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/ft2a-cblr-gr-cat6",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "FT2A-CBLR-GR-CAT6",
+ "name": "Crestron FT2A-CBLR-GR-CAT6",
+ "description": "Gravity cable retractor accessory for Crestron FT2 Series fliptops, terminated RJ-45 to RJ-45, CAT6.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45 to RJ-45 CAT6",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "RJ45-END-A",
+    "RJ45-END-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

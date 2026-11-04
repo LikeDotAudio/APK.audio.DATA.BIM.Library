@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdx-215c-sp",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDX-215C-SP",
+ "name": "Middle Atlantic PDX-215C-SP",
+ "description": "15A 2 OUT Series Surge Compact power distribution unit with Middle Atlantic Series Protection technology.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "PROTECTED OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/570fc",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "570FC",
+ "name": "Evertz 570FC",
+ "description": "VistaLINK Frame Controller card for Evertz 570 series frames; provides Ethernet-based VistaLINK SNMP management and control of installed modules.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VISTALINK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

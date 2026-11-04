@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dsan-corporation/sentry",
+ "manufacturer": "DSan Corporation",
+ "maker": "dsan-corporation",
+ "model": "SENTRY",
+ "name": "DSan Corporation SENTRY",
+ "description": "Monitor cue light that interfaces with PerfectCue or PerfectCue Mini via Cat-5 cable",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CAT-5",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

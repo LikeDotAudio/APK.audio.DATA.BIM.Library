@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/hb30a3a1cfb",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "HB30A3A1CFB",
+ "name": "Startech HB30A3A1CFB",
+ "description": "4-Port USB 3.0 hub with USB-A upstream to 3x USB-A and 1x USB-C downstream ports. Compact bus-powered design.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-A HOST",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB 3.0 (Type-A)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 3,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2",
+    "USB-A-3"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB 3.0 (Type-C)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://media.startech.com/i/products/HB30A3A1CFB/HB30A3A1CFB.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://media.startech.com/i/products/HB30A3A1CFB/HB30A3A1CFB.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://media.startech.com/res/manuals/HB30A3A1CFB.pdf"
+   }
+  ],
+  "product_page": "https://www.startech.com/en-us/cards-adapters/hb30a3a1cfb"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

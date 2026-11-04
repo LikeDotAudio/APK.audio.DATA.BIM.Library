@@ -1,0 +1,101 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/cinstudmft-g26pdk",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CINSTUDMFT/G26PDK",
+ "name": "Black Magic CINSTUDMFT/G26PDK",
+ "description": "Blackmagic Studio Camera 6K Pro with Super 35 6K sensor and active EF mount, featuring built-in ND filters, 12G-SDI program/return, 12G-SDI output, HDMI output, 10G Ethernet for video/control/power, dual XLR mic/line inputs with phantom power support, USB-C expansion port, and headphone monitoring.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE 1",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE 2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "HEADPHONE",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicStudioCameraManual.pdf"
+   },
+   {
+    "type": "Technical Specifications",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicstudiocamera/techspecs"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/blackmagicstudiocamera"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

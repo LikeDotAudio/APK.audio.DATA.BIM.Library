@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/m77rp",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "M77RP",
+ "name": "Fostex M77RP",
+ "description": "RP printed ribbon microphone specially tuned for low-frequency instruments such as kick drums, double bass, and cello.",
+ "category": "Microphones",
+ "class": "Bass-Tuned Printed Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.38,
+  "depth_mm": 180,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/M77RP"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "fostex",
+    "ribbon",
+    "cardioid",
+    "rp-series"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1985,
+   "impedance_ohm": 250,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

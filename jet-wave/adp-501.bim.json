@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jet-wave/adp-501",
+ "manufacturer": "Jet Wave",
+ "maker": "jet-wave",
+ "model": "ADP 501",
+ "name": "Jet Wave ADP 501",
+ "description": "RF Distribution Amplifier for UHF band; RF Transmit Amplifier with Dual Power Supplies, Alarm, and GPO; nominal 500 MHz operation.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RF IN",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "ALARM",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "GPO",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DUAL PS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PS-1",
+    "PS-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

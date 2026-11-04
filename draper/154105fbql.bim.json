@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "draper/154105fbql",
+ "manufacturer": "Draper",
+ "maker": "draper",
+ "model": "154105FBQL",
+ "name": "Draper 154105FBQL",
+ "description": "Acumen V projection screen, 137\" diagonal (16:10), Grey XH600V fabric, 110 V, Quiet Motor with Low Voltage Controller",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LOW VOLTAGE CONTROL",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "UP",
+    "STOP",
+    "DOWN"
+   ]
+  },
+  {
+   "group": "AC MAINS 110 V",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

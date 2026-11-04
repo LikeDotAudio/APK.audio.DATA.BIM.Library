@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "signex/sig-1267",
+ "manufacturer": "Signex",
+ "maker": "signex",
+ "model": "SIG-1267",
+ "name": "Signex SIG-1267",
+ "description": "64-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Signex",
+   "type": "Video",
+   "portCount": 64,
+   "portPitchMm": 9.65,
+   "labelWindowHeightMm": 8.13,
+   "stripWidthMm": 430.0,
+   "datumMm": 4.83,
+   "retaining": "slide_in",
+   "index": 1267
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "huhu/bm-800",
+ "manufacturer": "Huhu",
+ "maker": "huhu",
+ "model": "BM-800",
+ "name": "Huhu BM-800",
+ "description": "The BM-800 is a very low-cost electret condenser microphone that is sold under a variety of brand names on Ebay and Amazon. The packaging of our sample microphone describes the BM-800 as a “large diaphragm” design. This is untrue; the capsule is a 16mm, small diaphragm electret model. The circuit does not supply polarization voltage to the capsule; would-be DIY upgrade enthusiasts are limited to other electret choices, unless the mic’s circuit is replaced too. The circuit is constructed of primarily surface-mount parts; the JFET and two electrolytic capacitors are through-hole components. Permalink: Huhu BM-800 Specifications Pickup Patterns Pads & Filters Cardioid                                              (19.9 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 16mm 150 Ohms (Low) Max SPL: 130 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 230g (8.11oz) 150mm (5.91'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.23,
+  "depth_mm": 150
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01721/huhu/BM-800.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/huhu/BM-800"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/m-49",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "M 49",
+ "name": "Neumann M 49",
+ "description": "The M 49 was a multipattern large-diaphragm tube microphone with an important new innovation: the mic’s pickup pattern could be adjusted remotely, by a dial on the power supply.\nAnother new innovation was that the mic maintained nearly equal sensitivity and output level across patterns — unlike the U-47, for example, which was 5dB hotter in Cardioid than Omni.\nMaintaining output level required a change in the polarization voltage circuitry. Whereas the U-47’s circuit would disconnect the capsule’s rear diaphragm in Cardioid mode, in the M 49 both diaphragms were always polarized — the front at a constant 60Vdc, and the rear from 0Vdc to 120Vdc. When set to Cardioid, the rear diaphragm polarization voltage was 0Vdc.\n(According to Martin Schneider, The M149 ’s Cardioid setting does not set the capsule’s rear diaphragm to 0Vdc, but rather to a small positive voltage, in order to widen the K47/K49 capsule’s native supercardioid-ish response with a small amount of the rear diaphragm’s in-phase signal.)\nThe remote-control potentiometer system was developed by Herbert Großkopf of NWDR ( Nordwestdeutscher Rundfunk ). According to Neumann historian Anselm Roessler, Neumann acquired the rights to this invention for use in the M 49.\nThese new features made the M 49 significantly more versatile than its predecessors and competitors, and it enjoyed rapid success in the broadcast and recording markets.\nLike its omnidirectional sibling, the M 50, the M 49 was initially released with a Hiller MSC2 tube, soon replaced by the Telefunken AC701 subminiature triode.\nThe two mics are nearly identical in appearance; the primary distinguishing cosmetic feature is the color of the “jewel” above the Neumann badge. On the M 49, the jewel is red.\nOutput impedance was wired at 200 Ohms from the factory. The product manual advised that “by changing two links on the output transformer, the amplifiers can be easily changed to 50 Ohms whereby the output voltage falls by 6dB.”\nThe capsule in the original version of the M 49 was Neumann’s PVC-diaphragm M7. This was subsequently replaced (as in the U47) with the Mylar-diaphragmmed K49. (The K49 was K47 capsule, identical in every respect but the name.)\nProduction M 49 microphones incorporated the following major component changes:\nThe M 49 was discontinued in 1974.\nM49 capsule/circuitry photo credit: Oliver Archut The Neumann M 49 is also known as: M49, B-M49. The mic was released in 1951. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (n/a mV/Pa; 40 - 16,000 Hz) Cardioid\n                                             (n/a mV/Pa; 40 - 16,000 Hz) Bidirectional\n                                             (n/a mV/Pa; 40 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 125 dB Weight Length Max Diameter Interface(s) 800g (28.22oz) 163mm (6.42'') 80mm (3.15'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 163,
+  "width_mm": 80
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00913/Neumann/M-49.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/M-49"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformer-coupled",
+    "condenser",
+    "k47",
+    "m7",
+    "pvc",
+    "ac701",
+    "msc2"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1951,
+   "max_spl_db": 125.0,
+   "phantom": false,
+   "impedance_ohm": 200
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

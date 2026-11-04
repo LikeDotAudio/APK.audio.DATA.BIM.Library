@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/ccs-710p-12-na",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "CCS-710P-12-NA",
+ "name": "Arista CCS-710P-12-NA",
+ "description": "Arista 710P compact switch with 12 x 1G PoE copper ports and 2 x 10G SFP+ uplink slots. Ships with 150W external power adapter and North America power cord.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "1–12",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 12,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "group": "SFP+ 1–2",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP+-1",
+    "SFP+-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "radial-engineering/j-iso",
+ "manufacturer": "Radial Engineering",
+ "maker": "radial-engineering",
+ "model": "J-Iso",
+ "name": "Radial Engineering J-Iso",
+ "description": "Balanced +4 dBu to -10 dBV passive stereo converter with transformer isolation; converts professional balanced line-level signals to consumer unbalanced level.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "LEFT",
+    "RIGHT"
+   ]
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "LEFT",
+    "RIGHT"
+   ]
+  },
+  {
+   "group": "3.5mm OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://radialeng.com/product/j-iso"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

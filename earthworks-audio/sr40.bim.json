@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/sr40",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "SR40",
+ "name": "Earthworks Audio SR40",
+ "description": "The SR40 is a high-end Cardioid condenser microphone designed to deliver all the characteristic benefits of Earthworks microphones:\nAs is typical of most Earthworks microphones, the SR40 exhibits ruler-flat frequency response. The published graph shows less than 0.5dB variation from 30Hz through 40kHz. Note, however, that the graph was measured at 30cm, where the mic’s proximity effect contributes some low-frequency lift. In a free field, the mic’s response is down 3dB at 100Hz; it begins rolling off at 300Hz.\n(Note: through June, 2011, the SR40 manual incorrectly stated the measuring distance for the frequency graph as 15cm rather than 30cm.)\nThe mic’s Cardioid polar pattern is relatively stable across the frequency spectrum. At 90°, the polar graph shows only ~3dB variation in response, mostly at 8kHz. This is a marked contrast to most Cardioid microphones, which typically narrow in their sensitivity to high frequencies.\nThe null at 180° is not maintained at all frequencies; the mic develops rear sensitivity at 4kHz and above.\nThe marketing claims of a “near-perfect” Cardioid response refer to the mic’s unusual ability to provide a nearly flat, uncolored response across the front hemisphere (-90°–+90°), with very little attenuation even at the edges of the ±90° range.\nLike the other SR-series Cardioid mics, the physical design of the SR40 is covered by patent #6,091,829 (July, 2000). The patent describes a structural component — a tapered cone behind the capsule — that allows the mic to maintain an even Cardioid polar response.\nPermalink: Earthworks Audio SR40 The mic was released in 2010. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 30 - 40,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 9mm 100 Ohms (Low) Max SPL: 145 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 225g (7.94oz) 250mm (9.84'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.225,
+  "depth_mm": 250
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01162/Earthworks/SR40.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/SR40"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "made-in-usa"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

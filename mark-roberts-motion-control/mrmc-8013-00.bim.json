@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mark-roberts-motion-control/mrmc-8013-00",
+ "manufacturer": "Mark Roberts Motion Control",
+ "maker": "mark-roberts-motion-control",
+ "model": "MRMC-8013-00",
+ "name": "Mark Roberts Motion Control MRMC-8013-00",
+ "description": "Automated studio camera tracking system kit comprising four MRMC robotic pan/tilt heads and a control server running Polymotion Chat Studio. Provides AI-driven presenter tracking, shot framing, and studio integration.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

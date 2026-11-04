@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sm-pro-audio/mc03-mk-2",
+ "manufacturer": "SM Pro Audio",
+ "maker": "sm-pro-audio",
+ "model": "MC03 Mk 2",
+ "name": "SM Pro Audio MC03 Mk 2",
+ "description": "The MC03 is a multipattern tube microphone with an innovative two-way amplifier circuit. The mic is powered by an included power supply, but when phantom power is enabled, a relay on the mic’s PCB switches to an alternate circuit, providing a second sound color.\nAccording to the manufacturer, the non-phantom-power circuit is a neutral tone, whereas the alternative circuit provides a colored tone, in which the mids and highs are enhanced.\nThe tube is a 12AX7B, a high-gain dual-triode, sourced from a Chinese manufacturer. It is soldered, not socketed, into the amplifier circuit.\nCuriously, the mic’s circuit board is stamped with an Alctron part number, HSGT-2B. But the switching amp circuit was designed by Australia’s JLM Audio , and apparently retrofitted onto the GT2B board.\nThe capsule is a K67 derivative, with a 32mm outside diameter and presumably a 25mm diaphragm. The backplate shows the distinctive K67 drilling pattern. The dual diaphragms are made of 6-micron gold-sputtered Mylar, and are center-terminated.\nThe mic ships in an aluminum flight case with an elastic shockmount, power supply, and cable. The SM Pro Audio MC03 Mk 2 is also known as: MC03. The mic was released in 2009. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a 183mm (7.20'') 71mm (2.80'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 183,
+  "width_mm": 71
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00956/SM/MC03-II.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SM/MC03-II"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "12ax7",
+    "center-terminated",
+    "condenser",
+    "dual-voice"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

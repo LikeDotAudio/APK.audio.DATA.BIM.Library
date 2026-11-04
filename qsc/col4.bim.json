@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/col4",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "COL4",
+ "name": "QSC COL4",
+ "description": "Four-channel balanced line-level analog output card for Q-SYS systems.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LINE OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Q-SYS I/O Cards Overview",
+    "url": "https://q-syshelp.qsc.com/Content/Hardware/Q-SYS_I_O_Cards.htm"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/tr40a",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "TR40A",
+ "name": "Audix TR40A",
+ "description": "The TR40A is an omnidirectional measurement-style microphone. The capsule is a 6mm electret design, very likely similar to that found in the Behringer ECM8000.\nThe ‘A’ revision of this mic appears to have been introduced in late 2008 or early 2009. Changes from the TR40 include:\nThe published frequency graph did not change at all, and is therefore probably not accurate, as there is no way the electronic specs could change so dramatically without producing some visible change to the plot. Permalink: Audix TR40A Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 6mm 200 Ohms (Low) Max SPL: 120 dB Self-noise: 28.0 dB(A) Weight Length Max Diameter Interface(s) 132g (4.66oz) 191mm (7.52'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.132,
+  "depth_mm": 191,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00807/Audix/TR40A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/TR40A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "measurement",
+    "transformer-coupled",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 120.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "t-bone/sct-700",
+ "manufacturer": "t.bone",
+ "maker": "t-bone",
+ "model": "SCT 700",
+ "name": "t.bone SCT 700",
+ "description": "The t.bone SCT 700 is a large-diaphragm tube microphone with a fixed Cardioid polar pattern.\nIt uses a very similar circuit and components as numerous other inexpensive tube microphones: a 12AX7 dual triode tube, a CCDA circuit design, a 32mm K67 capsule. Its circuit is the same as is found in the Apex 460, with the exception of the 460’s pattern control feature.\nThe SCT 700 is somewhat less attractive as a modification platform than other models, because its 12AX7 tube is soldered in place.\nThe mic ships with an elastic shockmount in a foam-lined flightcase. The t.bone SCT 700 is also known as: SCT700. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (36 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 115 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 700g (24.69oz) 180mm (7.09'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.7,
+  "depth_mm": 180,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01581/t.bone/SCT-700.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/t.bone/SCT-700"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "k67",
+    "transformer-coupled",
+    "12ax7",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 115.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

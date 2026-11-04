@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/c-1000-s",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "C 1000 S",
+ "name": "AKG Acoustics C 1000 S",
+ "description": "The C1000S is a cardioid condenser microphone that has been used for broadcast vocals, podcasting, and instrument miking. At least three generations of the mic have been manufactured under the same name. The first two used an optional internal 9V battery for field recording applications where phantom power is not available. The second of these had a battery status LED built into the power switch. The third version, released in 2012, uses two AA batteries instead of a single 9V. It also has a switchable high-pass filter (80Hz) and a switchable pad (-10dB); these switches appear to be inside the microphone, but the documentation is unclear. The battery status LED, at least for the 9V version of the microphone, would light up to indicate that less than 45 minutes of power remain. The pickup pattern can be switched from the mic’s native pattern, cardioid, to hypercardioid simply by attaching the included PPC 1000 Polar Pattern Converter to the top of the microphone capsule. The mic’s native frequency-response curve can be modified via the PB1000 Presence Boost Adapter which effectively adds 3 to 5 dB of high-end enhancement between 5 and 9 kHz, improving clarity of speech and adding definition to instrument sounds. Both the PPC1000 and PB1000 are little plastic widgets that can be installed (one or the other, but not both simultaneously) on the mic capsule. The installation requires no tools and takes only a few minutes. The mic capsule is easily exposed by unscrewing the top half of the microphone body; this also reveals the battery compartment. The AKG Acoustics C 1000 S is also known as: C1000S, C1000, C 1000 S. Specifications Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (6 mV/Pa; 50 to 20,000 Hz) Hypercardioid                                              (6 mV/Pa; 50 to 20,000 Hz) Pad: -10dB (Via Switch) Filter: +3dB, 5-9kHz PB1000 (Detachable) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 14mm Capsule diameter: 17mm 200 Ohms (Low) Max SPL: 137 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 320g (11.29oz) 220mm (8.66'') 34mm (1.34'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (9V) Phantom voltage: 9 to 52v",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.32,
+  "depth_mm": 220,
+  "width_mm": 34
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00271/AKG-Acoustics/C-1000-S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/C-1000-S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "battery-power",
+    "9v",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "max_spl_db": 137.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

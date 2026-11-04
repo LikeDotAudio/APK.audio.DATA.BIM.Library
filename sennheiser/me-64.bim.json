@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/me-64",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "ME 64",
+ "name": "Sennheiser Electronics Corporation ME 64",
+ "description": "The ME 64 is a detachable cardioid electret capsule module for the K6 series. It requires either of the two K6 head amplifiers:\nThe ME64 capsule has a gentle low rolloff below 200Hz, and a broad +6dB boost between 5kHz and 15kHz.\nBoth head amps provide a switchable high-pass filter whose operating specs appear to be -6dB/octave below 250Hz. Combined with the ME64’s natural low-frequency rolloff, the effect would be a very attenuated response below 200Hz.\nThe Sennheiser Electronics Corporation ME 64 is also known as: ME64. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (31 mV/Pa; 40 - 20,000 Hz) Filter: HPF: -6dB/octave @ 250Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 130 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 35g (1.23oz) 106mm (4.17'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.035,
+  "depth_mm": 106,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01533/Sennheiser/ME64.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/ME64"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "condenser",
+    "modular",
+    "wireless-capsule"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

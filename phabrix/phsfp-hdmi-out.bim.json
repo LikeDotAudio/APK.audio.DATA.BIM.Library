@@ -1,0 +1,26 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "phabrix/phsfp-hdmi-out",
+ "manufacturer": "Phabrix",
+ "maker": "phabrix",
+ "model": "PHSFP-HDMI-OUT",
+ "name": "Phabrix PHSFP-HDMI-OUT",
+ "description": "SFP SDI-to-HDMI output converter module providing a HDMI output from host SDI signal via the SFP interface.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

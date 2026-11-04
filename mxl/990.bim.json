@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/990",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "990",
+ "name": "MXL 990",
+ "description": "The MXL 990 is a small-diaphragm, fixed-cardioid, transformerless FET condenser with an externally-biased 17mm gold diaphragm (in a 22mm-diameter capsule).\nThe circuit is MXL’s version of the famous Schoeps transformerless circuit, which uses a FET input and a pair of bipolar transistors to produce a balanced output without a transformer. The same circuit can be found in numerous other MXL mics, such as the 2006, V63M, V57, and 603S/604.\nThe small-diaphragm capsule is the same as is found in most of MXL’s small-diaphragm mics, including the 603S/604 and MCA SP-1. In the 990 (and SP-1), the capsule is mounted within a brass baffle ring that affects the capsule’s frequency response and polar pattern.\nAs a part of MXL’s “900 Series,” this mic is distributed exclusively by Guitar Center and its various online sales divisions.\nBeginning in Q1-2013, MXL transitioned the 990 circuit board to a surface-mount design, making the mic a poor candidate for DIY circuit upgrades, unless the entire circuit board is replaced with this MXL 990 PCB upgrade kit .\nThe photo at right shows the surface-mount 990 circuit board.\nOwners of the older through-hole circuit boards are encouraged to investigate the numerous modification options for this microphone; see the sidebar listing.\nThe mic is an excellent platform for a capsule swap; replacing the stock small-diaphragm capsule with any of a variety of large-diaphragm choices will audibly revoice the microphone, and lower its noise floor.\nCapsule wiring guide for modders: the black wire attached to the brass baffle is connected to the capsule diaphragm. The red wire attached to the center terminal behind the capsule is connected to the backplate. Permalink: MXL 990 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (15 mV/Pa; 30 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 17.1mm Capsule diameter: 19.9mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 544g (19.19oz) 130mm (5.12'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 44-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.544,
+  "depth_mm": 130,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00607/MXL/990.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/990"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "externally-biased",
+    "transformerless",
+    "condenser",
+    "603s"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

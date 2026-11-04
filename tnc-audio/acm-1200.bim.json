@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tnc-audio/acm-1200",
+ "manufacturer": "TNC Audio",
+ "maker": "tnc-audio",
+ "model": "ACM-1200",
+ "name": "TNC Audio ACM-1200",
+ "description": "The ACM-1200 is a multipattern tube microphone.\nSwitches on the mic body provide access to a -10dB pad and a high-pass filter (frequency and slope not specified). A switch on the power supply provides access to 9 polar pickup patterns.\nUnder the microphone body is a two-sided circuit board with discrete components and a socketed 12AX7B tube.\nThe 32mm large-diaphragm capsule has two center-terminated membranes. They are protected by three layers of screening; the headbasket is constructed of two layers of medium-gauge metal mesh with a middle layer of fine-gauge wire screen sandwiched in between.\nThe included elastic shockmount is lightweight (195g) but surprisingly effective. The mic is held by a spring-loaded padded ring that is much faster to operate than screw-mount designs (at the possible risk of being less secure, especially over time).\nThe mic ships in a padded flightcase with the shockmount, foam windscreen, a vinyl storage pouch for the microphone, dedicated power supply with pattern selection switch, and a microphone cable.\nTnC and Terry Manning’s Lucas Engineering have announced the availability of upgraded transformers and circuits for the ACM-1200:\nAs of late July 2009, the T47 and T49 mod circuit boards are available and shipping; see the Bulldog TnC Mic Mods page. Transformers and electronics for the T67 and T14-C12 are not yet available. The TNC Audio ACM-1200 is also known as: ACM1200. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; n/a) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 134 dB Weight Length Max Diameter Interface(s) 660g (23.28oz) 237mm (9.33'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.66,
+  "depth_mm": 237,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00675/TnC-Audio/ACM-1200.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/TnC-Audio/ACM-1200"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "12ax7",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 134.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

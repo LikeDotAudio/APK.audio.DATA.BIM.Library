@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "signex/sig-0202",
+ "manufacturer": "Signex",
+ "maker": "signex",
+ "model": "SIG-0202",
+ "name": "Signex SIG-0202",
+ "description": "96-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Signex",
+   "type": "Video",
+   "portCount": 96,
+   "portPitchMm": 10.67,
+   "labelWindowHeightMm": 8.13,
+   "stripWidthMm": 430.0,
+   "datumMm": 5.33,
+   "retaining": "slide_in",
+   "index": 202
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

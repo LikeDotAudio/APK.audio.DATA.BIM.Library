@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/p420",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "P420",
+ "name": "AKG Acoustics P420",
+ "description": "The P420 is a large-diaphragm FET condenser with three polar patterns, switchable pad, and switchable filter. It is a 3rd-generation mic, following the Perception 400 and 420, but the differences between these three microphones are subtle.\nLike its immediate predecessor the Perception 420, the P420 is based on the Neumann U87 Ai. The circuit is a single-stage JFET with negative feedback; the NFB provides corrective high-frequency rolloff for the capsule. The mic’s output is balanced by a small transformer.\nThe P420 circuit boards are likely to be implemented with nearly 100% surface-mount parts, because that is true of the P220 (in which only two inductors are leaded components).\nA 3-position on the front of the microphone allows access to three polar patterns: Cardioid, Omnidirectional, Fig-8. Two 2-position switches on the rear of the mic independently enable a 20dB pad, and a fairly aggressive high-pass filter (-12dB/Octave @ 300Hz).\nWhat are the differences between the AKG P420 and AKG Perception 420?\nWe find only the following differences:\nPermalink: AKG Acoustics P420 The mic was released in 2014. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (28 mV/Pa; 35 - 18,000 Hz) CHART Cardioid\n                                             (28 mV/Pa; 35 - 18,000 Hz) CHART Bidirectional\n                                             (28 mV/Pa; 50 - 18,000 Hz) Pad: -20dB (Via Switch) Filter: HPF: -12dB/octave @ 300Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.7mm Capsule diameter: 34mm 200 Ohms (Low) Max SPL: 155 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 530g (18.70oz) 165mm (6.50'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.53,
+  "depth_mm": 165,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01685/AKG-Acoustics/P420.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/P420"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "tripolar",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2014,
+   "max_spl_db": 155.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

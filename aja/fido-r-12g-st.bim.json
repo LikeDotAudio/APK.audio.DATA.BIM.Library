@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-r-12g-st",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FiDO-R-12G-ST",
+ "name": "AJA FiDO-R-12G-ST",
+ "description": "1-Channel Single Mode ST Fiber to 12G-SDI Receiver. Converts single-mode ST optical video to dual 12G-SDI outputs, supporting up to 4K/UltraHD 60p over 12G-SDI.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "STS-S",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "12G-SDI-OUT-1",
+    "12G-SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "DC POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/fido"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/fido"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

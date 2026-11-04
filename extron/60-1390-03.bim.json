@@ -1,0 +1,83 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1390-03",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1390-03",
+ "name": "Extron 60-1390-03",
+ "description": "MediaLink Controller for basic display/projector control with RS-232 or IR. Wall-mount controller with configurable buttons for power, input selection, and volume/other functions; provides RS-232/IR control, relays, and digital I/O.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "I/O",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "Terminal Block 5-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "I/O 1",
+    "I/O 2"
+   ]
+  },
+  {
+   "group": "RELAY",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 4-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "RELAY 1",
+    "RELAY 2"
+   ]
+  },
+  {
+   "group": "POWER 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://media.extron.com/public/product/images/mlc55rs-lg.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://media.extron.com/public/product/images/mlc55rs-rear-lg.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/mlc55rs"
+   },
+   {
+    "type": "MLC 55 Series – User Guide",
+    "url": "https://www.extron.com/download/files/userguides/mlc55series_ug.pdf"
+   },
+   {
+    "type": "MLC 55 RS – Datasheet",
+    "url": "https://www.extron.com/download/files/brochure/mlc55rs_ds.pdf"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

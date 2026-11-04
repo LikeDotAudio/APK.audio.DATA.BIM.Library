@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sound-control-technologies/wps-12",
+ "manufacturer": "Sound Control Technologies",
+ "maker": "sound-control-technologies",
+ "model": "WPS-12",
+ "name": "Sound Control Technologies WPS-12",
+ "description": "30.0V DC power supply accessory for Sound Control Technologies systems.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT 30.0V",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

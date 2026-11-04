@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/m30",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "M30",
+ "name": "Earthworks M30 30kHz Measurement Microphone",
+ "description": "Precision 1/2-inch omnidirectional acoustic measurement microphone flat to 30kHz.",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.225,
+  "depth_mm": 229,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01496/Earthworks/M30.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/M30"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "measurement",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "impedance_ohm": 60,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

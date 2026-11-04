@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "riedel-communications/bl-chg-1005-r",
+ "manufacturer": "Riedel Communications",
+ "maker": "riedel-communications",
+ "model": "BL-CHG-1005-R",
+ "name": "Riedel Communications BL-CHG-1005-R",
+ "description": "Rack-mount 5-bay battery charger for Riedel Bolero beltpack batteries.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BATTERY BAYS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 5,
+   "labels": [
+    "BAY-1",
+    "BAY-2",
+    "BAY-3",
+    "BAY-4",
+    "BAY-5"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

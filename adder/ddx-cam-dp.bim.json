@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/ddx-cam-dp",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "DDX-CAM-DP",
+ "name": "Adder DDX-CAM-DP",
+ "description": "Computer Access Module for the AdderView DDX KVM matrix system with DisplayPort video and USB HID. Connects a DisplayPort computer to a DDX switch/user station over a single CATx link. USB-powered from host.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LINK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/ddx-cam"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

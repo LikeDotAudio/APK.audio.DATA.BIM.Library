@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-313-001-02",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.313.001.02",
+ "name": "Meyer Sound 09.313.001.02",
+ "description": "Self-powered low-frequency loudspeaker variant with RMS monitoring, PowerCON 32 AC input, 3-pin XLR audio I/O, no rigging hardware.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RMS IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "RMS OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "XLR-5 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "PC32S",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

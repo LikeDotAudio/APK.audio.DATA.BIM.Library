@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sharp/pn-lc862",
+ "manufacturer": "Sharp",
+ "maker": "sharp",
+ "model": "PN-LC862",
+ "name": "Sharp PN-LC862",
+ "description": "85\" 4K UHD professional LED LCD display, 400 nits, three HDMI inputs, one USB-C input, and an OPS expansion slot.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "HDMI 1",
+    "HDMI 2",
+    "HDMI 3"
+   ]
+  },
+  {
+   "group": "USB-C",
+   "block": "Video",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "OPS",
+   "block": "Card",
+   "card": "OPS",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

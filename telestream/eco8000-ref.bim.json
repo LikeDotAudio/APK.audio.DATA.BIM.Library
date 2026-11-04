@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telestream/eco8000-ref",
+ "manufacturer": "Telestream",
+ "maker": "telestream",
+ "model": "ECO8000 REF",
+ "name": "Telestream ECO8000 REF",
+ "description": "Automatic changeover reference output module providing black burst, HD tri-level sync, AES/DARS, and word clock outputs.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BLACK BURST",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 3,
+   "labels": [
+    "BB-1",
+    "BB-2",
+    "BB-3"
+   ]
+  },
+  {
+   "group": "HD TRI-LEVEL SYNC",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 3,
+   "labels": [
+    "TLS-1",
+    "TLS-2",
+    "TLS-3"
+   ]
+  },
+  {
+   "group": "AES/DARS",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 3,
+   "labels": [
+    "AES-1",
+    "AES-2",
+    "AES-3"
+   ]
+  },
+  {
+   "group": "WORD CLOCK",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 3,
+   "labels": [
+    "WC-1",
+    "WC-2",
+    "WC-3"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

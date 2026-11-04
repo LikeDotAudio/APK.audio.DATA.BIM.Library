@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1065-04",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1065-04",
+ "name": "Extron 70-1065-04",
+ "description": "Retractable HDMI cable module for Extron Cable Cubby enclosures; HDMI male-to-male cable deployed from a spring-retract mechanism.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI PLUG A",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI PLUG B",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

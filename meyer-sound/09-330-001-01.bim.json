@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-330-001-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.330.001.01",
+ "name": "Meyer Sound 09.330.001.01",
+ "description": "Self-powered point-source loudspeaker variant with 208–235 VAC PowerCON TRUE1 TOP AC, 3-pin XLR audio input with loop output, and M10 rigging points. Part number: 09.330.001.01 (UL & CE, no cord included).",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT 208–235 VAC",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC LOOP OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

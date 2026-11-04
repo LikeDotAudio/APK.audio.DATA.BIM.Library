@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/4020c",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "4020C",
+ "name": "Genelec 4020C",
+ "description": "Active 2‑way installation monitor loudspeaker (black) from Genelec’s 4000 Series, intended for commercial and studio installs. Balanced line-level audio on 3‑pin Euroblock and IEC mains power input.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

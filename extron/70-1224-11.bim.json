@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1224-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1224-11",
+ "name": "Extron 70-1224-11",
+ "description": "Extron PowerCage fiber optic transmitter card for HDMI, analog audio, and RS-232. Singlemode LC fiber output version (-11). Designed for installation in Extron PowerCage frames.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "FIBER OPTICAL OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "L",
+    "R",
+    "G"
+   ]
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "Tx",
+    "Rx",
+    "G"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

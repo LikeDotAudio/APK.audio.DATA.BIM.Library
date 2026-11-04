@@ -1,0 +1,218 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1812-92",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1812-92",
+ "name": "Extron 60-1812-92",
+ "description": "8x2 4K/60 (4:4:4) DTP2/HDMI matrix switcher with quad-scaled outputs, integrated IPCP control processor, and stereo power amplifier.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "RS-232 1",
+    "RS-232 2"
+   ]
+  },
+  {
+   "group": "IR/SERIAL",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "IR/S 1",
+    "IR/S 2",
+    "IR/S 3",
+    "IR/S 4"
+   ]
+  },
+  {
+   "group": "RELAY",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Terminal Block 12-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "RELAY 1",
+    "RELAY 2",
+    "RELAY 3",
+    "RELAY 4"
+   ]
+  },
+  {
+   "group": "DIGITAL I/O",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 8-pin",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "DIO 1",
+    "DIO 2",
+    "DIO 3",
+    "DIO 4",
+    "DIO 5",
+    "DIO 6",
+    "DIO 7",
+    "DIO 8"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6"
+   ]
+  },
+  {
+   "group": "DTP2 IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "DTP2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "MIC/LINE INPUT 1",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE INPUT 2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "AMPLIFIER OUTPUT",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Terminal Block 4-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "AC POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.extron.com/images/product/large/dtp2_crosspoint_82_ipcp_q_sa_front.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.extron.com/images/product/large/dtp2_crosspoint_82_ipcp_q_sa_rear.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.extron.com/download/files/userman/dtp2_crosspoint_82_ipcp_series_ug.pdf"
+   },
+   {
+    "type": "Setup Guide",
+    "url": "https://www.extron.com/download/files/userguides/dtp2_crosspoint_82_ipcp_q_sa_sg.pdf"
+   },
+   {
+    "type": "Spec Sheet",
+    "url": "https://www.extron.com/download/files/brochure/dtp2_crosspoint_82_ipcp_q_sa_ds.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtp2crosspoint82ipcpqsa"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

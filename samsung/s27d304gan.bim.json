@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/s27d304gan",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "S27D304GAN",
+ "name": "Samsung S27D304GAN",
+ "description": "27-inch (S30GD) Business Essential Monitor with IPS panel, tilt-only stand, 100 Hz refresh rate, 1920 x 1080 resolution, HDMI and VGA inputs, black finish, 100 x 100 mm VESA mounting, 3-year warranty.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "VGA IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

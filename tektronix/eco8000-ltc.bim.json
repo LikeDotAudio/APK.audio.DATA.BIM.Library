@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/eco8000-ltc",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "ECO8000 LTC",
+ "name": "Tektronix ECO8000 LTC",
+ "description": "Option module for the Tektronix ECO8000 Master Clock/Timing system that provides four Linear Timecode (LTC) channels.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LTC OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 4,
+   "labels": [
+    "LTC-1",
+    "LTC-2",
+    "LTC-3",
+    "LTC-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

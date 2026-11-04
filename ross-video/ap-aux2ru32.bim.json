@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ap-aux2ru32",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "AP-AUX2RU32",
+ "name": "Ross Video AP-AUX2RU32",
+ "description": "Auxiliary Control Panel 2RU with Source Mnemonics for Ross Video production switcher systems. 32 backlit source selection buttons with mnemonic displays, designed to control Aux outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

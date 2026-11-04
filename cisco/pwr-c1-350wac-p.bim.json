@@ -1,0 +1,26 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/pwr-c1-350wac-p",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "PWR-C1-350WAC-P",
+ "name": "Cisco PWR-C1-350WAC-P",
+ "description": "Cisco Config 1 hot-swappable 350W AC power supply module with 80 Plus Platinum efficiency for Catalyst 3650 Series switches.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

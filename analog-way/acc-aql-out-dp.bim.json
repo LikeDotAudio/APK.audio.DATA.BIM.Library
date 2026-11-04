@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "analog-way/acc-aql-out-dp",
+ "manufacturer": "ANALOG WAY",
+ "maker": "analog-way",
+ "model": "ACC-AQL-OUT-DP",
+ "name": "ANALOG WAY ACC-AQL-OUT-DP",
+ "description": "Output connector card providing 4x DisplayPort 1.2 outputs (carrying case included). Designed for Analog Way Aquilon/LivePremier systems.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT 1.2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

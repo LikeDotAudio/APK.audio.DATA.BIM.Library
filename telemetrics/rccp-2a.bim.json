@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telemetrics/rccp-2a",
+ "manufacturer": "Telemetrics",
+ "maker": "telemetrics",
+ "model": "RCCP-2A",
+ "name": "Telemetrics RCCP-2A",
+ "description": "Robotic Camera Control Panel with integrated touchscreen and joystick for Telemetrics camera robotics systems.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.telemetricsinc.com/product/rccp-2a-robotic-camera-control-panel/"
+   }
+  ],
+  "product_page": "https://www.telemetricsinc.com/product/rccp-2a-robotic-camera-control-panel/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

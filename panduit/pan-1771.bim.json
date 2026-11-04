@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panduit/pan-1771",
+ "manufacturer": "Panduit",
+ "maker": "panduit",
+ "model": "PAN-1771",
+ "name": "Panduit PAN-1771",
+ "description": "24-point bantam patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Panduit",
+   "type": "Bantam",
+   "portCount": 24,
+   "portPitchMm": 17.53,
+   "labelWindowHeightMm": 10.41,
+   "stripWidthMm": 430.0,
+   "datumMm": 13.4,
+   "retaining": "direct_adhesive",
+   "index": 1771
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

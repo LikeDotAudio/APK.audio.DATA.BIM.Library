@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tnc-audio/acm-2",
+ "manufacturer": "TNC Audio",
+ "maker": "tnc-audio",
+ "model": "ACM-2",
+ "name": "TNC Audio ACM-2",
+ "description": "The ACM-2 is a passive ribbon microphone with a 45mm aluminum ribbon. It appears to be another ShuaiYin SYR-30 clone, and is most likely identical to the t.bone RM700 and Nady RSM-4.\nThe large headbasket measures 3'' in diameter. The body diameter is ~7/8'' (22mm).\nThere is no circuit board or chassis under the body. The three screws nearest the head detach the capsule assembly and reveal the transformer; the bottom set of screws hold the XLR jack in place.\nThe front and back grilles are flat, rather than bowed (as in some SYR-30 derivatives).\nThree layers of screening protect the ribbon element from blasts: the heavy outer grille (visible in the photos), a medium gauge layer of metal mesh just under the outer grille, and a layer of fine mesh mounted to the ribbon motor, covering just the ribbon. The ACM-2 ships in a padded wooden storage case with a plastic mic clip. The TNC Audio ACM-2 is also known as: ACM2. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (2.2 mV/Pa; 40 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise 2-micron, 600 Ohms (Low) Max SPL: 148 dB Weight Length Max Diameter Interface(s) 320g (11.29oz) 165mm (6.50'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.32,
+  "depth_mm": 165
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00674/TnC-Audio/ACM-2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/TnC-Audio/ACM-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 148.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

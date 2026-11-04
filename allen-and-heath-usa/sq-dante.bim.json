@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/sq-dante",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "SQ Dante",
+ "name": "Allen & Heath USA SQ Dante",
+ "description": "64x64 Dante audio networking option card for Allen & Heath SQ series mixers. Operates at 96kHz and supports sample rate conversion for 48kHz Dante networks. Dante Domain Manager ready; Primary/Secondary ports configurable for redundant or switched mode.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://media.sweetwater.com/api/i/f-webp__q-82__ha-6e4b41a57b5e1b0f__hmac-3f3f0d8c3ae0380e2f4f7016d5c4a3df4f1d5dc1/images/items/750/SQDante.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://media.sweetwater.com/api/i/f-webp__q-82__ha-6e4b41a57b5e1b0f__hmac-3f3f0d8c3ae0380e2f4f7016d5c4a3df4f1d5dc1/images/items/750/SQDante.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Getting Started Guide",
+    "url": "https://support.allen-heath.com/hc/en-gb/articles/360020829959-SQ-Dante-Getting-Started-Guide"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.allen-heath.com/hardware/sq-dante/"
+   },
+   {
+    "type": "Audinate Product Page",
+    "url": "https://www.audinate.com/products/dante-enabled/allen-heath-sq-dante"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

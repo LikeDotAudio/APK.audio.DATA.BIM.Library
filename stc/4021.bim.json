@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stc/4021",
+ "manufacturer": "STC",
+ "maker": "stc",
+ "model": "4021",
+ "name": "STC 4021 Ball and Biscuit",
+ "description": "Famous UK broadcast dynamic microphone nicknamed the Ball and Biscuit due to its spherical grille sitting atop a heavy disc mounting base. Extensively used by the BBC and UK radio stations in the 1950s-1970s.",
+ "category": "Microphones",
+ "class": "Omnidirectional Moving-Coil Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.75,
+  "depth_mm": 120,
+  "width_mm": 80
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "STC 3-pin / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/STC/4021"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "dynamic",
+    "omnidirectional",
+    "bbc",
+    "vintage",
+    "british",
+    "stc"
+   ],
+   "form_factor": "Broadcast Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1937,
+   "impedance_ohm": 30,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

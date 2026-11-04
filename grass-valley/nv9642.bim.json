@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "grass-valley/nv9642",
+ "manufacturer": "Grass Valley",
+ "maker": "grass-valley",
+ "model": "NV9642",
+ "name": "Grass Valley NV9642",
+ "description": "1RU dense LCD button panel for NV series/NV9000 router control systems, featuring self-labeling LCD keys.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET PRIMARY",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ETHERNET SECONDARY",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/ups-olipcard",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "UPS-OLIPCARD",
+ "name": "Middle Atlantic UPS-OLIPCARD",
+ "description": "Online UPS Series Select Network Interface Card for Middle Atlantic UPS-OL series, providing network-based monitoring and management (SNMP/HTTP) when installed in compatible UPS units.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/atr2100-usb",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "ATR2100-USB",
+ "name": "Audio-Technica ATR2100-USB",
+ "description": "The ATR2100-USB is an inexpensive dynamic vocal mic suitable for live performance as well as home recording/podcasting. It has twin output interfaces — analog XLR as well as bus-powered USB digital. It is one of only three dynamic USB microphones on the market (and one of only two moving-coil dynamic USB mics). The onboard ADC is a 16-bit device, capable of 48 kHz sample rates. It is powered not by phantom power via the XLR jack, but rather by USB bus power. An onboard headphone jack provides zero-latency monitoring of the microphone’s output. A rotary control on the bottom of the microphone allows adjustment of headphone volume. The mic includes a small tripod desk stand, XLR cable, USB cable, and mic clip, plus a lifetime warranty. Permalink: Audio-Technica ATR2100-USB The mic was released in 2011. Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (n/a mV/Pa; 50 - 15,000 Hz) Coil Diameter Impedance SPL/Noise n/a n/a SPL n/a Weight Length Max Diameter Interface(s) 268g (9.45oz) 183mm (7.20'') n/a 3-pin XLR male (1) USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.268,
+  "depth_mm": 183
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01173/Audio-Technica/ATR2100-USB.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/ATR2100-USB"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "usb",
+    "end-address",
+    "16-bit",
+    "48-khz",
+    "headphone-jack",
+    "dual-output"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

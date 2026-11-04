@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wisycom/bfa-b-f2",
+ "manufacturer": "Wisycom",
+ "maker": "wisycom",
+ "model": "BFA-B-F2",
+ "name": "Wisycom BFA-B-F2",
+ "description": "Variable RF amplifier with tunable F2 tracking filter covering 470–1300 MHz, intended for wireless audio antenna systems to improve reception and reduce interference.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RF IN",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

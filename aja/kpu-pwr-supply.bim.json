@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/kpu-pwr-supply",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "KPU-PWR-SUPPLY",
+ "name": "AJA KPU-PWR-SUPPLY",
+ "description": "Replacement AC power adapter and line cord for AJA Ki Pro Ultra recorder.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

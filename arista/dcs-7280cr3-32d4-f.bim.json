@@ -1,0 +1,110 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7280cr3-32d4-f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7280CR3-32D4-F",
+ "name": "Arista DCS-7280CR3-32D4-F",
+ "description": "Arista 7280R3 fixed switch/router with 32x100GbE QSFP and 4x400GbE QSFP-DD, front-to-rear airflow (F), dual AC power supplies.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MANAGEMENT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "QSFP 100G",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 32,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4",
+    "PORT-5",
+    "PORT-6",
+    "PORT-7",
+    "PORT-8",
+    "PORT-9",
+    "PORT-10",
+    "PORT-11",
+    "PORT-12",
+    "PORT-13",
+    "PORT-14",
+    "PORT-15",
+    "PORT-16",
+    "PORT-17",
+    "PORT-18",
+    "PORT-19",
+    "PORT-20",
+    "PORT-21",
+    "PORT-22",
+    "PORT-23",
+    "PORT-24",
+    "PORT-25",
+    "PORT-26",
+    "PORT-27",
+    "PORT-28",
+    "PORT-29",
+    "PORT-30",
+    "PORT-31",
+    "PORT-32"
+   ]
+  },
+  {
+   "group": "QSFP-DD 400G",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "PORT-33",
+    "PORT-34",
+    "PORT-35",
+    "PORT-36"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-1",
+    "PSU-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

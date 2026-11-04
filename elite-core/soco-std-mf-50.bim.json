@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elite-core/soco-std-mf-50",
+ "manufacturer": "Elite Core",
+ "maker": "elite-core",
+ "model": "SOCO-STD-MF-50",
+ "name": "Elite Core SOCO-STD-MF-50",
+ "description": "Socapex 19-pin lighting power cable, male-to-female, 50 ft, fitted with Phase 3 connectors. Used for 6-circuit stage lighting power distribution.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SOCO MALE",
+   "block": "Cable",
+   "side": "input",
+   "connector": "CIR19P",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SOCO FEMALE",
+   "block": "Cable",
+   "side": "output",
+   "connector": "CIR19S",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

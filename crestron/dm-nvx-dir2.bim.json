@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/dm-nvx-dir2",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "DM-NVX-DIR2",
+ "name": "Crestron DM-NVX-DIR2",
+ "description": "DM NVX Director Network AV switching appliance for discovery, configuration, and control of DM NVX AV-over-IP endpoints and routing.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "western-electric/618a",
+ "manufacturer": "Western-Electric",
+ "maker": "western-electric",
+ "model": "618A",
+ "name": "Western Electric 618A",
+ "description": "Introduced in 1931, the Western Electric 618A was the worlds first commercially produced moving-coil dynamic microphone.",
+ "category": "Microphones",
+ "class": "Dynamic Moving-Coil Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.95,
+  "depth_mm": 150,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin WE/XLR Adapter",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Western-Electric/618A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "dynamic",
+    "omnidirectional",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1931,
+   "impedance_ohm": 30,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

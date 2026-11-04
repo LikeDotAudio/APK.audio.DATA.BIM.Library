@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telestream/mp-sfp-25gelr",
+ "manufacturer": "Telestream",
+ "maker": "telestream",
+ "model": "MP-SFP-25GELR",
+ "name": "Telestream MP-SFP-25GELR",
+ "description": "PRISM A 25G Ethernet Long Range transceiver module (SFP28) for Telestream PRISM IP monitoring platforms; single-mode LC duplex optical interface for 25GbE media networks.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "25G ETHERNET LR",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.telestream.net/prism/overview.htm"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "c2g/30036",
+ "manufacturer": "C2G",
+ "maker": "c2g",
+ "model": "30036",
+ "name": "C2G 30036",
+ "description": "Active DisplayPort (DP) to HDMI dongle-style converter supporting up to 4K (3840x2160) video; connects a DP source to an HDMI display.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.c2g.com/30036"
+   }
+  ],
+  "product_page": "https://www.c2g.com/30036"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

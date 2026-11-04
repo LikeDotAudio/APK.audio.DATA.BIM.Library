@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/903-1705",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "903-1705",
+ "name": "Planar 903-1705",
+ "description": "Planar Power Loop Cable used to daisy-chain DC power between compatible Planar LED video wall cabinets.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "POWER LOOP PLUG",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER LOOP SOCKET",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

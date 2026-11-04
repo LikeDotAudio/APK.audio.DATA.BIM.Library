@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "argosy/arg-0763",
+ "manufacturer": "Argosy",
+ "maker": "argosy",
+ "model": "ARG-0763",
+ "name": "Argosy ARG-0763",
+ "description": "96-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Argosy",
+   "type": "Termination Panel",
+   "portCount": 96,
+   "portPitchMm": 12.45,
+   "labelWindowHeightMm": 7.11,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.22,
+   "retaining": "slide_in",
+   "index": 763
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

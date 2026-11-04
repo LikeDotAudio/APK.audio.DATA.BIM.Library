@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "golden-age-project/r-1-tube-active",
+ "manufacturer": "Golden Age Project",
+ "maker": "golden-age-project",
+ "model": "R 1 Tube Active",
+ "name": "Golden Age Project R 1 Tube Active",
+ "description": "The Golden Age Project R1 Tube Active is an active tube ribbon mic in a traditional pill-style body.\nThe mic uses a 12AX7 tube based amplifier.\nThe ribbon used in this mic is 50x5mm long ribbon with 2 micron thickness.\nThe mic ships with a 10m cable, power supply and aluminum flight case. The Golden Age Project R 1 Tube Active is also known as: R1 Tube. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (10 mV/Pa; 30 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise 50mm ribbon, 2 micron aluminum 200 Ohms (Low) Max SPL: 165 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 1500g (52.91oz) 185mm (7.28'') 69mm (2.72'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Bidirectional Tube Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.5,
+  "depth_mm": 185,
+  "width_mm": 69
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01453/GoldenAge/R1-Tube.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/GoldenAge/R1-Tube"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "tube",
+    "12ax7",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

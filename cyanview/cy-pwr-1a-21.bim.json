@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cyanview/cy-pwr-1a-21",
+ "manufacturer": "Cyanview",
+ "maker": "cyanview",
+ "model": "CY-PWR-1A-21",
+ "name": "Cyanview CY-PWR-1A-21",
+ "description": "External 21 V DC, 1 A power supply for Cyanview devices.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT 21V 1A",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

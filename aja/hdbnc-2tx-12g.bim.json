@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/hdbnc-2tx-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "HDBNC-2TX-12G",
+ "name": "AJA HDBNC-2TX-12G",
+ "description": "Dual 12G-SDI HD-BNC Transmitter SFP module for AJA FS4. Provides two 12G-SDI outputs on HD-BNC from the FS4 SFP bay.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI OUT (HD-BNC)",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "FS4 Product Page (includes documentation links)",
+    "url": "https://www.aja.com/products/fs4"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/fs4"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

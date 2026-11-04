@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "oktava/md-80m",
+ "manufacturer": "Oktava",
+ "maker": "oktava",
+ "model": "MD-80M",
+ "name": "Oktava MD-80M",
+ "description": "The MD-80M is a compact dynamic microphone with a limited frequency range. The -3dB points on the published frequency graph are 450Hz on the low end, and 11kHz on the high end. Between these points, there is a +3dB boost around 3.5kHz.\nA small cache of these microphones, dating to 1989-1991, were found by DIYAC founder Artur Fisher, and made available online for a limited time.\nPermalink: Oktava MD-80M Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (n/a mV/Pa; n/a) Coil Diameter Impedance SPL/Noise n/a n/a SPL n/a Weight Length Max Diameter Interface(s) n/a 70mm (2.76'') 24mm (0.94'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 70,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01527/Oktava/MD-80M.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Oktava/MD-80M"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-dt-22-m",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-DT-22-M",
+ "name": "Allen & Heath USA AH-DT-22-M",
+ "description": "2in x 2out Dante I/O expander with 2 dLive 96kHz mic/line inputs and 2 line outputs on Phoenix (Euroblock) connectors; supports PoE or 12V DC power; switchable 48kHz / 96kHz sample rate; includes surface-mount ears.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE IN 1",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE IN 2",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT 1",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT 2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC IN 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

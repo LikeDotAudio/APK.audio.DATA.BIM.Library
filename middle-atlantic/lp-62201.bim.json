@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/lp-62201",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "LP-62201",
+ "name": "Middle Atlantic LP-62201",
+ "description": "Vertical 0U switched power distribution unit, 16A at 208V input via NEMA L6-20P, providing 21x IEC C13 and 3x IEC C19 output receptacles.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "L6-20P",
+   "block": "Power",
+   "side": "input",
+   "connector": "L6-20P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "C13",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C13",
+   "domain": "power",
+   "count": 21,
+   "labels": [
+    "C13-1",
+    "C13-2",
+    "C13-3",
+    "C13-4",
+    "C13-5",
+    "C13-6",
+    "C13-7",
+    "C13-8",
+    "C13-9",
+    "C13-10",
+    "C13-11",
+    "C13-12",
+    "C13-13",
+    "C13-14",
+    "C13-15",
+    "C13-16",
+    "C13-17",
+    "C13-18",
+    "C13-19",
+    "C13-20",
+    "C13-21"
+   ]
+  },
+  {
+   "group": "C19",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C19",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "C19-1",
+    "C19-2",
+    "C19-3"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

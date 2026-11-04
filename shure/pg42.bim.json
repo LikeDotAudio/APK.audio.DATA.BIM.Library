@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/pg42",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "PG42",
+ "name": "Shure PG42",
+ "description": "The PG42 is a large-diaphragm FET condenser microphone intended for vocal applications. The PG27 and PG42 microphones utilize a one-piece, diecast internal frame, zinc diecast bodies, and hardened grilles that are riveted in place. PCBs use surface-mount components, which help ensure high consistency from unit to unit. Both mics use a 34.9mm capsule, with a 6-micron, 27 diameter diaphragm. The sputtered gold area has a diameter of 23.8mm. How does the PG42 compare to the PG27? The PG42 includes the A27SM elastic shockmount and an aluminum flight case. The A32WS foam windscreen is available separately. The PG-series microphones are manufactured in China to Shure’s strict design specifications. The Shure PG42 is also known as: PG42-LC. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (17.8 mV/Pa; 20 - 20,000 Hz) Pad: -15dB (Via Switch) Filter: HPF: -12dB/octave @ 120Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 34.9mm Diaphragm gauge: 6 microns n/a Max SPL: 145 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 439g (15.49oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.439
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01158/Shure/PG42.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/PG42"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "surface-mount",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

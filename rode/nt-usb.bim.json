@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt-usb",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT-USB",
+ "name": "RØDE NT-USB",
+ "description": "The NT-USB is a 16-bit USB condener microphone, released in 2013 as part of Rode’s successful NT series of studio microphones.\nIts circuit is described as a “JFET impedance converter with bipolar output buffer,” which we interpret to mean that this is the same basic circuit as is found in the NT1 — albeit coupled to an ADC converter.\nThe ADC chip runs at 16 bits, 48 kHz.\nDespite the use of a 16-bit converter, self-noise on this microphone is very low — lower than the Studio Projects LSM, in our testing, and nearly as low as several 24- bit microphones tested.\nThe side of the microphone body contains two control knobs. One adjusts the audio mix for the headphone jack: the user can monitor the mic’s signal (zero latency), or the track playing back from the host computer, or a mix of both. The lower knob controls headphone volume. The headphone jack accepts 1/8'' (3.5mm) plugs.\nThe mic ships with a tripod desk stand, a metal-mesh pop filter, hard mount, and 6m USB cable. Permalink: RØDE NT-USB The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 110 dB Weight Length Max Diameter Interface(s) 520g (18.34oz) 184mm (7.24'') n/a USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.52,
+  "depth_mm": 184
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01680/Rode/NT-USB.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT-USB"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "transformerless",
+    "condenser",
+    "16-bit",
+    "48-khz"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2013,
+   "max_spl_db": 110.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

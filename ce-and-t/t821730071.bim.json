@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ce-and-t/t821730071",
+ "manufacturer": "CE&T",
+ "maker": "ce-and-t",
+ "model": "T821730071",
+ "name": "CE&T T821730071",
+ "description": "Iris 25 48-380, Output: 2.4kVW, Efficiency: 93.5%, Bidirectional 48VDC to 380VDC or 48VDC to 380VDC",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "48VDC",
+   "block": "Power",
+   "side": "connection",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "48VDC+",
+    "48VDC-"
+   ]
+  },
+  {
+   "group": "380VDC",
+   "block": "Power",
+   "side": "connection",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "380VDC+",
+    "380VDC-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

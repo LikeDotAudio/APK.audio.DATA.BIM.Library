@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/sk-6212-mini-bodypack",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "SK 6212 Mini Bodypack",
+ "name": "Sennheiser SK 6212 Mini Bodypack Transmitter",
+ "description": "Ultra-lightweight mini bodypack transmitter for Digital 6000 series with 12 hours of battery operation.",
+ "category": "Other",
+ "class": "Wireless Bodypack Transmitter",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "LEMO 3-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Sennheiser/SK-6212-Mini-Bodypack"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "bodypack_transmitter",
+    "N/A",
+    "LEMO 3-pin",
+    "transmitter",
+    "bodypack-transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2024,
+   "impedance_ohm": 0,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "yealink/uvc86",
+ "manufacturer": "Yealink",
+ "maker": "yealink",
+ "model": "UVC86",
+ "name": "Yealink UVC86",
+ "description": "4K dual-eye intelligent PTZ conference camera combining a 4K PTZ camera with a 4K panoramic camera for auto-framing and speaker/presenter tracking; USB connection for PC conferencing and HDMI video output.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "U3B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.yealink.com/en/product-detail/uvc86"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

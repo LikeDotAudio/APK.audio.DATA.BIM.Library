@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawson-inc/l47fet",
+ "manufacturer": "Lawson Inc",
+ "maker": "lawson-inc",
+ "model": "L47fet",
+ "name": "Lawson Inc L47fet",
+ "description": "The Lawson L47fet is a modern interpretation of the Neumann U47fet. Both are transistor (FET) condenser mics with large-diaphragm capsules and fixed cardioid patterns.\nThe capsule in the L47fet was designed by Gene Lawson, and is based on the M7 capsule originally used in the U47/U48 microphones. Lawson’s capsule uses a very thin (3-micron) Mylar diaphragm.\nThe Lawson Inc L47fet is also known as: L47SH. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (11.4 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Diaphragm gauge: 3 microns 150 Ohms (Low) Max SPL: 145 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) n/a 165mm (6.50'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 165,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00583/Lawson/L47fet.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lawson/L47fet"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/42-141-03",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "42-141-03",
+ "name": "Extron 42-141-03",
+ "description": "Full-range Flat Field ceiling speakers with 2' x 2' low-profile enclosure and 70/100 V transformer, packaged as a pair. Part number 42-141-03.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 610,
+  "height_mm": 610
+ },
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "INPUT +",
+    "INPUT -"
+   ]
+  },
+  {
+   "group": "THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "THRU +",
+    "THRU -"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/ff220t"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

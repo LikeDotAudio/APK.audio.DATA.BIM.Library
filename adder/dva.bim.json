@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/dva",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "DVA",
+ "name": "Adder DVA",
+ "description": "Adder DVA is a VGA to DVI-D video converter that converts analog VGA sources to digital DVI-D outputs for connection to DVI displays or DVI-based KVM extenders. USB-powered with EDID management to improve source-display compatibility.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VGA IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DVI-D OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB POWER 5V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

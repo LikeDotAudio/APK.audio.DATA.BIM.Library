@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "draper/access-xl-v",
+ "manufacturer": "Draper",
+ "maker": "draper",
+ "model": "ACCESS XL V",
+ "name": "Draper ACCESS XL V",
+ "description": "Ceiling-recessed, motorized projection screen in the Access XL series for larger venues; hardwired AC power with low-voltage control terminals for Up/Stop/Down wall switch integration.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LOW VOLTAGE CONTROL",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Terminal Block 4-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "UP",
+    "STOP",
+    "DOWN",
+    "COM"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "LINE",
+    "NEUTRAL",
+    "GROUND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

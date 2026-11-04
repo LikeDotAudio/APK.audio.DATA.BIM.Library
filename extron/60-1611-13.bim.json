@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1611-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1611-13",
+ "name": "Extron 60-1611-13",
+ "description": "Decorator-style wallplate HDMI transmitter for Extron XTP Systems, 4K-capable, color: white.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "XTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/xtpthwp1014k"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/xtpthwp1014k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/10206",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "10206",
+ "name": "Wheatstone 10206",
+ "description": "Talent Station with lighted mic ON/OFF switches, built-in headphone amplifier, headphone level control, headphone source selector with OLED source display, and mic talkback switch. Horizontal mount variant.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HEADPHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "WHEATNET-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telos/tel-200100510",
+ "manufacturer": "TELOS",
+ "maker": "telos",
+ "model": "TEL-200100510",
+ "name": "TELOS TEL-200100510",
+ "description": "Telos VX Prime+ VoIP 1RU talkshow system with 8 VoIP hybrids. SIP-based call handling with Livewire+ AES67 AoIP integration, ideal for 2–4 studios.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN-1",
+    "LAN-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/adx51",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "ADX51",
+ "name": "Audix ADX51",
+ "description": "The Audix ADX51 is a cardioid pencil condenser using a 14mm back-electret capsule.\nThe published frequency response describes a very bright microphone,  with a low-frequency -3dB point at 200Hz and a generally rolled-off response below 1kHz. There is a +6dB peak at 9kHz.\nThe microphone’s polar pattern is described as Cardioid, but the published graphs show the mic tending toward Omnidirectional below 500Hz, with only ~7dB rear rejection at 125Hz. At higher frequencies, the pattern tightens up somewhat, but retains the characteristic rear lobe of a Supercardioid pattern.\nSwitches on the mic body enable the optional -10dB pad and high-pass filter (@ 150Hz). The Audix ADX51 is also known as: ADX-51. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (17 mV/Pa; 200 - 18,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 14mm 100 Ohms (Low) Max SPL: 132 dB Weight Length Max Diameter Interface(s) 184g (6.49oz) 160mm (6.30'') 19mm (0.75'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.184,
+  "depth_mm": 160,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01356/Audix/ADX51.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/ADX51"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

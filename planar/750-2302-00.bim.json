@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/750-2302-00",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "750-2302-00",
+ "name": "Planar 750-2302-00",
+ "description": "4-Out Video Controller, L version, with 4x HDMI and 1x DisplayPort inputs, plus 4x Fiber outputs at 10Gb each for driving LED/video wall systems.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2",
+    "HDMI-3",
+    "HDMI-4"
+   ]
+  },
+  {
+   "group": "DP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "FIBER OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "FIBER-1",
+    "FIBER-2",
+    "FIBER-3",
+    "FIBER-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

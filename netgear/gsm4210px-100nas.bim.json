@@ -1,0 +1,102 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "netgear/gsm4210px-100nas",
+ "manufacturer": "Netgear",
+ "maker": "netgear",
+ "model": "GSM4210PX-100NAS",
+ "name": "Netgear GSM4210PX-100NAS",
+ "description": "NETGEAR AV Line managed switch with 8x 1G PoE+ (802.3af/at, 220W budget) and 2x 10G SFP+ uplinks, plus dedicated out-of-band MGMT and console. Optimized for Pro AV (Dante/AES67/NDI/AVB) profiles.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "1–8 PoE+",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "group": "SFP+",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "9",
+    "10"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Support Page",
+    "url": "https://www.netgear.com/support/product/GSM4210PX.aspx"
+   },
+   {
+    "type": "AV Line M4250 Series Datasheet",
+    "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250-Series-AV-Line-Datasheet.pdf"
+   },
+   {
+    "type": "Hardware Installation Guide (M4250 Series)",
+    "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Hardware_Installation_Guide.pdf"
+   },
+   {
+    "type": "User Manual (M4250 Series)",
+    "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_User_Manual.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1592903-REG/netgear_gsm4210px_100nas_m4250_8g2xf_poe_of.html"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

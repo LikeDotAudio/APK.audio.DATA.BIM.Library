@@ -1,0 +1,245 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swatemscn2-2me4-4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWATEMSCN2/2ME4/4K",
+ "name": "Black Magic SWATEMSCN2/2ME4/4K",
+ "description": "4 M/E 12G‑SDI live production switcher with 40 inputs, 24 outputs, multiview, reference and timecode, Ethernet control, RS‑422, and GPI & Tally.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "RS-422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 40,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 24,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+   ]
+  },
+  {
+   "group": "MULTIVIEW",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "MADI IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 2,
+   "labels": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "GPI & TALLY",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "DB-25 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.blackmagicdesign.com/images/products/atemconstellation4k/hero.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.blackmagicdesign.com/images/products/atemconstellation4k/gallery/atem-4me-constellation-4k-rear.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "ATEM Switchers Operation Manual (PDF)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Switchers_Manual.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/atemconstellation4k"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

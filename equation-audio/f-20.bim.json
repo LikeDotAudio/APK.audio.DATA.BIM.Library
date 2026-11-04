@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "equation-audio/f-20",
+ "manufacturer": "Equation Audio",
+ "maker": "equation-audio",
+ "model": "F.20",
+ "name": "Equation Audio F.20",
+ "description": "The F.20 is a distinctive FET condenser microphone with a fixed Cardioid pickup pattern.\nThe proprietary head-amp circuit, designated “HR-2295,” is a low-noise, transformerless design. It was designed with inputs from the original CAD Equitek engineering team, and Fred Cameron’s legacy of high-end microphone amplifier designs. We hope to publish more information about this amplifier circuit in the near future.\nThe mic uses a 24mm electret (permanently-polarized) condenser capsule with a 20mm diaphragm made of gold-sputtered 6-micron Mylar. The diaphragm is center-terminated.\nTwo microswitches on the microphone body optionally enable a pad (-16dB) and/or a high-pass filter (-12dB/octave @ 80Hz).\nAt 52.5 mV/Pa, the F.20 is among the highest-sensitivity, highest-output microphones we have seen. One benefit to this design is that very little preamp gain is needed, which means the user need not invest in a high-end preamp to get good use from this microphone.\nThe microphone’s stated self-noise level is 11dBA, which, unusually, was measured with the capsule attached to the amplifier circuit. The self-noise of the amplifier, once isolated, would likely be even lower. Considering the high sensitivity, the effective noise level of this microphone is negligible.\nThe mic is mounted within a rubber ring suspended within a yoke mount, facilitating placement in any desired position.\nEquation Audio first announced the V.20 in 2006, produced prototypes for testing in 2007, and began production in December, 2008.\nThe F.20 ships with its shockmount and a metal-mesh pop filter (with gooseneck arm) in a foam-lined “Fender tweed” gig bag.\nThe Equation Audio F.20 is also known as: F-20. The mic was released in 2008. Specifications Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Supercardioid\n                                             (52.5 mV/Pa; 30 - 15,000 Hz) Pad: -16dB (Via Switch) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 20mm Capsule diameter: 24mm Diaphragm gauge: 6 microns 180 Ohms (Low) Max SPL: 146 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) n/a 147mm (5.79'') 65mm (2.56'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 147,
+  "width_mm": 65
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00958/Equation/F.20.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Equation/F.20"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "center-terminated",
+    "yoke-mount",
+    "cameron"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 146.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

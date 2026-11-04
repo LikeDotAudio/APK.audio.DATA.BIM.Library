@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cab-c13-c14-ac",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CAB-C13-C14-AC",
+ "name": "Cisco CAB-C13-C14-AC",
+ "description": "Power cord, IEC C13 to IEC C14 (recessed receptacle), 10A rating.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "C13",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C13",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "C14",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

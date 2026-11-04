@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-accessories-inc/aud-0203",
+ "manufacturer": "Audio Accessories",
+ "maker": "audio-accessories-inc",
+ "model": "AUD-0203",
+ "name": "Audio Accessories AUD-0203",
+ "description": "64-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Audio Accessories",
+   "type": "Termination Panel",
+   "portCount": 64,
+   "portPitchMm": 14.48,
+   "labelWindowHeightMm": 9.91,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.24,
+   "retaining": "slide_in",
+   "index": 203
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

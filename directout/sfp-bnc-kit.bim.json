@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/sfp-bnc-kit",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "SFP-BNC-KIT",
+ "name": "DirectOut SFP-BNC-KIT",
+ "description": "SFP transceiver module for MADI over coax with HD-BNC connectors; kit includes 2 x ADAP adapter cables for interfacing HD-BNC to standard BNC.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "block": "Madi",
+   "side": "output",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

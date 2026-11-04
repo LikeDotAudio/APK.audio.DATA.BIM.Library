@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/rsm-4",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "RSM-4",
+ "name": "Nady RSM-4",
+ "description": "The RSM-4 is a passive ribbon mic of Chinese origin. Nady’s specifications state that this mic uses a 6-micron aluminum ribbon. If true, this would be a relatively heavy element; similar mics from competing manufacturers use lighter-gauge aluminum. 6-micron aluminum would tend to be more durable than lighter material. The mic ships with a leatherette bag and a mic clip. It carries a warranty that expires upon receipt — as the User Guide puts it, “the warranty on this microphone does not extend beyond an initial inspection, since these microphones can be so easy damaged during handling and use.” The Nady RSM-4 is also known as: RSM4. The mic was released in 2005. Specifications Pickup Patterns Pads & Filters Bidirectional                                              (1.8 mV/Pa; 30 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise Length: 45mm Gauge: 6 microns 200 Ohms (Low) Max SPL: 165 dB Weight Length Max Diameter Interface(s) 794g (28.01oz) 165mm (6.50'') 76mm (2.99'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.794,
+  "depth_mm": 165,
+  "width_mm": 76
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00525/Nady/RSM-4.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/RSM-4"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "lollipop",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

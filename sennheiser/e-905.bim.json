@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-905",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 905",
+ "name": "Sennheiser Electronics Corporation e 905",
+ "description": "The Sennheiser e 905 is a short body dynamic microphone designed primarily for drum use.\nThe e905 features all-metal construction with integrated stand mount and a hum compensating coil. The capsule is shock-mounted to reduce mechanical noise. According to Sennheiser, the mic produces a fast attack and can handle high sound pressure levels. The published frequency curve shows a rolloff at 100Hz, and an upper mid boost from 5 to 15kHz, peaking at +6dB at 5500Hz.\nSennheiser received a TEC Award for their e-series drum mics in 2005. The Sennheiser Electronics Corporation e 905 is also known as: evolution 905. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (2.6 mV/Pa; 40 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 350 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 210g (7.41oz) 116mm (4.57'') 41mm (1.61'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.21,
+  "depth_mm": 116,
+  "width_mm": 41
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01315/Sennheiser/e905.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/e905"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "humbucking-coil",
+    "evolution",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

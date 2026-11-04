@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sbc450-us",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SBC450-US",
+ "name": "Shure SBC450-US",
+ "description": "4-bay networked docking station for Shure ULXD6 boundary (BN) and ULXD8 gooseneck (GN) transmitters; charges SB900-series batteries in-transmitter and supports network monitoring/control via Shure software.",
+ "category": "Computing",
+ "class": "Software",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://pubs.shure.com/guide/SBC450/en-US"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/accessories/sbc450"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

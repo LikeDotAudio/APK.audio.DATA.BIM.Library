@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/m-269-c",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "M 269 C",
+ "name": "Neumann M 269 C",
+ "description": "The M 269 is a large-diaphragm, multipattern tube condenser microphone. It is a variation of the Neumann U-67, developed as a way to sell the U-67 to the German broadcast market.\nGerman broadcasters imposed requirements on the supply voltage of microphones. The EF86 tube in the U-67 did not meet these requirements. To satisfy broadcasters’ requirements, Neumann developed the M269 by making the following changes to the basic U-67 design:\nThe mic has two Cardioid modes — one selected by the switch on the mic, and the other selected by setting the mic switch to ‘F’ and the PSU switch to Cardioid.\nThe mic-switch “Cardioid” mode disconnects the rear diaphragm of the K67 capsule, dropping the mic’s voltage requirement to the point where the mic could be powered (given an appropriate adapter) by a PSU intended for one of Neumann’s “miniature” microphones. This Cardioid mode is 4dB more sensitive than the remote-selected Cardioid mode.\nThe K67 capsule was developed specifically for the U-67 microphone, released just two years before the M269. The M269 was only the second microphone to use the new capsule design.\nThe K67 was Neumann’s first capsule with dual backplates. Its famous predecessor, the K47 capsule, employs a single, “shared” backplate, which proved too difficult to tune for symmetrical figure-of-8 response. The use of two backplates allowed technicians to tune the two diaphragms separately and equally before joining them into a single, completed capsule.\nThe M 269 was manufactured from 1962 through 1973.\nM269 circuit photo credit: Madooma Vintage Microphones The Neumann M 269 C is also known as: M269, M269C. The mic was released in 1962. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (9 mV/Pa; 30 - 16,000 Hz) Cardioid\n                                             (15.5 mV/Pa; 30 - 16,000 Hz) Bidirectional\n                                             (11 mV/Pa; 30 - 16,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 200Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 124 dB Weight Length Max Diameter Interface(s) 590g (20.81oz) 201mm (7.91'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.59,
+  "depth_mm": 201,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00817/Neumann/M-269.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/M-269"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "condenser",
+    "hpf",
+    "ac701"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1962,
+   "max_spl_db": 124.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

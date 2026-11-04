@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/dmg-5v",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "DMG-5V",
+ "name": "Peavey DMG-5V",
+ "description": "Desktop paging condenser microphone featuring variable polar pattern and integrated talk/mute switch.",
+ "category": "Microphones",
+ "class": "Desktop Paging Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.6,
+  "depth_mm": 300,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/DMG-5V"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Variable Pattern"
+   ],
+   "tags": [
+    "peavey",
+    "condenser",
+    "variable pattern",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2018,
+   "impedance_ohm": 200,
+   "max_spl_db": 125,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

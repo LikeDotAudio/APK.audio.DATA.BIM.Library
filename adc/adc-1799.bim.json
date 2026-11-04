@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adc/adc-1799",
+ "manufacturer": "ADC",
+ "maker": "adc",
+ "model": "ADC-1799",
+ "name": "ADC ADC-1799",
+ "description": "96-point jack patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "ADC",
+   "type": "Jack",
+   "portCount": 96,
+   "portPitchMm": 15.49,
+   "labelWindowHeightMm": 8.38,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.75,
+   "retaining": "direct_adhesive",
+   "index": 1799
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

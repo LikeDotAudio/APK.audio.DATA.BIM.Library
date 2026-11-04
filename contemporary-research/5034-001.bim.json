@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "contemporary-research/5034-001",
+ "manufacturer": "Contemporary Research",
+ "maker": "contemporary-research",
+ "model": "5034-001",
+ "name": "Contemporary Research 5034-001",
+ "description": "External infrared receiver accessory for Contemporary Research QIP-D IPTV Decoder; connects to the decoder's IR input to receive remote control commands.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IR RECEIVER",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

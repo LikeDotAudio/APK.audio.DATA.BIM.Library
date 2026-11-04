@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/om6",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "OM6",
+ "name": "Audix OM6",
+ "description": "Audix OM6 is a handheld hypercardioid dynamic for live vocal use. It differs from the OM5 primarily in its low-frequency response; whereas the OM5 is intentionally attenuated below 100Hz, the OM6 has a fuller response on the low end.\nBoth microphones employ the company’s VLM (very low mass) diaphragm for fast transient response.\nThe mic is intended to be used at a distance of 2 inches.\nPermalink: Audix OM6 Specifications Pickup Patterns Pads & Filters CHART Hypercardioid\n                                             (1.5 mV/Pa; 40 - 19,000 Hz) Coil Diameter Impedance SPL/Noise n/a 200 Ohms (Low) Max SPL: 144 dB Weight Length Max Diameter Interface(s) 307g (10.83oz) 176mm (6.93'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Hypercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.307,
+  "depth_mm": 176,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01425/Audix/OM6.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/OM6"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "vlm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

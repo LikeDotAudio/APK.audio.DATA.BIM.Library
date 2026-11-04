@@ -1,0 +1,135 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dmp/716",
+ "manufacturer": "DMP",
+ "maker": "dmp",
+ "model": "716",
+ "name": "DMP 716",
+ "description": "Digital Monitoring Products (DMP) 716 Relay Output Expander Module providing eight Form C relay outputs and LX-Bus connection for control panels.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LX-BUS",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 4-pin",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "+",
+    "-",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "group": "RELAY 1",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-1",
+    "C-1",
+    "NO-1"
+   ]
+  },
+  {
+   "group": "RELAY 2",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-2",
+    "C-2",
+    "NO-2"
+   ]
+  },
+  {
+   "group": "RELAY 3",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-3",
+    "C-3",
+    "NO-3"
+   ]
+  },
+  {
+   "group": "RELAY 4",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-4",
+    "C-4",
+    "NO-4"
+   ]
+  },
+  {
+   "group": "RELAY 5",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-5",
+    "C-5",
+    "NO-5"
+   ]
+  },
+  {
+   "group": "RELAY 6",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-6",
+    "C-6",
+    "NO-6"
+   ]
+  },
+  {
+   "group": "RELAY 7",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-7",
+    "C-7",
+    "NO-7"
+   ]
+  },
+  {
+   "group": "RELAY 8",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC-8",
+    "C-8",
+    "NO-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

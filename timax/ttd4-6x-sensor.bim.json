@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "timax/ttd4-6x-sensor",
+ "manufacturer": "TiMax",
+ "maker": "timax",
+ "model": "TTd4 6x Sensor",
+ "name": "TiMax TTd4 6x Sensor",
+ "description": "Bundle of six TiMax TrackerD4 sensors with truss mounting clamps for performer/object tracking; each sensor is network-connected and powered via PoE.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 6,
+   "labels": [
+    "SENSOR-1",
+    "SENSOR-2",
+    "SENSOR-3",
+    "SENSOR-4",
+    "SENSOR-5",
+    "SENSOR-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

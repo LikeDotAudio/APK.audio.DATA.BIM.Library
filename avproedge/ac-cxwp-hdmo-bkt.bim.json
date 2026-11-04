@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "avproedge/ac-cxwp-hdmo-bkt",
+ "manufacturer": "AVProEdge",
+ "maker": "avproedge",
+ "model": "AC-CXWP-HDMO-BKT",
+ "name": "AVProEdge AC-CXWP-HDMO-BKT",
+ "description": "ConferX HDMI single-gang Decora-style wall plate HDBaseT basic extender kit (70m at 1080p). Includes wall plate HDBaseT transmitter (HDMI in, HDBaseT out) and compact receiver (HDBaseT in, HDMI out).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDBaseT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDBaseT IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.avproedge.com/ac-cxwp-hdmo-bkt"
+   }
+  ],
+  "product_page": "https://www.avproedge.com/ac-cxwp-hdmo-bkt"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

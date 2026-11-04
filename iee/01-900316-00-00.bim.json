@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "iee/01-900316-00-00",
+ "manufacturer": "IEE",
+ "maker": "iee",
+ "model": "01-900316-00-00",
+ "name": "IEE 01-900316-00-00",
+ "description": "8-channel relay output module providing eight discrete relay outputs for control applications.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RELAY OUTPUT",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "RLY-1",
+    "RLY-2",
+    "RLY-3",
+    "RLY-4",
+    "RLY-5",
+    "RLY-6",
+    "RLY-7",
+    "RLY-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cs-codec-eq-k9-plus-plus",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CS-CODEC-EQ-K9++",
+ "name": "Cisco CS-CODEC-EQ-K9++",
+ "description": "Cisco Codec EQ for TAA - Stand Alone conferencing codec.",
+ "category": "Video",
+ "class": "Conferencing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Cisco Collaboration Endpoints CE - Administrator Guide (gene",
+    "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/webex-room-series/products-installation-and-configuration-guides-list.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/webex-room-kit-eq/index.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

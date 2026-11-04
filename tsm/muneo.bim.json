@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tsm/muneo",
+ "manufacturer": "TSM",
+ "maker": "tsm",
+ "model": "Muneo",
+ "name": "TSM Muneo",
+ "description": "The Muneo was a large-diaphragm multipattern condenser mic with an unusual dual-tube topology and a very large (38mm) capsule. It appears to have been an imitation of the Lauten Audio Oceanus, although it differed in numerous critical respects, such as circuit and capsule design.\nFew details are available from the manufacturer, but we found detailed schematics and circuit photos created by someone who claims to have reverse-engineered the circuit so he’d have reference materials in the event that the mic needed to be repaired.\nThe capsule is a dual-diaphragm design, switchable via the power supply between Omni, Cardioid, Figure-8, and six intermediate patterns.\nThe mic shipped with a power supply and cable in a padded aluminum flight case.\nThe mic has been discontinued, and is no longer available. Permalink: TSM Muneo Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (30 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 38mm n/a Max SPL: 120 dB Weight Length Max Diameter Interface(s) 1963g (69.24oz) 170mm (6.69'') 86mm (3.39'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.963,
+  "depth_mm": 170,
+  "width_mm": 86
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00923/TSM/Muneo.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/TSM/Muneo"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformerless",
+    "12ax7",
+    "dual-tube",
+    "12au7"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

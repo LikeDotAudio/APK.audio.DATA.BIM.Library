@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "plura-broadcast-inc/elc",
+ "manufacturer": "Plura Broadcast, Inc.",
+ "maker": "plura-broadcast-inc",
+ "model": "ELC",
+ "name": "Plura Broadcast, Inc. ELC",
+ "description": "Ethernet-to-LTC converter with PoE power via LAN.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LTC OUT",
+   "block": "Sync",
+   "side": "output",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

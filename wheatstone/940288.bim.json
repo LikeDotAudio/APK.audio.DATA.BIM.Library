@@ -1,0 +1,112 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/940288",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "940288",
+ "name": "Wheatstone 940288",
+ "description": "Cisco Catalyst 9200CX compact Ethernet switch with 12x 10/100/1000 PoE+ ports and internal power supply; commonly deployed in broadcast/audio networks (Wheatstone PN 940288).",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE USB",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "10/100/1000 PoE+",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 12,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "group": "UPLINK RJ-45",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "U1",
+    "U2"
+   ]
+  },
+  {
+   "group": "SFP+ UPLINK",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP+ 1",
+    "SFP+ 2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "GROUND",
+   "block": "Ground",
+   "side": "input",
+   "connector": "Spade",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

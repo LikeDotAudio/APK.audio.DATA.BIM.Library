@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode-microphones/nt1-5th-generation",
+ "manufacturer": "Rode Microphones",
+ "maker": "rode-microphones",
+ "model": "NT1 5th Generation",
+ "name": "Røde NT1 5th Generation",
+ "description": "Studio condenser microphone featuring both XLR and 32-bit float USB-C digital outputs with ultra-low 4dBA self-noise.",
+ "category": "Microphones",
+ "class": "Dual Connect Studio Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.326,
+  "depth_mm": 189,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR / USB-C Dual Connect",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Rode/NT1 5th Generation"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 100,
+   "max_spl_db": 142,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

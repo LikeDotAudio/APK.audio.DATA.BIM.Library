@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/lss-200",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "LSS-200",
+ "name": "QSC LSS-200",
+ "description": "Light and Sound Sensor with XYZ color sensing and Power over Ethernet (PoE). Replaces LSS-100P. Does not include power supply.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

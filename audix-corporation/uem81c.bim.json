@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/uem81c",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "UEM81C",
+ "name": "Audix UEM81C",
+ "description": "The Audix UEM81C is a battery powered Electret pencil condenser with cardioid pattern.\nThe mic operates on single AA battery. Two switches on the mic body set on/off and high-pass filter enable.\nThe capsule is removable and can be replaced with the CPS-81S shotgun module.\nThe UEM81C ships with:\nThe Audix UEM81C is also known as: UEM81-C. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (4 mV/Pa; 40 - 20,000 Hz) Filter: HPF @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 600 Ohms (Low) Max SPL: 128 dB Self-noise: 27.0 dB(A) Weight Length Max Diameter Interface(s) 236g (8.32oz) 225mm (8.86'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Has battery compartment (1.5V AA/UM3)",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.236,
+  "depth_mm": 225,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01406/Audix/UEM81C.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/UEM81C"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "end-address",
+    "condenser",
+    "battery-power"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 128.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

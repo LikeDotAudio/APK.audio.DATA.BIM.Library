@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wave-central/axctx",
+ "manufacturer": "Wave Central",
+ "maker": "wave-central",
+ "model": "AXCTX",
+ "name": "Wave Central AXCTX",
+ "description": "450MHz Paint System Data TX (With PODC)",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PAINT DATA IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "450MHz ANTENNA",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "altec-lansing/633a-saltshaker",
+ "manufacturer": "Altec Lansing",
+ "maker": "altec-lansing",
+ "model": "633A Saltshaker",
+ "name": "Altec Lansing 633A Saltshaker Dynamic Microphone",
+ "description": "The Altec Lansing 633A, popularly known as the Saltshaker microphone, is an iconic dynamic omnidirectional microphone extensively used in radio broadcast, television, and field interviews throughout the 1940s-1970s. Inherited from the original Western Electric 633 design.",
+ "category": "Microphones",
+ "class": "Omnidirectional Moving-Coil Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.37,
+  "depth_mm": 125,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Amphenol 3-pin / XLR Adapter",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://alteclansing.com"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "dynamic",
+    "vintage",
+    "broadcast",
+    "saltshaker",
+    "omni",
+    "historical"
+   ],
+   "form_factor": "Handheld / Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1947,
+   "impedance_ohm": 150,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

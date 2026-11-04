@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "r-t-s-inc/f-01u-298-697",
+ "manufacturer": "R.T.S. INC.",
+ "maker": "r-t-s-inc",
+ "model": "F.01U.298.697",
+ "name": "R.T.S. INC. F.01U.298.697",
+ "description": "32-position OMNEO IP intercom keypanel with menus and programming keypad, extended DSP functions, dual full-HD color displays, and 2-channel OMNEO via RJ45 and fiber connection",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "OMNEO RJ45",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "OMNEO FIBRE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "FIBRE-A",
+    "FIBRE-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

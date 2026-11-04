@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/alif100t-vga",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "ALIF100T-VGA",
+ "name": "Adder ALIF100T-VGA",
+ "description": "Zero-U IP KVM transmitter (computer access module) for VGA video and USB HID over 1GbE. Part of the AdderLink Infinity series. Designed to connect a VGA host computer to an ALIF receiver over a Gigabit Ethernet network.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD15P",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "AdderLink Infinity 100T – Installation Guide",
+    "url": "https://www.adder.com/en/products/adderlink-infinity-100t"
+   },
+   {
+    "type": "AdderLink Infinity CAM‑VGA – Product Page",
+    "url": "https://www.adder.com/en/products/adderlink-infinity-cam-vga"
+   },
+   {
+    "type": "AdderLink Infinity – User Guide",
+    "url": "https://www.adder.com/en/solutions/adderlink-infinity"
+   }
+  ],
+  "product_page": "https://www.adder.com/en/products/adderlink-infinity-100t"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

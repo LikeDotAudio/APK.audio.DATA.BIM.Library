@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convcmic-sh12g-wpsu",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVCMIC/SH12G/WPSU",
+ "name": "Black Magic CONVCMIC/SH12G/WPSU",
+ "description": "Compact 12G-SDI to HDMI converter with SDI loop out and USB‑C power input. Includes external PSU.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 5
+ },
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB-C POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Tech Specs (Product Page)",
+    "url": "https://www.blackmagicdesign.com/products/microconverters/techspecs/W-CONVCMIC/SH12G"
+   },
+   {
+    "type": "Product Family Page",
+    "url": "https://www.blackmagicdesign.com/products/microconverters"
+   },
+   {
+    "type": "Retail Listing (Images/Details)",
+    "url": "https://www.bhphotovideo.com/c/product/1535671-REG/blackmagic_design_convcmic_sh12g_wpsu_micro_converter_sdi_to.html"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1535671-REG/blackmagic_design_convcmic_sh12g_wpsu_micro_converter_sdi_to.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

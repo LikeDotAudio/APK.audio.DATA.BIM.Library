@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/electret-condenser-1973",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "Electret Condenser 1973",
+ "name": "Reslo Electret Condenser 1973",
+ "description": "Reslo first electret condenser microphone introduced in 1973.",
+ "category": "Microphones",
+ "class": "Electret Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.22,
+  "depth_mm": 150,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin DIN / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/Electret-Condenser-1973"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "reslo",
+    "condenser",
+    "cardioid",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Handheld Dynamic",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1973,
+   "impedance_ohm": 200,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

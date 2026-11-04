@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/sr25",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "SR25",
+ "name": "Earthworks Audio SR25",
+ "description": "The SR25 is a cardioid FET condenser microphone with Earthworks’ characteristic 9mm cardioid capsule and extended high-frequency response. The mic’s physical housing, particularly the internal components engineered to produce a consistent Cardioid polar response, are covered by David Blackmer’s July, 2000 patent #6,091,829. The patent describes a conical, tapered structure behind the capsule, which serves multiple benefits to the mic’s polar response. The SR25 was reportedly engineered specifically for use as a kick-drum mic within the DK25/R 3-mic set. The SR25 is very similar in published specifications to the SR20: According to Daniel Blackmer, all of the Cardioid microphones from Earthworks use a 9mm electret capsule. The extended frequency response of the higher-end models is created by proprietary combinations of mechanical (acoustic) and electronic equalization devices. Note that although the SR25 is the designated kick-drum mic in Earthworks’ DK25/R, it was intended to be used in conjunction with the KickPad, a passive inline pad and filter device. The mic is billed as having numerous applications outside the kit — such as drum overheads within stage applications, or for close-miking any acoustic or electric instruments. The mic’s high self-noise of 22dBA, typical of small electret condenser capsules, would tend to disqualify it from ambient miking of quiet acoustic instruments. Permalink: Earthworks Audio SR25 Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (10 mV/Pa; 50 - 25,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 9mm 100 Ohms (Low) Max SPL: 145 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) n/a 165mm (6.50'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 165,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01097/Earthworks/SR25.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/SR25"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "made-in-usa",
+    "cardioid"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/d12",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "D12",
+ "name": "CAD Audio D12",
+ "description": "The CAD D12 is a moving-coil dynamic microphone with fixed cardioid polar pattern.\nIts frequency response is contoured for kick drums and other bass instruments. The published graph follows the common “scooped mids” model for tailored dynamics: an 11dB boost around 80–100Hz, a 5dB scoop at 450Hz, and broad boost from 1kHz to ~15kHz where response falls dramatically.\nThe D12 features an integrated swivel mount.\nThe D12 is also available as part of the CAD Touring 7 kit. Permalink: CAD Audio D12 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (0.5 mV/Pa; 50 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 60 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) n/a 132mm (5.20'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 132
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01248/CAD/D12.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/D12"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "kick-drum"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/vsm-1",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "VSM-1",
+ "name": "CAD Audio VSM-1",
+ "description": "The VSM-1, aka VSM, was a fixed-cardioid condenser microphone with a large-diameter capsule and a hybrid tube/solid-state amplifier circuit described at the time as “servo-valve technology.” It produced a sound described by reviewers as translucent and uncolored.\nThe input stage used a 12AX7 tube, as did the input stage of the company’s dual-tube VX2. (The review mic sent to SoundOnSound contained a Sovtek tube.)\nBut where the VX2 used a second tube for the output stage, the VSM used a “differential amplifier,” reported by SOS to be a Burr Brown OPA2107 high-speed dual operational amplifier. A similar output circuit can be found in CAD’s Equitek series of microphones.\nThe mic’s capsule was CAD’s “Optema” design: a large-diaphragm, center-terminated, dual-diaphragm design with 3-micron, gold-sputtered membranes. Optema capsules were built in the US and tensioned and tuned by hand prior to installation. The diaphragms measured 28mm; the outside diameter of the capsule assembly measured 34mm.\nThe VSM shipped with a shockmount, dual-voltage (117/220V) tube power supply, and a 30' cable in a locking black plastic flight case. The case was designed to hold the mic in its shockmount, facilitating setup and teardown.\nThe CAD Audio VSM-1 is also known as: VSM. The mic was released in 1999. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (22 mV/Pa; 10 - 20,000 Hz) Pad: -8dB (Via Switch) Pad: -16dB (Via Switch) Filter: HPF: -3dB @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Capsule diameter: 34mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 150 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 900g (31.75oz) 174mm (6.85'') 73mm (2.87'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.9,
+  "depth_mm": 174,
+  "width_mm": 73
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00581/CAD/VSM-1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/VSM-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "externally-biased",
+    "transformerless",
+    "12ax7",
+    "center-terminated",
+    "hpf",
+    "optema",
+    "opa2107"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1999,
+   "max_spl_db": 150.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

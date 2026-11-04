@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hitomi/xf-1ru-frame",
+ "manufacturer": "Hitomi",
+ "maker": "hitomi",
+ "model": "XF-1RU Frame",
+ "name": "Hitomi XF-1RU Frame",
+ "description": "MatchBox 1RU X-Frame Chassis with Dual Power Supplies",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "POWER SUPPLY A",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER SUPPLY B",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

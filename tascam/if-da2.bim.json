@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tascam/if-da2",
+ "manufacturer": "Tascam",
+ "maker": "tascam",
+ "model": "IF-DA2",
+ "name": "Tascam IF-DA2",
+ "description": "Dante audio network option card for TASCAM SS-R250N and CD-R250N recorders, enabling 2-channel Dante audio I/O over Ethernet.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "SS-R250N Owner’s Manual (EN)",
+    "url": "https://tascam.com/us/product/ss-r250n#downloads"
+   },
+   {
+    "type": "CD-R250N Owner’s Manual (EN)",
+    "url": "https://tascam.com/us/product/cd-r250n#downloads"
+   }
+  ],
+  "product_page": "https://www.fullcompass.com/prod/521298-tascam-if-da2-dante-interface-for-ss-r250n-cd-r250n"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

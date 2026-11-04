@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "henry-engineering/sl",
+ "manufacturer": "Henry Engineering",
+ "maker": "henry-engineering",
+ "model": "SL",
+ "name": "Henry Engineering SL",
+ "description": "LED Tally Light Controller for studio tally/ON-AIR indications",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RED TALLY IN",
+   "block": "Tally",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "GREEN TALLY IN",
+   "block": "Tally",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "LAMP",
+   "block": "Tally",
+   "side": "output",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "12 VDC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

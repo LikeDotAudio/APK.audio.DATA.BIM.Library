@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cbs350-24p-4g-na",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CBS350-24P-4G-NA",
+ "part_number": "CBS350-24P-4G-NA",
+ "name": "Cisco CBS350-24P-4G Managed Switch",
+ "category": "Network",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "depth_mm": 257,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "power": {
+  "watts": 45,
+  "btu_hr": 153
+ },
+ "ports": [
+  {
+   "group": "PoE+ Gigabit Ports 1-24",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Network",
+   "count": 24,
+   "domain": "network"
+  },
+  {
+   "group": "SFP Uplink Ports 25-28",
+   "side": "connection",
+   "connector": "SFP",
+   "signal": "Fiber/Network",
+   "count": 4,
+   "domain": "network"
+  },
+  {
+   "group": "Console Port",
+   "side": "input",
+   "connector": "RJ45",
+   "signal": "Serial Control",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Mains AC Power",
+   "side": "input",
+   "connector": "IEC-C14",
+   "signal": "AC Power",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "device-editor"
+ ]
+}

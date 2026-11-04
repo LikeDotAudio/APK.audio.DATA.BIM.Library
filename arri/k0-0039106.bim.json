@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arri/k0-0039106",
+ "manufacturer": "Arri",
+ "maker": "arri",
+ "model": "K0.0039106",
+ "name": "Arri K0.0039106",
+ "description": "ARRI Multicam Monitor bundle including the VMM-1 professional monitor and MYS-1 yoke/mount for live production and multicamera workflows.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

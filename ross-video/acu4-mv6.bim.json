@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/acu4-mv6",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ACU4-MV6",
+ "name": "Ross Video ACU4-MV6",
+ "description": "20 Source Display Multiviewer with 6 heads for Ross Video systems.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MULTIVIEWER OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "MV-1",
+    "MV-2",
+    "MV-3",
+    "MV-4",
+    "MV-5",
+    "MV-6"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

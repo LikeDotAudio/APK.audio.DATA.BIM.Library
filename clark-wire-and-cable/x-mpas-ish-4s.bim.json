@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-mpas-ish-4s",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-MPAS-ISH-4S",
+ "name": "Clark Wire & Cable X-MPAS-ISH-4S",
+ "description": "2RU modular 4-position SMPTE socket split enclosure within Clark Wire & Cable’s MPAS system. Rack-mount panel that presents four SMPTE hybrid fiber receptacles for camera/base station connectivity.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "SMPTE SKT",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "SKT-1",
+    "SKT-2",
+    "SKT-3",
+    "SKT-4"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

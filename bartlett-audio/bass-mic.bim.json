@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bartlett-audio/bass-mic",
+ "manufacturer": "Bartlett Audio",
+ "maker": "bartlett-audio",
+ "model": "Bass Mic",
+ "name": "Bartlett Audio Bass Mic",
+ "description": "The Bartlett Audio Bass Mic is a clip-on miniature condenser intended to provide a full and mellow low end for upright bassists while allowing freedom of movement in a performance setting.\nThis omnidirectional microphone is held inside the f-hole with a small foam pad, and connected to a rugged XLR connector via a permanent 8-foot cable.\nAccording to the manufacturer, the lower frequencies have been tailored to compensate for the inherent “boominess” of a mic placed near the f-hole of the instrument.\nThe Bartlett Bass Mic can be plugged into an instrument amplifier or a mixer. It requires phantom power. Permalink: Bartlett Audio Bass-Mic Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (26.6 mV/Pa; 40-10,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 134 dB Weight Length Max Diameter Interface(s) 79g (2.79oz) 13mm (0.51'') 8mm (0.31'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.079,
+  "depth_mm": 13,
+  "width_mm": 8
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01830/bartlett/Bass-Mic.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/bartlett/Bass-Mic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "condenser",
+    "clip-mount"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

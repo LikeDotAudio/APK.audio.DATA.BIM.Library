@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "biamp/p6-white",
+ "manufacturer": "Biamp",
+ "maker": "biamp",
+ "model": "P6, WHITE",
+ "name": "Biamp P6, WHITE",
+ "description": "Pendant, 6.5\" coaxial loudspeaker, white finish. Passive 16Ω/70V/100V distributed audio pendant speaker for ceiling suspension.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT 1+/1-",
+   "block": "Speaker Post",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "1+",
+    "1-"
+   ]
+  },
+  {
+   "group": "THRU 2+/2-",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "2+",
+    "2-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

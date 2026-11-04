@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/480",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "480",
+ "name": "Apex Electronics 480",
+ "description": "The Apex 480 is a tripolar FET condenser microphone with a large-diaphragm capsule. It uses the same 2-stage transistor circuit as the CAD GXL3000 and Golden Age FC3, with a low-ratio output transformer.\nA switch on the front of the microphone allows selection of three polar patterns: Cardioid, Omni, Figure-of-8.\nTwo switches on the back of the microphone enable a -10dB pad and a high-pass filter (80Hz).\nBrian Fox of Fox Audio Research has published test results showing that the microphone’s DC multiplier does not provide sufficient power to implement the Figure-8 pattern correctly, resulting in lower sensitivity and higher noise than the mic is actually capable of.\nThe 2SK170 JFET and 2SA1015 transistor are commonly found in inexpensive condenser microphones. In the Apex 480, as in most inexpensive microphones, neither transistor is biased for high performance, resulting in distortion under moderate to high SPL.\nThe output transformer has a ratio of approximately 2:1.\nThe mic’s capsule is a 32mm K67 type, common to most inexpensive condenser microphones.\nThe 480 has been sold in two colors, silver (natural) and blue. The sample microphone we have inspected shipped in a large plastic suitcase with an elastic shockmount.\nThe Apex 480 has been discontinued by Yorkville, and as of summer 2013 is no longer in stock at any of the retailers we checked. Permalink: Apex Electronics 480 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 134 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 635g (22.40oz) 192mm (7.56'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.635,
+  "depth_mm": 192,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01072/Apex-Electronics/480.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/480"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "2sk170",
+    "condenser",
+    "hpf",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

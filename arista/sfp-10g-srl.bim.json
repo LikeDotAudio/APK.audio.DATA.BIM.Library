@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/sfp-10g-srl",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "SFP-10G-SRL",
+ "name": "Arista SFP-10G-SRL",
+ "description": "10GBASE-SRL SFP+ optical transceiver (Short Reach Lite), 850 nm multimode, LC duplex interface for 10 Gigabit Ethernet over OM3/OM4 fiber. Designed for data center short-reach applications; installs into Arista SFP+ ports.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RX",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "LCM4S",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "TX",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "LCM4S",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

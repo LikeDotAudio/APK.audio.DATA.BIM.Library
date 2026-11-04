@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "carvin-corporation/cm-87s",
+ "manufacturer": "Carvin Corporation",
+ "maker": "carvin-corporation",
+ "model": "CM-87S",
+ "name": "Carvin Corporation CM-87S",
+ "description": "The CM-87S is large-diaphragm condenser based on the ADK A51 / MXL 2001. (Though previously identified on this page as a “Chinese clone of the Neumann U87,” it is no such thing; its circuit and capsule differ significantly.)\nIt shares body parts and perhaps internal components with numerous Alctron and Soundking products, such as Alctron’s HSMC003 and the Soundking EC011. However, full specs for all these products are not available, preventing an accurate identification.\nThis mic comes with a dedicated phantom-power supply.\nThe mic’s circuit appears to be identical to the A51/2001; this is a hybrid design, with a transistor stage preceding a 2:1 output transformer. The capsule is presumably a 32mm K67 style.\nCircuit photos contributed by J. Bunyaner\nThe mic ships in an aluminum flightcase with a 30' cable, power supply and shockmount. The Carvin Corporation CM-87S is also known as: CM87, CM87S. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (30 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB@80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 145 dB Weight Length Max Diameter Interface(s) 544g (19.19oz) 190mm (7.48'') 70mm (2.76'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.544,
+  "depth_mm": 190,
+  "width_mm": 70
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00487/Carvin/CM-87S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Carvin/CM-87S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

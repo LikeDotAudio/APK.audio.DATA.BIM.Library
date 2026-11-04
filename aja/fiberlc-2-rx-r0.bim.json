@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fiberlc-2-rx-r0",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FIBERLC-2-RX-R0",
+ "name": "AJA FIBERLC-2-RX-R0",
+ "description": "Dual-channel LC single-mode 3G/HD/SD-SDI optical receiver SFP module for compatible AJA devices.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

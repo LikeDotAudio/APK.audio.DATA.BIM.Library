@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt2000",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT2000",
+ "name": "RØDE NT2000",
+ "description": "The NT2000 is a dual-diaphragm, multipattern, large-diaphragm FET condenser featuring low self-noise and a rich set of onboard controls.\nThe capsule, Rode’s “HF1”, is an edge-terminated, gold-sputtered, twin-diaphragm design. This capsule can also be found in the NT2-A.\nThe mic’s circuitry employs surface-mount electronics designed for low self-noise (7 dBA) and high SPL handling (157 dB with pad fully engaged). There is no transformer.\nThe pad switch allows selection of any setting between 0dB and -10dB. The high-pass filter switch allows a 3db cut (@6db/octave) at any frequency between 20 Hz and 150 Hz. The pickup pattern switch allows selection of Cardioid, Omni, Figure-of-8, or anything in between, via a continuously-variable control on the microphone body.\nThe NT2000 is supplied with the SM2 Shock Mount, together in a hard case.\nPermalink: RØDE NT2000 Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (16 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: variable, max -10dB (Via Switch) Filter: -3dB @ 20-150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 200 Ohms (Low) Max SPL: 157 dB Weight Length Max Diameter Interface(s) 831g (29.31oz) 208mm (8.19'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.831,
+  "depth_mm": 208,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00351/Rode/NT2000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT2000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "hpf",
+    "hf1"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 157.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

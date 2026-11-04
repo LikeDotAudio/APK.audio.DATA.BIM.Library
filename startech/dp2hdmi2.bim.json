@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/dp2hdmi2",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "DP2HDMI2",
+ "name": "Startech DP2HDMI2",
+ "description": "DisplayPort to HDMI video adapter converter (DP male to HDMI female) supporting up to 1080p/1920x1200 with audio pass-through. Requires DP++ (dual-mode DisplayPort) source.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Support/Documentation",
+    "url": "https://www.startech.com/en-us/support/dp2hdmi2"
+   }
+  ],
+  "product_page": "https://www.startech.com/en-us/cables/dp2hdmi2"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

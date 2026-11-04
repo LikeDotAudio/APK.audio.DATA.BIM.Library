@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/sk-6212",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "SK-6212",
+ "name": "Sennheiser SK 6212 Mini Bodypack Transmitter",
+ "description": "Ultra-lightweight mini bodypack transmitter weighing just 112g for theater and broadcast.",
+ "category": "Other",
+ "class": "Sennheiser SK 6212 Mini Bodypack Transmitter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin Lemo",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/sk-6212"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "sennheiser",
+    "rf-gear",
+    "bodypack-transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "release_year": 2020
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

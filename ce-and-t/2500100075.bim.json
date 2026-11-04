@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ce-and-t/2500100075",
+ "manufacturer": "CE&T",
+ "maker": "ce-and-t",
+ "model": "2500100075",
+ "name": "CE&T 2500100075",
+ "description": "75kVA Internal AC Input Transformer installed in base of UPS cabinet. Provides isolation and input voltage adaptation for the UPS.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT (PRIMARY)",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTPUT (SECONDARY)",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

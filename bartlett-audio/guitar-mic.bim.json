@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bartlett-audio/guitar-mic",
+ "manufacturer": "Bartlett Audio",
+ "maker": "bartlett-audio",
+ "model": "Guitar Mic",
+ "name": "Bartlett Audio Guitar Mic",
+ "description": "The Bartlett Audio Guitar Mic is a clip-on mini electret condenser designed to provide accurate reproduction of acoustic guitars while allowing the player to move freely in a performance setting.\nThe felt-covered Soundhole Clip attaches securely inside the soundhole of an acoustic guitar (or oval-hole mandolin family instrument) or the f-hole of an archtop guitar and is easily transferable among instruments.\nThe Guitar Mic has a decreased low-frequency response to prevent soundhole boominess and to minimize feedback, and reportedly allows a 12dB increase in volume before feedback over a stand-mounted microphone. It contains an integrated 8-foot cord terminating in a brass XLR connector.\nThe mic can be plugged into an instrument amplifier or mixer. It requires phantom power.\nFor further variety, Bartlett offers the Guitar Mic in two additional configurations:\nPermalink: Bartlett Audio Guitar-Mic Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (13 mV/Pa; 80-20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 134 dB Weight Length Max Diameter Interface(s) 79g (2.79oz) 13mm (0.51'') 8mm (0.31'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.079,
+  "depth_mm": 13,
+  "width_mm": 8
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01829/bartlett/Guitar-Mic.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/bartlett/Guitar-Mic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "condenser",
+    "clip-mount"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neat/worker-bee",
+ "manufacturer": "Neat",
+ "maker": "neat",
+ "model": "Worker Bee",
+ "name": "Neat Microphones Worker Bee",
+ "description": "The Worker Bee is a fixed Cardioid condenser microphone with a medium-diaphragm capsule and transformerless output circuit.\nIt is designed as an all-purpose microphone for home or commercial studios.\nThe capsule is a 25mm (outside diameter) electret design, shockmounted within the Worker Bee’s grille.\nThe capsule does not have an internal JFET; the circuit uses a 2SK170 within a design that accommodates the high capacitance of that device. The first stage of the Worker Bee circuit is similar to the King Bee, although where the King Bee uses an output transformer, the Worker Bee has an electronically balanced output (transformerless).\nThe mic’s self-noise rating is excellent for a medium diaphragm microphone: 9.5dBA.\nThe Worker Bee ships with the Honeycomb pop filter and Beekeeper shockmount. Available separately is the Beeline mic cable. Permalink: Neat Microphones Worker-Bee The mic was released in 2015. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (19 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 25mm n/a Self-noise: 9.5 dB(A) Weight Length Max Diameter Interface(s) n/a 152mm (5.98'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 152
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01708/Neat/Worker-Bee.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neat/Worker-Bee"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

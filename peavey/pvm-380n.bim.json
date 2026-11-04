@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvm-380n",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVM 380n",
+ "name": "Peavey PVM 380n",
+ "description": "Legacy professional dynamic vocal microphone.",
+ "category": "Microphones",
+ "class": "Legacy Dynamic Vocal Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.33,
+  "depth_mm": 175,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVM-380n"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1996,
+   "impedance_ohm": 250,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

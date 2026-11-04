@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ihse/480-ctrl2",
+ "manufacturer": "IHSE",
+ "maker": "ihse",
+ "model": "480-CTRL2",
+ "name": "IHSE 480-CTRL2",
+ "description": "Controller board for IHSE Draco tera Enterprise KVM matrix systems providing management Ethernet, RS-232, local HDMI for OSD, gen lock synchronization, and redundant controller support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-1",
+    "ETH-2"
+   ]
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "LOCAL HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "GEN LOCK",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

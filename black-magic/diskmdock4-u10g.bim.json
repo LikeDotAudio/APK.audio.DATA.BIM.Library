@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/diskmdock4-u10g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "DISKMDOCK4/U10G",
+ "name": "Black Magic DISKMDOCK4/U10G",
+ "description": "Rack-mount 4-bay 2.5\" SATA SSD docking enclosure with dual 10Gb/s USB-C host interfaces and internal AC power supply for high-speed, multi-drive workflows.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C 10Gb/s",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-C-1",
+    "USB-C-2"
+   ]
+  },
+  {
+   "group": "AC IN 100–240V ~ 50/60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.blackmagicdesign.com/products/blackmagicmultidock"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

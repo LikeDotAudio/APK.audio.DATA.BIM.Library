@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "glensound/devine",
+ "manufacturer": "Glensound",
+ "maker": "glensound",
+ "model": "DEVINE",
+ "name": "Glensound DEVINE",
+ "description": "Networked Dante monitor loudspeaker for broadcast and production monitoring.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK (PoE)",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

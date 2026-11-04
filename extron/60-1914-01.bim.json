@@ -1,0 +1,131 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1914-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1914-01",
+ "name": "Extron 60-1914-01",
+ "description": "Extron IP Link Pro quad-core control processor, part number 60-1914-01. Provides network-based AV system control with serial, IR/serial, relays, and digital I/O.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "COM 1–5",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 5-pin",
+   "domain": "network",
+   "count": 5,
+   "labels": [
+    "COM 1",
+    "COM 2",
+    "COM 3",
+    "COM 4",
+    "COM 5"
+   ]
+  },
+  {
+   "group": "IR/S 1–8",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "IR/S 1",
+    "IR/S 2",
+    "IR/S 3",
+    "IR/S 4",
+    "IR/S 5",
+    "IR/S 6",
+    "IR/S 7",
+    "IR/S 8"
+   ]
+  },
+  {
+   "group": "DIGITAL I/O 1–8",
+   "block": "Gpio",
+   "side": "connection",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "DIGITAL I/O 1",
+    "DIGITAL I/O 2",
+    "DIGITAL I/O 3",
+    "DIGITAL I/O 4",
+    "DIGITAL I/O 5",
+    "DIGITAL I/O 6",
+    "DIGITAL I/O 7",
+    "DIGITAL I/O 8"
+   ]
+  },
+  {
+   "group": "RELAY 1–8",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "RELAY 1",
+    "RELAY 2",
+    "RELAY 3",
+    "RELAY 4",
+    "RELAY 5",
+    "RELAY 6",
+    "RELAY 7",
+    "RELAY 8"
+   ]
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1,
+   "labels": [
+    "12V",
+    "GND"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/ipcppro255qxi"
+   },
+   {
+    "type": "User Guide (Series)",
+    "url": "https://www.extron.com/download/files/userguides/ipcpxi_series_ug.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.extron.com/download/files/brochure/ipcpxi_ds.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/ipcppro255qxi"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

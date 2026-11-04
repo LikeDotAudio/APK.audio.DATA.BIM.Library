@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/r144",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "R144",
+ "name": "MXL R144",
+ "description": "The R144 is a budget ribbon microphone. This model was initially introduced as the “R44” during the summer of 2009, but by Summer NAMM it had already been renamed to avoid confusion with AEA’s rather more expensive R44C . The only discernable difference, besides the name, is the color: the R44’s purple body paint had been swapped for cobalt blue. The ribbon is made of corrugated 1.8-micron aluminum. MXL documents the ribbon length at 47mm, but it is not clear whether that is the full length of the ribbon or the length of the magnets. (See Michael Joly’s article on ribbon motor architecture, linked from the sidebar, for more information.) The R144 includes a micro-fiber cleaning cloth, a ring mount (MXL p/n V6-H), and an elastic shockmount (p/n MXL-06). The R144 is internally identical to the less costly R150; the differences between these mics seems to be limited to the body finish and accessories. Permalink: MXL R144 The mic was released in 2009. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional                                              (1.6 mV/Pa; 20 - 17,000 Hz) Ribbon Construction Impedance SPL/Noise 47mm, 1.8-micron aluminum ribbon 250 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) 400g (14.11oz) 171mm (6.73'') 47mm (1.85'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.4,
+  "depth_mm": 171,
+  "width_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00885/MXL/R144.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/R144"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "passive-ribbon"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

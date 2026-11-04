@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/videomic-pro",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "VideoMic Pro",
+ "name": "RØDE VideoMic Pro",
+ "description": "The VideoMic Pro is a lightweight compact shotgun mic designed for DSLR and camcorder use.\nThe VideoMic Pro improves on the original VideoMic:\nThe VideoMic Pro features JFET impedance converter, switchable 80Hz HPF, -10dB Pad, +20dB Boost.\nThe attached 3.5mm TRS plug carries a dual mono signal.\nThe 3/8'' thread in the base allows for boom pole or mic stand use. Permalink: RØDE VideoMic-Pro Specifications Pickup Patterns Pads & Filters CHART Shotgun\n                                             (12.6 mV/Pa; 40 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 12.5mm 200 Ohms (Low) Max SPL: 134 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 85g (3.00oz) 150mm (5.91'') 43mm (1.69'') Stereo 3.5mm mini jack male (1) Power Specifications Has battery compartment (9V)",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.085,
+  "depth_mm": 150,
+  "width_mm": 43
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Stereo 3.5mm mini jack male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01304/Rode/VideoMic-Pro.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/VideoMic-Pro"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "end-address",
+    "condenser",
+    "video-camera"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

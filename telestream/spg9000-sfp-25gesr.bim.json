@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telestream/spg9000-sfp-25gesr",
+ "manufacturer": "Telestream",
+ "maker": "telestream",
+ "model": "SPG9000-SFP-25GESR",
+ "name": "Telestream SPG9000-SFP-25GESR",
+ "description": "25G Ethernet Short Reach (25GBASE-SR) 850 nm SFP28 optical transceiver module for Telestream SPG9000. LC duplex multimode fiber interface; bidirectional TX/RX at 25 GbE.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "25GBASE-SR",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LCM4D",
+   "domain": "network",
+   "count": 1,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

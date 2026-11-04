@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "art-pro-audio/m-five",
+ "manufacturer": "Art Pro Audio",
+ "maker": "art-pro-audio",
+ "model": "M-Five",
+ "name": "ART Pro Audio M-Five",
+ "description": "The M-Five is a passive bidirectional ribbon microphone built in the now-traditional “Fathead” lollipop style.\nThe ribbon transducer is a single sheet of 2.5-micron corrugated aluminum, suspended in the gap between a pair of Neodymium magnets. A transformer in the microphone body completes the circuit.\nART describes the ribbon as two inches in length, but it is more likely that the actual length is is 45mm, and that the active portion — the portion between the magnets — measures 37mm. See the sidebar link to Michael Joly’s analysis of common ribbon motors for photos and a length chart. (We welcome corrections from anyone with an opportunity to measure this mic.)\nAs are all China-made ribbon mics, the M-Five is a good candidate for modification. Aftermarket transformers from Lundahl, Cinemag, or AMI can improve the mic’s frequency response. A ribbon swap will likely yield improvements in sound quality, depending on the quality control of the factory and at ART.\nThe M-Five ships with an elastic shockmount in a padded aluminum flightcase. Permalink: ART Pro Audio M-Five The mic was released in 2009. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (2 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise Gauge: 2 microns n/a Max SPL: 148 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 200g (7.05oz) 160mm (6.30'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.2,
+  "depth_mm": 160
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00881/ART/M-Five.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ART/M-Five"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "passive-ribbon"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 148.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

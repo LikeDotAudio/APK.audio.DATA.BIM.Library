@@ -1,0 +1,91 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11109",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11109",
+ "name": "Wheatstone 11109",
+ "description": "MADI I/O Blade for WheatNet-IP. Interfaces the WheatNet-IP audio network with MADI devices, providing 64 inputs and 64 outputs via coaxial (BNC) or optical connections, plus 12 assignable GPIO logic ports.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-1",
+    "ETH-2"
+   ]
+  },
+  {
+   "group": "MADI IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Madi",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI OPTICAL RX",
+   "block": "Madi",
+   "side": "input",
+   "connector": "SCS-S",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI OPTICAL TX",
+   "block": "Madi",
+   "side": "output",
+   "connector": "SCS-S",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOGIC I/O",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "Terminal Block 12-pin",
+   "domain": "control",
+   "count": 12,
+   "labels": [
+    "LOGIC-1",
+    "LOGIC-2",
+    "LOGIC-3",
+    "LOGIC-4",
+    "LOGIC-5",
+    "LOGIC-6",
+    "LOGIC-7",
+    "LOGIC-8",
+    "LOGIC-9",
+    "LOGIC-10",
+    "LOGIC-11",
+    "LOGIC-12"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

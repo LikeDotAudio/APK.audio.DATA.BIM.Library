@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "t-h-e-audio/bs-3d",
+ "manufacturer": "T.H.E. Audio",
+ "maker": "t-h-e-audio",
+ "model": "BS-3D",
+ "name": "T.H.E. Audio BS-3D",
+ "description": "Billed as a 3D stereo microphone, THE’s BS-3D is a 160mm-diameter wooden orb with two half-inch condenser mic capsules mounted on opposite sides. Inside the sphere are a pair of preamps utilizing hand-selected metal film resistors, lab-grade capacitors and other high-end components.\nThe mic is available in Black Walnut or Golden Oak, and includes an XLR-5F to 2xXLR-3M breakout cable. The T.H.E. Audio BS-3D is also known as: Binaural Sphere. Specifications Pickup Patterns Pads & Filters Binaural\n                                             (14 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 12mm n/a Max SPL: 136 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 1400g (49.38oz) 160mm (6.30'') 160mm (6.30'') 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Binaural Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.4,
+  "depth_mm": 160,
+  "width_mm": 160
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00548/T-H-E-Audio/BS-3D.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/T-H-E-Audio/BS-3D"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Binaural"
+   ],
+   "tags": [
+    "stereo",
+    "transformerless",
+    "spherical",
+    "condenser"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 136.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

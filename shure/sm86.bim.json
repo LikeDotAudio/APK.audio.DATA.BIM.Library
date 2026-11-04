@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sm86",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SM86",
+ "name": "Shure SM86",
+ "description": "The Shure SM86 is a unidirectional (cardioid) condenser vocal microphone designed to withstand the wear of stage use.\nThe frequency response is tailored for vocals. A built-in three-point shockmount minimizes handling noise, and a two-stage pop filter reduces wind and breath noises. Permalink: Shure SM86 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (3.15 mV/Pa; 50 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 147 dB Self-noise: 23.0 dB(A) Weight Length Max Diameter Interface(s) 278g (9.81oz) 183mm (7.20'') 49mm (1.93'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.278,
+  "depth_mm": 183,
+  "width_mm": 49
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00243/Shure/SM86.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/SM86"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "end-address",
+    "condenser",
+    "handheld",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

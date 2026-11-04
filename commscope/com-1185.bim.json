@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "commscope/com-1185",
+ "manufacturer": "Commscope",
+ "maker": "commscope",
+ "model": "COM-1185",
+ "name": "Commscope COM-1185",
+ "description": "32-point data patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "CommScope",
+   "type": "Data",
+   "portCount": 32,
+   "portPitchMm": 11.18,
+   "labelWindowHeightMm": 10.41,
+   "stripWidthMm": 430.0,
+   "datumMm": 41.71,
+   "retaining": "slide_in",
+   "index": 1185
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

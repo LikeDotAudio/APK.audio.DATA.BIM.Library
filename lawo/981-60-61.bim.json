@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawo/981-60-61",
+ "manufacturer": "Lawo",
+ "maker": "lawo",
+ "model": "981/60-61",
+ "name": "Lawo 981/60-61",
+ "description": "SFP Module 100/1000Base-T, RJ45, 100m reach",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "100/1000BASE-T",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP EDGE",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/p120",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "P120",
+ "name": "AKG Acoustics P120",
+ "description": "The P120 is a medium-diaphragm condenser mic with switchable pad and filter. It is the successor to the Perception 120, which was cosmetically similar but used an electret capsule. The P120 changes the capsule to a “true condenser” style.\nThe published frequency response charts suggest a voicing change for the P120, as well; while the older mic had a broad 5dB boost centered at 9kHz, the P120 has a sharp +5dB peak around 12kHz, with a flat response through 8kHz.\nThe self-noise rating of the P120 is improved by 3dB over the Perception 120 — yet is still relatively high at 19dBA.\nHow does the AKG P120 differ from the Perception 120?\nThe P120 ships with a “stand adapter” (swivel mount). Permalink: AKG Acoustics P120 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (24 mV/Pa; 20 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: HPF: -6dB/octave @ 300Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 17mm 200 Ohms (Low) Max SPL: 150 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 455g (16.05oz) 165mm (6.50'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.455,
+  "depth_mm": 165,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01730/AKG-Acoustics/P120.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/P120"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "condenser",
+    "externally-polarized",
+    "hpf",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "heil-sound/pr-30-b",
+ "manufacturer": "Heil Sound",
+ "maker": "heil-sound",
+ "model": "PR 30 B",
+ "name": "Heil Sound PR 30 B",
+ "description": "The PR 30 B is and end-address dynamic mic designed for broadcast voice. It is identical to the PR-30, but finished in black with a red end grille.\nHeil describes the mic as having a Cardioid pattern, but the published polar chart shows a small lobe at 180°, indicating that the mic’s pattern is more accurately described as Supercardioid.\nFor more information, see the PR-30 profile (linked from the sidebar). Permalink: Heil Sound PR-30B Specifications Pickup Patterns Pads & Filters Supercardioid\n                                             (2.8 mV/Pa; 40 - 14,000 Hz) Coil Diameter Impedance SPL/Noise n/a 600 Ohms (Low) Max SPL: 145 dB Weight Length Max Diameter Interface(s) 255g (8.99oz) 159mm (6.26'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.255,
+  "depth_mm": 159,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01637/Heil-Sound/PR-30B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Heil-Sound/PR-30B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "large-diaphragm",
+    "transformerless",
+    "end-address",
+    "neodymium",
+    "broadcast"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

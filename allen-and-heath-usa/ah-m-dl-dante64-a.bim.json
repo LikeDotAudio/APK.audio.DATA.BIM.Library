@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-m-dl-dante64-a",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-M-DL-DANTE64-A",
+ "name": "Allen & Heath USA AH-M-DL-DANTE64-A",
+ "description": "Dante 64x64 networking card for Allen & Heath dLive I/O Port. AES67 compatible and Dante Domain Manager (DDM) ready. Operates at 48kHz or 96kHz sample rates.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.allen-heath.com/dlive-option-cards/"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://www.fullcompass.com/common/files/38127-AllenHeathMDLDANTE64AUserGuide.pdf"
+   },
+   {
+    "type": "Spec/Overview",
+    "url": "https://www.sweetwater.com/store/detail/MDLDante64--allen-and-heath-m-dl-dante-64x64-card"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1451667-REG/allen_heath_m_dl_dante64_a_dlive_dante_64x64_audio.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

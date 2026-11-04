@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "four-winds/fwpw-35",
+ "manufacturer": "Four Winds",
+ "maker": "four-winds",
+ "model": "FWPW-35",
+ "name": "Four Winds FWPW-35",
+ "description": "Four Winds Interactive digital media player used for digital signage content playback and control.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multidyne/opt-00114",
+ "manufacturer": "Multidyne",
+ "maker": "multidyne",
+ "model": "OPT-00114",
+ "name": "Multidyne OPT-00114",
+ "description": "MultiDyne 25G SFP28 optical transceiver (MSA), 1310 nm, up to 10 km over single-mode fiber. LC duplex optical interface; bidirectional TX/RX.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "25G SFP28 1310 nm LR",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1,
+   "labels": [
+    "TX-1310",
+    "RX-1310"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

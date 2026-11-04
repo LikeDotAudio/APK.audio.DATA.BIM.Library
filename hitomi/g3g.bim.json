@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hitomi/g3g",
+ "manufacturer": "Hitomi",
+ "maker": "hitomi",
+ "model": "G3G",
+ "name": "Hitomi G3G",
+ "description": "Hitomi MatchBox Generator for 3G/SD/HD including 1 x SFP (2T).",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP (2T)",
+   "block": "Video",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

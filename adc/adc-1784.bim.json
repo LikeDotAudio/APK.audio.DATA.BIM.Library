@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adc/adc-1784",
+ "manufacturer": "ADC",
+ "maker": "adc",
+ "model": "ADC-1784",
+ "name": "ADC ADC-1784",
+ "description": "32-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "ADC",
+   "type": "Jack",
+   "portCount": 32,
+   "portPitchMm": 17.53,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 8.77,
+   "retaining": "direct_adhesive",
+   "index": 1784
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

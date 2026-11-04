@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ovd-hw-clientpc-g1-se",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "OVD-HW-CLIENTPC-G1-SE",
+ "name": "Ross Video OVD-HW-CLIENTPC-G1-SE",
+ "description": "Ross Video OverDrive client PC hardware (G1 SE) used as a workstation for the OverDrive automated production control system.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.rossvideo.com/products-services/automation/overdrive/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

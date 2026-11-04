@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apantac/og-da-hdtv-sdi-ii-mb",
+ "manufacturer": "Apantac",
+ "maker": "apantac",
+ "model": "OG-DA-HDTV-SDI-II-MB",
+ "name": "Apantac OG-DA-HDTV-SDI-II-MB",
+ "description": "openGear HDMI-to-SDI converter card with active HDMI loop-through and two identical SDI outputs. DashBoard interface with optional SNMP support. Manages HDCP and supports up to 4 channels of embedded audio.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

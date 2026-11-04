@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultricore-bcs-ps",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRICORE-BCS-PS",
+ "name": "Ross Video ULTRICORE-BCS-PS",
+ "description": "Redundant Power Supply For Ultricore-BCS",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rossvideo.com/products-services/routers/ultricore/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

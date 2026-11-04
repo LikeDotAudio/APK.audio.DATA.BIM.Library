@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sbc240-us",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SBC240-US",
+ "name": "Shure SBC240-US",
+ "description": "Ethernet charger for Shure Axient Digital ADX1 and ADX2 transmitters (US variant). Two-bay networked charging station with Ethernet monitoring and control via Shure Wireless Workbench.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC IN 15V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (EN)",
+    "url": "https://pubs.shure.com/guide/SBC240/en-US"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/accessories/sbc240"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

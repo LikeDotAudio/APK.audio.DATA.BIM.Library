@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lectrosonics/arg25",
+ "manufacturer": "Lectrosonics",
+ "maker": "lectrosonics",
+ "model": "ARG25",
+ "name": "Lectrosonics ARG25",
+ "description": "Coaxial RF cable assembly, BNC male to BNC male, 25 ft (7.62 m), 50 Ω; intended for wireless RF antenna and receiver/IFB connections.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BNC PLUG A",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "BNC PLUG B",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

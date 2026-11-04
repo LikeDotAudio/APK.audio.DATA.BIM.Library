@@ -1,0 +1,95 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mu973ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MU973LL/A",
+ "name": "Apple MU973LL/A",
+ "description": "Mac Studio with M3 Ultra, 28‑Core CPU, 60‑Core GPU, 96GB unified memory, 1TB SSD.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "THUNDERBOLT 4 (USB‑C)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "TB4-FRONT-1",
+    "TB4-FRONT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "SDXC (UHS‑II)",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "10Gb Ethernet",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "THUNDERBOLT 4 (USB‑C)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "TB4-REAR-1",
+    "TB4-REAR-2",
+    "TB4-REAR-3",
+    "TB4-REAR-4"
+   ]
+  },
+  {
+   "group": "USB‑A",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USBA-REAR-1",
+    "USBA-REAR-2"
+   ]
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3.5 mm Headphone Jack",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

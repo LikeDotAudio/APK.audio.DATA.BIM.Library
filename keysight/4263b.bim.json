@@ -1,0 +1,135 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/4263b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "4263B",
+ "name": "HP 4263B",
+ "description": "LCR meter — four-terminal-pair bridge, the 4263A's successor",
+ "category": "Test & Measurement",
+ "class": "LCR",
+ "symbol": "🌀",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "mount": "rack",
+  "height_mm": 133.35
+ },
+ "ports": [
+  {
+   "group": "Hcur",
+   "terminal": "Hcur",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "high current — the drive leg of the four-terminal pair",
+   "count": 1
+  },
+  {
+   "group": "Hpot",
+   "terminal": "Hpot",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "high potential — the sense leg",
+   "count": 1
+  },
+  {
+   "group": "Lpot",
+   "terminal": "Lpot",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "low potential",
+   "count": 1
+  },
+  {
+   "group": "Lcur",
+   "terminal": "Lcur",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "low current",
+   "count": 1
+  },
+  {
+   "group": "GUARD",
+   "terminal": "GUARD",
+   "side": "input",
+   "domain": "signal",
+   "connector": "binding post",
+   "signal": "guard / chassis common",
+   "count": 1
+  },
+  {
+   "group": "DC BIAS IN",
+   "terminal": "DC BIAS IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external bias, where the option is fitted",
+   "count": 1
+  },
+  {
+   "group": "HANDLER",
+   "terminal": "HANDLER",
+   "side": "connection",
+   "domain": "control",
+   "connector": "36-way Amphenol",
+   "signal": "handler interface — bin sort and trigger",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC C13",
+   "signal": "what the instrument draws from the wall",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/20260411/hp-4263a-lcr-meter/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2026/04/P3nUy0Q-scaled.jpeg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.keysight.com/us/en/assets/9018-01314/user-manuals/9018-01314.pdf"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://www.keysight.com/us/en/assets/9018-01314/user-manuals/9018-01314.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent Technologies",
+  "HEWLETT-PACKARD",
+  "HP"
+ ],
+ "sources": [
+  "os-bim"
+ ],
+ "note": "4263A/B operation manual, UNKNOWN terminals and rear panel — declared, not measured"
+}

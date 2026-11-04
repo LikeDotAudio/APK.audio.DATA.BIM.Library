@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/x1r",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "X1R",
+ "name": "SE Electronics X1R",
+ "description": "The X1R is a passive ribbon microphone with a 2-micron aluminum ribbon. The X1R uses a mechanical acoustic filter in front of the ribbon (both front and back sides) to produce a high-frequency lift not commonly found in older ribbon designs. This technology is borrowed from the VR1/VR2 “Voodoo” ribbon line. The mic has a figure-8 polar pattern, with a symmetrical response. (Although two graphs are published in the cutsheet PDF, these do not represent front and back response — rather, the lower graph is a sensitivity graph.) Permalink: SE Electronics X1R The mic was released in 2011. Specifications Pickup Patterns Pads & Filters CHART Bidirectional                                              (1.7 mV/Pa; 20 - 16,000 Hz) Ribbon Construction Impedance SPL/Noise Gauge: 2 microns 200 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) 500g (17.64oz) n/a n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01428/SE-Electronics/X1R.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/X1R"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "neodymium",
+    "passive-ribbon"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

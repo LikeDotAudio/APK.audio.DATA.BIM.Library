@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/480-0668-00",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "480-0668-00",
+ "name": "Planar 480-0668-00",
+ "description": "Planar 10G SFP+ optical transceiver module operating at 1310 nm for single-mode fiber, up to 2 km reach. LC optical interface.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TX",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RX",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

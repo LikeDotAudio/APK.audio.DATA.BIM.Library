@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tbc-consoles/ps-2015-et",
+ "manufacturer": "TBC CONSOLES",
+ "maker": "tbc-consoles",
+ "model": "PS-2015-ET",
+ "name": "TBC CONSOLES PS-2015-ET",
+ "description": "20-outlet, 15A, 120V Type B power strip for console/furniture integration. NEMA 5-15 receptacles with single 5-15 plug feed.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 20,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16",
+    "OUT-17",
+    "OUT-18",
+    "OUT-19",
+    "OUT-20"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

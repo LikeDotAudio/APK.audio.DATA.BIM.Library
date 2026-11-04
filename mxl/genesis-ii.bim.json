@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/genesis-ii",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "Genesis II",
+ "name": "MXL Genesis II",
+ "description": "The Genesis II is a large-diaphragm tube condenser microphone, a hybrid of the company’s successful Genesis and V67i microphones. The original Genesis is a premium Cardioid condenser mic, built around a NOS Mullard 12AT7 dual-triode tube. The V67i and V67i Tube mics have a unique dual-voice capsule, in which either side of the capsule can be enabled via a “warm/bright” switch. The new Genesis II combines the body, tube, and transformerless amplifier circuit of the Genesis with the dual-voice capsule and switching circuitry of the V67i. The dual-voice capsule of the V67i microphones uses a 6-micron diaphragm on one side, and an 8-micron diaphragm on the other. Presumably these are tuned differently, as well, to produce the radically different “warm” and “bright” timbres. The Genesis II capsule is a new design, but we speculate that it retains the idea of using two different membranes, and perhaps two different backplates, mounted back-to-back. The mic retains the pad (-10dB) and high-pass filter (-6dB/octave @ 150Hz) as the original Genesis. The V67i (FET and Tube) and Genesis II are three of a very few truly dual-voice microphones on the market. The Genesis II will be officially announced at Winter NAMM 2011 (Jan 13). The mic will ship in a padded wooden storage case, with a power supply, elastic shockmount, detachable metal mesh pop filter, and Mogami cable set. Permalink: MXL Genesis-II The mic was released in 2011. Specifications Pickup Patterns Pads & Filters Cardioid                                              (n/a mV/Pa; n/a) Cardioid                                              (n/a mV/Pa; n/a) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 140 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 703g (24.80oz) 240mm (9.45'') 59mm (2.32'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.703,
+  "depth_mm": 240,
+  "width_mm": 59
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01103/MXL/Genesis-II.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/Genesis-II"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "12at7",
+    "mullard",
+    "dual-voice"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

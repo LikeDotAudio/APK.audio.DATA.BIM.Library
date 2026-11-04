@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rdl/sf-xmn4",
+ "manufacturer": "RDL",
+ "maker": "rdl",
+ "model": "SF-XMN4",
+ "name": "RDL SF-XMN4",
+ "description": "SysFlex 4-channel microphone/line to Dante network interface with per-channel phantom power and PoE/24 VDC powering.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Dante PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "Dante SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "24 VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "+24V",
+    "GND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

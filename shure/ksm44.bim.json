@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ksm44",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "KSM44",
+ "name": "Shure KSM44",
+ "description": "The KSM44 is a multipattern, dual large-diaphragm condenser microphone with extremely low self-noise (7dB).\nThe capsule employs two 1-inch, externally biased, 2.5 micron, 24-karat gold-layered, low mass, Mylar diaphragms. The FET preamp uses Class A, discrete, transformerless circuitry designed for transparency and extremely fast transient response without crossover distortion. Internal and external connectors are gold plated.\nAs on the KSM27, a subsonic filter eliminates rumble from mechanical vibration below 17 Hz. A 3-stage pop/blast filter reduces breath and wind noise. An internal shock mount reduces handling noise. In addition, a 15dB pad switch is available on the mic body, as well as a 3-position high pass filter:\nThe mic body is die-cast zinc. The grille is hardened low-carbon steel. The protective pouch is velvteen. (It’s smooth. It’s silky. You just want to keep touching it!)\nThe KSM44 ships with a mic clip, spider-style shockmount, aforementioned velveteen pouch, and an aluminum carrying case.\nHow is the KSM-44 different from the KSM-27?\nThe KSM27 is smaller (but heavier) than the KSM44, but the two mics offer similar features, such as the -15dB pad and the 3-way HPF. The primary difference is that the KSM27 has a fixed cardioid pickup pattern, whereas the KSM44 has a dual-diaphragm capsule and offers 3 pickup patterns (omni, bidirectional, and cardioid).\nThe KSM44 has superior pop protection 1 and a less hyped response above 4000Hz.\nThe KSM44 was discontinued in 2010 in favor of the KSM44A. The Shure KSM44 is also known as: KSM-44, KSM44/SL. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (14.2 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (28.2 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Pad: -0 dB (Via Switch) Pad: -15 dB (Via Switch) Filter: -6 dB @ 115 Hz (Via Switch) Filter: -18 dB @ 80 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 2.5 microns 150 Ohms (Low) Max SPL: 150 dB Self-noise: 7.0 dB(A) Weight Length Max Diameter Interface(s) 491g (17.32oz) 187mm (7.36'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.491,
+  "depth_mm": 187,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00221/Shure/KSM44.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/KSM44"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "ksm",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

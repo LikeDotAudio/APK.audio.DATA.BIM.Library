@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultricool",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRICOOL",
+ "name": "Ross Video ULTRICOOL",
+ "description": "Smart, directional 1RU cooling system with automatic bonded mode, DashBoard control, and manual override.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

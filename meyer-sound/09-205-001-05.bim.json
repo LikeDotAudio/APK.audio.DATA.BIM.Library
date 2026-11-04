@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-205-001-05",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.205.001.05",
+ "name": "Meyer Sound 09.205.001.05",
+ "description": "48 V DC, 8-channel remote power supply for Meyer Sound IntelligentDC loudspeakers. Provides eight 5-pin Phoenix loudspeaker outputs. Equipped with RMS. US cord variant. Replaces MPS-488P.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LOUDSPEAKER OUTPUT",
+   "block": "Loudspeaker Outputs",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://meyersound.com/product/mps-488hp/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/mps-488hp/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

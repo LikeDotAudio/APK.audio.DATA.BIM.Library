@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blue-microphones/spark",
+ "manufacturer": "Blue Microphones",
+ "maker": "blue-microphones",
+ "model": "Spark",
+ "name": "Blue Microphones Spark",
+ "description": "The Blue Spark is a FET condenser microphone built into a “bottle” style body. It has a fixed Cardioid pickup pattern.\nIt uses an edge-terminated true condenser capsule with a 23mm diaphragm (25mm capsule). This is a new capsule design for Blue, not found in any of its other products to date.\nThe capsule is mounted in a “lollipop” head, behind a 2-layer metal mesh grille whose faces parallel the microphone capsule. (Although some early product photos show a perforated metal plate at the front of the capsule, this plate is not used on production units.)\nThe mic produces only 10dBA of self-noise, measured with the capsule attached to the amplifier circuit. Given the mic’s low self-noise and high high sensitivity (28 mV/Pa), the Spark would appear to be well-suited to pickup of quiet instruments.\nFor close miking of loud sources, an external pad might be needed.\nA single switch on the mic body, called the “Focus” switch, alters the response of the microphone in several ways:\nAccording to the published frequency-response graphs, the switch incorporates a high-pass filter: approximately -15dB/octave @ 150Hz. Reviewers describe tonality changes as well.\nWe believe the switch incorporates a change to the capsule’s polarization voltage. If true, this would affect the microphone’s sensitivity and dynamic range. Blue has applied for a utility patent, following which fuller details of the circuitry can be explained.\nThe amplifier uses a transformerless output circuit.\nThe mic ships with a pop filter, a shockmount, and a wooden storage case for the microphone. It comes with a 3-year warranty.\nPermalink: Blue Microphones Spark The mic was released in 2010. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (28 mV/Pa; 20 - 20,000 Hz) Filter: HPF: -15dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 23mm Capsule diameter: 25mm 50 Ohms (Low) Self-noise: 10.0 dB(A) Weight Length Max Diameter Interface(s) 567g (20.00oz) 197mm (7.76'') 45mm (1.77'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.567,
+  "depth_mm": 197,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01075/Blue-Microphones/Spark.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Blue-Microphones/Spark"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "externally-biased",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "bottle",
+    "dual-voice"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

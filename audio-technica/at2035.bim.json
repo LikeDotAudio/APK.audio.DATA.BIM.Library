@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at2035",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT2035",
+ "name": "Audio-Technica AT2035",
+ "description": "The AT2035 is a fixed-cardioid electret condenser with a large-diaphragm capsule and a transformer-coupled output circuit.\nThe capsule is a new design for this microphone (and was later incorporated into the BP4025 stereo mic). It is a back-electret design, like the AT2020, uses a 2-micron diaphragm made of PPS (Polyphenylene Sulfide) coated with gold.\nThe mic takes an unusually high SPL before distortion — 148dB without the pad, or 158dB with the pad engaged.\nThe AT2035 ships with a shockmount (Audio-Technica p/n AT8458) and a soft pouch for storage.\nPermalink: Audio-Technica AT2035 The mic was released in 2008. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (22 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 80 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 24.3mm Capsule diameter: 26mm Diaphragm gauge: 2 microns 120 Ohms (Low) Max SPL: 158 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 403g (14.22oz) 170mm (6.69'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.403,
+  "depth_mm": 170,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00872/Audio-Technica/AT2035.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT2035"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "electret",
+    "transformer-coupled",
+    "edge-terminated",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 158.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

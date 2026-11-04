@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sm7db",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SM7dB",
+ "name": "Shure SM7dB Active Dynamic Microphone",
+ "description": "The Shure SM7dB is an active dynamic vocal microphone featuring an integrated Shure-designed built-in preamp powered by +48V phantom power. It offers selectable gain boost levels of +18 dB or +28 dB, eliminating the need for an inline preamp like a Cloudlifter when connected to low-gain interfaces. The preamp can also be fully bypassed to operate as a classic SM7B. It retains the icon SM7B cardioid dynamic capsule, bass roll-off, and presence boost switches.",
+ "category": "Microphones",
+ "class": "Cardioid Active Dynamic Vocal Microphone with Built-in Preamp",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.837,
+  "depth_mm": 190,
+  "width_mm": 64
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male (1)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.shure.com/en-US/products/microphones/sm7db"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "active",
+    "built-in-preamp",
+    "broadcast",
+    "vocal",
+    "hpf",
+    "presence-boost",
+    "wireless-capsule"
+   ],
+   "form_factor": "End-address Yoke Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 150,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

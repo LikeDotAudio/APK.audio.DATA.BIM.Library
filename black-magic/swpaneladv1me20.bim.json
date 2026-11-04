@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swpaneladv1me20",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWPANELADV1ME20",
+ "name": "Black Magic SWPANELADV1ME20",
+ "description": "Hardware control panel for ATEM live production switchers with 20 input source buttons on a single M/E row, LCD display, and dedicated controls for transitions, macros, and keyers.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETHERNET 1",
+    "ETHERNET 2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/pc-350v-18",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "PC-350V-18",
+ "name": "Crestron PC-350V-18",
+ "description": "18-Outlet Vertical Networked Power Controller & Conditioner with Surge Protection and Metering",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 18,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6",
+    "OUTLET-7",
+    "OUTLET-8",
+    "OUTLET-9",
+    "OUTLET-10",
+    "OUTLET-11",
+    "OUTLET-12",
+    "OUTLET-13",
+    "OUTLET-14",
+    "OUTLET-15",
+    "OUTLET-16",
+    "OUTLET-17",
+    "OUTLET-18"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

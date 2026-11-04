@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/x1s",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "X1s",
+ "name": "SE Electronics X1s",
+ "description": "The SE X1s is the updated version of the X1, SE’s popular entry-level, fixed-cardioid, transformerless condenser microphone.\nThere are numerous changes from the original X1:\nSE sells the mic with a clip but also sells a bundle with a reflexion filter, a pop screen, a shockmount, and a cable. Permalink: SE Electronics X1s The mic was released in 2017. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (30 mV/Pa; 20 - 20,000 Hz) Pad: -10db / -20db (Via Switch) Filter: 80Hz / 160Hz Low Cut (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Capsule diameter: 32mm 125 Ohms (Low) Max SPL: 160 dB Self-noise: 9.0 dB(A) Weight Length Max Diameter Interface(s) 445g (15.70oz) 169mm (6.65'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.445,
+  "depth_mm": 169
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01762/SE-Electronics/X1s.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/X1s"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2017,
+   "max_spl_db": 160.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ihse/474-body2bpf",
+ "manufacturer": "IHSE",
+ "maker": "ihse",
+ "model": "474-BODY2BPF",
+ "name": "IHSE 474-BODY2BPF",
+ "description": "Empty 2-bay Draco vario chassis with internal backplane and internal power. Provides option connection for a redundant power supply. External I/O depends on installed Draco vario modules.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "REDUNDANT POWER",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

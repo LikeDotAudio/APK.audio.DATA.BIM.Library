@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1934-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1934-02",
+ "name": "Extron 60-1934-02",
+ "description": "Double-space AAP module with one US unswitched AC outlet and one configurable phone or network connection point; includes RJ-11 and RJ-45 jacks; black finish.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "UNSWITCHED AC OUTLET (US)",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PHONE (RJ-11)",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "6P2C",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK (RJ-45)",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

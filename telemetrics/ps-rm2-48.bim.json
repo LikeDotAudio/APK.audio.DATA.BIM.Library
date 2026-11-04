@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telemetrics/ps-rm2-48",
+ "manufacturer": "Telemetrics",
+ "maker": "telemetrics",
+ "model": "PS-RM2-48",
+ "name": "Telemetrics PS-RM2-48",
+ "description": "Single power supply unit for Telemetrics robotic camera systems.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "48 VDC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

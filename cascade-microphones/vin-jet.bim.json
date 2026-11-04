@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cascade-microphones/vin-jet",
+ "manufacturer": "Cascade Microphones",
+ "maker": "cascade-microphones",
+ "model": "VIN-JET",
+ "name": "Cascade Microphones VIN-JET",
+ "description": "The Cascade VIN-JET is a long-format, passive ribbon microphone manufactured in China and upgraded in the US. The single ribbon is made of 99% pure aluminum and measures approximately 5mm by 62mm. Suspended between Neodymium magnets, it produces an extended figure-of-8 pickup pattern with high (165dB) SPL capability. Two models are available: Both ship with a suspension shockmount, a padded storage pouch, an aluminum flight case, and a micro-fiber cleaning cloth. The Cascade Microphones VIN-JET is also known as: VINJET. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional                                              (1.8 mV/Pa; 70 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 2.2 micron, 62mm x 5mm pure aluminum ribbon n/a Max SPL: 165 dB Weight Length Max Diameter Interface(s) 545g (19.22oz) 210mm (8.27'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.545,
+  "depth_mm": 210,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00631/Cascade/VIN-JET.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Cascade/VIN-JET"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

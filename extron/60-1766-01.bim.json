@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1766-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1766-01",
+ "name": "Extron 60-1766-01",
+ "description": "Four-channel Dante network power amplifier delivering 100 W per channel into 8 Ω or 4 Ω. Network audio via Dante (Primary/Secondary) and LAN for control/management.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "SPEAKER OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH 1",
+    "CH 2",
+    "CH 3",
+    "CH 4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

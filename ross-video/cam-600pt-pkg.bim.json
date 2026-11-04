@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/cam-600pt-pkg",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "CAM-600PT-PKG",
+ "name": "Ross Video CAM-600PT-PKG",
+ "description": "Robotic pan/tilt head for broadcast cameras; part of Ross Video CamBot 600 series for precision camera movement and remote operation.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

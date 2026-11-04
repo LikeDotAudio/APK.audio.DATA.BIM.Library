@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/tlm-49",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "TLM 49",
+ "name": "Neumann TLM 49",
+ "description": "The TLM 49 is a large-diaphragm FET condenser microphone with Neumann’s K47 capsule. It is designed primarily as a vocal mic, with a sound inherited from the U47 and M49 microphones (both of which also used the K47 capsule). As indicated by the TLM prefix in the name, the circuit design is transformerless, and is constructed with surface-mount technology. Self-noise is a respectable 12 dBA. The capsule sits inside a three-layer head grille. Notably, the TLM 49 capsule cannot be used in a multipattern microphone; it works in Cardioid only. The mic’s cardioid pickup pattern has “a tendency toward supercardioid,” according to Neumann, because the capsule is less sensitive to off-axis HF signals. For example, the mic’s polar pattern at 1kHz is a classic cardioid shape, whereas at 16kHz it is hypercardioid. The mic’s increasing directionality above 8kHz allows for easy sibilance control, simply by rotating the mic so that the vocalist is slightly off-axis. The TLM 49 is available in satin nickel (p/n 008550) and ships with an elastic shockmount (p/n EA3). The set is packaged in a cardboard box. The Neumann TLM 49 is also known as: TLM49. The mic was released in 2006. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (13 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 34mm 50 Ohms (Low) Max SPL: 110 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 825g (29.10oz) 165mm (6.50'') 78mm (3.07'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.825,
+  "depth_mm": 165,
+  "width_mm": 78
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00838/Neumann/TLM-49.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/TLM-49"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "k47",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 110.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

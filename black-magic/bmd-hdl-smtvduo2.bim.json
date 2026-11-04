@@ -1,0 +1,78 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-hdl-smtvduo2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-HDL-SMTVDUO2",
+ "name": "Black Magic BMD-HDL-SMTVDUO2",
+ "description": "Dual 8-inch 3G-SDI rackmount monitors with SD/HD/3G-SDI inputs and loop outputs, Ethernet configuration/control, and USB setup.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicSmartViewManual.pdf"
+   },
+   {
+    "type": "Tech Specs (Web)",
+    "url": "https://www.blackmagicdesign.com/products/smartview/techspecs"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/smartview"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

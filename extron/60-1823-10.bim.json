@@ -1,0 +1,123 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1823-10",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1823-10",
+ "name": "Extron 60-1823-10",
+ "description": "6x4 digital matrix processor with AEC, Dante network audio, and VoIP for conferencing applications.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "VOIP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "AC 100-240V~ 50/60Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://media.extron.com/public/images/products/gallery/dmp64pluscat_front.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://media.extron.com/public/images/products/gallery/dmp64pluscat_rear.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/userman/dmp64plus_ug.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/brochure/dmp64plus_ds.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dmp64pluscat"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

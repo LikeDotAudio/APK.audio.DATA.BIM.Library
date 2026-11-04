@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "saco/jumper-cables-standard-length",
+ "manufacturer": "Saco",
+ "maker": "saco",
+ "model": "Jumper Cables - Standard Length",
+ "name": "Saco Jumper Cables - Standard Length",
+ "description": "Quick connect jumper cables between tiles for SACO LED display panels.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QUICK CONNECT JUMPER",
+   "block": "Cable",
+   "side": "input",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "END-A",
+    "END-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

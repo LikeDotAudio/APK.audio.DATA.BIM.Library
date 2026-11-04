@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ashton-bentley/900-00585",
+ "manufacturer": "Ashton Bentley",
+ "maker": "ashton-bentley",
+ "model": "900-00585",
+ "name": "Ashton Bentley 900-00585",
+ "description": "100W USB-C Power Delivery charging power supply for Ashton Bentley VTX systems.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

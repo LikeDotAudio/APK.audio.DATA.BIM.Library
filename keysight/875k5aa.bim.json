@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/875k5aa",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "875K5AA",
+ "name": "Keysight 875K5AA",
+ "description": "10-inch networked room touch controller for Poly video systems (Studio X series, G7500). Ethernet with PoE for power and data; USB-C power option.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.poly.com/us/en/products/video-conferencing/peripherals/tc10"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/mio-hw-10g-ethernet-2he-2ue",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "MIO-HW-10G-ETHERNET-2HE-2UE",
+ "name": "Ross Video MIO-HW-10G-ETHERNET-2HE-2UE",
+ "description": "10 Gigabit Ethernet card for Ross 2HE and 2UE servers.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10G ETHERNET",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-1",
+    "ETH-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

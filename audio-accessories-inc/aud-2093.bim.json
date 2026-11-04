@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-accessories-inc/aud-2093",
+ "manufacturer": "Audio Accessories",
+ "maker": "audio-accessories-inc",
+ "model": "AUD-2093",
+ "name": "Audio Accessories AUD-2093",
+ "description": "12-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Audio Accessories",
+   "type": "Termination Panel",
+   "portCount": 12,
+   "portPitchMm": 9.65,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 161.93,
+   "retaining": "snap_in",
+   "index": 2093
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

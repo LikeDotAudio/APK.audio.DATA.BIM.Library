@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "logitech/952-000074",
+ "manufacturer": "Logitech",
+ "maker": "logitech",
+ "model": "952-000074",
+ "name": "Logitech 952-000074",
+ "description": "Power over Ethernet injector kit with interchangeable regional plug set. Provides PoE to Logitech conferencing peripherals when connected to a non‑PoE network.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PoE",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

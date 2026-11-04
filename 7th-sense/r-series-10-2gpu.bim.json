@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "7th-sense/r-series-10-2gpu",
+ "manufacturer": "7th Sense",
+ "maker": "7th-sense",
+ "model": "R-Series 10 - 2GPU",
+ "name": "7th Sense R-Series 10 - 2GPU",
+ "description": "HighSpec 3U long rackmount media server chassis with filtered front panel; configured with 2 GPUs providing 2 × 4 × DisplayPort 1.4 outputs (8 total).",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "mount": "rack",
+  "height_mm": 133.35
+ },
+ "ports": [
+  {
+   "group": "DISPLAYPORT 1.4 OUT (GPU 1)",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "DP-GPU1-1",
+    "DP-GPU1-2",
+    "DP-GPU1-3",
+    "DP-GPU1-4"
+   ]
+  },
+  {
+   "group": "DISPLAYPORT 1.4 OUT (GPU 2)",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "DP-GPU2-1",
+    "DP-GPU2-2",
+    "DP-GPU2-3",
+    "DP-GPU2-4"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

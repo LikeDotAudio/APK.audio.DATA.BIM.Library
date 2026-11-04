@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/tlp404",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "TLP404",
+ "name": "Tripp Lite TLP404",
+ "description": "Tripp Lite Protect It! 4-outlet surge protector with 4-ft power cord; NEMA 5-15P input to four NEMA 5-15R surge-protected outlets.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC PLUG",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "SURGE PROTECTED OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.tripplite.com/protect-it-4-outlet-surge-protector-4-ft-cord~TLP404"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

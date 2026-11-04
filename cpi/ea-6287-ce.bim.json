@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cpi/ea-6287-ce",
+ "manufacturer": "CPI",
+ "maker": "cpi",
+ "model": "EA-6287-CE",
+ "name": "CPI EA-6287-CE",
+ "description": "eConnect Horizontal 1U PDU, Switched Pro, L21-30, 10ft (3m) 120/208V Three Phase Input, 30A, (9) C19 Outlets, 208V Output",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT L21-30 120/208V 3PH 30A 10ft (3m)",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "(9) C19 OUTLETS 208V",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C19",
+   "domain": "power",
+   "count": 9,
+   "labels": [
+    "C19-1",
+    "C19-2",
+    "C19-3",
+    "C19-4",
+    "C19-5",
+    "C19-6",
+    "C19-7",
+    "C19-8",
+    "C19-9"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

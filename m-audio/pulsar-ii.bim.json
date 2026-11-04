@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "m-audio/pulsar-ii",
+ "manufacturer": "M-Audio",
+ "maker": "m-audio",
+ "model": "Pulsar II",
+ "name": "M-Audio Pulsar II",
+ "description": "The Pulsar II is an affordable cardioid pencil condenser available individually or in matched pairs. The mic features a 3/4'' diameter, 6-micron evaporated-gold diaphragm, with transformerless class A FET circuitry. -10dB pad and 80Hz high-pass filter are available via small, recessed switches on the microphone body. The Pulsar II improved on the original Pulsar design with the addition of the pad and filter, higher SPL handling (via -10dB pad), lower noise and a redesigned brass capsule backplate. The mic is often reviewed as having a much more neutral or natural tonality than other options. The Pulsar II is packaged in a wood box along with: Hard mount, foam windscreen, and soft cloth bag. The matched pair adds an adjustable steel stereo bar to the list of accessories. The M-Audio Pulsar II is also known as: pulsar, pulsar 2. The mic was released in 2007. Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (13.8 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: 80Hz HPF (12db/octave) (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm Capsule diameter: 19mm Diaphragm gauge: 6 microns 300 Ohms (Low) Max SPL: 144 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 115g (4.06oz) 132mm (5.20'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 30-50v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.115,
+  "depth_mm": 132,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01202/M-Audio/pulsar2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/M-Audio/pulsar2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "fet"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2007,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

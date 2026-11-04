@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/mira-cs-x",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "MIRA-CS-X",
+ "name": "Ross Video MIRA-CS-X",
+ "description": "Mira Control Surface for Mira Express Bundle",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

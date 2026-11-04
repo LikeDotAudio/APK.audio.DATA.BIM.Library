@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/a9dd8aa-aba",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "A9DD8AA#ABA",
+ "name": "Keysight A9DD8AA#ABA",
+ "description": "USB video conferencing bar (HP/Poly) kit variant without included power supply.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

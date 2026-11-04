@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rdl/db-rlc10k",
+ "manufacturer": "RDL",
+ "maker": "rdl",
+ "model": "DB-RLC10K",
+ "name": "RDL DB-RLC10K",
+ "description": "Remote Level Control, 0 to 10 kΩ, Decora-style single-gang panel, black finish. Passive potentiometer for remote level adjustment of compatible RDL modules.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CW W CCW",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "CW",
+    "W",
+    "CCW"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

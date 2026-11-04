@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "newtek/nrs16-160tbhdd",
+ "manufacturer": "Newtek",
+ "maker": "newtek",
+ "model": "NRS16-160TBHDD",
+ "name": "Newtek NRS16-160TBHDD",
+ "description": "NewTek Remote Storage powered by SNS. 16-bay shared storage server with 160TB HDD capacity and four 10 GbE network interfaces for high-performance production workflows. Must purchase NRS-RCI with this item.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10 GbE",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "10GbE-1",
+    "10GbE-2",
+    "10GbE-3",
+    "10GbE-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

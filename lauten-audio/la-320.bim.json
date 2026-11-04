@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lauten-audio/la-320",
+ "manufacturer": "Lauten Audio",
+ "maker": "lauten-audio",
+ "model": "LA-320",
+ "name": "Lauten Audio LA-320",
+ "description": "The Lauten Audio LA-320 is a large-diaphragm tube condenser mic from Lauten’s entry-level “Series Black” line, which incorporates the LA-120 and LA-220. All Series Black microphones are made in China. The mic’s capsule is a K67 style, presumably 32mm O.D., and likely metallized on only one side as is common to Cardioid-only microphones. The tube is a Chinese made 12AX7. The circuit uses an output transformer. The filters are independently switchable from the front of the microphone and operate at 120Hz and 12kHz respectively. The microphone comes with power supply, 5-pin cable, and spider shock mount all packed inside a padded briefcase. Permalink: Lauten Audio LA-320 The mic was released in 2017. Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (14 mV/Pa; 20 - 20,000 Hz) Filter: Low Cut at 120Hz (Via Switch) Filter: High Cut at 12kHz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 130 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) n/a 200mm (7.87'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 200,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01741/Lauten/LA-320.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lauten/LA-320"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "12ax7",
+    "hpf",
+    "lpf",
+    "series-black"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2017,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

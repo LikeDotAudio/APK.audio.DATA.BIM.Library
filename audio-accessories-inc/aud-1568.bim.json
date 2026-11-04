@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-accessories-inc/aud-1568",
+ "manufacturer": "Audio Accessories",
+ "maker": "audio-accessories-inc",
+ "model": "AUD-1568",
+ "name": "Audio Accessories AUD-1568",
+ "description": "32-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Audio Accessories",
+   "type": "Termination Panel",
+   "portCount": 32,
+   "portPitchMm": 10.16,
+   "labelWindowHeightMm": 9.14,
+   "stripWidthMm": 430.0,
+   "datumMm": 57.52,
+   "retaining": "slide_in",
+   "index": 1568
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

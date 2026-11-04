@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panduit/pan-2101",
+ "manufacturer": "Panduit",
+ "maker": "panduit",
+ "model": "PAN-2101",
+ "name": "Panduit PAN-2101",
+ "description": "24-point bantam patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Panduit",
+   "type": "Bantam",
+   "portCount": 24,
+   "portPitchMm": 16.26,
+   "labelWindowHeightMm": 9.14,
+   "stripWidthMm": 430.0,
+   "datumMm": 28.01,
+   "retaining": "direct_adhesive",
+   "index": 2101
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sm-pro-audio/mc03",
+ "manufacturer": "SM Pro Audio",
+ "maker": "sm-pro-audio",
+ "model": "MC03",
+ "name": "SM Pro Audio MC03",
+ "description": "The original MC03 was a low-cost tube condenser microphone manufactured in China for SM Pro Audio.\nIt had a large-diaphragm, dual-sided capsule, with 25mm diaphragms made of 3-micron Mylar within a 32mm capsule.\nThe tube was a 12AX7, installed in a socket and protected with a rubber ring.\nAccording to the user manual, the mic used an output transformer. It could withstand 130dB SPL with 0.5dB distortion, and had a respectable 18dBA self-noise.\nA switch on the power supply allowed selection of 9 polar patterns: Cardioid, Omni, Figure-8, and 6 intermediate patterns.\nThe MC03 shipped with an elastic shockmount and power supply in a flight case. Permalink: SM Pro Audio MC03 The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 800g (28.22oz) 180mm (7.09'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 180,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01111/SM/MC03.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SM/MC03"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "12ax7",
+    "center-terminated",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

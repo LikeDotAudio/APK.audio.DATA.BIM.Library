@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aqualities/ats050-p120",
+ "manufacturer": "AQualities",
+ "maker": "aqualities",
+ "model": "ATS050-P120",
+ "name": "AQualities ATS050-P120",
+ "description": "4-pin AC adapter 12V 3.3A power supply with cord; part 23-720-0137.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT 12V 3.3A",
+   "block": "Power",
+   "side": "input",
+   "connector": "DIN4P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

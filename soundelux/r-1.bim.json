@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "soundelux/r-1",
+ "manufacturer": "Soundelux",
+ "maker": "soundelux",
+ "model": "R-1",
+ "name": "Soundelux R-1",
+ "description": "The Soundelux R-1 was a transformerless FET condenser microphone with a large-diaphragm capsule. It was designed “primarily for on-air broadcast talent,” according to product literature.\nThe mic was reportedly manufactured in China, and used a Chinese-made K67-style large-diaphragm capsule.\nThe circuit board was populated with through-hole components, including high-end WIMA capacitors.\nThe mic was very low-noise for its time, with a self-noise rating of 9dBA.\nPermalink: Soundelux R-1 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 20 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 6 microns 50 Ohms (Low) Max SPL: 138 dB Self-noise: 9.0 dB(A) Weight Length Max Diameter Interface(s) 430g (15.17oz) 146mm (5.75'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.43,
+  "depth_mm": 146
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01027/Soundelux/R-1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Soundelux/R-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

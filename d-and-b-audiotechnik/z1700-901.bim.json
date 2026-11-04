@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "d-and-b-audiotechnik/z1700-901",
+ "manufacturer": "D&B Audiotechnik",
+ "maker": "d-and-b-audiotechnik",
+ "model": "Z1700.901",
+ "name": "D&B Audiotechnik Z1700.901",
+ "description": "24C Column Loudspeaker, Special Color",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "speakON NL4",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINK",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "speakON NL4",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

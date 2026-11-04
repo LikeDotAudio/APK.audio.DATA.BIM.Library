@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/tly-tsi4000-cp",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "TLY-TSI4000-CP",
+ "name": "Ross Video TLY-TSI4000-CP",
+ "description": "Tally/UMD controller package comprising the TSI-4000 Tally System Interface and Tally System Console 3. Provides network-based tally integration with dual NICs and redundant universal AC power supplies.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NIC",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NIC-1",
+    "NIC-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-IN-A",
+    "AC-IN-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swatemscn2-2me1-4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWATEMSCN2/2ME1/4K",
+ "name": "Black Magic SWATEMSCN2/2ME1/4K",
+ "description": "ATEM 1 M/E Constellation UHD 4K live production switcher featuring 12G‑SDI video I/O, multiview, reference input, Ethernet control, and USB‑C for setup.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 10,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  },
+  {
+   "group": "MULTIVIEW OUT",
+   "block": "Mv",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "MV-1",
+    "MV-2"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC 100–240V ~",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "ATEM Switchers Manual",
+    "url": "https://documents.blackmagicdesign.com/SupportManuals/ATEMSwitchersManual.pdf"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/atem-1me-constellation-4k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

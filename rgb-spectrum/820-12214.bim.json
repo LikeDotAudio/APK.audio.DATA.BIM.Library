@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rgb-spectrum/820-12214",
+ "manufacturer": "RGB SPECTRUM",
+ "maker": "rgb-spectrum",
+ "model": "820 12214",
+ "name": "RGB SPECTRUM 820 12214",
+ "description": "HDMI 2.0 splitter, 1x2 distribution, supports 4K@60Hz and HDCP 2.2",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

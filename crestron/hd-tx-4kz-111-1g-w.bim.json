@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/hd-tx-4kz-111-1g-w",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "HD-TX-4KZ-111-1G-W",
+ "name": "Crestron HD-TX-4KZ-111-1G-W",
+ "description": "DM Lite 4K60 4:4:4 Transmitter for USB-C DisplayPort signal extension over CATx cable, 1‑gang wall plate (white).",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DM LITE",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "24V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.crestron.com/Products/Video/DigitalMedia-Distribution/DM-Lite/HD-TX-4KZ-111-1G-W"
+   },
+   {
+    "type": "Resource Library",
+    "url": "https://www.crestron.com/Support/Resource-Library/Product/HD-TX-4KZ-111-1G-W"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Products/Video/DigitalMedia-Distribution/DM-Lite/HD-TX-4KZ-111-1G-W"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

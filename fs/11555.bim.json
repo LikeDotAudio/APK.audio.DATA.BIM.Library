@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fs/11555",
+ "manufacturer": "FS",
+ "maker": "fs",
+ "model": "11555",
+ "name": "FS 11555",
+ "description": "SFP-10GLR-31, Cisco SFP-10G-LR Compatible 10GBASE-LR SFP+ 1310nm 10km Duplex LC SMF DOM Optical Transceiver Module",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TX",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RX",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.fs.com/products/11555.html"
+   }
+  ],
+  "product_page": "https://www.fs.com/products/11555.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

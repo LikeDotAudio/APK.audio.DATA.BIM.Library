@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "m-audio/luna-ii",
+ "manufacturer": "M-Audio",
+ "maker": "m-audio",
+ "model": "Luna II",
+ "name": "M-Audio Luna II",
+ "description": "The Luna II is a large diaphragm FET condenser microphone released in 2008 as an update to the 2003 Luna, adding -10dB pad and gentle 125Hz low-cut (6dB/octave) filter.\nThe Luna II’s specifications are very similar to M-Audio’s multipattern Solaris .\nThe mic ships with a metal shockmount and wooden case. The M-Audio Luna II is also known as: Luna 2. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: 125Hz HPF (6dB/octave) (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27.9mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 635g (22.40oz) 82mm (3.23'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.635,
+  "depth_mm": 82
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01204/M-Audio/Luna-II.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/M-Audio/Luna-II"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "condenser",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/nl8-025",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "NL8-025",
+ "name": "Whirlwind NL8-025",
+ "description": "8-conductor 13 AWG speaker cable, 25 ft, terminated NL8 SpeakON to NL8 SpeakON.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NL8 SPEAKON (END A)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "SPK8P",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "NL8 SPEAKON (END B)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "SPK8P",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt1",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT1",
+ "name": "RØDE NT1",
+ "description": "The Rode NT1 was a large-diaphragm FET condenser microphone designed by Jim Williams of Audio Upgrades. The mic pictured on this page was the second NT1 from Rode; the first shared Jim Williams’ circuit, but had a different body, grille, and possibly also a capsule. See sidebar link for more information. The amplifier circuit employed high-grade components from Röderstein, Hitachi, and WIMA. The output circuit was electronically-balanced and transformerless. Some disparity exists between published specifications. For example, a 2002 spec sheet from Rode cites the self-noise at “<13dBA” and the sensitivity at 20mV/Pa, whereas a 1997 SOS review claims 17dBA self-noise and 18mV/Pa sensitivity. This could reflect a change in test methodology, or an improvement in the product over the 5 intervening years. The mic had a painted finish that was variously described as “creamy gray,” “reassuringly vintage” (SoundOnSound) and “public hospital blue” (Audio Technology). It shipped with a vinyl storage pouch and a ring mount. Capsule/circuitry photo credits: Ryan Fisher, Tom Drinkwater The RØDE NT1 is also known as: NT-1. The mic was released in 1997. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 34mm 40 Ohms (Low) Max SPL: 128 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 326g (11.50oz) 190mm (7.48'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24–48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.326,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00966/Rode/NT1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "k67",
+    "transformerless",
+    "center-terminated",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1997,
+   "max_spl_db": 128.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

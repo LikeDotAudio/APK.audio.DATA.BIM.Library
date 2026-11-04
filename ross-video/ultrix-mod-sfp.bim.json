@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultrix-mod-sfp",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRIX-MOD-SFP",
+ "name": "Ross Video ULTRIX-MOD-SFP",
+ "description": "SFP I/O sub-module for the ULTRIX-MODX-IO card family in Ross Video Ultrix routers, providing SFP cages for optical/copper SDI or data I/O depending on installed SFPs.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP",
+   "block": "Card",
+   "card": "ULTRIX-MOD-SFP",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "SFP-1",
+    "SFP-2",
+    "SFP-3",
+    "SFP-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Ultrix Hardware Guide",
+    "url": "https://help.rossvideo.com/ultrix"
+   },
+   {
+    "type": "Ultrix Product Family",
+    "url": "https://www.rossvideo.com/products-services/routers/ultrix/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

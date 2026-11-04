@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "l-acoustics-inc/la2xi",
+ "manufacturer": "L-ACOUSTICS, INC",
+ "maker": "l-acoustics-inc",
+ "model": "LA2Xi",
+ "name": "L-ACOUSTICS, INC LA2Xi",
+ "description": "Amplified controller for installations, 4 x 640 W at 4 Ω, bridgeable. AVB network audio capable.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AVB",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SPEAKER OUT",
+   "block": "Speaker Post",
+   "side": "output",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.l-acoustics.com/products/la2xi/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

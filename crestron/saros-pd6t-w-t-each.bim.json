@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/saros-pd6t-w-t-each",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "SAROS PD6T-W-T-EACH",
+ "name": "Crestron SAROS PD6T-W-T-EACH",
+ "description": "Saros 6.5\" 2-way pendant speaker, white textured finish, single unit. Supports 70/100V distributed audio or 8Ω low-impedance connection.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT (70/100V & 8Ω)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 4-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "COM",
+    "70V",
+    "100V",
+    "8Ω"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

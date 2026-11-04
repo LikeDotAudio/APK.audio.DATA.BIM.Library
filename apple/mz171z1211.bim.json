@@ -1,0 +1,111 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mz171z1211",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MZ171Z1211",
+ "name": "Apple MZ171Z1211",
+ "description": "Apple Mac Pro tower (2023, Apple silicon M2 Ultra) CTO: 24‑core CPU, 60‑core GPU, 32‑core Neural Engine, 128GB unified memory, 1TB SSD. Eight Thunderbolt 4 (USB‑C) ports (two front, six rear), dual 10Gb Ethernet, two USB‑A, dual HDMI, IEC C14 AC inlet.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "THUNDERBOLT 4 (USB-C)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "TB4-FRONT-1",
+    "TB4-FRONT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "10Gb Ethernet",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-1",
+    "ETH-2"
+   ]
+  },
+  {
+   "group": "USB-A",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-REAR-1",
+    "USB-A-REAR-2"
+   ]
+  },
+  {
+   "group": "THUNDERBOLT 4 (USB-C)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 6,
+   "labels": [
+    "TB4-REAR-1",
+    "TB4-REAR-2",
+    "TB4-REAR-3",
+    "TB4-REAR-4",
+    "TB4-REAR-5",
+    "TB4-REAR-6"
+   ]
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Mac Pro User Guide",
+    "url": "https://support.apple.com/guide/mac-pro/welcome/mac"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.apple.com/mac-pro/specs/"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.apple.com/mac-pro/"
+   },
+   {
+    "type": "Support Overview",
+    "url": "https://support.apple.com/mac/mac-pro"
+   }
+  ],
+  "product_page": "https://www.apple.com/mac-pro/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vaddio/802-3303",
+ "manufacturer": "Vaddio",
+ "maker": "vaddio",
+ "model": "802-3303",
+ "name": "Vaddio 802-3303",
+ "description": "Midspan PoE++ power injector providing data pass-through and PoE++ power over Ethernet for compatible Vaddio devices.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA & POWER OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

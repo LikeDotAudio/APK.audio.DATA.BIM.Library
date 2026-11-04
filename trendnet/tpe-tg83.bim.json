@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "trendnet/tpe-tg83",
+ "manufacturer": "Trendnet",
+ "maker": "trendnet",
+ "model": "TPE-TG83",
+ "name": "Trendnet TPE-TG83",
+ "description": "8-Port Gigabit PoE+ compliant unmanaged network switch with a 65W PoE power budget across RJ45 ports.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PORTS",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

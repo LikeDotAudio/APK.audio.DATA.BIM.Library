@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "groove-tubes/gt66",
+ "manufacturer": "Groove Tubes",
+ "maker": "groove-tubes",
+ "model": "GT66",
+ "name": "Groove Tubes GT66",
+ "description": "The GT66 is a large-diaphragm tube condenser, with a fixed Cardioid polar pattern. It used a subminiature GT6205M tube, which we believe was a pentode, wired as a triode in a Class A circuit. The capsule is Groove Tubes’ exclusive 32mm disk resonator design, in a single-sided implementation (the rear diaphragm was not sputtered). The output circuit uses a custom-wound, nickel core transformer. Like most of Groove Tubes’ mics, the GT66 has high sensitivity (25 mV/Pa), and relatively high self-noise (23dBA). The mic shipped with a 25-foot cable, a swivel mount, and an aluminum flightcase. The SM4 shockmount was available as an optional accessory. The GT66 was reintroduced by Sterling Audio as the ST66. GT66 photos courtesy Archie Anderson Permalink: Groove Tubes GT66 Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (25 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 75Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 140 dB Self-noise: 23.0 dB(A) Weight Length Max Diameter Interface(s) 680g (23.99oz) 190mm (7.48'') 64mm (2.52'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.68,
+  "depth_mm": 190,
+  "width_mm": 64
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01525/groovetubes/GT66.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/groovetubes/GT66"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "tube",
+    "transformer-coupled",
+    "hpf",
+    "class-a",
+    "gt6205",
+    "disk-resonator"
+   ],
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

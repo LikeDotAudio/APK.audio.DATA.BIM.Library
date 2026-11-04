@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/equitek-e-350",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "Equitek E-350",
+ "name": "CAD Audio Equitek E-350",
+ "description": "The Equitek E-350 was a revised version of the E-300 multipattern condenser. Both mics offered three polar patterns, a large-diaphragm capsule, -20dB pad, and CAD’s proprietary Op-Amp “Equitek” transformerless amplifier circuitry.\nThe three known differences between the two microphones were:\nWhereas the original E-300 used an imported large-diaphragm capsule, reportedly from China, the E-350 used a capsule manufactured within CAD’s factory in Conneaut, OH.\nThis “Optema OS-110” capsule would be used within many of CAD’s microphones, including the VSM, the dual-tube VX2, and the first generation M177 and M179 (the manufacturing of which would later be outsourced to an offshore factory). It was a 33mm capsule with (in its multipattern configuration) two 28mm center-terminated diaphragms made of 3-micron “high-strength polymer film.”\nThe E-300 and E-350 (note: E-300 is pictured, but E-350 was identical) are large microphones, standing nearly 9'' tall.\nThe large body houses the PCB (see circuit schematic linked from the sidebar) and two rechargeable 9V batteries.\nA jumper labeled JP1, located inside the microphone, allows the mic’s “auto power shut-off” feature to be disabled. It its factory default state, the microphone requires phantom power for operation. For field use without phantom power, the jumper must be set to “Manual” rather than “Auto Shut Off” mode.\nThe manual recommends leaving the external power switch “on,” if the internal jumper is in “auto shut off” mode. Permalink: CAD Audio Equitek-E350 The mic was released in 1998. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) CHART Cardioid\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) CHART Bidirectional\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Capsule diameter: 33mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 148 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 855g (30.16oz) 227mm (8.94'') 63mm (2.48'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (two 9V)",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.855,
+  "depth_mm": 227,
+  "width_mm": 63
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01168/CAD/Equitek-E350.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/Equitek-E350"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "optema",
+    "battery-power",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1998,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

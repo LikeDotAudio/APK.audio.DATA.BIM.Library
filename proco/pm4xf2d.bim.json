@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "proco/pm4xf2d",
+ "manufacturer": "ProCo",
+ "maker": "proco",
+ "model": "PM4XF2D",
+ "name": "ProCo PM4XF2D",
+ "description": "Mini floor box with 4 XLR female and 2 Ethernet RJ45 connections for audio and network I/O.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XLRF",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "XLRF-1",
+    "XLRF-2",
+    "XLRF-3",
+    "XLRF-4"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-1",
+    "ETH-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

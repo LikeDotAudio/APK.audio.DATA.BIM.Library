@@ -1,0 +1,145 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7020tr-48-f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7020TR-48-F",
+ "name": "Arista DCS-7020TR-48-F",
+ "description": "Arista 7020R Series Ethernet switch with 48x RJ45 (10/100/1000BASE-T) and 6x SFP+ (1/10GbE), front-to-rear airflow (-F), dual hot-swappable AC power supplies, hot-swappable fan modules.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MANAGEMENT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RJ-45 10/100/1000",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 48,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48"
+   ]
+  },
+  {
+   "group": "SFP+ 1/10G",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 6,
+   "labels": [
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-1",
+    "PSU-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.arista.com/en/products/7020r-series"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/7020R_Datasheet.pdf"
+   },
+   {
+    "type": "Hardware Installation Guide (Series)",
+    "url": "https://www.arista.com/en/support/product-documentation"
+   }
+  ],
+  "product_page": "https://www.arista.com/en/products/7020r-series"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

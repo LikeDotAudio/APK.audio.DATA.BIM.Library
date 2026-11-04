@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/hd2dp",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "HD2DP",
+ "name": "Startech HD2DP",
+ "description": "HDMI to DisplayPort adapter (active) supporting up to 4K 30Hz, with USB power.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://media.startech.com/cms/manuals/HD2DP_Manual.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.startech.com/cms/pdfs/hd2dp_datasheet.pdf"
+   }
+  ],
+  "product_page": "https://www.startech.com/en-us/audio-video-products/converters/hdmi-to-displayport/hd2dp"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

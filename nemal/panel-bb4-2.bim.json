@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb4-2",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB4-2",
+ "name": "Nemal PANEL-BB4-2",
+ "description": "1RU rack panel with 16 XLR 3-pin female connectors (bulkhead/pass-through panel).",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "XLR 3-PIN FEMALE",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "XLR-1",
+    "XLR-2",
+    "XLR-3",
+    "XLR-4",
+    "XLR-5",
+    "XLR-6",
+    "XLR-7",
+    "XLR-8",
+    "XLR-9",
+    "XLR-10",
+    "XLR-11",
+    "XLR-12",
+    "XLR-13",
+    "XLR-14",
+    "XLR-15",
+    "XLR-16"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

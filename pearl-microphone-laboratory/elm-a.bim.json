@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pearl-microphone-laboratory/elm-a",
+ "manufacturer": "Pearl Microphone Laboratory",
+ "maker": "pearl-microphone-laboratory",
+ "model": "ELM-A",
+ "name": "Pearl Microphone Laboratory ELM-A",
+ "description": "The ELM-A is a FET condenser microphone with an unusual rectangular-diaphragm capsule and two separate audio outputs, enabling infinitely variable pattern control via the console.\nLike most of Pearl’s condenser microphones, the ELM series’ capsules are rectangular. New to the ELM series is the company’s new “linear” capsule, which measures 75mm x 15mm and has a diaphragm whose length-to-width ratio is 7:1.\nRectangular capsules are claimed to convey some of the benefits of large-diameter round capsules, such as low self-noise, while reducing the effect if in-band resonance that is characteristic of such capsules.\nThe surface area of the ELM diaphragm is 690mm (69mm x 10mm), which is 40% greater than a traditional 1-inch round diaphragm. The mic’s self-noise rating is 11dBA.\nThe diaphragms in this capsule are made of polyester, metallized with vaporized aluminum. The diaphragms are covered by a perforated metal plate, which is used to provide stability to the membrane. According to Pearl, the plate does not affect the frequency response of the capsule.\nThe ELM-A capsule has dual back-to-back cardioid membranes, each wired to its own output circuit. Each signal can be tracked separately, via the 5-pin XLR jack on the microphone. These two signals can be combined to produce an infinite variety of mono pickup patterns, from omni to figure-8, according to the relative gain and polarity settings; see the multitrack page for additional information.\nAnother useful characteristic of the rectangular capsule is its variable directivity. Directionalty, especially at high frequencies, is indirectly related to the capsule’s size. Therefore the 2700 capsule has a wide and even pickup pattern across its 10mm width, but a narrower (more directional) pattern in the vertical plane. This feature can be used to minimize the pickup of reflections above and below the sound source.\nThe ELM mics use transformerless output circuits.\nThe ELM-A ships in a padded metal flight case, p/n AC01. A stereo mounting bar (p/n 1215) and shockmounts (p/n 1928) are available separately.\nPermalink: Pearl Microphone Laboratory ELM-A Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (22 mV/Pa; 20 - 25,000 Hz) Cardioid\n                                             (22 mV/Pa; 20 - 25,000 Hz) Bidirectional\n                                             (22 mV/Pa; 20 - 25,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 10mm Capsule diameter: 69mm 100 Ohms (Low) Max SPL: 126 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 305g (10.76oz) 192mm (7.56'') 32mm (1.26'') 5-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.305,
+  "depth_mm": 192,
+  "width_mm": 32
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00932/Pearl/ELM-A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Pearl/ELM-A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "condenser",
+    "rectangular-diaphragm",
+    "multitrack",
+    "elm-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 126.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

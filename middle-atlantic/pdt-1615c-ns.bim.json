@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdt-1615c-ns",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDT-1615C-NS",
+ "name": "Middle Atlantic PDT-1615C-NS",
+ "description": "Thin vertical rack power distribution strip with 16 NEMA 5-15R outlets, 15A, 120V, corded, no switch.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 120,
+  "current_a": 15
+ },
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 16,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Specification Sheet",
+    "url": "https://www.middleatlantic.com/media/assets/documents/specification-sheets/pdt_ss.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/301773-REG/Middle_Atlantic_PDT_1615C_NS_PDT_1615C_NS_Power_Strip.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

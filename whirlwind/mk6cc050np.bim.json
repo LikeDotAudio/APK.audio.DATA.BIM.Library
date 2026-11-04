@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/mk6cc050np",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "MK6CC050NP",
+ "name": "Whirlwind MK6CC050NP",
+ "description": "Clear-Com MK6 intercom cable assembly, A6F to A6M, 50 ft length, built with WMR202-2AT cable. No packaging (NP).",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "A6F",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "X6S",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "A6M",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "X6P",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

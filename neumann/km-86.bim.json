@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/km-86",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "KM 86",
+ "name": "Neumann KM 86",
+ "description": "The KM 86 is a multipattern FET condenser microphone with two KK84 small-diaphragm Cardioid capsules mounted back-to-back. This mic was essentially a phantom-powered FET version of the KM 66 tube mic; both models contained a switch on the mic body allows selection of Cardioid, Omnidirectional, or figure-of-8 polar patterns.\nThe use of two fixed-Cardioid capsules mounted back-to-back was a relatively recent innovation for Neumann. The idea was developed in the mid-1960s and first commercialized in the KM-66, released in 1966.\nUnlike large-diaphragm multipattern mics, which create switchable polar patterns by combining the output of two sides of a dual-diaphragm capsule in a variety of ways, the KM66, KM76, and KM86 utilize twin single-sided capsules developed for the fixed-Cardioid KM-84. The two capsules are mounted back-to-back, with 1cm of space between the diaphragms.\nThe increase in space between the two diaphragms, as compared to a dual-diaphragm capsule, results in greater phase differences for low-frequency signals striking the two capsules; this in turn leads to an improvement in low-frequency response when the mic is in Figure-of-8 mode.\nBecause the figure-8 performance of most dual-diaphragm capsules suffers in the low frequencies, the KM-86 and related microphones offer superior low-frequency reproduction.\nThe capsule assembly was shockmounted, to reduce mechanical noise. Over time, these rubber components can become brittle, reducing their effectiveness.\nThe microphone’s name is descriptive: KM is for Kleine Mikrofon (“small microphone”). The digit 8 indicates the use of P48 phantom power. The digit 6 indicates a multipattern microphone.\nA second switch, on the rear of the microphone body, enabled a -10dB pad.\nThe KM86 was available in two colors, with two possible output connectors, yielding four possible configurations:\nLike many of the Neumann microphones of its era, the KM86/KM86i could be modified for 50Ω output impedance, rather than the standard 200Ω. Mics configured for 50Ω from the factory were marked with a red dot next to the serial number.\nThe KM86/KM86i specifications changed during its 18-year production run. For example, an early catalog specifies the sensitivity at 0.7mV/μb (7mV/Pa). But the user guide from 1980 specs the sensitivity at 9.5 mV/Pa.\nThe KM86 microphone was discontinued in 1986. The Neumann KM 86 is also known as: KM86. The mic was released in 1968. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (9.5 mV/Pa; 40 - 16,000 Hz) Cardioid\n                                             (7 mV/Pa; 40 - 16,000 Hz) Bidirectional\n                                             (7 mV/Pa; 40 - 16,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 131 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 200g (7.05oz) 175mm (6.89'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.2,
+  "depth_mm": 175
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01068/Neumann/KM-86.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/KM-86"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "dual-capsule",
+    "kk84",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1966,
+   "max_spl_db": 131.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

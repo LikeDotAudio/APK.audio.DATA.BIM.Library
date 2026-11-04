@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/icm417",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "ICM417",
+ "name": "CAD Audio ICM417",
+ "description": "The CAD ICM417 is a small diaphragm electret condenser with a short, rounded body design. It uses an electret condenser capsule with a fairly high self-noise rating of 26dBA.\nThe frequency response rolls off slowly from 200Hz, flattens up to 2kHz where it begins to rise, peaking about 7dB at 8kHz.\nThe included rubber mount helps isolate the mic from vibration and mechanical noise.\nThe ICM417 is sold as part of CAD’s PMP632C Six-piece Percussion Microphone Pack. The CAD Audio ICM417 is also known as: ICM-417. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (18 mV/Pa; 80 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 480 Ohms (Low) Max SPL: 120 dB Self-noise: 26.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01254/CAD/ICM417.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/ICM417"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "back-electret",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 120.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

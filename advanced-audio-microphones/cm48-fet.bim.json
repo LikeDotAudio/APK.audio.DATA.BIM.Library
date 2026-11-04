@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "advanced-audio-microphones/cm48-fet",
+ "manufacturer": "Advanced Audio Microphones",
+ "maker": "advanced-audio-microphones",
+ "model": "CM48 FET",
+ "name": "Advanced Audio Microphones CM48 FET",
+ "description": "The CM48 FET is a 3-pattern FET condenser microphone.\nThe capsule is Advanced Audio’s AK47, a 32mm version of the 34mm Neumann K47 design, made with 6-micron diaphragms. This capsule is a dual-sided design, which allows the microphone to offer multiple polar patterns.\nThe circuit is a 2-stage FET amplifier with an output transformer. It is identical to that of the CM87.\nThree switches circling the base of the mic’s headbasket allow multiple configuration options:\nThe CM48 FET ships with an elastic shockmount and an aluminum flightcase. The Advanced Audio Microphones CM48 FET is also known as: CM48. The mic was released in 2013. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (n/a mV/Pa; n/a) Cardioid\n                                             (n/a mV/Pa; n/a) Bidirectional\n                                             (n/a mV/Pa; n/a) Pad: -10dB (Via Switch) Filter: HPF @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01612/Advanced-Audio-Microphones/CM48-FET.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Advanced-Audio-Microphones/CM48-FET"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "condenser",
+    "hpf",
+    "k47",
+    "tripolar",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2013,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

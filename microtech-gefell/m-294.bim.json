@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/m-294",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "M 294",
+ "name": "Microtech Gefell M 294",
+ "description": "The M294 is a cardioid FET condenser mic with a nickel diaphragm design borrowed from Gefell’s line of measurement mics. It consists of the MV 200 microphone body (aka the SMS 2000) connected (permanently) to the M94 capsule head (pictured below).\nSee also Gefell’s M295, also a cardioid-pattern, nickel-diaphragm condenser mic built on the same MV200 body; it provides a flatter HF response, tailored for near-field recording. Its M70 capsule operates at 80V, unlike the M94 capsule, which operates at 40V.\nThe M94 capsule employs a 0.8 micron membrane made of pure nickel, a Teflon-coated backplate, and a ceramic housing. The backplate’s coating prevents the diaphragm from “bottoming out” at high SPL. The ceramic housing is less susceptible to size or shape changes under varying temperatures. The nickel membrane is said to be less affected by moisture and contamination, and to have “low membrane distortion.”\nAccording to MTG’s Michael Militzer, the diaphragm diameter — meaning, the diameter of the suspended portion of the capsule membrane — is 16mm on the M294, M295, and M297. Some literature describes the capsule diameter of the M29x series of mics at 1'', which would qualify these as large-diaphragm microphones. The 1'' designation comes from these mics’ origin in the test and measurement industry, where the stated diameter refers to the outside diameter of the entire capsule head. Further, note that the M296 capsule is larger, with a 22mm diaphragm diameter.\nThe capsule head contains an integrated shockmount that serves to control the mic’s directionality and to reflect off-axis sounds away from the diaphragm, helping to retain high-frequency detail that might otherwise be smeared by “modal interaction” and phase cancellation produced by reflected sounds.\nTwo recessed switches on the mic body provide access to a preattenuation pad (-10dB) and a high-pass filter (-15dB @ 60Hz).\nThe MV 200 preamp circuit is a low-noise, transformerless design that Gefell claims is linear from 5Hz-100kHz.\nThe M294 ships in a padded wooden box. Two finishes are available:\nA variety of mounts and accessories are available separately. The Microtech Gefell M 294 is also known as: M294. The mic was released in 2002. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (17 mV/Pa; 40 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -15dB @ 60Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 16mm Capsule diameter: 25mm Diaphragm gauge: 0.8 microns 150 Ohms (Low) Max SPL: 133 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 160g (5.64oz) 166mm (6.54'') 25mm (0.98'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.16,
+  "depth_mm": 166,
+  "width_mm": 25
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00635/Microtech-Gefell/M-294.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/M-294"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "pressure-gradient",
+    "end-address",
+    "hpf",
+    "ceramic",
+    "nickel-diaphragm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 133.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

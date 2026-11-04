@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sterling-audio/st66-tube",
+ "manufacturer": "Sterling Audio",
+ "maker": "sterling-audio",
+ "model": "ST66 Tube",
+ "name": "Sterling Audio ST66 Tube",
+ "description": "The ST66 is a side-address vacuum tube condenser based on the Groove-Tubes GT66.\nThe mic has fixed-cardioid polar pattern, switchable 75Hz low rolloff, and switchable -10dB pad. A low noise, low heat Groove Tubes 6205 sub-miniature tube is used.\nThe mic has very high sensitivity, at 35mV/Pa. This is a characteristic of most Groove Tubes and Sterling mics.\nThe one-inch brass capsule features 3-micron gold-evaporated Mylar diaphragm and unique Disk Resonator for improved high-frequency response. As with all Groove Tubes and Sterling large-condenser capsules, it is “oven baked” to remove residual moisture, helping ensure consistent performance.\nThe mic ships with: a zippered storage pouch, the SM4 shockmount, a 7-pin XLR cable, and the mic’s power supply (p/n STPSM1). The Sterling Audio ST66 Tube is also known as: ST-66. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (25 mV/Pa; 20 - 20,000 Hz) Pad: -10dB Pad (Via Switch) Filter: HPF: -12dB/Oct @ 75Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 140 dB Self-noise: 23.0 dB(A) Weight Length Max Diameter Interface(s) 544g (19.19oz) 190mm (7.48'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.544,
+  "depth_mm": 190,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01439/Sterling/ST66.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sterling/ST66"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "transformer-coupled",
+    "condenser",
+    "class-a",
+    "disk-resonator",
+    "6502"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/scm-900",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "SCM-900",
+ "name": "Nady SCM-900",
+ "description": "The SCM-900 is an inexpensive large-diaphragm FET condenser microphone. The name has been used to describe at least two completely different microphones.\nThe early SCM-900 was a transformer-coupled design with a 3-micron Mylar diaphragm. These microphones were essentially identical to the JoeMeek JM47, itself a copy of the MXL 2001 (plus a switchable high-pass filter). For the sake of completeness, we are compelled to point out that the MXL 2001 is reportedly a copy of the original ADK A-51 (Type II).\n[ Transformer-coupled SCM 900 PCB photo credit: Dan Dilmarter]\nIn 2002, the mic changed. The new mic, still in production as of summer 2013, uses a version of the standard Chinese transformerless circuit design, derived from the Schoeps original, with a pushbutton switch on the PCB to enable a high-pass filter. (See forum link in sidebar for more information on the date of the change.)\nThe capsule in the transformerless microphone is a standard 32mm K67, with only one diaphragm metallized. The diaphragm diameter is 25mm.\nThe mic ships in a vinyl pouch. Optional accessories include an aluminum flight case (p/n SMCC-2), a shockmount (p/n SSM-3), and a foam windscreen (p/n FM-2). The Nady SCM-900 is also known as: SCM900. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (12 mV/Pa; 30 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 125 dB Weight Length Max Diameter Interface(s) 390g (13.76oz) 190mm (7.48'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.39,
+  "depth_mm": 190,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00644/Nady/SCM-900.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/SCM-900"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "externally-biased",
+    "k67",
+    "transformerless",
+    "condenser"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

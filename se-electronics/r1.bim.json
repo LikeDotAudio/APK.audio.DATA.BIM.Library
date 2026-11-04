@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/r1",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "R1",
+ "name": "SE Electronics R1",
+ "description": "The R1 is a passive, long-geometry ribbon microphone based on a 45mm, 1.8-micron aluminum ribbon and a pair of Neodymium magnets. The output transformer is of Chinese origin.\nThe ribbon is mounted in an offset fashion, which means that the front and rear of the microphone provide two different colors of sound. Therefore this mic is not an ideal choice for applications in which equal response from a figure-of-8 mic is required, such as mid-side or Blumlein.\nThe mic ships with a spider shockmount and an aluminum flightcase. The 5-year warranty includes 3 ribbon replacements.\nThe R1 was discontinued in 2010. The SE Electronics R1 is also known as: R-1. The mic was released in 2006. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (2 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 1.8 micron aluminum ribbon, 45mm x 4.5mm 300 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) 450g (15.87oz) 168mm (6.61'') 40mm (1.57'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 168,
+  "width_mm": 40
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00670/SE-Electronics/R1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/R1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "offset-ribbon",
+    "neodymium",
+    "passive-ribbon"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

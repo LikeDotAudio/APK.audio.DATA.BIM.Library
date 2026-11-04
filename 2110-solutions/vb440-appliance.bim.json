@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "2110-solutions/vb440-appliance",
+ "manufacturer": "2110 Solutions",
+ "maker": "2110-solutions",
+ "model": "VB440-APPLIANCE",
+ "name": "2110 Solutions VB440-APPLIANCE",
+ "description": "High-performance appliance for Instrument View analytics of ST 2110 and ST 2022-6 IP media streams.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MEDIA",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "MEDIA-A",
+    "MEDIA-B"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-A",
+    "PSU-B"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://bridgetech.tv/products/vb440/"
+   },
+   {
+    "type": "Instrument View Overview",
+    "url": "https://bridgetech.tv/instrument-view/"
+   }
+  ],
+  "product_page": "https://bridgetech.tv/products/vb440/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

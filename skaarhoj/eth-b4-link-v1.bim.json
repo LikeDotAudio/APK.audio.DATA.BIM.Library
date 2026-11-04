@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "skaarhoj/eth-b4-link-v1",
+ "manufacturer": "SKAARHOJ",
+ "maker": "skaarhoj",
+ "model": "ETH-B4-LINK-V1",
+ "name": "SKAARHOJ ETH-B4-LINK-V1",
+ "description": "Network interface to control 12-pin Hirose B4 broadcast lenses over Ethernet.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "B4 LENS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "CIR12S",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

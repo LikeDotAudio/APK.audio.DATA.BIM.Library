@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/kona-5-r0-s01",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "KONA-5-R0-S01",
+ "name": "AJA KONA-5-R0-S01",
+ "description": "AJA KONA 5 PCIe video/audio I/O card with 12G-SDI I/O, 10-bit support, and HDMI 2.0 output with high frame rate support. Powered via PCIe bus.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI",
+   "block": "Video",
+   "side": "connection",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4"
+   ]
+  },
+  {
+   "group": "HDMI 2.0 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "HD-BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "LTC IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LTC OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.aja.com/products/kona-5"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

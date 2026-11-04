@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "barco/r9004791bto",
+ "manufacturer": "Barco",
+ "maker": "barco",
+ "model": "R9004791BTO",
+ "name": "Barco R9004791BTO",
+ "description": "EM 4K Quad HDMI input board providing four HDMI inputs for compatible Barco projectors using the Pulse electronics platform.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

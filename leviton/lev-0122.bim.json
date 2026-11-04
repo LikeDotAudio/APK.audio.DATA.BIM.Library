@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leviton/lev-0122",
+ "manufacturer": "Leviton",
+ "maker": "leviton",
+ "model": "LEV-0122",
+ "name": "Leviton LEV-0122",
+ "description": "24-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Leviton",
+   "type": "Video",
+   "portCount": 24,
+   "portPitchMm": 17.53,
+   "labelWindowHeightMm": 11.18,
+   "stripWidthMm": 430.0,
+   "datumMm": 13.4,
+   "retaining": "slide_in",
+   "index": 122
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

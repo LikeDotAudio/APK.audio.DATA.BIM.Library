@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/rnr1",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "RNR1",
+ "name": "SE Electronics RNR1",
+ "description": "The RNR1 is an active ribbon mic developed in a collaboration between Rupert Neve (of Rupert Neve Designs) and Siwei Zou (of sE Electronics). It was introduced at the AES show in San Francisco in late 2008, was in the final stages of QA at Neve’s shop during NAMM in January 2009, and began shipping by the second quarter of 2009.\nWe got the story on the RNR1 from Bob Reardon, Managing Director of sE Electronics’ US Distributor at the time, Sonic Distribution, at the Winter NAMM show in January, 2009. In the video, Bob gives some background on the mic’s construction and on the dual-transformer architecture of the amplifier circuit.\nThe mic’s case and ribbon transducer were developed by Siwei and the sE staff. Neve provided the active electronics and transformers. Of the electronics, Neve stats that the concepts were derived from his 5088 console; he describes the approach as “Class A, single-sided, discrete components.”\nThere are two transformers within the RNR1’s circuitry; one between the ribbon transducer and the amplifier circuit, to optimize the impedance loading of the ribbon, and another on the output of the amp circuit.\nAlthough sE has not released test results yet, Rupert Neve has been quoted as stating that the RNR1 will be able to handle 140dB SPL.\nThe machining of the case, manufacturing and tuning of the ribbon motor are done at the sE factory in China. The circuit boards and transformers are built at the Neve factory in the US, then shipped to sE’s plant for final assembly.\nOne of the key benefits of the microphone’s circuit design is its high-frequency response. With the exception of some of the Crowley and Tripp ribbon mics, most ribbons have attenuated high ends. The RNR1 is another exception to the rule; the claimed frequency range extends to 25kHz, and although there is a -3dB dip centered at 15kHz, the mic’s response is actually rising at 20kHz rather than dropping off.\nThe SE RNR1 was part of our massive Ribbon Mic Shootout in 2011. Permalink: SE Electronics RNR1 The mic was released in 2009. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (25 mV/Pa; 20 - 25,000 Hz) Filter: HPF (Via Switch) Ribbon Construction Impedance SPL/Noise 2.5-micron aluminum ribbon 200 Ohms (Low) Max SPL: 135 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 850g (29.98oz) 265mm (10.43'') 47mm (1.85'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.85,
+  "depth_mm": 265,
+  "width_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00686/SE-Electronics/RNR1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/RNR1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "transformer-coupled",
+    "hpf",
+    "neve"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

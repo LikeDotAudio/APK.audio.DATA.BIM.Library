@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blonder-tongue/hpc-12",
+ "manufacturer": "Blonder Tongue",
+ "maker": "blonder-tongue",
+ "model": "HPC-12",
+ "name": "Blonder Tongue HPC-12",
+ "description": "12 PORT HEADEND PASSIVE COMBINER",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "1–12",
+   "block": "Rf",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 12,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ]
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Rf",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

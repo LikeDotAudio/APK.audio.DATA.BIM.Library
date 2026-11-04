@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-tr",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FIDO-TR",
+ "name": "AJA FIDO-TR",
+ "description": "3G-SDI / Optical Fiber transceiver (LC). Single-channel SDI-to-fiber and fiber-to-SDI, supporting 3G/HD/SD-SDI over singlemode LC up to long distances. Compact AJA Mini-Converter form factor.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "5–20V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

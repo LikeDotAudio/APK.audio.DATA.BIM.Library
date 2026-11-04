@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pro-video-instruments/649070905732",
+ "manufacturer": "Pro Video Instruments",
+ "maker": "pro-video-instruments",
+ "model": "649070905732",
+ "name": "Pro Video Instruments 649070905732",
+ "description": "VECODER ULTRA-8 | Eight-Channel HDMI Over IP Video Encoder Streaming Server",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN-1",
+    "LAN-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2",
+    "HDMI-3",
+    "HDMI-4",
+    "HDMI-5",
+    "HDMI-6",
+    "HDMI-7",
+    "HDMI-8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

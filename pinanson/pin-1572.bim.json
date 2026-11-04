@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pinanson/pin-1572",
+ "manufacturer": "Pinanson",
+ "maker": "pinanson",
+ "model": "PIN-1572",
+ "name": "Pinanson PIN-1572",
+ "description": "24-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Pinanson",
+   "type": "Video",
+   "portCount": 24,
+   "portPitchMm": 9.91,
+   "labelWindowHeightMm": 7.62,
+   "stripWidthMm": 430.0,
+   "datumMm": 101.03,
+   "retaining": "slide_in",
+   "index": 1572
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

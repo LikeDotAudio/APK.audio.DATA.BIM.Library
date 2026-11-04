@@ -1,0 +1,87 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cs-barpro-k9",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CS-BARPRO-K9",
+ "name": "Cisco CS-BARPRO-K9",
+ "description": "All-in-one collaboration bar with integrated codec, dual 4K cameras, microphone array, and speakers. Designed for Webex RoomOS with HDMI I/O for displays and content, Ethernet networking, and USB-C device mode for BYOD.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (Cisco)",
+    "url": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/webex-room-bar/index.html"
+   },
+   {
+    "type": "Product Page (Webex)",
+    "url": "https://www.webex.com/products/devices/room-bar.html"
+   }
+  ],
+  "product_page": "https://www.webex.com/products/devices/room-bar.html"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

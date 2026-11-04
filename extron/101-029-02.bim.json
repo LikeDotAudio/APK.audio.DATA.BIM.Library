@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/101-029-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "101-029-02",
+ "name": "Extron 101-029-02",
+ "description": "Passive adapter that converts a 6‑pole captive screw terminal to an RJ‑45 jack for Extron control/IO wiring.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CSC 6",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Terminal Block 6-pin",
+   "domain": "control",
+   "count": 6,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

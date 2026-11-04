@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nevaton/mc48",
+ "manufacturer": "Nevaton",
+ "maker": "nevaton",
+ "model": "MC48",
+ "name": "Nevaton MC48",
+ "description": "The MC48 is a FET condenser microphone with two large-diaphragm capsules shockmounted on a unique parallel-swivel device that allows the capsules to be offset from ±25° to ±70° — meaning, from a stereo width of 50° to a stereo width of 140°.\nA red LED marks the front of the microphone. Note that front of the mic has a metal support rib running vertically along the length of the headbasket. This appears to be “sideways” but is obviously necessary so that the XY-mounted capsules have an unobstructed path to the incoming sound.\nThe swivel control is marked in degrees, 50–140. There are no detents; operation from one extreme to the other is smooth.\nThe two condenser capsules have 25mm diaphragms made of aged 3-micron Mylar. Each is connected to a separate transformerless amplifier circuit.\nThe mic ships in a padded hardwood box with an “isolation” mic clip.\nThe MC48 has much in common with the MC47 (see sidebar link); both have dual 3-micron 25mm capsules mounted on an adjustable-angle swivel bracket, with twin transformerless amplifier circuits and a 5-pin output. The primary differences are:\nThe MC48 can be used to create a mono image, but the two channels of it stereo signal would need to be combined via an external mixer or DAW. Panning the two signals equally right and left at equal gain should produce a wide cardioid signal [corrections welcome].\nAll Nevaton microphones are manufactured in St. Petersburg, Russia.\nThe Nevaton MC48 is also known as: MK48. The mic was released in 2002. Specifications Frequency Response - X/Y Stereo Click Graph to Compare! Pickup Patterns Pads & Filters X/Y Stereo\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 3 microns 50 Ohms (Low) Max SPL: 135 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 249mm (9.80'') n/a 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "X/Y Stereo Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 249
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00844/Nevaton/MC48.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nevaton/MC48"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "stereo",
+    "transformerless",
+    "condenser",
+    "dual-capsule",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "release_year": 2002,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

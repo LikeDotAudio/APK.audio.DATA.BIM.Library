@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pixera/pxz-if-smpte",
+ "manufacturer": "Pixera",
+ "maker": "pixera",
+ "model": "PXZ-IF/SMPTE",
+ "name": "Pixera PXZ-IF/SMPTE",
+ "description": "SMPTE LTC timecode interface module for PIXERA systems, providing linear timecode (LTC) synchronization for show control and media playback.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LTC IN",
+   "block": "Sync",
+   "side": "input",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "LTC OUT",
+   "block": "Sync",
+   "side": "output",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

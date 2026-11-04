@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/adx2fd-handheld-transmitter",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "ADX2FD Handheld Transmitter",
+ "name": "Shure Axient Digital ADX2FD Handheld Transmitter",
+ "description": "Axient Digital ADX2FD handheld transmitter with frequency diversity, transmitting on two independent RF carriers simultaneously.",
+ "category": "Other",
+ "class": "Wireless Handheld Transmitter",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Threaded Mount",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Shure/ADX2FD-Handheld-Transmitter"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "handheld_transmitter",
+    "1.25-28-thread",
+    "Threaded Mount",
+    "transmitter",
+    "handheld-transmitter"
+   ],
+   "form_factor": "handheld_transmitter",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2024,
+   "impedance_ohm": 0,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

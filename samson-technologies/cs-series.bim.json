@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/cs-series",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "CS Series",
+ "name": "Samson CS Series",
+ "description": "The Samson CS (“Capsule Select”) Series Microphone is a modular dynamic microphone with two capsule heads: CS1 (Vocals) The CS1 Capsule is designed for vocal use. Its frequency plot shows a slight low boost in the 150Hz area, a broad presence peak centered at 6kHz with a narrow peak at 8kHz. The high end drops quickly above 10kHz. CS2 (Instruments) The CS2 Capsule is designed for instrument miking applications. Its frequency response is similar to the CS1,  but somewhat flatter. Its low rolloff below 100Hz is less steep, and upper-mid to high response is less exaggerated. Both capsules are supercardioid neodymium elements with steel cages and internal shockmounting. Like Samson’s other dynamic mics, the CS Mic features a rugged, zinc-alloy die-cast enclosure and gold-plated XLR connector. The mic ships with both capsules, body, and stand mount in padded zippered case. The Samson CS Series is also known as: CS-MIC. The mic was released in 2012. Specifications Compatible Capsules Samson CS1 Vocal Supercardioid capsule Sensitivity: 1.78 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.246,
+  "depth_mm": 180,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01492/Samson/CS.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/CS"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "detachable-capsule",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

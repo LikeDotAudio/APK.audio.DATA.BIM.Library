@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multitaction/mtpca-nsw16",
+ "manufacturer": "Multitaction",
+ "maker": "multitaction",
+ "model": "MTPCA-NSW16",
+ "name": "Multitaction MTPCA-NSW16",
+ "description": "Gigabit Ethernet Network Switch (16 Port)",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "1–16",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 16,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/lp-41110",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "LP-41110",
+ "name": "Middle Atlantic LP-41110",
+ "description": "1U 120V power distribution unit with eight NEMA 5-20R outlets and NEMA 5-15P line cord, rated 12A.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN (LINE CORD) 5-15P",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-20R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

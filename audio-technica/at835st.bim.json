@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at835st",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT835ST",
+ "name": "Audio-Technica AT835ST",
+ "description": "The AT835ST is a stereo shotgun microphone with a pair of electret condenser capsules and an internal stereo matrix that produces three stereo pickup patterns:\nA second switch on the microphone enables a high-pass filter.\nThe mic has a 5-pin XLR connector, and includes a 24'' breakout cable (XLR5F to two XLR3M). Also included: a mic clip (p/n AT8405a), a foam windscreen (p/n AT8134), and a carrying case.\nSee also the AT815ST, a 15'' version of the same microphone.\nPermalink: Audio-Technica AT835ST Specifications Frequency Response - X/Y Stereo Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (19.9 mV/Pa; 40 - 20,000 Hz) Shotgun\n                                             (31.6 mV/Pa; 40 - 20,000 Hz) X/Y Stereo\n                                             (15.8 mV/Pa; 40 - 20,000 Hz) Mid-Side Stereo\n                                             (19.9 mV/Pa; 40 - 20,000 Hz) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 127 dB Weight Length Max Diameter Interface(s) 103g (3.63oz) 236mm (9.29'') 21mm (0.83'') 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11–52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.103,
+  "depth_mm": 236,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00039/Audio-Technica/AT835ST.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT835ST"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Bidirectional",
+    "Shotgun",
+    "X/Y Stereo",
+    "Mid-Side Stereo"
+   ],
+   "tags": [
+    "electret",
+    "stereo",
+    "condenser",
+    "mid-side",
+    "hpf",
+    "shotgun",
+    "video-camera"
+   ],
+   "form_factor": "shotgun",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "max_spl_db": 127.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

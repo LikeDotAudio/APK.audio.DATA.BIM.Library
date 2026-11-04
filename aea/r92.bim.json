@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aea/r92",
+ "manufacturer": "AEA",
+ "maker": "aea",
+ "model": "R92",
+ "name": "AEA R92",
+ "description": "The R92 is a “large geometry” passive ribbon microphone, with a thin (1.8 micron) aluminum ribbon nearly 60mm in length. It was designed to avoid the proximity effect of many passive ribbon designs, and therefore can be used relatively close to a sound source without excessive low-frequency buildup. As do most ribbon-mic designs, the R92 has a bidirectional pickup pattern. The front and rear responses are not identical, but rather produce two different tones, termed “crisp” (front) and “smooth” (rear) by the manufacturer. The R92 is designed with an integral elastic shock mount, featuring a unique mounting system that allows excellent flexibility of mic positioning. The mic ships with a two meter cable and a durable plastic carrying case. Permalink: AEA R92 Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional                                              (1.7 mV/Pa; 20 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise 1.8µm pure aluminum ribbon 270 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) 907g (31.99oz) 191mm (7.52'') 64mm (2.52'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.907,
+  "depth_mm": 191,
+  "width_mm": 64
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00399/AEA/R92.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AEA/R92"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "yoke-mount",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

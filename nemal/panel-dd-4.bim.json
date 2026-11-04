@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-dd-4",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-DD-4",
+ "name": "Nemal PANEL-DD-4",
+ "description": "7in x 2in vertical panel module with 2 × 4 XLR male connectors (positions 6 and 7). Passive audio I/O panel.",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 50.8,
+  "height_mm": 177.8
+ },
+ "ports": [
+  {
+   "group": "XLRM (POS 6)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "POS-6-1",
+    "POS-6-2",
+    "POS-6-3",
+    "POS-6-4"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "XLRM (POS 7)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "POS-7-1",
+    "POS-7-2",
+    "POS-7-3",
+    "POS-7-4"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

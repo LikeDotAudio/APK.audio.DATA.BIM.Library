@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/mxa710b-4ft",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "MXA710B-4FT",
+ "name": "Shure MXA710B-4FT",
+ "description": "Shure Microflex Advance MXA710 linear array microphone, black, 4 ft. Networked beamforming microphone with Dante/AES67 audio over IP.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

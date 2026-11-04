@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-aa-1",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-AA-1",
+ "name": "Nemal PANEL-AA-1",
+ "description": "1RU rack I/O panel with 16 BNC bulkhead connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3",
+    "BNC-4",
+    "BNC-5",
+    "BNC-6",
+    "BNC-7",
+    "BNC-8",
+    "BNC-9",
+    "BNC-10",
+    "BNC-11",
+    "BNC-12",
+    "BNC-13",
+    "BNC-14",
+    "BNC-15",
+    "BNC-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

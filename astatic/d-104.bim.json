@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "astatic/d-104",
+ "manufacturer": "Astatic",
+ "maker": "astatic",
+ "model": "D-104",
+ "name": "Astatic D-104 Silver Eagle",
+ "description": "Known as the Silver Eagle, the Astatic D-104 was a staple of communications and CB radio operating desks for over 60 years.",
+ "category": "Microphones",
+ "class": "Amplified Crystal Desk Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 220,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "4-pin Amphenol / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Astatic/D-104"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "crystal",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "crystal",
+    "omnidirectional",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1933,
+   "impedance_ohm": 5000,
+   "max_spl_db": 125,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

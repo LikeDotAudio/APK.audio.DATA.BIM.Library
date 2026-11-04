@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-gg-3",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-GG-3",
+ "name": "Nemal PANEL-GG-3",
+ "description": "1RU rack I/O panel with 8 XLR female and 8 XLR male connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "XLRF",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "XLRF-1",
+    "XLRF-2",
+    "XLRF-3",
+    "XLRF-4",
+    "XLRF-5",
+    "XLRF-6",
+    "XLRF-7",
+    "XLRF-8"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "XLRM",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "XLRM-1",
+    "XLRM-2",
+    "XLRM-3",
+    "XLRM-4",
+    "XLRM-5",
+    "XLRM-6",
+    "XLRM-7",
+    "XLRM-8"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

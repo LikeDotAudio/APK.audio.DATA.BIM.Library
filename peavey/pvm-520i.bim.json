@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvm-520i",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVM 520i",
+ "name": "Peavey PVM 520i",
+ "description": "Cult favorite large-diaphragm dynamic mic with low-frequency response down to 45Hz for kick drums and floor toms.",
+ "category": "Microphones",
+ "class": "Large-Diaphragm Dynamic Instrument Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.52,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVM-520i"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1994,
+   "impedance_ohm": 250,
+   "max_spl_db": 145,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

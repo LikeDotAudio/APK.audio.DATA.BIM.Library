@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-hi5-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-Hi5-12G",
+ "name": "AJA OG-Hi5-12G",
+ "description": "openGear 12G-SDI to HDMI 2.0 converter card providing 4K/UltraHD up to 60p output over HDMI with embedded audio, HDR support, and DashBoard control via openGear frame.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI LOOP",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/og-hi5-12g"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/og-hi5-12g"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

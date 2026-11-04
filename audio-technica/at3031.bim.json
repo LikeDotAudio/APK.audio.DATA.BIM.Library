@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at3031",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT3031",
+ "name": "Audio-Technica AT3031",
+ "description": "The AT3031, a low-profile cardioid condenser microphone from Audio-Technica’s renowned 30 Series, is known for a flat, extended frequency response, high maximum SPL and wide dynamic range. Its low self-noise (16 dB SPL) is perfectly suited for the most sophisticated recording equipment. Its low-mass diaphragm improves transient response, increases response bandwidth and reduces handling and mechanical noise transfer.\nSee also the AT3032, which is the same mic with an omni pickup pattern.\nThese mics are reported to have been manufactured in Japan, and may have inspired the Chinese pencil condensers, which look much the same. See, for example, the Feilo CR1-14 and its clones. Permalink: Audio-Technica AT3031 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (19.9 mV/Pa; 30 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF, -12dB@80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 250 Ohms (Low) Max SPL: 16 dB Weight Length Max Diameter Interface(s) 112g (3.95oz) 144mm (5.67'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.112,
+  "depth_mm": 144,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00012/Audio-Technica/AT3031.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT3031"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "back-electret",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 16.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

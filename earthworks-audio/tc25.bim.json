@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/tc25",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "TC25",
+ "name": "Earthworks Audio TC25",
+ "description": "The TC25 is an omnidirectional condenser microphone in a traditional measurement-mic form factor.\nThe capsule is a 6mm electret condenser device with relatively high self-noise of 27 dBA. Its high-frequency response is rated at 25,000 Hz, which is the primary distinguishing feature between the TC25 and TC30 (30kHz).\nLike all the Earthworks TC and QTC omni’s, the TC25 boasts a consistent omnidirectional pickup pattern, low handling noise, and fast impulse response.\nThis mic was initially designed for percussion applications, including drum overheads. It is available singly, in matched pairs, or bundled with an SR25 as the DK25/R “recording” drum-kit mic set.\nThe mic requires 48V phantom power, but draws a relatively high current at 10mA, potentially causing problems for budget mic pre’s.\nThe Earthworks Audio TC25 is also known as: TC-25. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (8 mV/Pa; 9 - 25,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 6mm 100 Ohms (Low) Max SPL: 145 dB Self-noise: 27.0 dB(A) Weight Length Max Diameter Interface(s) 160g (5.64oz) 165mm (6.50'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.16,
+  "depth_mm": 165,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00928/Earthworks/TC25.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/TC25"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "made-in-usa",
+    "omnidirectional"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

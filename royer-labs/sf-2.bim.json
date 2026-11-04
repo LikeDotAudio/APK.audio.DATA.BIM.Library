@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "royer-labs/sf-2",
+ "manufacturer": "Royer Labs",
+ "maker": "royer-labs",
+ "model": "SF-2",
+ "name": "Royer Labs SF-2",
+ "description": "The SF2 is an active ribbon microphone with a figure-8 polar pattern. It is essentially one-half of an SF-24. Like the R-122 and SF-24, the SF2 uses David Royer’s innovative active circuit design: a step-up transformer to increase the gain of the signal coming off the ribbon, followed by an active impedance conversion circuit that adds no gain at all, but creates a balanced output signal at an appropriate impedance level. The transformer is a Royer custom toroidal model. The Royer Labs SF-2 is also known as: SF-1A. The mic was released in 2012. Specifications Pickup Patterns Pads & Filters Bidirectional                                              (12.6 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise Gauge: 1.8 microns 200 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) 470g (16.58oz) 202mm (7.95'') 38mm (1.50'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.47,
+  "depth_mm": 202,
+  "width_mm": 38
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01171/Royer-Labs/SF-2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Royer-Labs/SF-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

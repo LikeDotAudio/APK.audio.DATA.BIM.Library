@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/v67n",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "V67N",
+ "name": "MXL V67N",
+ "description": "The V67N is a small-diaphragm condenser with a transformer-coupled circuit. It ships with interchangeable omni and cardioid capsules. The detachable capsules are compatible with MXL’s transformerless pencil microphones, the 603S and 604. The V67N’s circuit has a lower output level than the 603S/604 transformerless circuits, by approximately 10dB. This causes the V67N’s rated sensitivity to be much lower than that of the transformerless microphones (3.5mV/Pa vs. 10mV/Pa). The V67N’s polarization voltage is higher than is typical for other SDCs: 67VDC vs. ~45VDC. Higher voltage at the capsule helps to raise sensitivity and lower self-noise, but can make the mic more susceptible to plosives, and can reduce the max SPL, unless the capsule is specifically built for higher voltages. MXL’s small-diaphragm capsule design that was modeled after Neumann’s KM-84 . Diaphragm thickness is 6 microns; diaphragm diameter is 16.75mm. The distortion performance of the V67N circuit is excellent; it is on par with transformerless circuits, with no evidence of low-frequency overload or harmonic distortion that commonly affects transformer circuits. The circuit is implemented with both surface-mount and through-hole parts, and includes an integrated circuit chip. The V67N comes with a mic clip (p/n MXL H-03), a micro-fiber cleaning cloth, and two interchangeable capsules (omni and cardioid). A suspension shockmount (p/n MXL-41-603) is available separately. Permalink: MXL V67N The mic was released in 2009. Specifications Compatible Capsules MXL V67N-Cardioid 17mm Cardioid capsule Sensitivity: 3.5 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.096,
+  "depth_mm": 134,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00700/MXL/V67N.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/V67N"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "surface-mount"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

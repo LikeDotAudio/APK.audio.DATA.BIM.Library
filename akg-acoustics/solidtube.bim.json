@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/solidtube",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "SolidTube",
+ "name": "AKG Acoustics SolidTube",
+ "description": "The AKG SolidTube is a large-diaphragm vacuum tube condenser with fixed Cardioid polar pattern. The mic uses a commonly available tube, the 12AX7/ECC83, selected for being “readily available from musical instrument dealers carrying spare parts for guitar amps,” according to AKG. The mic’s frequency response is nominally flat from 20 - 20KHz with a presence peak at 4kHz and 10kHz. Its self-noise is 20dBA, moderate for a large-diaphragm tube mic. Surprisingly, the SolidTube’s edge-terminated capsule is a prepolarized or electret type, rather than a true (externally-polarized) condenser capsule. Given its ~9V polarization voltage, a capsule swap to a true CK12-style capsule is not possible without more-extensive circuit modifications. The mic ships with a shockmount (AKG p/n H-Solid), power supply and cable, a foam windscreen (p/n W-Solid), and an aluminum carrying case. Permalink: AKG Acoustics SolidTube The mic was released in 1997. Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (20 mV/Pa; 20 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: HPF: 12dB/Octave @ 100 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 145 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 920g (32.45oz) 219mm (8.62'') 63mm (2.48'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.92,
+  "depth_mm": 219,
+  "width_mm": 63
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01342/AKG-Acoustics/SolidTube.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/SolidTube"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "electret",
+    "tube",
+    "transformer-coupled",
+    "12ax7",
+    "edge-terminated",
+    "condenser",
+    "ecc83",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1997,
+   "max_spl_db": 145.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

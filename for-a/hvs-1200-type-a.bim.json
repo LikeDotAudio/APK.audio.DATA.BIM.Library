@@ -1,0 +1,78 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "for-a/hvs-1200-type-a",
+ "manufacturer": "For-A",
+ "maker": "for-a",
+ "model": "HVS-1200-Type A",
+ "name": "For-A HVS-1200-Type A",
+ "description": "HANABI 12G production switcher: configurable as 2 M/E (1 Full + 1 MELite) in 12G, or 3G mode as 6 M/E (2 Full + 2 MELite). Provides 10x 12G-SDI inputs (or up to 40 HD/SD-SDI via quad mapping) and 10x 12G-SDI outputs (or 10 HD/SD-SDI). Compatible with HVS-492OU 18-button control panel.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 10,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 10,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.for-a.com/products/hvs-1200/"
+   },
+   {
+    "type": "Brochure",
+    "url": "https://www.for-a.com/wp/wp-content/uploads/2020/04/HVS-1200_brochure_E.pdf"
+   }
+  ],
+  "product_page": "https://www.for-a.com/products/hvs-1200/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

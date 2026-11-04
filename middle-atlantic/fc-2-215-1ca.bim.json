@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/fc-2-215-1ca",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "FC-2-215-1CA",
+ "name": "Middle Atlantic FC-2-215-1CA",
+ "description": "Fan controller with thermostatic control, two switched outlets, 15A total, cord-attached.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LINE CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "SWITCHED OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

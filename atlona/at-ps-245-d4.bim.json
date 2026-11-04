@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "atlona/at-ps-245-d4",
+ "manufacturer": "Atlona",
+ "maker": "atlona",
+ "model": "AT-PS-245-D4",
+ "name": "Atlona AT-PS-245-D4",
+ "description": "24V 5A desktop AC/DC power supply with 4-pin DIN DC output connector for Atlona devices.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 24,
+  "current_a": 5
+ },
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT 24V 5A",
+   "block": "Power",
+   "side": "output",
+   "connector": "DIN4P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://atlona.com/product/at-ps-245-d4/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/m-dl-gace-a",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "M-DL-GACE-A",
+ "name": "Allen & Heath USA M-DL-GACE-A",
+ "description": "128 x 128 channel 96 kHz GigaACE networking card for Allen & Heath dLive systems. Provides redundant GigaACE audio/control links over Cat5e and a Network bridge port for control/access.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GIGAACE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.allen-heath.com/m-dl-gace-a/"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/m-dl-gace-a/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

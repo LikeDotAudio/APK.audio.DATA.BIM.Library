@@ -1,0 +1,95 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mjmv3z5351",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MJMV3Z5351",
+ "name": "Apple MJMV3Z5351",
+ "description": "Apple Mac Studio with M1 Max: 10‑core CPU, 24‑core GPU, 16‑core Neural Engine, 64GB unified memory, 1TB SSD storage.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-C-FRONT-1",
+    "USB-C-FRONT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "SDXC",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "10Gb Ethernet",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-A",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "THUNDERBOLT 4",
+   "block": "Video",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "TB4-1",
+    "TB4-2",
+    "TB4-3",
+    "TB4-4"
+   ]
+  },
+  {
+   "group": "3.5 mm HEADPHONE",
+   "block": "Audio (Analog)",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

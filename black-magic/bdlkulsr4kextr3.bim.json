@@ -1,0 +1,267 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkulsr4kextr3",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKULSR4KEXTR3",
+ "name": "Black Magic BDLKULSR4KEXTR3",
+ "description": "Thunderbolt 3 capture and playback interface with 12G‑SDI, HDMI 2.0, analog video I/O, AES/EBU audio, analog audio (DB25), timecode, reference, RS‑422 deck control, and optional optical fiber.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MIC",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2",
+    "SDI-OUT-3",
+    "SDI-OUT-4"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "COMPONENT VIDEO IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "Y-IN",
+    "B-Y-IN",
+    "R-Y-IN"
+   ]
+  },
+  {
+   "group": "COMPONENT VIDEO OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "Y-OUT",
+    "B-Y-OUT",
+    "R-Y-OUT"
+   ]
+  },
+  {
+   "group": "COMPOSITE VIDEO IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "COMPOSITE VIDEO OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "S-VIDEO IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "MDIN4S",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "S-VIDEO OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "MDIN4S",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL FIBER",
+   "block": "Video",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OPT-FIBER-A",
+    "OPT-FIBER-B"
+   ]
+  },
+  {
+   "group": "THUNDERBOLT 3",
+   "block": "Video",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "D25P",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "D25P",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "AES/EBU IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES-IN-1",
+    "AES-IN-2",
+    "AES-IN-3",
+    "AES-IN-4"
+   ]
+  },
+  {
+   "group": "AES/EBU OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES-OUT-1",
+    "AES-OUT-2",
+    "AES-OUT-3",
+    "AES-OUT-4"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

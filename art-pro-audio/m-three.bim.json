@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "art-pro-audio/m-three",
+ "manufacturer": "Art Pro Audio",
+ "maker": "art-pro-audio",
+ "model": "M-Three",
+ "name": "ART Pro Audio M-Three",
+ "description": "The M-Three is a multipattern FET condenser microphone. It is essentially a dual-diaphragm version of the M-Two, with a pattern switch providing Omni and Figure-of-8 patterns in addition to the standard Cardioid.\nThe capsule is a 32mm design, with dual center-terminated diaphragms that most likely measure approximately 27mm in diameter.\nAn LED mounted beneath the capsule lights up to indicate the presence of phantom power. It also shows which side of the capsule is the front.\nThe mic has a three-position switch for pickup pattern on the front of the microphone body. Two more three-way switches on the rear provide a pad (0, -6dB, -12dB) and high-pass filter (flat, -12dB/octave @ 100 or 200Hz). The pad and HPF features can also be found on the fixed-cardioid M-Two.\nAll the condenser mics in ART’s M series are housed in a lightweight zinc/aluminum alloy, with stainless steel wire mesh screens covering the capsule opening.\nLike the M-Two, the M-Three ships with an elastic shockmount in an aluminum flight case.\nThe mic is manufactured in China, according to the product spec sheet. Permalink: ART Pro Audio M-Three The mic was released in 2009. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (17.8 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (17.8 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (17.8 mV/Pa; 20 - 20,000 Hz) Pad: -6dB (Via Switch) Pad: -12dB (Via Switch) Filter: HPF: -12dB/octave @ 100Hz (Via Switch) Filter: HPF: -12dB/octave @ 200Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 147 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 469g (16.54oz) 175mm (6.89'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.469,
+  "depth_mm": 175
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00879/ART/M-Three.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ART/M-Three"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "condenser",
+    "hpf",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

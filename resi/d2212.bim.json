@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "resi/d2212",
+ "manufacturer": "Resi",
+ "maker": "resi",
+ "model": "D2212",
+ "name": "Resi D2212",
+ "description": "Server-grade dual-channel streaming decoder for Resi resilient streaming, supporting redundant multisite deployments.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

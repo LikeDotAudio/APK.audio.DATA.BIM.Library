@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/m-dante-a",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "M-DANTE-A",
+ "name": "Allen & Heath USA M-DANTE-A",
+ "description": "I/O Port option card providing 64×64 Dante audio at 48 kHz for Allen & Heath consoles with I/O Port. Features redundant Dante Primary/Secondary RJ45 ports and a separate Control Network RJ45 port.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONTROL NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dmp/300",
+ "manufacturer": "DMP",
+ "maker": "dmp",
+ "model": "300",
+ "name": "DMP 300",
+ "description": "Replacement Harness for Keypads (4 Wire)",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "KEYPAD PLUG",
+   "block": "Cable",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "FIELD WIRES",
+   "block": "Cable",
+   "side": "output",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "WIRE-1",
+    "WIRE-2",
+    "WIRE-3",
+    "WIRE-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

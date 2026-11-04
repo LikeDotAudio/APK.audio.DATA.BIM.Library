@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-t-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FiDO-T-12G",
+ "name": "AJA FiDO-T-12G",
+ "description": "1-Channel 12G-SDI to Single-Mode LC fiber transmitter mini-converter.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "5–20 VDC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

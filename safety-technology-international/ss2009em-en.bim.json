@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "safety-technology-international/ss2009em-en",
+ "manufacturer": "Safety Technology International",
+ "maker": "safety-technology-international",
+ "model": "SS2009EM-EN",
+ "name": "Safety Technology International SS2009EM-EN",
+ "description": "Stopper Station emergency push button with red button and SPDT contact, legend \"EMERGENCY\" (English).",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "COM / NO / NC",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 3,
+   "labels": [
+    "COM",
+    "NO",
+    "NC"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

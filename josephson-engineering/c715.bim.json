@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "josephson-engineering/c715",
+ "manufacturer": "Josephson Engineering",
+ "maker": "josephson-engineering",
+ "model": "C715",
+ "name": "Josephson Engineering C715",
+ "description": "The C715 is a large-diaphragm, multipattern FET condenser with several innovative features.\nMost visually distinctive is the headbasket, made of foamed aluminum — a product originally developed to prevent jet fuel from sloshing around inside the fuel tanks of fighter planes while in flight. It is strong enough to provide mechanical protection for the capsule assembly without trim rings or internal bracing that could cause standing-wave reflections. Its foam-like cell pattern provides blast protection, much like a foam pop filter. Josephson’s application of this material is patent-pending.\nThe capsule is, unusually, a multipattern single-diaphragm design, similar to the Sony C37 capsule. Whereas most multipattern capsules vary their effective polar pattern by varying the relative levels and polarity of the back-to-back diaphragms, the C-37 design alters its response mechanically, by changing the size of the vent behind the capsule.\nWhen the vents are closed, no sound can impinge upon the diaphragm from behind, causing the capsule to produce an Omnidirectional response. When the vents are fully open, cancellation of sound waves from behind causes the capsule to produce a Cardioid response. Between the two are infinite variations of Cardioid width. (To be clear, although this capsule is classified here as “continuously variable,” is cannot produce subcardioid or figure-8 response.)\nThe mic’s low output level is unusual — at 1.2mV/Pa, the C715’s output ranks among the lowest-output condensers we’ve seen. This was a design choice, intended to provide a very high-current output, which gives the mic higher headroom at the expense of output voltage.\nPermalink: Josephson Engineering C715 The mic was released in 2009. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (1.8 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (1.8 mV/Pa; 20 - 20,000 Hz) Wide Cardioid\n                                             (1.8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 5 microns n/a Max SPL: 140 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 1200g (42.33oz) 261mm (10.28'') 63mm (2.48'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.2,
+  "depth_mm": 261,
+  "width_mm": 63
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01089/Josephson/C715.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Josephson/C715"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "lundahl",
+    "yoke-mount",
+    "single-diaphragm"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

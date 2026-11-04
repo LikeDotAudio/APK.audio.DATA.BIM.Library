@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "televic/71-98-2911",
+ "manufacturer": "Televic",
+ "maker": "televic",
+ "model": "71.98.2911",
+ "name": "Televic 71.98.2911",
+ "description": "Televic Plixus NEXT; Plixus Network Extender used to extend Plixus conference network topology and distance.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PLIXUS IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PLIXUS OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

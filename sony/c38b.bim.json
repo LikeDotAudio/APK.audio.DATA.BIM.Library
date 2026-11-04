@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/c38b",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "C38B",
+ "name": "Sony C38B",
+ "description": "The Sony C38B is a large-diaphragm side-address condenser. The mic is capable of cardioid or omni polar patterns, via a mechanical control that opens (Cardioid) or closes (Omni) the acoustic ports on the rear of the capsule. The pattern-switch knob protrudes from the capsule, through the rear side of the headbasket.\nIn Cardioid mode, the mic’s pattern control is excellent, with 15–25dB rejection at 180°, below 5kHz. In Omni, the pattern is consistent below 1kHz; in the higher octaves, the mic is brighter on-axis than off-axis.\nA rotary switch built into the XLR jack allows multiple low-frequency EQ settings:\nThe lower half of the microphone body can be opened to reveal a 9V battery slot, and a switch enabling a high-shelf EQ described by MIX as “-6dB/octave at 7kHz.”\nA second control in the battery compartment enables a -8dB pad. Given the mic’s relatively low sensitivity of ~4mV/Pa, the pad would likely only be needed for very loud sources.\nThe C38B was introduced in 2003, the most recent edition to a design dating back to 1965. The original C-38 FET was the first mic to use FET circuitry and used the same capsule and body as the C-37 Tube.\nThe mic uses a large 1.3-inch, 6-micron Mylar capsule with a single diaphragm.\nIt can be powered via 48VDC phantom, or an internal 9V battery.\nThe Sony C38B is also known as: C-38 FET. The mic was released in 2003. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (4.47 mV/Pa; 30 - 18,000 Hz) CHART Cardioid\n                                             (4.47 mV/Pa; 30 - 18,000 Hz) Pad: -8dB (Via Switch) Filter: Low cut 100Hz (Via Switch) Filter: low cut 200Hz (Via Switch) Filter: low cut 500Hz (Via Switch) Filter: -6dB/octave 7kHz roll-off (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 33.8mm Diaphragm gauge: 6 microns 250 Ohms (Low) Max SPL: 140 dB Self-noise: 24.0 dB(A) Weight Length Max Diameter Interface(s) 650g (22.93oz) 214mm (8.43'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (9V) Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.65,
+  "depth_mm": 214,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01451/Sony/C38B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sony/C38B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "condenser",
+    "yoke-mount",
+    "battery-power",
+    "single-diaphragm",
+    "9v"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

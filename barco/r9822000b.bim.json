@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "barco/r9822000b",
+ "manufacturer": "Barco",
+ "maker": "barco",
+ "model": "R9822000B",
+ "name": "Barco R9822000B",
+ "description": "Barco TransForm N NDN-220 PRO display node for networked visualization and video wall output. US variant order code R9822000B.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN1",
+    "LAN2"
+   ]
+  },
+  {
+   "group": "DISPLAYPORT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "DP-1",
+    "DP-2",
+    "DP-3",
+    "DP-4",
+    "DP-5",
+    "DP-6"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

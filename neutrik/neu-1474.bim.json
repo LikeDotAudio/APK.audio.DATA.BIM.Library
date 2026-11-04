@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neutrik/neu-1474",
+ "manufacturer": "Neutrik",
+ "maker": "neutrik",
+ "model": "NEU-1474",
+ "name": "Neutrik NEU-1474",
+ "description": "12-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Neutrik",
+   "type": "Jack",
+   "portCount": 12,
+   "portPitchMm": 8.13,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 170.28,
+   "retaining": "direct_adhesive",
+   "index": 1474
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

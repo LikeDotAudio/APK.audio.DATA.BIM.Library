@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "behringer/c-4",
+ "manufacturer": "Behringer",
+ "maker": "behringer",
+ "model": "C-4",
+ "name": "Behringer C-4",
+ "description": "The Behringer C-4 is a small-diaphragm FET condenser with a fixed Cardioid pickup pattern. The mic is sold in matched pairs.\nA single switch on the front of the microphone body enables either a high-pass filter (-6dB/octave @ 120 Hz) or a -10dB cut. An identical switch can be found on the C-2 FET pencil mic pair.\nThe C-4 has higher sensitivity (at 12mV/Pa) than the C-2 (8.9 mV/Pa), and lower max SPL (136dB vs 150dB). Most other specifications are comparable.\nNo frequency-response graph nor self-noise figures for the C-4 have been published.\nThe C-4 package includes two microphones, two clips, two foam windscreens, a stereo mounting bar, and a carrying case. The Behringer C-4 is also known as: C4. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (12.6 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 120 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 16mm 72 Ohms (Low) Max SPL: 136 dB Weight Length Max Diameter Interface(s) 60g (2.12oz) 94mm (3.70'') 23mm (0.91'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.06,
+  "depth_mm": 94,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01220/Behringer/C-4.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Behringer/C-4"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 136.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

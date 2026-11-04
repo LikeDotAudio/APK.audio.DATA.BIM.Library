@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvi-100",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVi 100",
+ "name": "Peavey PVi 100",
+ "description": "Budget-friendly handheld dynamic vocal microphone for live sound and karaoke.",
+ "category": "Microphones",
+ "class": "Handheld Dynamic Vocal Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.27,
+  "depth_mm": 165,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVi-100"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "impedance_ohm": 500,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

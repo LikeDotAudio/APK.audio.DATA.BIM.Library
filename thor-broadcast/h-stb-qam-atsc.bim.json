@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "thor-broadcast/h-stb-qam-atsc",
+ "manufacturer": "Thor Broadcast",
+ "maker": "thor-broadcast",
+ "model": "H-STB-QAM-ATSC",
+ "name": "Thor Broadcast H-STB-QAM-ATSC",
+ "description": "QAM CATV RF and ATSC RF to HDMI Decoder Set-Top Box",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "RF IN",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

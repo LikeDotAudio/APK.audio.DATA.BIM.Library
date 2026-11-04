@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stagetec/120034",
+ "manufacturer": "Stagetec",
+ "maker": "stagetec",
+ "model": "120034",
+ "name": "Stagetec 120034",
+ "description": "Dante Audio-over-IP interface providing 64 bidirectional channels with sample rate conversion and an integrated 4-port switch supporting redundant network cabling.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

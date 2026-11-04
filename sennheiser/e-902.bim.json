@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-902",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 902",
+ "name": "Sennheiser Electronics Corporation e 902",
+ "description": "The e902 is a dynamic microphone designed for accurate low-frequency capture and high sound pressure levels.\nIts frequency response is tailored for kick drum, with a 20dB lift above 1kHz, peaking at 5kHz and 10kHz. The low-frequency boost is more modest (+10dB at 60Hz), although given the 1M measuring distance, these figures do not account for proximity effect.\nThe mic features all-metal body construction, integral stand mount and shock-mounted capsule with hum-compensating coil. Its very low sensitivity (0.2 mV/Pa at 1kHz) suggests it will handle loud sources without need for downstream input padding.\nSennheiser received a TEC Award for their e-series drum mics in 2005. The Sennheiser Electronics Corporation e 902 is also known as: evolution 902. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (0.2 mV/Pa; 20 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 350 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) n/a 128mm (5.04'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 128
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01321/Sennheiser/e902.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/e902"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "kick-drum",
+    "humbucking-coil",
+    "evolution",
+    "tec-award",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

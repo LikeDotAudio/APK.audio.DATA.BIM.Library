@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dell/750-abmf",
+ "manufacturer": "Dell",
+ "maker": "dell",
+ "model": "750-ABMF",
+ "name": "Dell 750-ABMF",
+ "description": "Low-profile RS-232 serial port adapter card for Dell PCs, providing one DB9 COM port.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SERIAL (COM)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "DB-9 M",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.dell.com/en-us/shop/optional-serial-card-com-low-profile/apd/750-abmf"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

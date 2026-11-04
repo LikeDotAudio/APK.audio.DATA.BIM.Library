@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "switchcraft/swi-0393",
+ "manufacturer": "Switchcraft",
+ "maker": "switchcraft",
+ "model": "SWI-0393",
+ "name": "Switchcraft SWI-0393",
+ "description": "32-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Switchcraft",
+   "type": "Termination Panel",
+   "portCount": 32,
+   "portPitchMm": 8.13,
+   "labelWindowHeightMm": 9.91,
+   "stripWidthMm": 430.0,
+   "datumMm": 88.98,
+   "retaining": "slide_in",
+   "index": 393
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

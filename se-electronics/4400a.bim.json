@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/4400a",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "4400a",
+ "name": "SE Electronics 4400a",
+ "description": "The sE4400a is a multipattern FET condenser in a compact, familiar form factor — it looks a lot like AKG’s C414.\nThe slim body (0.75'' thick) contains a dual-diaphragm version of the company’s 2200a capsule, a center-terminated, one-inch gold-plated Mylar design. The rear diaphragm provides the mic with multiple pickup patterns, switchable from the front of the mic body.\nThe pattern switching mechanism utilizes two controls. The left control allows selection of three patterns: omni, cardioid, figure-of-8; when set to cardioid, a second switch controls the directionality (standard or hypercardioid).\nTwo more switches provide a 3-way pad (flat, -10dB, -20dB) and a 3-way high-pass filter (flat, 60Hz, 120Hz).\nsE has a new shockmount design for the 4400a; it had a sliding mechanism that allows the mic to be extended beyond the mount for additional positioning options.\nThe mic is finished in a nonreflective, rubberized black coating to reduce reflections in lighted stage or set locations.\nThe sE4400a ships in a steel-reinforced black aluminum flight case with the aforementioned elastic shockmount. The mic is also available in matched stereo pairs.\nThe SE Electronics 4400a is also known as: 4400. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Hypercardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF @ 60Hz (Via Switch) Filter: HPF @ 120Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 50 Ohms (Low) Max SPL: 130 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 280g (9.88oz) 145mm (5.71'') 57mm (2.24'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.28,
+  "depth_mm": 145,
+  "width_mm": 57
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00703/SE-Electronics/4400a.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/4400a"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

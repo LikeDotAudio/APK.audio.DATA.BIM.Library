@@ -1,0 +1,242 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-qu-5d",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-QU-5D",
+ "name": "Allen & Heath USA AH-QU-5D",
+ "description": "Allen & Heath Qu-series digital mixer bundle described as 32-channel with 16x16 Dante connectivity. Qu-series mixers provide extensive analog I/O, USB recording (Qu-Drive), USB computer audio interface, dSNAKE stagebox networking, and ME personal monitoring output.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QU-DRIVE",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MIDI IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "DIN5S",
+   "domain": "midi",
+   "count": 1
+  },
+  {
+   "group": "MIDI OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "DIN5S",
+   "domain": "midi",
+   "count": 1
+  },
+  {
+   "group": "FOOTSWITCH",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "dSNAKE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ME",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "MONO INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 32,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32"
+   ]
+  },
+  {
+   "group": "ST1",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "ST1-L",
+    "ST1-R"
+   ]
+  },
+  {
+   "group": "ST2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "ST2-L",
+    "ST2-R"
+   ]
+  },
+  {
+   "group": "ST3",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "ST3-L",
+    "ST3-R"
+   ]
+  },
+  {
+   "group": "LR",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "AES DIGITAL OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "ALT OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "ALT-L",
+    "ALT-R"
+   ]
+  },
+  {
+   "group": "2TRK OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "2TRK-L",
+    "2TRK-R"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.allen-heath.com/media/Qu-Mixer-User-Guide.pdf"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/ahproducts/qu-32/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

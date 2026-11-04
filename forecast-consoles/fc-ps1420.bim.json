@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "forecast-consoles/fc-ps1420",
+ "manufacturer": "Forecast Consoles",
+ "maker": "forecast-consoles",
+ "model": "FC-PS1420",
+ "name": "Forecast Consoles FC-PS1420",
+ "description": "Standard PDU, 36\" length, with fourteen NEMA 5-15/20R (120V) outlets and a 15' NEMA L5-20P input cord; includes adapter to 20A receptacle.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15/20R 120V OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 14,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6",
+    "OUTLET-7",
+    "OUTLET-8",
+    "OUTLET-9",
+    "OUTLET-10",
+    "OUTLET-11",
+    "OUTLET-12",
+    "OUTLET-13",
+    "OUTLET-14"
+   ]
+  },
+  {
+   "group": "INPUT CORD NEMA L5-20P 120V 15'",
+   "block": "Power",
+   "side": "input",
+   "connector": "L5-20P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "triple-play/tps-tso10g-2-pcie",
+ "manufacturer": "Triple Play",
+ "maker": "triple-play",
+ "model": "TPS_TSO10G-2-PCIE",
+ "name": "Triple Play TPS_TSO10G-2-PCIE",
+ "description": "Dual-port 10GbE SFP+ PCIe interface for DL380 Tripleplay Combi Server (TPS_TPS0750). SFP+ modules not included.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10GbE SFP+",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

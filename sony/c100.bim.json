@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/c100",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "C100",
+ "name": "Sony C100",
+ "description": "The Sony C100a is Sony’s first new microphone release in 25 years. It is a dual-capsule, mono microphone with a separate single-backplate electret capsule mounted above the large dual-diaphragm capsule, similar in appearance (but not function) to the Sanken CU-44X MKII. It is a transformerless design.\nSince Sony has a hand in every aspect of recorded music, from record labels to manufacturing speakers, they thought it necessary to manufacture a mic that would capture high resolution sound at the source. As a result, the C100 was designed and improved with the help of Sony Music, the process taking three years of research and development.\nThe 17mm electret capsule, the topmost capsule in the headbasket, allows the C100 to capture high resolution audio up to 50,000Hz. The two capsules are crossed over at 25kHz, with the 25mm large diaphragm (lower) capsule handling everything below 25kHz\nThis is a novel arrangement, different from the Sanken mics or any other dual capsule arrangement we’re aware of, primarily because of the crossover point. For instance, the Sanken CU-44X MKII and the CU-42 cross over to the second capsule at a much lower frequency, 1kHz. Due to Sony’s high-frequency crossover, lower sample rates do not make use of the smaller capsule, thereby avoiding the potential pitfalls of an internal crossover.\nBoth capsules are new designs, and the 17mm capsule is the same capsule found in the other Sony microphones introduced at AES 2017, the ECM-100U and 100N.\nThe C100 is a multi-pattern microphone, taking advantage of the dual diaphragms on the larger of the two capsules in the microphone. Accordingly, it has a switch on the front for omni, figure-8 and cardioid. There are also switches on the rear of the mic for a -10db pad, and a 70Hz low cut filter.\nThe C100 is sold with a shock mount and a windscreen inside a protective plastic case. The Sony C100 is also known as: C-100. The mic was released in 2017. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (14 mV/Pa; 20 - 50,000Hz) CHART Cardioid\n                                             (15.8 mV/Pa; 20 - 50,000Hz) CHART Bidirectional\n                                             (17.7 mV/Pa; 20 - 50,000Hz) Pad: -10db (Via Switch) Filter: 70Hz Low Cut (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 90 Ohms (Low) Max SPL: 131 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 290g (10.23oz) 175mm (6.89'') 40mm (1.57'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.29,
+  "depth_mm": 175,
+  "width_mm": 40
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01813/Sony/C100.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sony/C100"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "electret",
+    "transformerless",
+    "condenser",
+    "dual-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2017,
+   "max_spl_db": 131.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

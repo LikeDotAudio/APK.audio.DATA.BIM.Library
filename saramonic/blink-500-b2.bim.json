@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "saramonic/blink-500-b2",
+ "manufacturer": "Saramonic",
+ "maker": "saramonic",
+ "model": "Blink 500 B2",
+ "name": "Saramonic Blink 500 B2",
+ "description": "Ultra-compact dual-channel 2.4GHz wireless lavalier system for cameras and mobile devices.",
+ "category": "Microphones",
+ "class": "Dual-Channel Wireless Lavalier System",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://saramonic.com/Blink-500-B2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "omnidirectional"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2019,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-297-001-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.297.001.01",
+ "name": "Meyer Sound 09.297.001.01",
+ "description": "ULTRA-X20 loudspeaker, US standard variant with RMS monitoring using 5-pin XLR.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RMS IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "RMS OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "XLR-5 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "PC1P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC LOOP OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "PC1P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://meyersound.com/product/ultra-x20/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/ultra-x20/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

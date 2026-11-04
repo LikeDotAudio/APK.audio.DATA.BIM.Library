@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adc/adc-1394",
+ "manufacturer": "ADC",
+ "maker": "adc",
+ "model": "ADC-1394",
+ "name": "ADC ADC-1394",
+ "description": "24-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "ADC",
+   "type": "Jack",
+   "portCount": 24,
+   "portPitchMm": 12.45,
+   "labelWindowHeightMm": 8.89,
+   "stripWidthMm": 430.0,
+   "datumMm": 71.83,
+   "retaining": "direct_adhesive",
+   "index": 1394
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "argosy/arg-1558",
+ "manufacturer": "Argosy",
+ "maker": "argosy",
+ "model": "ARG-1558",
+ "name": "Argosy ARG-1558",
+ "description": "48-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Argosy",
+   "type": "Termination Panel",
+   "portCount": 48,
+   "portPitchMm": 13.97,
+   "labelWindowHeightMm": 10.16,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.99,
+   "retaining": "slide_in",
+   "index": 1558
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

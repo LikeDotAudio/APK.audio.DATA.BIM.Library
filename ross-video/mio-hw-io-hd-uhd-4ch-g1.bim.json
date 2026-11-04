@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/mio-hw-io-hd-uhd-4ch-g1",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "MIO-HW-IO-HD-UHD-4CH-G1",
+ "name": "Ross Video MIO-HW-IO-HD-UHD-4CH-G1",
+ "description": "Video I/O board with 4 channels supporting HD/UHD operation.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HD/UHD VIDEO I/O",
+   "block": "Video",
+   "side": "connection",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

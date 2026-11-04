@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1870-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1870-13",
+ "name": "Extron 60-1870-13",
+ "description": "1x2 8K HDMI distribution amplifier with analog stereo audio embedding (Audio Insert).",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "L+",
+    "L-",
+    "R+",
+    "R-",
+    "G"
+   ]
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1,
+   "labels": [
+    "+12V",
+    "GND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

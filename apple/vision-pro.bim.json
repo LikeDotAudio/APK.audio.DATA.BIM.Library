@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/vision-pro",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "Vision Pro",
+ "name": "Apple Vision Pro",
+ "description": "Spatial computing headset running visionOS with dual micro‑OLED displays, EyeSight front display, integrated spatial audio, multiple cameras and sensors, and external battery pack connected via proprietary power connector.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Digital Crown",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Top Button",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Power Connector",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "USB-C (Battery)",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (EN)",
+    "url": "https://support.apple.com/guide/apple-vision-pro/welcome/visionpro"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.apple.com/apple-vision-pro/specs/"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.apple.com/apple-vision-pro/"
+   }
+  ],
+  "product_page": "https://www.apple.com/apple-vision-pro/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

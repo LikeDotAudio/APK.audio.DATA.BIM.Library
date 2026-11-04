@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amazon/b098612gjf",
+ "manufacturer": "Amazon",
+ "maker": "amazon",
+ "model": "B098612GJF",
+ "name": "Amazon B098612GJF",
+ "description": "Digital Energy 8 Outlet Surge Protector Power Strip - 15 AMP, 1875 W, 125 V, 350 J Surge Protection, ETL Listed - Flat Plug, Black, 3 FT",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 125,
+  "current_a": 15,
+  "watts": 1875,
+  "btu_hr": 6398
+ },
+ "ports": [
+  {
+   "group": "AC INPUT 125V~ 15A",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.amazon.com/dp/B098612GJF"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

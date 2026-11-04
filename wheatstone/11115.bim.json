@@ -1,0 +1,106 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11115",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11115",
+ "name": "Wheatstone 11115",
+ "description": "BLADE-4 4-channel microphone processing Blade with 4 microphone inputs, analog and AES3 digital outputs, WheatNet-IP network connectivity, and four USB audio input ports. Optional licensable codecs and clip players.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WheatNet-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NETWORK-A",
+    "NETWORK-B"
+   ]
+  },
+  {
+   "group": "MIC INPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "MIC-1",
+    "MIC-2",
+    "MIC-3",
+    "MIC-4"
+   ]
+  },
+  {
+   "group": "ANALOG OUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "AES OUT",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES-1",
+    "AES-2",
+    "AES-3",
+    "AES-4"
+   ]
+  },
+  {
+   "group": "USB AUDIO IN",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "USB-1",
+    "USB-2",
+    "USB-3",
+    "USB-4"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://wheatstone.com/products/wheatnet-ip-blades"
+   },
+   {
+    "type": "M4IP-4USB Page",
+    "url": "https://wheatstone.com/products/wheatnet-ip-blades/m4ip-4usb"
+   }
+  ],
+  "product_page": "https://wheatstone.com/products/wheatnet-ip-blades/m4ip-4usb"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

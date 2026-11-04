@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swpaneladv1me10",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWPANELADV1ME10",
+ "name": "Black Magic SWPANELADV1ME10",
+ "description": "Hardware control surface for ATEM switchers with 1 M/E and 10 direct input bus keys, transition fader (T-bar), joystick, and LCD displays. Connects to ATEM switchers via Ethernet and includes internal AC power.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

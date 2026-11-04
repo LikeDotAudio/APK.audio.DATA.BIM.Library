@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "deity-microphones/bp-tx",
+ "manufacturer": "Deity Microphones",
+ "maker": "deity-microphones",
+ "model": "BP-TX",
+ "name": "Deity Microphones BP-TX",
+ "description": "2.4GHz digital wireless bodypack transmitter system with dual-channel recording.",
+ "category": "Microphones",
+ "class": "Wireless Bodypack Transmitter System",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://deitymic.com/BP-TX"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "omnidirectional"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2019,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

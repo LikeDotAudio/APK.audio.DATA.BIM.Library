@@ -1,0 +1,109 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1574-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1574-11",
+ "name": "Extron 60-1574-11",
+ "description": "Extron MGP 641 xi is a 4K/60 HDMI multi-window processor with four HDMI inputs and a 4K/60 HDMI output, capable of compositing up to four windows on a single display. It supports Ethernet and RS‑232 control, HDMI audio de‑embedding to analog stereo, and external genlock/reference.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "USB CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "INPUT 1",
+    "INPUT 2",
+    "INPUT 3",
+    "INPUT 4"
+   ]
+  },
+  {
+   "group": "HDMI OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "IN 1",
+    "IN 2",
+    "IN 3",
+    "IN 4"
+   ]
+  },
+  {
+   "group": "AUDIO OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF LOOP",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neat/king-bee",
+ "manufacturer": "Neat",
+ "maker": "neat",
+ "model": "King Bee",
+ "name": "Neat Microphones King Bee",
+ "description": "The King Bee is Neat’s premier studio microphone. It is a large-diaphragm, fixed Cardioid condenser with a transformer-coupled output circuit.\nThe capsule is a 34mm K67 type, tuned to match Neat’s specifications. Only the front diaphragm is connected to the circuit. This is common for fixed Cardioid microphones.\nThe impedance conversion circuit is is based around the 2SK170 JFET, although designed to accommodate the high input capacitance of that device. There are no integrated circuits in the signal path, although multiple transistors are used. It operates linearly with respect to frequency: it does not provide corrective EQ to the signal from the capsule.\nThe King Bee ships with a “Honeycomb” pop filter and “Beekeeper” shockmount. Permalink: Neat Microphones King-Bee The mic was released in 2015. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (26 mV/Pa; 16 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 34mm Diaphragm gauge: 6 microns 150 Ohms (Low) Max SPL: 140 dB Self-noise: 6.0 dB(A) Weight Length Max Diameter Interface(s) 785g (27.69oz) 216mm (8.50'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.785,
+  "depth_mm": 216
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01707/Neat/King-Bee.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neat/King-Bee"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "center-terminated",
+    "externally-polarized",
+    "dual-backplate"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

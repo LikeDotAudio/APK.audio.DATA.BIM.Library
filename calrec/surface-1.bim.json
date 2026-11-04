@@ -1,0 +1,24 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "calrec/surface-1",
+ "manufacturer": "Calrec",
+ "maker": "calrec",
+ "model": "Surface-1",
+ "name": "Calrec Surface-1",
+ "description": "Calrec Type R control surface (Surface One) for radio/broadcast mixing systems. Hardware mixing surface providing faders and soft controls; connects to the Type R core over Ethernet (typically PoE). The surface itself does not provide audio I/O.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

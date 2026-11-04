@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-box-corporation/avs-cbl-rs232",
+ "manufacturer": "Black Box Corporation",
+ "maker": "black-box-corporation",
+ "model": "AVS-CBL-RS232",
+ "name": "Black Box Corporation AVS-CBL-RS232",
+ "description": "RS-232 DB9 to Phoenix adapter cable, 1.35 m length. Provides a serial RS-232 connection from a DB9 to a 3-pin pluggable Phoenix terminal block for device control.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-232 DB9",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "PHOENIX RS-232",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

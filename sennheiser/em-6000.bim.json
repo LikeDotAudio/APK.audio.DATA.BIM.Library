@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/em-6000",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "EM-6000",
+ "name": "Sennheiser EM 6000 Digital Dual Receiver",
+ "description": "2-channel digital rack receiver with Dante audio networking and 244 MHz switching bandwidth.",
+ "category": "Other",
+ "class": "Sennheiser EM 6000 Digital Dual Receiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR / Dante RJ45",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/em-6000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "sennheiser",
+    "rf-gear",
+    "rack-receiver"
+   ],
+   "form_factor": "rack_receiver",
+   "release_year": 2020
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

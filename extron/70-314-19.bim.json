@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-314-19",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-314-19",
+ "name": "Extron 70-314-19",
+ "description": "Extron double-space MAAP insert featuring one RJ-45 female Neutrik EtherCon front jack terminated to rear 110-type punchdown, Category 5e rated.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45 (Neutrik EtherCon) CAT 5E",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PUNCHDOWN 110 CAT 5E",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "110 Punch-down",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

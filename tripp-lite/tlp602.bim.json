@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/tlp602",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "TLP602",
+ "name": "Tripp Lite TLP602",
+ "description": "Protect It! surge protector power strip with 6 outlets and 2-ft cord.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

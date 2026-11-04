@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/tlm-170",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "TLM 170",
+ "name": "Neumann TLM 170",
+ "description": "Neumann first transformerless (TLM) microphone. It offered a much more transparent, uncolored sound with high SPL handling. Interchangeable Parts: Fully integrated; later R models introduced the ability to change polar patterns remotely by varying the phantom power voltage.",
+ "category": "Microphones",
+ "class": "Transformerless Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.62,
+  "depth_mm": 152,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.neumann.com/en-en/products/microphones/TLM-170"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid",
+    "Omnidirectional",
+    "Figure-8",
+    "Hypercardioid",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "neumann",
+    "tlm",
+    "transformerless",
+    "tlm170",
+    "fet100",
+    "5-patterns"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1983,
+   "impedance_ohm": 50,
+   "max_spl_db": 140,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lauten-audio/fc-387-atlantis",
+ "manufacturer": "Lauten Audio",
+ "maker": "lauten-audio",
+ "model": "FC-387 Atlantis",
+ "name": "Lauten Audio FC-387 Atlantis",
+ "description": "The FC-387 Atlantis is a large-diaphragm, three-pattern, FET condenser microphone. The Atlantis is the product of a collaboration with engineer Fabrice Dupont, whose goal appears to have been to create a great microphone for loud female vocalists.\nThe R&D process yielded three different sonic “sweet spots,” according to designer Brian Loudenslager. Rather than select one of the three, he decided to provide all of them, making each selectable via a switch on the rear of the microphone body:\nA second switch on the microphone allows selection of any of three polar patterns: Cardioid, Omni, Figure-of-8.\nA third switch enables a feature that originated on the Lauten FC-357 Clarion: a 3-way gain control that offers both a -10dB pad and a +10dB Boost setting. The pad, implemented by adding a capacitor to the capsule, is useful for recording loud sources. The boost is useful for quiet sources where downstream preamps might not have enough clean gain to produce an adequate signal level, or to minimise the color imparted by the preamp.\nThe Atlantis uses the same 38mm edge-terminated dual-diaphragm capsule (described in company presentations as a “31.25mm capsule,” although this refers to the diaphragm diameter) as the LC-381 Oceanus. The material and thickness of the diaphragms has not been revealed.\nThe capsule is powered by an onboard DC-DC converter, allowing the mic to produce a stable polarization voltage even when the phantom power supply varies.\nThe mic’s output circuit is transformer-coupled. The Atlantis uses the same transformer as the Clarion.\nThe mic was announced at Winter NAMM, January 2012, and is expected to begin shipping in Q2-2012. Permalink: Lauten Audio Atlantis The mic was released in 2012. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (16 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: +10dB (Via Switch) Filter: Gentle (Via Switch) Filter: Neutral (Via Switch) Filter: Forward (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 31.25mm Capsule diameter: 38mm 200 Ohms (Low) Max SPL: 130 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 1020g (35.98oz) 239mm (9.41'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.02,
+  "depth_mm": 239
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01306/Lauten/Atlantis.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lauten/Atlantis"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "edge-terminated",
+    "condenser",
+    "tripolar",
+    "dual-voice"
+   ],
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2012,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/ps-ogx",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "PS-OGX",
+ "name": "Cobalt Digital PS-OGX",
+ "description": "Redundant hot-swappable AC power supply module for Cobalt Digital OGX openGear frames.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.cobaltdigital.com/products/ogx"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

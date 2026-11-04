@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/mpc4-201-b",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "MPC4-201-B",
+ "name": "Crestron MPC4-201-B",
+ "description": "4-Series Media Presentation Controller 201. Wall-mount control panel with integrated 4-Series control processor and backlit tactile buttons. Network-connected and PoE powered.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

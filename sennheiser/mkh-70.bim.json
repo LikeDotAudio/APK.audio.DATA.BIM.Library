@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mkh-70",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKH 70",
+ "name": "Sennheiser Electronics Corporation MKH 70",
+ "description": "The MKH 70 is a lightweight long shotgun microphone. The mic uses Sennheiser’s RF Condenser technology, which gives it very high sensitivity with low self-noise, as well as resistance to environmental conditions such as humidity.\nThe mic has 3 switches on the body: a -10dB pad, a low-frequency roll-off, and high-frequency emphasis. The latter is a high shelf compensation for treble loss with distant miking.\nThe MKH 70 is the only long-shotgun in the X0 line, and is similar to the newer MKH 8070 . The 8070 has an extended frequency response, and is modular. The Sennheiser Electronics Corporation MKH 70 is also known as: MKH70. Specifications Pickup Patterns Pads & Filters CHART Shotgun\n                                             (50 mV/Pa; 50 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: low roll-off (Via Switch) Filter: high emphasis (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 132 dB Self-noise: 5.0 dB(A) Weight Length Max Diameter Interface(s) 180g (6.35oz) 410mm (16.14'') 25mm (0.98'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.18,
+  "depth_mm": 410,
+  "width_mm": 25
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01393/Sennheiser/MKH-70.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKH-70"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "transformerless",
+    "end-address",
+    "condenser",
+    "shotgun",
+    "rf-condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

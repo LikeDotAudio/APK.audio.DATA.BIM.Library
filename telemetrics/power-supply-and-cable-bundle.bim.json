@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telemetrics/power-supply-and-cable-bundle",
+ "manufacturer": "Telemetrics",
+ "maker": "telemetrics",
+ "model": "POWER SUPPLY AND CABLE BUNDLE",
+ "name": "Telemetrics POWER SUPPLY AND CABLE BUNDLE",
+ "description": "Accessory kit comprising a power supply and cable bundle for Telemetrics camera robotics systems.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

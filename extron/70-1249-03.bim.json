@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1249-03",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1249-03",
+ "name": "Extron 70-1249-03",
+ "description": "Extron AAP modular adapter plate, white finish, featuring two USB pathways: one USB Type A female to USB Type B female feed-through and one USB Type A female to USB Type B female on a 10-inch pigtail.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USBA-1 (FEEDTHRU)",
+    "USBA-2 (PIGTAIL)"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB B",
+   "block": "I/O Panel Rear",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USBB-1 (FEEDTHRU)",
+    "USBB-2 (PIGTAIL 10\")"
+   ],
+   "face": "rear"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

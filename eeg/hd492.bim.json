@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "eeg/hd492",
+ "manufacturer": "EEG",
+ "maker": "eeg",
+ "model": "HD492",
+ "name": "EEG HD492",
+ "description": "iCap Caption Encoder Pro for Live Broadcasting; embeds CEA-608/708 closed captions into SDI video and connects to iCap network for live captioning.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HD-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HD-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

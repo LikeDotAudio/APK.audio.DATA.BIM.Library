@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdx-620c-sp",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDX-620C-SP",
+ "name": "Middle Atlantic PDX-620C-SP",
+ "description": "20A 6-outlet compact power distribution unit with Middle Atlantic Series Protection surge technology.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "POWER IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-20P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/870",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "870",
+ "name": "MXL 870",
+ "description": "The MXL 870 is a large-diaphragm condenser billed as an all-purpose “utility” microphone.\nIt combines familiar MXL elements: the surface-mount transformerless circuit found in the V250 and 910 (and presumably the 2006 and V63M) with the 32mm K67 capsule found in the V63M and 2006 and numerous other models.\nIt is a good candidate for modification; see the options in the sidebar.\nIn the sample we tested, the capsule’s front diaphragm was polarized at 50VDC. The mic is a good mod candidate, with replacement capsule options and also a replacement circuit option; see the sidebar listing.\nThe mic ships with an elastic shockmount in a cardboard box. Spare elastics for the shockmount are included. Permalink: MXL 870 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (15 mV/Pa; 30 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 335g (11.82oz) 170mm (6.69'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.335,
+  "depth_mm": 170
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01717/MXL/870.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/870"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

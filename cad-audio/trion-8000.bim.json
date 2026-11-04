@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/trion-8000",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "Trion 8000",
+ "name": "CAD Audio Trion 8000",
+ "description": "The Trion 8000 is a large-diaphragm tube condenser microphone with 3-way pattern switch. The circuit uses a pentode tube and an output  transformer.\nA switch on the body (not on the power supply, as in some tube condensers) allows selection of omni, cardioid, or figure-of-8 pickup patterns.\nThe dual-diaphragm capsule is a 35.1mm (O.D.) K67 type, with dual backplates. The diaphragm diameter is 28.6mm. Based on what we know of the factory that manufactures this capsule, we would assume that the membrane material is 6 microns thick. The capsule is suspended via three plastic/rubber U-shaped brackets that attach via screws to the backplate of the capsule. These brackets do not attach to the microphone chassis, and can therefore move around if the microphone is jostled.\nThere is no low cut or pad feature on this microphone.\nThe circuit is a Class A design, with relatively high self-noise of 21dBA. The output is transformer-coupled.\nOur internal lab test of the mic reveals that the circuit is essentially linear; it drops off gradually below 1kHz to -1dB @ 25Hz, but otherwise flat to 20kHz.\nThe dual gold-sputtered diaphragms measure over an inch in diameter. The actual size of the capsule has been reported at 1.12'' (28mm) by StudioAuditions, 1.2'' (30mm) by PAR, and at 1.25'' (32mm) by Front End Audio and by mic modder Dave Thomas.\nShips in a metal case with spider shockmount and 115V/230V switchable power supply. CAD provides a 2 year warranty.\nWeighs 2lbs, 13.5oz with shockmount — this is a heavy microphone.\nThe CAD Audio Trion 8000 is also known as: Trion8000, 8000. The mic was released in 2006. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28.6mm Capsule diameter: 35.1mm n/a Max SPL: 143 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 830g (29.28oz) 233mm (9.17'') 65mm (2.56'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.83,
+  "depth_mm": 233,
+  "width_mm": 65
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00485/CAD/Trion-8000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/Trion-8000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "transformer-coupled",
+    "6j1",
+    "condenser",
+    "pentode",
+    "bottle",
+    "ef95",
+    "6ak5"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 143.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/kpu-power-supply",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "KPU-Power Supply",
+ "name": "AJA KPU-Power Supply",
+ "description": "Redundant external power supply accessory for AJA Ki Pro Ultra family, providing DC power redundancy.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.bhphotovideo.com/c/product/1294878-REG/aja_kpu_power_supply_redundant_external.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

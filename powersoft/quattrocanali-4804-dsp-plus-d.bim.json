@@ -1,0 +1,111 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "powersoft/quattrocanali-4804-dsp-plus-d",
+ "manufacturer": "Powersoft",
+ "maker": "powersoft",
+ "model": "Quattrocanali 4804 DSP+D",
+ "name": "Quattrocanali 4804 DSP+D",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "Analog Inputs 1 & 2",
+   "terminal": "ANALOG_IN_1_2",
+   "side": "input",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Inputs 3 & 4",
+   "terminal": "ANALOG_IN_3_4",
+   "side": "input",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Dante / AES67 2-In",
+   "terminal": "DANTE_AES67",
+   "side": "input",
+   "connector": "RJ45",
+   "signal": "Dante / AES67",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Speaker Output 1 (1200W)",
+   "terminal": "SPK_OUT_1",
+   "side": "output",
+   "connector": "Speakon",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Speaker Output 2 (1200W)",
+   "terminal": "SPK_OUT_2",
+   "side": "output",
+   "connector": "Speakon",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Speaker Output 3 (1200W)",
+   "terminal": "SPK_OUT_3",
+   "side": "output",
+   "connector": "Speakon",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Speaker Output 4 (1200W)",
+   "terminal": "SPK_OUT_4",
+   "side": "output",
+   "connector": "Speakon",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "RS485 / ArmoníaPlus Net",
+   "terminal": "RS485_CTRL",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "RS-232 / 422",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Fault Alarm / Standby GPIO",
+   "terminal": "GPIO_ALARM",
+   "side": "connection",
+   "connector": "Terminal-Block",
+   "signal": "GPIO",
+   "count": 1,
+   "domain": "control"
+  },
+  {
+   "group": "PowerCON TRUE1 20A AC",
+   "terminal": "POWERCON_AC",
+   "side": "input",
+   "connector": "PowerCon",
+   "signal": "AC Mains 120/240V",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy"
+ ]
+}

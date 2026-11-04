@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-491-15",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-491-15",
+ "name": "Extron 70-491-15",
+ "description": "Single-space Extron AAP module featuring two RJ-45 female jacks on the front and corresponding punchdown terminations on the rear for Cat 6 cabling.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "RJ45-1",
+    "RJ45-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "PUNCH DOWN CAT 6",
+   "block": "Punchdown",
+   "side": "output",
+   "connector": "110 Punch-down",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "PD-1",
+    "PD-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

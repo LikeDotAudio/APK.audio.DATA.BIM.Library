@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/m-200",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "M 200",
+ "name": "Microtech Gefell M 200",
+ "description": "Gefell’s M200 is a small-diaphragm, cardioid-pattern condenser microphone. It consists of the SMS 2000 preamp body with the detachable M20 cardioid capsule. Available separately are hypercardioid and omnidirectional capsules. The Cardioid capsule contains a half-inch (~13mm) gold-plated diaphragm in a ceramic housing. (The housing diameter is about 18mm.) The preamp circuit utilizes Gefell’s low-noise, transformerless design. Two onboard switches provide access to a -10dB preattenuation pad and a high-pass filter. The M200 mic ships in a padded wooden case in either of two finishes: Available separately: mic clips, suspension mounts, foam windscreens, pop filters, etc. The Microtech Gefell M 200 is also known as: M200. Specifications Compatible Capsules Microtech Gefell M20 13mm Cardioid capsule Sensitivity: 13 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.13,
+  "depth_mm": 166,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00621/Microtech-Gefell/M-200.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/M-200"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "end-address",
+    "hpf",
+    "ceramic"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

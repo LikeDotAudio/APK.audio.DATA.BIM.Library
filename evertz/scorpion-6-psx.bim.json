@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/scorpion-6-psx",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "SCORPION-6-PSX",
+ "name": "Evertz SCORPION-6-PSX",
+ "description": "External Power Supply for SCORPION-6",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.evertz.com/products/SCORPION-6-PSX"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

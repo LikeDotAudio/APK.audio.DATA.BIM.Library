@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mke-44-p",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKE 44-P",
+ "name": "Sennheiser Electronics Corporation MKE 44-P",
+ "description": "The MKE 44-P is an XY stereo microphone, with two electret capsules and a 5-pin output connector. Designed for field and location use, it can be powered by phantom power (12V) or a single AA battery.\nThe two small-diaphragm back-electret condenser capsules are mounted in a fixed 90° array; the assembly is spring mounted to suppress handling noise.\nThe mic’s response is roughly flat from 300Hz–5000Hz. Below 300Hz, the response rolls off smoothly but steeply to a -3dB point at 150Hz (-6dB at 100Hz).\nDespite the mic’s natural LF rolloff, a 3-position switch can be used to enable further attention below 150Hz or 250Hz.\nThe mic can be phantom or battery powered (1x1.5V AA). The mic terminates with 5-pin XLR-M. A 5-pin female to 2x 3-pin Male XLR adapter is included. The Sennheiser Electronics Corporation MKE 44-P is also known as: MKE44P. The mic was released in 2007. Specifications Pickup Patterns Pads & Filters CHART X/Y Stereo\n                                             (6.3 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 250 Ohms (Low) Self-noise: 25.0 dB(A) Weight Length Max Diameter Interface(s) 125g (4.41oz) 190mm (7.48'') 24mm (0.94'') 5-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (1 x 1.5V AA) Phantom voltage: 12 - 48v",
+ "category": "Microphones",
+ "class": "X/Y Stereo Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.125,
+  "depth_mm": 190,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01531/Sennheiser/MKE-44-P.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKE-44-P"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "electret",
+    "stereo",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "xy-stereo",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "release_year": 2007,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dpa-microphones/4099-core",
+ "manufacturer": "DPA Microphones",
+ "maker": "dpa-microphones",
+ "model": "4099 CORE",
+ "name": "DPA 4099 CORE",
+ "description": "CORE by DPA technology miniature condenser microphone for acoustic instruments, guitar, brass, and strings.",
+ "category": "Microphones",
+ "class": "Instrument Clip Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.027,
+  "depth_mm": 45,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "MicroDot / XLR Adapter",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/DPA/4099 CORE"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "condenser",
+    "supercardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2018,
+   "impedance_ohm": 100,
+   "max_spl_db": 142,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

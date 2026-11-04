@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/sm-2",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "SM 2",
+ "name": "Neumann SM 2",
+ "description": "The world first stereo microphone. It placed two small-diaphragm condenser capsules in a single housing, with the upper capsule capable of rotating to achieve various stereo recording techniques. Interchangeable Parts: Used distinct miniature capsules designed specifically for the SM line, not cross-compatible with standard large-diaphragm heads.",
+ "category": "Microphones",
+ "class": "Stereo Small Diaphragm Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 200,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Proprietary multi-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.neumann.com/en-en/products/microphones/SM-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Stereo",
+    "Omnidirectional",
+    "Cardioid",
+    "Figure-8"
+   ],
+   "tags": [
+    "neumann",
+    "tube",
+    "sm2",
+    "stereo",
+    "rotating-capsule",
+    "vintage"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": true,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 1956,
+   "impedance_ohm": 200,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

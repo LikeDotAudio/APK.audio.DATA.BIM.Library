@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shuaiyin/syt-3000",
+ "manufacturer": "ShuaiYin",
+ "maker": "shuaiyin",
+ "model": "SYT-3000",
+ "name": "ShuaiYin SYT-3000",
+ "description": "The SYT-3000 is a large-diaphragm tube mic. A pattern-selection switch on the front of the mic body offers cardioid, omni, and figure-of-8 pickup patterns. Two switches on the rear of the mic provide an attenuation pad and HPF.\nInternal shockmounting is claimed to make an external shockmount unnecessary; the SYT-3000 ships with a yoke mount. The ShuaiYin SYT-3000 is also known as: SYT3000. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Pad: Pad (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 148 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00542/ShuaiYin/SYT-3000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ShuaiYin/SYT-3000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "6j1",
+    "yoke-mount",
+    "hpf",
+    "bottle"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

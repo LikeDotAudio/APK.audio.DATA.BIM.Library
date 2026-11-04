@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dpa-microphones/d-facto",
+ "manufacturer": "DPA Microphones",
+ "maker": "dpa-microphones",
+ "model": "d:facto",
+ "name": "DPA d:facto",
+ "description": "DPA d:facto is a handheld pre-polarized handheld condenser for live vocal use. d:facto launched at Prolight + Sound 2012, and is scheduled to begin shipping in May 2012.\nThe mic uses a 19mm electret capsule.\nLike most electret condensers, the d:facto has relatively high self-noise of 19–21dBA. At its intended working distance, on moderate to loud sources including vocals, this noise floor is unlikely to be problematic.\nAlthough the mic’s frequency response and polar graphs have not been published as of this writing, DPA describes the mic’s response thusly:\nPermalink: DPA d:facto The mic was released in 2012. Specifications Pickup Patterns Pads & Filters Supercardioid\n                                             (5 mV/Pa; 90 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 19mm 100 Ohms (Low) Max SPL: 139 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 245g (8.64oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.245
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01399/DPA/d:facto.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/DPA/d:facto"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "max_spl_db": 139.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

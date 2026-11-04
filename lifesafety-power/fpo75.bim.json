@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lifesafety-power/fpo75",
+ "manufacturer": "LifeSafety Power",
+ "maker": "lifesafety-power",
+ "model": "FPO75",
+ "name": "LifeSafety Power FPO75",
+ "description": "75W power supply/charger board only; field-selectable 6A @ 12VDC or 3A @ 24VDC output.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "L",
+    "N",
+    "G"
+   ]
+  },
+  {
+   "group": "DC OUTPUT 12/24V",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "DC+",
+    "DC-"
+   ]
+  },
+  {
+   "group": "BATTERY",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "BAT+",
+    "BAT-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

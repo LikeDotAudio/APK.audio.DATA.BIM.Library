@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "gri/ts-40",
+ "manufacturer": "GRI",
+ "maker": "gri",
+ "model": "TS-40",
+ "name": "GRI TS-40",
+ "description": "Tamper plunger switch, SPDT contact form, sold in a 10-pack for security enclosure tamper detection.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SPDT",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "COM",
+    "NO",
+    "NC"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

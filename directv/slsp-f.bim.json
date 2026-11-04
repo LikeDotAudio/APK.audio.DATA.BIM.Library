@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directv/slsp-f",
+ "manufacturer": "DirecTV",
+ "maker": "directv",
+ "model": "SLSP-F",
+ "name": "DirecTV SLSP-F",
+ "description": "DirecTV Slim Line satellite dish antenna assembly for Ka/Ku band reception. Typical installation uses an LNB with F-type coax output feeding a receiver or multiswitch.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LNB OUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "GROUND LUG",
+   "block": "Ground",
+   "side": "input",
+   "connector": "Spade",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

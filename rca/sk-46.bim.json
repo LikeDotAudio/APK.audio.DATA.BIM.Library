@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rca/sk-46",
+ "manufacturer": "RCA",
+ "maker": "rca",
+ "model": "SK-46",
+ "name": "RCA SK-46 Program Velocity Ribbon Microphone",
+ "description": "The RCA SK-46 was a lightweight, budget-friendly program velocity ribbon microphone intended for announce booths, public address, and home studios.",
+ "category": "Microphones",
+ "class": "Compact Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 140,
+  "width_mm": 120
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Attached Cable / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/RCA/SK-46"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "ribbon",
+    "vintage",
+    "figure-8",
+    "broadcast",
+    "studio",
+    "rca"
+   ],
+   "form_factor": "Yoke Mount Studio",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1950,
+   "impedance_ohm": 150,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

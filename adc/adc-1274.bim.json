@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adc/adc-1274",
+ "manufacturer": "ADC",
+ "maker": "adc",
+ "model": "ADC-1274",
+ "name": "ADC ADC-1274",
+ "description": "24-point jack patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "ADC",
+   "type": "Jack",
+   "portCount": 24,
+   "portPitchMm": 9.91,
+   "labelWindowHeightMm": 9.65,
+   "stripWidthMm": 430.0,
+   "datumMm": 101.03,
+   "retaining": "direct_adhesive",
+   "index": 1274
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "coles-electroacoustics/4050",
+ "manufacturer": "Coles Electroacoustics",
+ "maker": "coles-electroacoustics",
+ "model": "4050",
+ "name": "Coles Electroacoustics 4050",
+ "description": "The Coles 4050 is a pair of bidirectional passive ribbon microphones based on the ribbon motor and transformer of the Coles 4040. This microphone includes an innovative two-sided magnetic mount that allows the two halves of the mic to be butted together for Blumlein use.\nThe circumference of the mount is calibrated to facilitate precise positioning.\nGiven two of these mounts, the two halves of the microphone can be used separately, such as for a spaced pair.\nPermalink: Coles Electroacoustics 4050 Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (0.56 mV/Pa; 20 - 20,000 Hz) Blumlein\n                                             (0.56 mV/Pa; 20 - 20,000 Hz) Ribbon Construction Impedance SPL/Noise 300 Ohms (Low) Max SPL: 125 dB Weight Length Max Diameter Interface(s) 362g (12.77oz) 102mm (4.02'') 50mm (1.97'') 3-pin XLR male (2) Power Specifications",
+ "category": "Microphones",
+ "class": "Multi-Pattern Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.362,
+  "depth_mm": 102,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01166/Coles/4050.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Coles/4050"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional",
+    "Blumlein"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "stereo",
+    "transformer-coupled",
+    "passive-ribbon",
+    "blumlein"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "max_spl_db": 125.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

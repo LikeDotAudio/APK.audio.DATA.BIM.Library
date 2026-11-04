@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "auvitran/axc-dante",
+ "manufacturer": "AuviTran",
+ "maker": "auvitran",
+ "model": "AxC-DANTE",
+ "name": "AuviTran AxC-DANTE",
+ "description": "64-I/O Dante audio expansion card for AuviTran AVBx7/AxC modular platforms. Provides 64x64 channels at 48 kHz (32x32 at 96 kHz) with Primary/Secondary redundant Dante network ports.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.auvitran.com/wp-content/uploads/2019/01/AxC-Dante-card.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.auvitran.com/products/axc-dante/"
+   },
+   {
+    "type": "AVBx7 User Manual",
+    "url": "https://www.auvitran.com/products/avbx7/"
+   }
+  ],
+  "product_page": "https://www.auvitran.com/products/axc-dante/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

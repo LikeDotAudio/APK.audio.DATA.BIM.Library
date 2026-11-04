@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neutrik/neu-0469",
+ "manufacturer": "Neutrik",
+ "maker": "neutrik",
+ "model": "NEU-0469",
+ "name": "Neutrik NEU-0469",
+ "description": "24-point jack patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Neutrik",
+   "type": "Jack",
+   "portCount": 24,
+   "portPitchMm": 12.7,
+   "labelWindowHeightMm": 8.64,
+   "stripWidthMm": 430.0,
+   "datumMm": 68.95,
+   "retaining": "direct_adhesive",
+   "index": 469
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

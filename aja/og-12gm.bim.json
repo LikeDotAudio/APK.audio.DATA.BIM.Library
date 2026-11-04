@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-12gm",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-12GM",
+ "name": "AJA OG-12GM",
+ "description": "openGear 12G-SDI to/from 3G-SDI Muxer/DeMuxer card with DashBoard support for control and monitoring.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI 1–4",
+   "block": "Video",
+   "side": "connection",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

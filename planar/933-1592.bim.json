@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/933-1592",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "933-1592",
+ "name": "Planar 933-1592",
+ "description": "Planar Smart Power Switch rated 110/220V 12A, 230V 10A for controlled mains switching of display/video wall power.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1705-03",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1705-03",
+ "name": "Extron 60-1705-03",
+ "description": "Extron eBUS Partition Sensor for control systems; detects movable wall/partition state and communicates status over the eBUS control bus.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "eBUS",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

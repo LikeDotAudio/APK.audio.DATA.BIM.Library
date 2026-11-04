@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/83402",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "83402",
+ "name": "Wheatstone 83402",
+ "description": "Audioarts DMX-8 Digital Audio Console includes 8-channel console surface and DMX Mix Engine, part of Wheatstone’s Audioarts line for broadcast mixing with WheatNet-IP integration.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SURFACE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "WHEATNET-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

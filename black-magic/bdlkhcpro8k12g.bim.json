@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkhcpro8k12g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKHCPRO8K12G",
+ "name": "Black Magic BDLKHCPRO8K12G",
+ "description": "PCIe capture/playback card with quad 12G‑SDI mini connectors supporting up to 8K DCI/ UHD/HD in 10‑bit YUV and 12‑bit RGB, HDR workflows, and multi-channel capture/playback.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G‑SDI IN/OUT",
+   "block": "Video",
+   "side": "connection",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "DeckLink Installation & Operation Manual",
+    "url": "https://documents.blackmagicdesign.com/DeckLink/Blackmagic_DeckLink_Manual.pdf"
+   },
+   {
+    "type": "Tech Specs (DeckLink family)",
+    "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1375648-REG/blackmagic_design_bdlkhcpro8k12g_decklink_8k_pro_capture.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

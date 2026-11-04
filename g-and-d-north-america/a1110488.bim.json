@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "g-and-d-north-america/a1110488",
+ "manufacturer": "G&D North America",
+ "maker": "g-and-d-north-america",
+ "model": "A1110488",
+ "name": "G&D North America A1110488",
+ "description": "G&D VisionXS-IP CPU transmitter with Type-C (USB-C) interface in Tubus/Tube housing. Ultra High Resolution KVM-over-IP CPU endpoint for connecting a host via USB-C.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TYPE-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

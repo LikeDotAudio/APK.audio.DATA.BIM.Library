@@ -1,0 +1,106 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7280cr2a-30-f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7280CR2A-30-F",
+ "name": "Arista DCS-7280CR2A-30-F",
+ "description": "Arista 7280R2A series 1RU data center Ethernet switch with 30x 100GbE QSFP ports, AlgoMatch ACLs, expandable memory, front-to-rear airflow, and dual AC power supplies.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QSFP100 PORTS",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 30,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+   ]
+  },
+  {
+   "group": "MANAGEMENT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-1",
+    "PSU-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R2_Datasheet.pdf"
+   },
+   {
+    "type": "Hardware Installation Guide",
+    "url": "https://www.arista.com/assets/data/pdf/Manuals/Hardware/7280_Hardware_Guide.pdf"
+   }
+  ],
+  "product_page": "https://www.arista.com/en/products/7280r-series"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

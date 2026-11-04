@@ -1,0 +1,76 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swtalgpi8",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWTALGPI8",
+ "name": "Black Magic SWTALGPI8",
+ "description": "GPI and Tally Interface providing 8 tally relay outputs and GPI inputs for integration with ATEM and third-party control systems.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "GPI INPUTS",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "GPI-1",
+    "GPI-2",
+    "GPI-3",
+    "GPI-4",
+    "GPI-5",
+    "GPI-6",
+    "GPI-7",
+    "GPI-8"
+   ]
+  },
+  {
+   "group": "TALLY RELAY OUTPUTS",
+   "block": "Tally",
+   "side": "output",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "TALLY-1",
+    "TALLY-2",
+    "TALLY-3",
+    "TALLY-4",
+    "TALLY-5",
+    "TALLY-6",
+    "TALLY-7",
+    "TALLY-8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "ATEM Switchers Manual (includes GPI & Tally Interface)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Switchers_Manual.pdf"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/gpiandtallyinterface"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

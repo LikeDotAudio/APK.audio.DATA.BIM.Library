@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bang-and-olufsen/bm3",
+ "manufacturer": "Bang & Olufsen",
+ "maker": "bang-and-olufsen",
+ "model": "BM3",
+ "name": "Bang & Olufsen BM3",
+ "description": "Classic Danish vintage ribbon microphone from the 1950s.",
+ "category": "Microphones",
+ "class": "Vintage Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://bang-olufsen.com/BM3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "ribbon",
+    "figure-8"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1954,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

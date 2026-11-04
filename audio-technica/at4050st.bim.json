@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at4050st",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT4050ST",
+ "name": "Audio-Technica AT4050ST",
+ "description": "The AT4050ST is a stereo version of the company’s multipattern FET LDC, the AT4050. It contains two dual-diaphragm capsules; the front-facing capsule is fixed for Cardioid pickup, while the side-facing capsule is fixed for Figure-8. The output of these two capsules is internally matrixed into three possible stereo formats:\nWe believe the capsules are identical to those in the AT4050: 2-micron, 21.4mm diameter, externally-polarized, large-diaphragm, center-terminated designs covered with a nickel-plated brass baffle. In other mics this functions as a resonator plate, often to enhance the mic’s HF response; we speculate that this baffle has a similar effect here.\nSwitches on the mic body enable an optional pad (10dB), low-frequency rolloff (-12dB/octave @ 80Hz), and control the stereo output as noted above.\nSensitivity and self-noise figures vary with output pattern:\nThe mic’s headbasket is described as an “open acoustical environment” designed to “minimize unwanted internal reflections.”\nThe mic ships with a low-profile elastic shockmount (Audio-Technica p/n AT8449), a “dust cover,” a 5-meter breakout cable (XLR-5F to 2xXLR-3M), and a padded vinyl case (p/n R1).\nThe AT4050 was first introduced at the AES-NYC show in the Fall of 2009.\nPermalink: Audio-Technica AT4050ST The mic was released in 2009. Specifications Frequency Response - Mid-Side Stereo Click Graph to Compare! Pickup Patterns Pads & Filters X/Y Stereo\n                                             (7.9 mV/Pa; 20 - 18,000 Hz) Mid-Side Stereo\n                                             (15.8 mV/Pa; 20 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/oct @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 21.4mm Diaphragm gauge: 2 microns 50 Ohms (Low) Max SPL: 159 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 517g (18.24oz) 193mm (7.60'') n/a 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.517,
+  "depth_mm": 193
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00944/Audio-Technica/AT4050ST.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT4050ST"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo",
+    "Mid-Side Stereo"
+   ],
+   "tags": [
+    "side-address",
+    "dual-diaphragm",
+    "stereo",
+    "externally-biased",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "dual-capsule",
+    "mid-side",
+    "surface-mount",
+    "40-series"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 2009,
+   "max_spl_db": 159.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

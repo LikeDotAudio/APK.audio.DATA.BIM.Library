@@ -1,0 +1,156 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apk-audio/premo-mark-ii",
+ "manufacturer": "APK.audio",
+ "maker": "apk-audio",
+ "model": "preMO Mark II",
+ "name": "Desk preMO Monitor Controller",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "Mic/Line 1 (Discrete)",
+   "terminal": "MIC_IN_1",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Mic/Line 2 (Discrete)",
+   "terminal": "MIC_IN_2",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Mic/Line 3 (Discrete)",
+   "terminal": "MIC_IN_3",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Mic/Line 4 (Discrete)",
+   "terminal": "MIC_IN_4",
+   "side": "input",
+   "connector": "XLR-F",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Monitor Source A L/R",
+   "terminal": "MON_SRC_A",
+   "side": "input",
+   "connector": "TRS",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Monitor Source B L/R",
+   "terminal": "MON_SRC_B",
+   "side": "input",
+   "connector": "TRS",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Main Speaker Left",
+   "terminal": "MON_MAIN_L",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Main Speaker Right",
+   "terminal": "MON_MAIN_R",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Alt Speaker Left",
+   "terminal": "MON_ALT_L",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Alt Speaker Right",
+   "terminal": "MON_ALT_R",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Headphone 1 (Front)",
+   "terminal": "HP_OUT_1",
+   "side": "output",
+   "connector": "TRS",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Headphone 2 (Front)",
+   "terminal": "HP_OUT_2",
+   "side": "output",
+   "connector": "TRS",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "USB 2.0 Audio 8x8",
+   "terminal": "USB_AUDIO",
+   "side": "connection",
+   "connector": "USB-C",
+   "signal": "USB 3.0 / C",
+   "count": 1,
+   "domain": "usb"
+  },
+  {
+   "group": "Talkback Remote Switch",
+   "terminal": "TALKBACK_SW",
+   "side": "input",
+   "connector": "TRS",
+   "signal": "GPIO",
+   "count": 1,
+   "domain": "control"
+  },
+  {
+   "group": "DC +24V Supply",
+   "terminal": "DC_PWR_IN",
+   "side": "input",
+   "connector": "PowerCon",
+   "signal": "DC Low Voltage",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy"
+ ]
+}

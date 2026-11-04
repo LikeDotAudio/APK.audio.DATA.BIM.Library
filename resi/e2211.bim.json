@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "resi/e2211",
+ "manufacturer": "Resi",
+ "maker": "resi",
+ "model": "E2211",
+ "name": "Resi E2211",
+ "description": "Enterprise Single-Channel or Dual-Channel Encoder, single 4k or dual 1080p. - (2) 10 bit 6G-SDI & (2) HDMI inputs, single-channel encoding up to 2160p30 or dual 1080p60.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "6G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-1",
+    "SDI-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

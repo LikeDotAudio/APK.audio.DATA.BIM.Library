@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pearl-microphone-laboratory/tl-66",
+ "manufacturer": "Pearl Microphone Laboratory",
+ "maker": "pearl-microphone-laboratory",
+ "model": "TL 66",
+ "name": "Pearl Microphone Laboratory TL 66",
+ "description": "The TL 66 is an electret condenser microphone with a fixed cardioid pattern.\nUnlike many of Pearl’s products, the TL 66 does not use the company’s trademark rectangular membrane. Rather, the mic uses an traditional round capsule obtained from a third party.\nAlthough some marketing material claims the TL66 is available in either Cardioid or Omni, as of 2010 the omni version is out of production.\nThe Pearl Microphone Laboratory TL 66 is also known as: TL66. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (12 mV/Pa; 80 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 500 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 115g (4.06oz) 116mm (4.57'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 30–48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.115,
+  "depth_mm": 116,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00947/Pearl/TL-66.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Pearl/TL-66"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

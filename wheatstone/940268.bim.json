@@ -1,0 +1,89 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/940268",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "940268",
+ "name": "Wheatstone 940268",
+ "description": "8-port managed Gigabit Ethernet Layer 2 switch with PoE and 2x 1G SFP uplinks; fanless. Wheatstone P/N 940268 references this Cisco Catalyst 1000 model.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "10/100/1000 PoE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "group": "SFP UPLINK",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP-1",
+    "SFP-2"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Cisco Catalyst 1000 Series Data Sheet",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-1000-series-switches/datasheet-c78-744153.html"
+   },
+   {
+    "type": "Hardware Installation Guide (Catalyst 1000)",
+    "url": "https://www.cisco.com/c/en/us/support/switches/catalyst-1000-series-switches/products-installation-guides-list.html"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.cisco.com/c/en/us/products/switches/catalyst-1000-series-switches/index.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/switches/catalyst-1000-series-switches/index.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

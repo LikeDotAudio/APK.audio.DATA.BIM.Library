@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "joemeek/jm27",
+ "manufacturer": "Joemeek",
+ "maker": "joemeek",
+ "model": "JM27",
+ "name": "Joemeek JM27",
+ "description": "The JM27 is a fixed-cardioid, transformer-coupled, true condenser FET microphone.\nIt was originally designed by Ted Fletcher and built under his supervision by Feilo , and released in 2001 as the “JOEMEEK MicroMic JM27.” The mic was subsequently re-released at the Summer 2004 NAMM show as a “Meekrophone,” after PMI (Joemeek’s US distributor) acquired the rights to the product line. The specs for the JM27 appear to be identical before and after the aquisition.\nThe green version of the mic was a PMI innovation — the originals were silver.\nOn the circuit design, Brent Casey of PMI Audio said , “The JM27 uses the 2SK170 configured as a common source amplifier which is capacitively coupled to a step down transformer on the output. The capsule is phantom polarized at around +46v.”\nNo pads or filters are available on the mic.\nAccording to Alan Hyatt of PMI, the JM27 is manufactured by Feilo, but is not a copy of lookalike SDC mics… despite having earlier stated that the JM27 is substantially the same as other Feilo-made SDCs such as the ADK SC-1 .\nThe body is made of brass and is available in “Joemeek” green or satin silver finishes. The mic carries a 1 year warranty.\nThe mic is also available as a stereo pair, shipped in a case with a stereo mounting bar and metal shockmounts; look for p/n JM27PAC. The Joemeek JM27 is also known as: JM-27, MicroMic. The mic was released in 2001. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 30 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 20mm 200 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 135g (4.76oz) 137mm (5.39'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.135,
+  "depth_mm": 137,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00517/Joemeek/JM27.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Joemeek/JM27"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "feilo",
+    "transformer-coupled",
+    "2sk170",
+    "condenser"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2001,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

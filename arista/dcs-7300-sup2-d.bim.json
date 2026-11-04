@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7300-sup2-d",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7300-SUP2-D",
+ "name": "Arista DCS-7300-SUP2-D",
+ "description": "Supervisor-2 module for Arista 7300 Series chassis, with SSD for local storage. Provides system control-plane, management, and console interfaces.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (7300 Series)",
+    "url": "https://www.arista.com/en/products/7300-series"
+   },
+   {
+    "type": "7300 Series Data Sheet",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/7300_Series_Datasheet.pdf"
+   },
+   {
+    "type": "7300 Series Hardware Installation Guide",
+    "url": "https://www.arista.com/assets/data/pdf/user-manuals/um-7300.pdf"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

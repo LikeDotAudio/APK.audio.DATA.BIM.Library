@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/hi5-12g-r-st",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "HI5-12G-R-ST",
+ "name": "AJA HI5-12G-R-ST",
+ "description": "12G-SDI to HDMI 2.0 converter with integrated ST singlemode fiber SDI receiver.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "STS-S",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "5-20 VDC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/hi5-12g"
+   },
+   {
+    "type": "Support/Manuals",
+    "url": "https://www.aja.com/support/mini-converters/hi5-12g"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/hi5-12g"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

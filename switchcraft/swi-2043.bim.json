@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "switchcraft/swi-2043",
+ "manufacturer": "Switchcraft",
+ "maker": "switchcraft",
+ "model": "SWI-2043",
+ "name": "Switchcraft SWI-2043",
+ "description": "32-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Switchcraft",
+   "type": "Termination Panel",
+   "portCount": 32,
+   "portPitchMm": 10.16,
+   "labelWindowHeightMm": 7.62,
+   "stripWidthMm": 430.0,
+   "datumMm": 57.52,
+   "retaining": "slide_in",
+   "index": 2043
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

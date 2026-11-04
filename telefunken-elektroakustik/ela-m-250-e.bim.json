@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telefunken-elektroakustik/ela-m-250-e",
+ "manufacturer": "Telefunken Elektroakustik",
+ "maker": "telefunken-elektroakustik",
+ "model": "Ela M 250 E",
+ "name": "Telefunken Elektroakustik Ela M 250 E",
+ "description": "The Telefunken Elektroakustik Ela M 250 E is a two-pattern tube condenser microphone, intended as a historically accurate reproduction of the AKG-built vintage mic of the same name. The 250E is one of many similar microphones from the ElaM 250/251 family. It differs from the more-expensive 251E in exactly one respect: the 250E provides Cardioid and Omni patterns, whereas the 251E also provides Figure-of-8. (See the reference table below to distinguish the other mics from this series.) Pattern switching is effected by a control built into the microphone body, below the headbasket. The 250E and 251E use Telefunken Elektroakustik’s reproduction of the AKG CK-12 capsule, a dual-backplate, dual-diaphragm, edge-terminated design with 25mm Mylar diaphragms. (See the ElaM 251E profile for further discussion.) Note that the photo at right shows the 251E’s 3-way pattern switch; the circuit and capsule match the 250E. The 250E uses the same Haufe 14:1 transformer, and the same JAN-spec GE 6072a tube as the 251E. Telefunken Elektroakustik manufactures numerous variations of the ElaM 250/251 microphone, including European and “Export” versions: The ElaM 250E ships with a wooden storage case for the mic, a historically-accurate power supply and cable, and a locking suitcase. From September 2010 through the end of 2011, Telefunken is offering a commemorative 50-year anniversary edition of the ElaM 250E (as well as other ElaM models). The 250E anniversary edition includes 50th Anniversary logo stitching on the leather case, and a spare 6072a tube. Permalink: Telefunken Elektroakustik ElaM-250E Specifications Pickup Patterns Pads & Filters Omnidirectional                                              (12 mV/Pa; 20 - 20,000 Hz) Cardioid                                              (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 138 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 567g (20.00oz) 216mm (8.50'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.567,
+  "depth_mm": 216,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01020/Telefunken-USA/ElaM-250E.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Telefunken-USA/ElaM-250E"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "6072",
+    "ck12",
+    "condenser",
+    "haufe"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

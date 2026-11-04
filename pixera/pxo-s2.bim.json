@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pixera/pxo-s2",
+ "manufacturer": "Pixera",
+ "maker": "pixera",
+ "model": "PXO-S2",
+ "name": "Pixera PXO-S2",
+ "description": "Framelock and Genlock option for PIXERA servers, providing house sync (genlock) and multi-GPU framelock connectivity.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GENLOCK IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "GENLOCK OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "FRAME LOCK",
+   "block": "Sync",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "FRAMELOCK-1",
+    "FRAMELOCK-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/s125",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "S125",
+ "name": "Superlux S125",
+ "description": "The Superlux S125 is a handheld vocal microphone with a true condenser capsule.\nThe shockmounted cardioid capsule uses a 1/2-inch diaphragm.\nThe mic body is die-cast with steel grille. A triple layer wind screen (with no foam) prevents wind noise and reduces popping. Two switches on the microphone’s body enable optional pad (-10dB) and HPF (150Hz).\nFrequency response is flat from 150Hz to 3kHz, with two presence peaks above.\nPermalink: Superlux S125 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (5.6 mV/Pa; 20 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF: -18dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 12.5mm 50 Ohms (Low) Max SPL: 148 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 350g (12.35oz) 177mm (6.97'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.35,
+  "depth_mm": 177
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01473/Superlux/S125.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/S125"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

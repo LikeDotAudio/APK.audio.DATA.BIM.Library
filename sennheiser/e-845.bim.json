@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-845",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 845",
+ "name": "Sennheiser Electronics Corporation e 845",
+ "description": "The Sennheiser e845 is a supercardioid dynamic mic for stage vocal use.\nLike all the stage vocal mics in the evolution series, the e845 has a metal body, shockmounted capsule, and integrated humbucking coil to reduce EMI/RFI.\nThe published frequency chart shows a gently rising response from 100Hz–2kHZ, with a +4dB presence boost centered at 4500Hz. However, as this was measured at 1m, and stage vocal applications require much closer miking distances, it is likely the low-frequency response is much fuller than indicated by the graph.\nThe mic’s polar pattern is nominally supercardioid, with the nuls widening toward omni at low frequencies, and the high-frequency response being very frequency dependent.\nTwo models of the e845 are available:\nThe e800 series vocal microphones can be distinguished as follows:\nAccording to Sennheiser, all these microphones share a basic moving-coil cartridge design, but differ in the size and shape of their diaphragms, the coil windings, damping elements, and resonators. The Sennheiser Electronics Corporation e 845 is also known as: evolution 845, e845. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (1.8 mV/Pa; 40 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 350 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 330g (11.64oz) 185mm (7.28'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.33,
+  "depth_mm": 185,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01334/Sennheiser/e-845.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/e-845"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "evolution",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/sfp-fiber-12g-43",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "SFP-FIBER-12G-43",
+ "name": "Ross Video SFP-FIBER-12G-43",
+ "description": "SFP Tx/Rx optical transceiver for 12G-SDI over single-mode fiber, CWDM 1430 nm channel, standard sensitivity receiver.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G SDI FIBER OUT (1430nm CWDM)",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12G SDI FIBER IN (1430nm CWDM)",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

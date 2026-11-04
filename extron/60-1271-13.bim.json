@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1271-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1271-13",
+ "name": "Extron 60-1271-13",
+ "description": "HDMI twisted pair receiver for Extron DTP systems. Receives HDMI over shielded twisted pair up to 230 feet (70 m) for 1080p and up to 130 feet (40 m) for 4K signals; HDCP-compliant.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DTP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtphdmi4k230rx"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtphdmi4k230rx"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/md-0-4-c5e-150",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "MD-0-4-C5E-150",
+ "name": "Whirlwind MD-0-4-C5E-150",
+ "description": "Medusa stage box to fan snake with 4 Cat5e EtherCon lines, 150 ft length, constructed with Whirlwind WCAT5E4 cable and Snakeskin jacket.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CAT5e (BOX END)",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "BOX-1",
+    "BOX-2",
+    "BOX-3",
+    "BOX-4"
+   ]
+  },
+  {
+   "group": "CAT5e (FAN END)",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "FAN-1",
+    "FAN-2",
+    "FAN-3",
+    "FAN-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

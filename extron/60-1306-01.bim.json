@@ -1,0 +1,114 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1306-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1306-01",
+ "name": "Extron 60-1306-01",
+ "description": "H.264 streaming media player and decoder with HDMI and RGB/YPbPr video outputs, balanced/unbalanced and S/PDIF audio outputs, LAN/PoE, and RS-232 control.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "TX",
+    "RX",
+    "G"
+   ]
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "RGB/YPbPr",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "S/PDIF",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "SPDIF",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 5,
+   "labels": [
+    "L+",
+    "L-",
+    "R+",
+    "R-",
+    "G"
+   ]
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "12V +",
+    "12V -"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/smd202"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/brochure/smd202_ds.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/userman/smd202_ug.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/smd202"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

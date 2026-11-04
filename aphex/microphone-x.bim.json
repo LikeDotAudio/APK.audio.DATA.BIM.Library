@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aphex/microphone-x",
+ "manufacturer": "Aphex",
+ "maker": "aphex",
+ "model": "Microphone X",
+ "name": "Aphex Microphone X",
+ "description": "The Aphex Microphone X is a 24-bit USB condenser with onboard analog processing controls.\nThree separate analog audio processors are provided:\nThe compressor is controlled with a simple on/off button. No adjustment of frequency or amount is provided.\nThe two tone-shaping circuits have independent level controls; both are simplified versions of the circuitry in Aphex’ popular Exciter device, a stereo analog processor. Whereas the rackmount and 500-series Exciter have 3 controls for each channel of Aural Exciter (Drive, Frequency, Amount) and Big Bottom (Frequency, Harmonics, Amount), in the Microphone X there is a single rotary control for the level of each circuit.\nThe Aural Exciter and Big Bottom circuits are not simply analog EQ devices, but rather manipulate harmonic content to enhance selected frequencies without changing gain. The Big Bottom circuit has been described as using frequency-dependent parallel compression.\nA rotary control on the front of the microphone sets the output level of the analog preamp feeding the ADC. Nonetheless, the effective sensitivity of the Microphone X is low for a condenser mic, and surprisingly low for a voice microphone, at 4.5mV/Pa. For recording voice, most users will need to turn the analog gain control to its highest level.\nA second rotary control sets the volume of the onboard headphone amp. This amp is based on the same chip architecture as is found in the Aphex Headpod 4 (a 4-way headphone amplifier), and is described as being “extremely loud and extremely clear.”\nNote that the Microphone X does not provide zero-latency monitoring, but only plays back the audio from the host DAW. Therefore, monitoring of the Microphone X input signal must be done through the DAW, the same way a session using analog microphones would work.\nThe ADC operates at up to 24 bit, 96 kHz, unlike the vast majority of USB microphones.\nThe Microphone X ships with a USB cable, a desktop stand, and two DAW applications (Reaper and Harrison Mixbus). The mic was announced at winter NAMM 2013. Permalink: Aphex Microphone-X The mic was released in 2013. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (4.5 mV/Pa; 20 - 20,000 Hz) Filter: Optical Compressor (Via Switch) Filter: Aural Exciter (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 120 dB Weight Length Max Diameter Interface(s) n/a 171mm (6.73'') 50mm (1.97'') USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 171,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01608/Aphex/Microphone-X.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Aphex/Microphone-X"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "condenser",
+    "24-bit",
+    "96-khz"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2013,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

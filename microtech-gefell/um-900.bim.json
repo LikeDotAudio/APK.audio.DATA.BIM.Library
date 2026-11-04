@@ -1,0 +1,70 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/um-900",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "UM 900",
+ "name": "Microtech Gefell UM 900",
+ "description": "The UM 900 is a phantom-powered multipattern tube condenser mic, with five switchable pickup patterns, a high-pass filter and onboard pad. This was the world’s first phantom-powered tube microphone. The mic’s unusual lollipop-style design is intended to reduce unwanted sound reflections from the body toward the mic capsule. The dual large-diaphragm capsule is Gefell’s M7 design, employing PVC (plastic) membranes. The tube is either a DL651 or DL67 . Both are subminiature tubes (B5A base) first released in the 1950s. The UM900 has, in addition to the -10dB pad, an unusual +4dB mode, which disables the pattern-selection switch (perhaps the amplifier circuitry cannot drive both diaphragms in this mode?) and raises the sensitivity of the front capsule to 40 mV/Pa. The mic is available in a variety of colors and configurations. Finishes include dark bronze, satin nickel, and a 24k gold anniversary edition. All ship in a wooden storage case with either no clip, a yoke mount, or a suspension mount. The Microtech Gefell UM 900 is also known as: UM900. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Frequency Response - Wide Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional                                              (25 mV/Pa; 40 - 18,000 Hz) Cardioid                                              (25 mV/Pa; 40 - 18,000 Hz) Hypercardioid                                              (25 mV/Pa; 40 - 18,000 Hz) Bidirectional                                              (25 mV/Pa; 40 - 18,000 Hz) Wide Cardioid                                              (25 mV/Pa; 40 - 18,000 Hz) Pad: 0dB (flat) (Via Switch) Pad: -10dB (Via Switch) Pad: +4dB (Via Switch) Filter: HPF: -10dB @ 70Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 30mm 30 Ohms (Low) Max SPL: 140 dB Weight Length Max Diameter Interface(s) 900g (31.75oz) 200mm (7.87'') 75mm (2.95'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.9,
+  "depth_mm": 200,
+  "width_mm": 75
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00617/Microtech-Gefell/UM-900.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/UM-900"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "hpf",
+    "m7",
+    "pvc",
+    "dl651",
+    "dl67"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

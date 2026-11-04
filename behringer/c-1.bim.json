@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "behringer/c-1",
+ "manufacturer": "Behringer",
+ "maker": "behringer",
+ "model": "C-1",
+ "name": "Behringer C-1",
+ "description": "The Behringer C-1 is a side-address, transformerless condenser.\nThe capsule is a small-diameter cardioid electret, mounted behind a perforated plastic plate that influences the polar pattern. The capsule’s housing has an outside diameter of 17.2mm; the diaphragm diameter is presumably 10-14mm.\nBehringer’s claim that this microphone is a “Professional, large-diaphragm condenser microphone for unsurpassed audio quality” is therefore at least partially untrue.\nThe circuit is built of a mixture of leaded (through-hole) and surface-mount components. The JFET is a Fairchild J202 (TO92 package); the capsule connects to the JFET gate through a 470pF ceramic disc capacitor.\nIn a signal-injection test, the circuit exhibits linear performance from 20Hz–2kHz, then a broad boost, +1dB @ 10kHz, +2dB @ 20kHz. Distortion performance is typical of transformerless condensers.\nThe C1 is made with a die cast metal body, and is distinguished by a red LED +48V indicator.\nThe mic ships with plastic hardmount and plastic foam-lined case. Permalink: Behringer C-1 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (22.4 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 14mm 100 Ohms (Low) Max SPL: 136 dB Weight Length Max Diameter Interface(s) 450g (15.87oz) 169mm (6.65'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 36–42v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 169,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01217/Behringer/C-1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Behringer/C-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 136.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

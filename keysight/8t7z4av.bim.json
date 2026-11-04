@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8t7z4av",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8T7Z4AV",
+ "name": "Keysight 8T7Z4AV",
+ "description": "HP Z4 Rack G5 Workstation base unit configured to order (RCTO) with dual 675W redundant power supplies.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-1",
+    "PSU-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

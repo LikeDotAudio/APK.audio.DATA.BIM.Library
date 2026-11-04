@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/mps-200",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "MPS-200",
+ "name": "Tektronix MPS-200",
+ "description": "PRISM SDI and IP waveform monitor base unit; 3RU half-rack short-depth chassis with integrated touchscreen. Supports SDI and SMPTE ST 2110 media analysis, PTP timing, and advanced test/measurement for broadcast/video workflows.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "mount": "rack",
+  "height_mm": 133.35
+ },
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "MANAGEMENT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "IP I/O",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP-A",
+    "SFP-B"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

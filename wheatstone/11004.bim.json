@@ -1,0 +1,109 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11004",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11004",
+ "name": "Wheatstone 11004",
+ "description": "Standalone WheatNet-IP BLADE router with 8 mono microphone inputs and 4 stereo analog outputs (8 mono). Includes internal audio clip player and internal DSP audio processing channel. Audio I/O interfaces via DB25 or RJ-45 connections; dual RJ45 WheatNet-IP network ports.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WheatNet-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "MIC/LINE IN (DB25)",
+   "block": "Preamp/Line",
+   "side": "input",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "MIC/LINE IN (RJ-45)",
+   "block": "Preamp/Line",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "MIC-1",
+    "MIC-2",
+    "MIC-3",
+    "MIC-4",
+    "MIC-5",
+    "MIC-6",
+    "MIC-7",
+    "MIC-8"
+   ]
+  },
+  {
+   "group": "ANALOG OUTPUTS (DB25)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "ANALOG OUTPUTS (RJ-45)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "AN-OUT-1",
+    "AN-OUT-2",
+    "AN-OUT-3",
+    "AN-OUT-4",
+    "AN-OUT-5",
+    "AN-OUT-6",
+    "AN-OUT-7",
+    "AN-OUT-8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

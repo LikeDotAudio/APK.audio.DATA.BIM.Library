@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/dm-nax-aud-usb",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "DM-NAX-AUD-USB",
+ "name": "Crestron DM-NAX-AUD-USB",
+ "description": "DM NAX Audio‑over‑IP converter with USB‑C audio input and output. Bridges USB audio from a computer or mobile device to a DM NAX AoIP network.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB‑C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AUDIO OVER IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

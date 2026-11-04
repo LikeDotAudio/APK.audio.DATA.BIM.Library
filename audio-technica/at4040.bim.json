@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at4040",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT4040",
+ "name": "Audio-Technica AT4040",
+ "description": "The AT4040 is a FET condenser microphone with a fixed cardioid pickup pattern and a low-noise, transformerless output circuit.\nThe capsule is an edge-terminated design, with a 2-micron diaphragm. It is mounted within an “acoustically open” headbasket to minimize sound-muddying reflections. Although it is described in some literature as a “large diaphragm” capsule, its active diaphragm area measures only 20.4mm in diameter, falling short of the traditional 25mm cutoff for the “large” classification.\nThe mic’s amplifier circuit is constructed with surface-mount components; according to Electronic Musician, it was the first Audio-Technica microphone to use surface-mount rather than through-hole construction.\nThe Audio-Technica AT4040 is also known as: 4040. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (25.1 mV/Pa; 20-20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 20.4mm Diaphragm gauge: 2 microns 100 Ohms (Low) Max SPL: 145 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) n/a 170mm (6.69'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 170,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00017/Audio-Technica/AT4040.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT4040"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "externally-biased",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "surface-mount",
+    "40-series"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

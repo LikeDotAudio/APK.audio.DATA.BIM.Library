@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1473-23",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1473-23",
+ "name": "Extron 60-1473-23",
+ "description": "Twisted Pair Extender for USB Peripherals — Decorator-style wallplate remote (receiver) for Extron USB Extender Plus systems.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LINK",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

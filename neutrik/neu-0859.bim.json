@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neutrik/neu-0859",
+ "manufacturer": "Neutrik",
+ "maker": "neutrik",
+ "model": "NEU-0859",
+ "name": "Neutrik NEU-0859",
+ "description": "32-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Neutrik",
+   "type": "Jack",
+   "portCount": 32,
+   "portPitchMm": 14.48,
+   "labelWindowHeightMm": 9.65,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.24,
+   "retaining": "direct_adhesive",
+   "index": 859
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

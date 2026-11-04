@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-100-24",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-100-24",
+ "name": "Extron 70-100-24",
+ "description": "Extron Architectural Adapter Plate (AAP), double-space, with two shielded RJ-45 female-to-female barrel couplers for Cat 5e pass-through.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45 F-F (Shielded)",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "RJ45-1",
+    "RJ45-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

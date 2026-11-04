@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "micw/n201",
+ "manufacturer": "MicW",
+ "maker": "micw",
+ "model": "n201",
+ "name": "MicW n201",
+ "description": "The MicW n201 is a small-diaphragm omnidirectional condenser microphone. It uses a 1/2'' (12.7mm) nickel diaphragm, housed within a capsule that can be detached from the microphone body. The n201 head amplifier (body) is identical to the e216; only the capsules differ. Both microphones are half-inch omnis. The capsules are significantly different in composition and construction, and offer different performance specifications. Note, however, that MicW does not sell capsules individually, so it is not possible to upgrade to the n201 from the e216 simply by purchasing the n201 capsule. According to MicW, the n201 nickel capsule is an electret design. It is pre-polarized, rather than being polarized by the amplifier electronics. The n201 has a flat frequency response to 4kHz, with a gentle +2dB peak centered at 10kHz. MicW manufactures a variety of attachments for N-series microphones: Additional accessories are made specifically for the n201. The N201 is also available in matched pairs, which are guaranteed to sensitivity match within 0.5 dB and phase match within 5º. Permalink: MicW n201 Specifications Pickup Patterns Pads & Filters CHART Omnidirectional                                              (40 mV/Pa; 20 - 20,000Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 12.7mm 75 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 120g (4.23oz) 155mm (6.10'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.12,
+  "depth_mm": 155
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01272/Mic-W/n201.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mic-W/n201"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "detachable-capsule",
+    "end-address",
+    "condenser",
+    "nickel-diaphragm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

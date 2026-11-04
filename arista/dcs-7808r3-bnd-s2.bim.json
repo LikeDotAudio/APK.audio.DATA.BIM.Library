@@ -1,0 +1,89 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7808r3-bnd-s2",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7808R3-BND-S2",
+ "name": "Arista DCS-7808R3-BND-S2",
+ "description": "Arista 7808R3 chassis bundle including 7808 chassis, eight 3kW AC power supplies, six FM-R3 fan modules, and two 7800-Sup supervisor modules.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MGMT",
+   "block": "Card",
+   "card": "7800-Sup",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Card",
+   "card": "7800-Sup",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Card",
+   "card": "7800-Sup",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MGMT",
+   "block": "Card",
+   "card": "7800-Sup",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Card",
+   "card": "7800-Sup",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Card",
+   "card": "7800-Sup",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "PS-1",
+    "PS-2",
+    "PS-3",
+    "PS-4",
+    "PS-5",
+    "PS-6",
+    "PS-7",
+    "PS-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

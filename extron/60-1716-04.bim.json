@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1716-04",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1716-04",
+ "name": "Extron 60-1716-04",
+ "description": "Extron configured 8x8 multimode fiber optic matrix switcher.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Video",
+   "side": "input",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

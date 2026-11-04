@@ -1,0 +1,82 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1957-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1957-11",
+ "name": "Extron 60-1957-11",
+ "description": "Extron multimode fiber optic 4K/60 transmitter for HDMI video with embedded audio and control pass-through.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "HDMI INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI LOOP THRU",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "FIBER OPTIC OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LCM4D",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

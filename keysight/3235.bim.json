@@ -1,0 +1,81 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/3235",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "3235",
+ "name": "Agilent 3235 / 3235A",
+ "description": "Modular instrument chassis — what it has on the front is whichever cards are in it",
+ "category": "Infrastructure",
+ "class": "Chassis",
+ "symbol": "🗄️",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 5,
+  "mount": "rack",
+  "height_mm": 222.25
+ },
+ "ports": [
+  {
+   "group": "VXI BACKPLANE",
+   "terminal": "VXI BACKPLANE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "VXIbus P1/P2",
+   "signal": "the backplane every installed card hangs off",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB into the mainframe",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC C13",
+   "signal": "what the chassis and every card in it draw from the wall",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/20240616/hp-3235-switch-test-unit/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2024/06/Pasted-3.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKc19MV01xdDRtLWM"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKSm5XcDJCTVdNMGc"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcElementAssembly",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "os-bim"
+ ],
+ "note": "3235 mainframe manual — declared, not measured. The slot count and the card panels are NOT stated here: what a slot exposes is the card's, and no card has been declared yet."
+}

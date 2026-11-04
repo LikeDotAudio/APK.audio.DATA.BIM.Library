@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/md-441-u",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MD 441-U",
+ "name": "Sennheiser MD 441-U",
+ "description": "Classic supercardioid dynamic microphone with condenser-like transient response.",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Studio Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/MD-441-U"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "supercardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1971,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

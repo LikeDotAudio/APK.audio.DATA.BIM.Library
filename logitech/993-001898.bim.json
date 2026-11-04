@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "logitech/993-001898",
+ "manufacturer": "Logitech",
+ "maker": "logitech",
+ "model": "993-001898",
+ "name": "Logitech 993-001898",
+ "description": "Logitech AC power adapter used to power the Logitech Rally Camera.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

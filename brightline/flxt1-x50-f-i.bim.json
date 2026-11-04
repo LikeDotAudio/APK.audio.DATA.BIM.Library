@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brightline/flxt1-x50-f-i",
+ "manufacturer": "Brightline",
+ "maker": "brightline",
+ "model": "FLXT1-X50-F-I",
+ "name": "Brightline FLXT1-X50-F-I",
+ "description": "LED Flex-T 1 Module, Rotate Fix, DALI dimming, 5000K CCT, 80 CRI, Flood optic, 6\" x 2' housing.",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 152.4,
+  "depth_mm": 609.6
+ },
+ "ports": [
+  {
+   "group": "DALI CONTROL",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "DALI-1",
+    "DALI-2"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "LINE",
+    "NEUTRAL",
+    "GROUND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

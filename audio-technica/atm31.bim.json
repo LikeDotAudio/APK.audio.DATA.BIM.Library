@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/atm31",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "ATM31",
+ "name": "Audio-Technica ATM31",
+ "description": "The ATM31 is a vocal condenser microphone with a fixed-charge electret capsule. It requires the use of a 1.5V “AA” battery, which fits into the 21mm shaft of the microphone body (where it would reportedly last for several thousand hours of usage).\nThe electret capsule is a small-diaphragm design with a 4-micron, low-mass diaphragm.\nThe mic body houses the amplifier circuit, the aforementioned AA/UM3 battery compartment, a power switch, and, according to the circuit diagram, a very small transformer that steps the mic’s output impedance down from 2000 to 600Ω.\nAccording to the owner’s manual, this head amplifier can be used with other electret-capsule heads, although no specific models are named. Permalink: Audio-Technica ATM31 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (1.7 mV/Pa; 60 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 4 microns 600 Ohms (Low) Max SPL: 125 dB Weight Length Max Diameter Interface(s) 185g (6.53oz) 204mm (8.03'') n/a 3-pin XLR male (1) Power Specifications Has battery compartment (1.5V AA/UM3)",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.185,
+  "depth_mm": 204
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01274/Audio-Technica/ATM31.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/ATM31"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "condenser",
+    "battery-power",
+    "aa"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 125.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

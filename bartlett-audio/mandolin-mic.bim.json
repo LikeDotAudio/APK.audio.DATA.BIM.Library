@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bartlett-audio/mandolin-mic",
+ "manufacturer": "Bartlett Audio",
+ "maker": "bartlett-audio",
+ "model": "Mandolin Mic",
+ "name": "Bartlett Audio Mandolin Mic",
+ "description": "The Bartlett Audio Mandolin Mic is an omnidirectional miniature condenser mic designed to reproduce the natural sound of mandolin-family instruments while allowing the player freedom of motion in a performance setting. The mic is mounted outside the f-hole (or oval-hole) with a felt-covered clip.\nThe Mandolin Mic has a permanently attached 8-foot cable terminating in an XLR connector. It can be plugged into an instrument amp or mixer. It requires phantom power.\nFor higher volume band situations, Bartlett also makes the Mandolin Mic-LB, which provides greater volume before feedback. Permalink: Bartlett Audio Mandolin-Mic Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (12.5 mV/Pa; 150-15,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 5.77mm 200 Ohms (Low) Max SPL: 134 dB Weight Length Max Diameter Interface(s) 79g (2.79oz) 13mm (0.51'') 8mm (0.31'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.079,
+  "depth_mm": 13,
+  "width_mm": 8
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01834/bartlett/Mandolin-Mic.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/bartlett/Mandolin-Mic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "condenser",
+    "clip-mount"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

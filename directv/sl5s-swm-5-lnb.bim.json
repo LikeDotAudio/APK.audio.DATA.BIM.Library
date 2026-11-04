@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directv/sl5s-swm-5-lnb",
+ "manufacturer": "DirecTV",
+ "maker": "directv",
+ "model": "SL5S SWM 5 LNB",
+ "name": "DirecTV SL5S SWM 5 LNB",
+ "description": "DirecTV Slimline 5-satellite SWM LNB with integrated Single Wire Multiswitch. Receives 99°(Ka), 101°(Ku), 103°(Ka), 110°(Ku), and 119°(Ku) orbital slots and outputs a single coax feed supporting up to 8 tuners (with required 21V power inserter).",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SWM",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Slimline Dish Installation Manual",
+    "url": "https://www.manualslib.com/manual/676149/Directv-Slimline.html"
+   }
+  ],
+  "product_page": "https://www.weaknees.com/directv-slimline-swm-lnb.php"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

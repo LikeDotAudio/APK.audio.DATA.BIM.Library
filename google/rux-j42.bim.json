@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "google/rux-j42",
+ "manufacturer": "Google",
+ "maker": "google",
+ "model": "RUX-J42",
+ "name": "Chromecast Audio Receiver",
+ "category": "Computing",
+ "class": "Media Player",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WiFi 802.11ac (2.4/5GHz)",
+   "terminal": "WIFI_CAST",
+   "side": "input",
+   "connector": "Blank",
+   "signal": "RF Coax",
+   "count": 1,
+   "domain": "rf"
+  },
+  {
+   "group": "3.5mm Stereo Analog Out",
+   "terminal": "AUDIO_ANALOG",
+   "side": "output",
+   "connector": "TRS",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Mini-TOSLINK 24/96 Digital",
+   "terminal": "AUDIO_OPTICAL",
+   "side": "output",
+   "connector": "OpticalCON",
+   "signal": "AES3",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Micro-USB 5V 1A DC",
+   "terminal": "USB_5V_PWR",
+   "side": "input",
+   "connector": "USB-C",
+   "signal": "DC Low Voltage",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy"
+ ]
+}

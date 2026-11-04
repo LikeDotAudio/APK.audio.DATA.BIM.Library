@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sabrent/ax-tpcs",
+ "manufacturer": "Sabrent",
+ "maker": "sabrent",
+ "model": "AX-TPCS",
+ "name": "Sabrent AX-TPCS",
+ "description": "60W (12A) 10-Port Desktop Smart USB Charging Station with auto-detect for optimal charging per port.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB CHARGING PORTS",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 10,
+   "labels": [
+    "USB-1",
+    "USB-2",
+    "USB-3",
+    "USB-4",
+    "USB-5",
+    "USB-6",
+    "USB-7",
+    "USB-8",
+    "USB-9",
+    "USB-10"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC INPUT 100–240V~ 50/60Hz",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.sabrent.com/product/AX-TPCS/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

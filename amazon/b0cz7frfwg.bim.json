@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amazon/b0cz7frfwg",
+ "manufacturer": "Amazon",
+ "maker": "amazon",
+ "model": "B0CZ7FRFWG",
+ "name": "Amazon B0CZ7FRFWG",
+ "description": "40W mountable under-desk power strip with 5 AC outlets, 2 USB-C, 2 USB-A, flat 5-15P plug, 1200J surge protection, and 10 ft extension cord. USB-C up to 20W fast charging.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-C-1",
+    "USB-C-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB-A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC PLUG",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 5,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.amazon.com/dp/B0CZ7FRFWG"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

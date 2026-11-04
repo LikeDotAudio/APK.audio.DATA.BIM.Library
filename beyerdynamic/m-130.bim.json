@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "beyerdynamic/m-130",
+ "manufacturer": "Beyerdynamic",
+ "maker": "beyerdynamic",
+ "model": "M 130",
+ "name": "beyerdynamic M 130",
+ "description": "The M 130 is a passive ribbon microphone. It provides an uncolored sound with evenly matched response from the front and back of the capsule — making it useful as the “side” channel in Mid-Side applications.\n(Beyerdynamic’s M160 is the directional counterpart to the M130, and a great choice for the “mid” mic in this scenario.)\nThe dual ribbons in the M130 are back-to-front, rather than side-to-side as in some Chinese dual-ribbon mics. This was done to increase the mic’s output level (still a modest 1.0 mV/Pa). The two ribbons are mounted 0.5mm apart.\nThe ribbon corrugation pattern is somewhat unusual, in that the ribbon is creased longitudinally for most of the length of the ribbon, and corrugated horizontally only near the ends. This makes the ribbon somewhat rigid as compared to the ribbon element in other microphones. The pictured ribbon is from an M500, but the corrugation pattern in the M130 is identical.\nThe ribbons in the M 130 and M160 measure 0.056'' in width, and approximately 0.6'' in length.\nWe have discovered a nontrivial discrepancy between the official, published frequency-response graph for this microphone and the hardcopy included with a production sample. The published graph shows a flat response (±1dB) from 100Hz–7kHz, with smooth rolloffs above and below. The chart for a sample microphone shows a +4dB boost from 100–150Hz and a somewhat choppier midrange. The graph included within this profile is from the production sample. The beyerdynamic M 130 is also known as: M130. Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (1.0 mV/Pa; 40 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise Aluminum ribbon 200 Ohms (Low) Weight Length Max Diameter Interface(s) 160g (5.64oz) 128mm (5.04'') 37mm (1.46'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.16,
+  "depth_mm": 128,
+  "width_mm": 37
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00624/beyerdynamic/M-130.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/beyerdynamic/M-130"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "ribbon",
+    "transformer-coupled",
+    "dual-ribbon",
+    "end-address",
+    "passive-ribbon"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

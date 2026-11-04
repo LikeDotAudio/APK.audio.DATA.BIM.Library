@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "switchcraft/swi-0573",
+ "manufacturer": "Switchcraft",
+ "maker": "switchcraft",
+ "model": "SWI-0573",
+ "name": "Switchcraft SWI-0573",
+ "description": "12-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Switchcraft",
+   "type": "Termination Panel",
+   "portCount": 12,
+   "portPitchMm": 14.48,
+   "labelWindowHeightMm": 9.65,
+   "stripWidthMm": 430.0,
+   "datumMm": 135.36,
+   "retaining": "snap_in",
+   "index": 573
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

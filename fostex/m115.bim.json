@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/m115",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "M115",
+ "name": "Fostex M115",
+ "description": "Dynamic gooseneck microphone designed for PA, talkback, and broadcast mixing consoles.",
+ "category": "Microphones",
+ "class": "Gooseneck Dynamic PA Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.15,
+  "depth_mm": 300,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/M115"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "fostex",
+    "dynamic",
+    "cardioid",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1986,
+   "impedance_ohm": 500,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/adx5d",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "ADX5D",
+ "name": "Shure Axient Digital ADX5D Dual-Channel Wireless Receiver",
+ "description": "Dual-channel slot-in wireless receiver engineered for location sound bag and camera slot-in applications.",
+ "category": "Audio",
+ "class": "Shure Axient Digital ADX5D Dual-Channel Wireless Receiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "TA3M / DB15 / DB25",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.shure.com/en-US/products/receivers/adx5d"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "shure",
+    "rf-gear",
+    "portable-slot-receiver"
+   ],
+   "form_factor": "portable_slot_receiver",
+   "release_year": 2021
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

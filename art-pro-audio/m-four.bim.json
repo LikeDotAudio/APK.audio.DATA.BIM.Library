@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "art-pro-audio/m-four",
+ "manufacturer": "Art Pro Audio",
+ "maker": "art-pro-audio",
+ "model": "M-Four",
+ "name": "ART Pro Audio M-Four",
+ "description": "The M-Four is ART’s flagship microphone. It is a multipattern bottle-style mic with a large-diameter capsule and a tube preamplifier.\nThe condenser capsule is a 34mm, dual-diaphragm design. The diaphragm diameter is likely 27-28mm.\nTwo switches on the microphone body provide access to a -10dB pad and a high-pass filter (the slope and crossover points of which have not been published).\nThe microphone’s amplifier circuit is built around a 12AX7 tube. It is powered by an external power supply, which is a dual-voltage design. A switch on the power supply enables selection of 9 pickup patterns.\nThe mic’s shockmount appears to have been modeled after the Brauner shockmount. A metal C-clamp mounts to the mic body from behind, and is suspended within a larger C-clamp by elastic bands. This deign grips the mic from the sides and rear, allowing closer positioning of the mic’s face to the sound source.\nThe M-Four ships in a padded wooden storage box, a dual-voltage power supply, shockmount, and an aluminum flight case.\nThe mic was introduced at the Summer NAMM show, 2009, and is scheduled for release in August. Permalink: ART Pro Audio M-Four The mic was released in 2009. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 34mm 200 Ohms (Low) Max SPL: 134 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00880/ART/M-Four.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ART/M-Four"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "12ax7",
+    "condenser",
+    "bottle"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 134.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

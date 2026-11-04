@@ -1,0 +1,72 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-954-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-954-02",
+ "name": "Extron 60-954-02",
+ "description": "Four input USB 2.0 switcher with peripheral emulation. Allows four host devices to share up to four USB peripherals with keyboard/mouse emulation for seamless switching.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Usb",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "USB HUB PORTS",
+   "block": "Usb",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "PORT 1",
+    "PORT 2",
+    "PORT 3",
+    "PORT 4"
+   ]
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "REMOTE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/sw4usbplus"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

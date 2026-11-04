@@ -1,0 +1,83 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convmof12g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVMOF12G",
+ "name": "Black Magic CONVMOF12G",
+ "description": "Bidirectional 12G-SDI to optical fiber converter that simultaneously converts SDI to optical and optical to SDI. Supports SD, HD, 3G, 6G and 12G‑SDI formats up to 2160p60.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Blackmagic Mini Converters Manual (PDF)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicMiniConvertersManual.pdf"
+   },
+   {
+    "type": "Product Family Page",
+    "url": "https://www.blackmagicdesign.com/products/miniconverters"
+   },
+   {
+    "type": "Tech Specs (Mini Converters)",
+    "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1300989-REG/blackmagic_design_convmoof12g_mini_converter_optical_fiber_12g.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

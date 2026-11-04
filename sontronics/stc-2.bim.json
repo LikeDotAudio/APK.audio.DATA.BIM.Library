@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sontronics/stc-2",
+ "manufacturer": "Sontronics",
+ "maker": "sontronics",
+ "model": "STC-2",
+ "name": "Sontronics STC-2",
+ "description": "The STC-2 is a large-diaphragm cardioid condenser microphone from British company Sontronics. It was part of the company’s initial product line when it launched in 2005.\nThe STC-2 features two switches, one for a -10 dB pad, and the other for a high-pass filter at 75 Hz.\nThe mic’s capsule is a large-diaphragm model, presumably a 32mm K67-style capsule with a one-inch diaphragm.\nA schematic posted to GroupDIY (see sidebar link) reveals that the mic has no DC oscillator; the capsule is reportedly polarized at about 36VDC, which is low for a large-diaphragm condenser. This helps to explain the mic’s high noise floor of 18dBA.\nThe mic’s frequency response graph shows a prominent HF boost (+6dB) at 8 kHz, and a rolloff of the higher frequencies.\nThe STC-2 ships in a padded aluminum flightcase, and includes a traditional “spider” shockmount with extra elastic bands.  It is available in either silver or black finish. The Sontronics STC-2 is also known as: STC2, STC 2. The mic was released in 2005. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 20 Hz - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 75 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 200 Ohms (Low) Max SPL: 125 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00985/Sontronics/STC-2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sontronics/STC-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "barco/r9004785bto",
+ "manufacturer": "Barco",
+ "maker": "barco",
+ "model": "R9004785BTO",
+ "name": "Barco R9004785BTO",
+ "description": "EM 4K Tri-Combo input board for Barco projectors. Provides multiple 4K-capable video input interfaces on a modular card.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  },
+  {
+   "group": "DISPLAYPORT IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-1",
+    "SDI-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

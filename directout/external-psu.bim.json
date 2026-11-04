@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/external-psu",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "External PSU",
+ "name": "DirectOut External PSU",
+ "description": "Redundant Power Supply for EXBOX products.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

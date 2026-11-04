@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "gras-sound-and-vibration/46ae",
+ "manufacturer": "GRAS Sound & Vibration",
+ "maker": "gras-sound-and-vibration",
+ "model": "46AE",
+ "name": "GRAS Sound & Vibration 46AE",
+ "description": "Industry standard 1/2 inch free-field measurement microphone set for high-precision acoustic testing and compliance.",
+ "category": "Microphones",
+ "class": "1/2 inch CCP Free-field Precision Measurement Microphone Set",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.045,
+  "depth_mm": 90,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "BNC / SMB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.grasacoustics.com/46AE"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "measurement",
+    "acoustic",
+    "precision",
+    "calibration"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "impedance_ohm": 50,
+   "max_spl_db": 138,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

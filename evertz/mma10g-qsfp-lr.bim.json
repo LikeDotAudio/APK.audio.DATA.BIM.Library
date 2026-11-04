@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/mma10g-qsfp-lr",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "MMA10G-QSFP-LR",
+ "name": "Evertz MMA10G-QSFP-LR",
+ "description": "MMA10G QSFP module singlemode (1310 nm) for Evertz MMA-10G platform.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QSFP LR 1310 nm",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

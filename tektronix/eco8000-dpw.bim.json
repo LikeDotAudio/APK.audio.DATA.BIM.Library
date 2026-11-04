@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/eco8000-dpw",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "ECO8000 DPW",
+ "name": "Tektronix ECO8000 DPW",
+ "description": "Automatic changeover unit for master sync/clock reference systems with Dual Power (DPW) option enabling a second hot‑swappable redundant power supply.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-PRI",
+    "AC-SEC"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

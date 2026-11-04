@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8331ap",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8331AP",
+ "name": "Genelec 8331AP",
+ "description": "Genelec 8331A 'The Ones' compact 3-way SAM studio monitor, Producer finish. Coaxial MDC driver with 3.5\" MF (36 W) and 0.75\" HF (36 W), with dual concealed LF drivers (2 x 72 W). Balanced analog XLR input, AES/EBU digital input and thru, and dual RJ45 GLM control network. Active, powered monitor.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GLM NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "GLM-1",
+    "GLM-2"
+   ]
+  },
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL IN AES/EBU",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL THRU",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.genelec.com/8331",
+  "manuals": [
+   {
+    "type": "Product Page (8331A)",
+    "url": "https://www.genelec.com/8331a"
+   },
+   {
+    "type": "Producer Finish Overview",
+    "url": "https://www.genelec.com/producer-finish"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

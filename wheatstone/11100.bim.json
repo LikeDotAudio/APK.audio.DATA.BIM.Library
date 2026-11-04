@@ -1,0 +1,92 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11100",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11100",
+ "name": "Wheatstone 11100",
+ "description": "BLADE 4 Analog Input/Output Blade for WheatNet-IP. Provides 8 analog inputs and 8 analog outputs with 12 Universal GPIO ports. Supports optional licensable codecs and clip players.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WheatNet-IP NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NET-1",
+    "NET-2"
+   ]
+  },
+  {
+   "group": "ANALOG INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "ANALOG OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "UNIVERSAL GPIO",
+   "block": "Gpio",
+   "side": "connection",
+   "domain": "control",
+   "count": 12,
+   "labels": [
+    "GPIO-1",
+    "GPIO-2",
+    "GPIO-3",
+    "GPIO-4",
+    "GPIO-5",
+    "GPIO-6",
+    "GPIO-7",
+    "GPIO-8",
+    "GPIO-9",
+    "GPIO-10",
+    "GPIO-11",
+    "GPIO-12"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

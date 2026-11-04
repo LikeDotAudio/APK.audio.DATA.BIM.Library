@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-aa-4",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-AA-4",
+ "name": "Nemal PANEL-AA-4",
+ "description": "1RU rack I/O panel with 2 XLR female and 14 RJ45 feedthrough connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "XLRF",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "XLRF-1",
+    "XLRF-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "RJ45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 14,
+   "labels": [
+    "RJ45-1",
+    "RJ45-2",
+    "RJ45-3",
+    "RJ45-4",
+    "RJ45-5",
+    "RJ45-6",
+    "RJ45-7",
+    "RJ45-8",
+    "RJ45-9",
+    "RJ45-10",
+    "RJ45-11",
+    "RJ45-12",
+    "RJ45-13",
+    "RJ45-14"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

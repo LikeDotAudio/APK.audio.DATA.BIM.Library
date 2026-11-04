@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telemetrics/rccp-m-plus-bundle",
+ "manufacturer": "Telemetrics",
+ "maker": "telemetrics",
+ "model": "RCCP-M PLUS BUNDLE",
+ "name": "Telemetrics RCCP-M PLUS BUNDLE",
+ "description": "Telemetrics modular robotic camera control panel bundle consisting of RCCP-M control panel and RCCP-MJ joystick module with PLUS software license for advanced camera robotics and PTZ control.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

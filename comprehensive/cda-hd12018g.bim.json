@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comprehensive/cda-hd12018g",
+ "manufacturer": "Comprehensive",
+ "maker": "comprehensive",
+ "model": "CDA-HD12018G",
+ "name": "Comprehensive CDA-HD12018G",
+ "description": "1x2 HDMI 2.0 (18Gbps) UHD 4K60 splitter with HDCP 2.2/1.4 and EDID management.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "DC 5V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

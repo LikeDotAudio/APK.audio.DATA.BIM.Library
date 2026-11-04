@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telefunken-elektroakustik/u-47",
+ "manufacturer": "Telefunken Elektroakustik",
+ "maker": "telefunken-elektroakustik",
+ "model": "U-47",
+ "name": "Telefunken Elektroakustik U-47",
+ "description": "The Telefunken Elektroakustik U 47 is a recreation of the Neumann U 47. Both are dual-pattern, large-diaphragm tube condensers.\nThe capsule is a Thiersch M7, a center-terminated capsule whose diaphragm is glued to the backplate. Both Mylar and PVC-diaphragm M7 capsules are available.\nA switch on the mic body allows selection of two polar patterns: Cardioid and Omnidirectional. (The U48 offered Cardioid and Figure-of-8 patterns.)\nThe transformer is described as a BV8. Its origins are unknown.\nThe tube is a modern recreation of the Telefunken VF-14M, called the VF-14K. It is a plug-and-play replacement for the original, and can be used without circuit or socket modifications in a VF-14M microphone. According to Telefunken Elektroakustik, their VF-14K is made by retrofitting a NOS glass tube into the VF-14’s metal jacket, and matching the VF-14 pinout. A frequency-response graph comparing the VF-14K to a VF-14M in a vintage U47 shows less than 1.5dB of variation from 70Hz–24kHz; the VF-14K has slightly more LF output below 70Hz.\nHow does the Telefunken Elektroakustik U47 differ from the company’s U47M?\nWe see two differences:\nLike its vintage namesake, this U47 ships configured for 200Ω, but can be modified to operate at 50Ω.\nThe U47 ships in a padded wooden storage case with a vintage-style PSU, cables, and elastic shockmount in a locking suitcase. Permalink: Telefunken Elektroakustik U47 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 138 dB Self-noise: 24.0 dB(A) Weight Length Max Diameter Interface(s) 624g (22.01oz) 248mm (9.76'') 57mm (2.24'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.624,
+  "depth_mm": 248,
+  "width_mm": 57
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01073/Telefunken-USA/U47.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Telefunken-USA/U47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "m7",
+    "bv8",
+    "thiersch",
+    "vf14k"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

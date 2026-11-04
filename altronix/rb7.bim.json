@@ -1,0 +1,78 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "altronix/rb7",
+ "manufacturer": "Altronix",
+ "maker": "altronix",
+ "model": "RB7",
+ "name": "Altronix RB7",
+ "description": "Seven Output Relay Module providing seven SPDT (Form C) relay outputs with individual trigger inputs for security and access control applications.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TRIGGER INPUTS",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Terminal Block 8-pin",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "COM-"
+   ]
+  },
+  {
+   "group": "RELAY OUTPUTS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 21-pin",
+   "domain": "control",
+   "count": 21,
+   "labels": [
+    "R1-NC",
+    "R1-C",
+    "R1-NO",
+    "R2-NC",
+    "R2-C",
+    "R2-NO",
+    "R3-NC",
+    "R3-C",
+    "R3-NO",
+    "R4-NC",
+    "R4-C",
+    "R4-NO",
+    "R5-NC",
+    "R5-C",
+    "R5-NO",
+    "R6-NC",
+    "R6-C",
+    "R6-NO",
+    "R7-NC",
+    "R7-C",
+    "R7-NO"
+   ]
+  },
+  {
+   "group": "POWER INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "V+",
+    "V-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

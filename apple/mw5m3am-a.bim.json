@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mw5m3am-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MW5M3AM/A",
+ "name": "Apple MW5M3AM/A",
+ "description": "Apple USB-C Digital AV Multiport Adapter with USB-C (PD pass-through), USB-A, and HDMI ports. Supports up to 4K60 (HDMI 2.0), HDR, and HDCP 2.2 on compatible hosts.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C (to host)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

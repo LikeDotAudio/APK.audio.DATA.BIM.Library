@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vuwall/vw-applicationserver-1",
+ "manufacturer": "Vuwall",
+ "maker": "vuwall",
+ "model": "VW-ApplicationServer-1",
+ "name": "Vuwall VW-ApplicationServer-1",
+ "description": "Appliance for Streaming, Sharing, Controlling, and Visualizing Websites (Dual NIC)",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NIC",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NIC-1",
+    "NIC-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/st4000spexi",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "ST4000SPEXI",
+ "name": "Startech ST4000SPEXI",
+ "description": "4-Port Gigabit Ethernet Network Card - PCI Express, Intel I350 NIC",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10/100/1000 ETHERNET",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

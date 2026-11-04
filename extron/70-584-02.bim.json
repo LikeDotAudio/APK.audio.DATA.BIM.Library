@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-584-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-584-02",
+ "name": "Extron 70-584-02",
+ "description": "Double-space AAP module with two US Edison (NEMA 5-15R) AC outlets and attached power cable; black finish. Designed for Extron AAP mounting frames and plates.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "US AC OUTLET",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "POWER CABLE",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

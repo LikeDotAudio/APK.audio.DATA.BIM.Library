@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canon/cj18ex76bkases",
+ "manufacturer": "Canon",
+ "maker": "canon",
+ "model": "CJ18EX76BKASES",
+ "name": "Canon CJ18EX76BKASES",
+ "description": "Canon 4K UHDgc 2/3-inch zoom lens with digital drive, without 2x extender. 18x zoom (7.6–137 mm).",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12-PIN LENS CABLE",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "HR12P",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "REMOTE",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "HR20S",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

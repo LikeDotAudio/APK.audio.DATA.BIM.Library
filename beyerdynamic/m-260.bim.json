@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "beyerdynamic/m-260",
+ "manufacturer": "Beyerdynamic",
+ "maker": "beyerdynamic",
+ "model": "M 260",
+ "name": "beyerdynamic M 260",
+ "description": "The M 260 is a hypercardioid ribbon microphone.\nThe current production version, called the “M 260.80,” has a reduced low-end frequency response; the “.80” suffix denotes a fixed high-pass filter at 80Hz, implemented within the mic’s output transformer. This filter is not switchable. It is designed to reduce the natural proximity effect of the ribbon transducer to improve its utility for close-miking applications.\nThe mic’s hypercardioid pickup pattern reduces off-axis noise.\nIt ships with a mic clip (p/n MKV 8).\nThe M260 shares the unusual corrugation pattern of the other Beyerdynamic ribbons.\nThe beyerdynamic M 260 is also known as: M260, M260.80. Specifications Frequency Response - Hypercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Hypercardioid\n                                             (1.2 mV/Pa; 40 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise aluminum ribbon 200 Ohms (Low) Weight Length Max Diameter Interface(s) 230g (8.11oz) 163mm (6.42'') 24mm (0.94'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Hypercardioid Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.23,
+  "depth_mm": 163,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00787/beyerdynamic/M-260.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/beyerdynamic/M-260"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "ribbon",
+    "transformer-coupled",
+    "end-address",
+    "hpf"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

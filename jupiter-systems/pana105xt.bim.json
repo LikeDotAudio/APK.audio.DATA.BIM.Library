@@ -1,0 +1,26 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jupiter-systems/pana105xt",
+ "manufacturer": "Jupiter Systems",
+ "maker": "jupiter-systems",
+ "model": "PANA105XT",
+ "name": "Jupiter Systems PANA105XT",
+ "description": "Metal Mesh projected capacitive touch panel overlay for Jupiter Pana 105 (21:9 5K) display. Provides USB HID touch input for control applications.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TOUCH USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canare/can-0294",
+ "manufacturer": "Canare",
+ "maker": "canare",
+ "model": "CAN-0294",
+ "name": "Canare CAN-0294",
+ "description": "12-point jack patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canare",
+   "type": "Jack",
+   "portCount": 12,
+   "portPitchMm": 12.95,
+   "labelWindowHeightMm": 6.86,
+   "stripWidthMm": 430.0,
+   "datumMm": 143.78,
+   "retaining": "direct_adhesive",
+   "index": 294
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

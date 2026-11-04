@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-ee-3",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-EE-3",
+ "name": "Nemal PANEL-EE-3",
+ "description": "2in x 7in vertical panel with 2 BNC bulkhead jacks",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 177.8,
+  "height_mm": 50.8
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "BNC-1",
+    "BNC-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

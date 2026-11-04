@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "golden-age-project/fc-1-mkii",
+ "manufacturer": "Golden Age Project",
+ "maker": "golden-age-project",
+ "model": "FC 1 MKII",
+ "name": "Golden Age Project FC 1 MKII",
+ "description": "The GAP FC 1 (MKII) is an inexpensive large-diaphragm FET condenser with a fixed cardioid polar pattern. It is built into the familiar U87-style body, although like most such mics is smaller than the U87.\nThe mic uses a large-diaphragm capsule with a 6-micron, center-terminated diaphragm. The Golden Age Project FC 1 MKII is also known as: FC1. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (15 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Diaphragm gauge: 6 microns 250 Ohms (Low) Max SPL: 130 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 470g (16.58oz) 190mm (7.48'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.47,
+  "depth_mm": 190
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01484/GoldenAge/FC1-MKII.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/GoldenAge/FC1-MKII"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

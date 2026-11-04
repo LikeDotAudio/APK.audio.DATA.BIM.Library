@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/x1a",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "X1a",
+ "name": "SE Electronics X1a",
+ "description": "The SE X1a is a fixed-cardioid, medium-diaphragm, side-address condenser microphone. It is a continuation of SE’s budget X1 line, and sister mic to the original X1, the X1t, the X1r, and so on. Like all SE microphones, it is manufactured at their facility in China. The X1a has a newly-designed medium-diaphragm capsule, measuring 17mm in diameter. SE promotes the X1a as having an “extended dynamic range,” and the medium diaphragm would indicate a higher SPL handing ability than a standard 25mm (1-inch) capsule. Sure enough, the X1a can handle up to 150db by using the switchable -20db pad. There is a bright red plastic resonator disc covering the capsule. This disc, similar to the one used in the Oktava MK-319, acts as a passive acoustic equalizer device, contouring the capsule’s frequency response. In addition to the -20db pad, the mic has a 6db/octave 100Hz bass rolloff. Both the pad and the rolloff are accessible from switches on the front of the mic body. As for the X1a’s construction, it has an all-metal body, gold-plated XLR connector pins, and — for plosive protection — a foam windscreen inside the grille. The mic’s circuit is manufactured using surface-mount technology. The X1a is sold with a mic clip. Permalink: SE Electronics X1a The mic was released in 2016. Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (20 mV/Pa; 20 - 20,000 Hz) Pad: -20db (Via Switch) Filter: 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 17mm 50 Ohms (Low) Max SPL: 150 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 390g (13.76oz) 169mm (6.65'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.39,
+  "depth_mm": 169
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01761/SE-Electronics/X1a.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/X1a"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2016,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

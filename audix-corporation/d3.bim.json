@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/d3",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "D3",
+ "name": "Audix D3",
+ "description": "The D3 was a low-gain dynamic instrument microphone intended for high SPL applications, such as guitar cabinet, brass instruments, and percussion.\nLike all the mics in Audix’ D-series, the body was milled from a solid block of aluminum, and incorporated a VLM (Very Low Mass) diaphragm within its moving-coil cartridge. Further, all the D mics use AlNiCo magnets.\nThe D3 had lower sensitivity than other D-series microphones: 0.9mV/Pa. The D1, D2, and D4 were rated over 2mV/Pa.\nThe published frequency-response graph for the D3 shows a mid-frequency boost from 200–500Hz, with a series of presence peaks at 2750Hz, 5kHz, and 10kHz.\nThe D1, D2, D3, and D4 microphones shared a case and grille design; the only visual difference, besides the embossed model number, was the color of the inner screen behind the black grille. On the D3, the inner mesh was gold.\nPermalink: Audix D3 Specifications Pickup Patterns Pads & Filters CHART Hypercardioid\n                                             (0.9 mV/Pa; 50 - 19,000 Hz) Coil Diameter Impedance SPL/Noise n/a n/a Max SPL: 144 dB Weight Length Max Diameter Interface(s) 128g (4.52oz) 100mm (3.94'') 39mm (1.54'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Hypercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.128,
+  "depth_mm": 100,
+  "width_mm": 39
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01126/Audix/D3.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/D3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "vlm",
+    "alnico"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

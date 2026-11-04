@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1113-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1113-01",
+ "name": "Extron 70-1113-01",
+ "description": "Four-output HDMI 2.0 (4K/60 4:4:4) board for Extron XTP II CrossPoint frames. Provides four HDMI outputs and four balanced/unbalanced stereo analog audio outputs on 5‑pole captive screw connectors. Supports HDCP and high-bandwidth 18 Gbps signals.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

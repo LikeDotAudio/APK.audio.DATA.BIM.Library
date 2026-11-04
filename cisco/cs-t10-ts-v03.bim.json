@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cs-t10-ts-v03",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CS-T10-TS V03",
+ "name": "Cisco CS-T10-TS V03",
+ "description": "10-inch touch panel controller for Cisco Room series; table stand version; wired via Ethernet (PoE) for room control and scheduling.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/webex-room-navigator/datasheet-c78-744715.html"
+   },
+   {
+    "type": "Installation Guide",
+    "url": "https://help.webex.com/en-us/article/nhkmlb/Install-Cisco-Room-Navigator-T10"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/webex-room-navigator/index.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

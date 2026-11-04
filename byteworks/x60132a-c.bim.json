@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "byteworks/x60132a-c",
+ "manufacturer": "BYTEWORKS",
+ "maker": "byteworks",
+ "model": "X60132A-C",
+ "name": "BYTEWORKS X60132A-C",
+ "description": "IO Module, 4PT, 10/25GbE, -C",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10/25GbE",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

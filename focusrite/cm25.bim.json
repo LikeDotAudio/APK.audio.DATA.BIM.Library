@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "focusrite/cm25",
+ "manufacturer": "Focusrite",
+ "maker": "focusrite",
+ "model": "CM25",
+ "name": "Focusrite CM25",
+ "description": "The CM25 is a cardioid condenser microphone bundled with Focusrite’s “Scarlett Studio” all-in-one recording package.\nThe mic uses a small-diaphragm electret capsule whose diameter is stated to be 20mm. It is mounted within a larger perforated baffle. The impedance conversion circuit is made with through-hole parts on a single circuit board. The output is electronically balanced (transformerless).\nPCB photo credit: Congi Thu Permalink: Focusrite CM25 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (15.8 mV/Pa; 30 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 20mm 150 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01649/Focusrite/CM25.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Focusrite/CM25"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rapcohorizon/hdst-x4m",
+ "manufacturer": "RapcoHorizon",
+ "maker": "rapcohorizon",
+ "model": "HDST-X4M",
+ "name": "RapcoHorizon HDST-X4M",
+ "description": "4-pin XLR headset extension cable for intercom headsets; 4-pin XLR male to 4-pin XLR female.",
+ "category": "Audio",
+ "class": "Communications",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XLR-4 MALE",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-4 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "XLR-4 FEMALE",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-4 F",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

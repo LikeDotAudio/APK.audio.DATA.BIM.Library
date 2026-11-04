@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brady-id/m210",
+ "manufacturer": "Brady ID",
+ "maker": "brady-id",
+ "model": "M210",
+ "name": "Brady ID M210",
+ "description": "Handheld industrial label printer for wire/cable identification, patch panel and facility labeling. Uses Brady M21 series cartridges.",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "BATTERY COMPARTMENT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

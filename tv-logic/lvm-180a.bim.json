@@ -1,0 +1,76 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tv-logic/lvm-180a",
+ "manufacturer": "TV Logic",
+ "maker": "tv-logic",
+ "model": "LVM-180A",
+ "name": "TV Logic LVM-180A",
+ "description": "18.5\" 1920x1080 (true 8-bit) wide-viewing LCD monitor, 500 cd/m² brightness. Inputs: 2x 3G/HD/SD-SDI with one loop out, DVI-I and HDMI. Composite In/Out. Features waveform and vector scope. Includes table stand.",
+ "category": "Test & Measurement",
+ "class": "Instrument",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3G/HD/SD-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2"
+   ]
+  },
+  {
+   "group": "3G/HD/SD-SDI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DVI-I IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DVI-I",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "COMPOSITE IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "COMPOSITE OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

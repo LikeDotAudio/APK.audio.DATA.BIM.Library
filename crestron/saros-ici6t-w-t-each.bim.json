@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/saros-ici6t-w-t-each",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "SAROS ICI6T-W-T-EACH",
+ "name": "Crestron SAROS ICI6T-W-T-EACH",
+ "description": "Saros Integrator 6.5” 2‑Way In‑Ceiling Speaker with 70/100V transformer, White Textured, Single (must be ordered in multiples of 2). Passive loudspeaker for commercial audio systems.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Speaker Post",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "IN+",
+    "IN-"
+   ]
+  },
+  {
+   "group": "THRU",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "THRU+",
+    "THRU-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

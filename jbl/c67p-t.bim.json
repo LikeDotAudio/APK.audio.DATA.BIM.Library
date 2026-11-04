@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jbl/c67p-t",
+ "manufacturer": "JBL",
+ "maker": "jbl",
+ "model": "C67P/T",
+ "name": "JBL C67P/T",
+ "description": "Extended-bass full-range pendant loudspeaker for open-ceiling installations with integrated 70V/100V transformer and 8-ohm bypass.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "IN+",
+    "IN-"
+   ]
+  },
+  {
+   "group": "LOOP-THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "THRU+",
+    "THRU-"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://jblpro.com/en/products/control-67p-t"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

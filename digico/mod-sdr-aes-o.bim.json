@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "digico/mod-sdr-aes-o",
+ "manufacturer": "Digico",
+ "maker": "digico",
+ "model": "MOD-SDR-AES-O",
+ "name": "Digico MOD-SDR-AES-O",
+ "description": "AES/EBU Output Card with 4 outputs (8 channels) featuring onboard sample rate conversion (SRC) for DiGiCo SD-Rack systems.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AES/EBU OUTPUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES OUT 1",
+    "AES OUT 2",
+    "AES OUT 3",
+    "AES OUT 4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

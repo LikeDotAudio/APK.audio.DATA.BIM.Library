@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sage-electronics/se-bb1",
+ "manufacturer": "sage Electronics",
+ "maker": "sage-electronics",
+ "model": "SE-BB1",
+ "name": "sage Electronics SE-BB1",
+ "description": "The SE-BB1, aka Bova Ball, is a sort-of-omnidirectional electret condenser mic built in a 4'' sphere, mounted via brass yoke reminiscent of an antique globe. The pickup pattern is described by the manufacturer as: Frequency-dependent directionality comes as a result of the way sound flows around a sphere. The effect was first exploited by Neumann, in their legendary M 50. See the profile of the Neumann M50 for more detailed information. The mics are wired and assembled by hand in Canada, and carry a 1-year warranty. The mic’s quasi-omnidirectional pickup pattern works well for unconventional stereo techniques; the result is so realistic you can practically see the sounds: The sage Electronics SE-BB1 is also known as: bova ball. The mic was released in 2003. Specifications Pickup Patterns Pads & Filters Omnidirectional                                              (n/a mV/Pa; n/a) Capsule Dimensions Impedance SPL/Noise Diameter n/a 100 Ohms (Low) Max SPL: 140 dB Weight Length Max Diameter Interface(s) 907g (31.99oz) 102mm (4.02'') 102mm (4.02'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.907,
+  "depth_mm": 102,
+  "width_mm": 102
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00530/sage/SE-BB1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/sage/SE-BB1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "spherical",
+    "condenser"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

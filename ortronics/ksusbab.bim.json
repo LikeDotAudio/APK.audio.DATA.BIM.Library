@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ortronics/ksusbab",
+ "manufacturer": "Ortronics",
+ "maker": "ortronics",
+ "model": "KSUSBAB",
+ "name": "Ortronics KSUSBAB",
+ "description": "Fog White USB A–B feed-through keystone insert for structured cabling; passive adapter with USB-A female on one side and USB-B female on the other.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB B",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

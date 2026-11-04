@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/tc20",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "TC20",
+ "name": "Earthworks Audio TC20",
+ "description": "Like all the TC and QTC mics, it produces extremely flat frequency response and strives for an accurate/neutral sound rather than a colored one. All but one of Earthworks’ requirements for “High Definition” microphones apply: The “TC” model name stands for “Time Coherent,” a phrase Earthworks uses to distinguish its designs from competitive offerings. According to Earthworks, mics with larger diaphragms suffer from in-band resonance due to the ringing of the diaphragm, and phase cancellations due to the frequency-dependent response of directional capsules. Only a very small (~6mm) omni capsule with fast impulse response and fast diaphragm settling time can avoid these problems to deliver a very clear, accurate picture of the source. The TC20 was initially released around the year 2000 as the SRO, “Sound Reinforcement Omni.” The Earthworks Audio TC20 is also known as: TC-20, SRO. The mic was released in 2000. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional                                              (8 mV/Pa; 10 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 6mm 100 Ohms (Low) Max SPL: 145 dB Self-noise: 27.0 dB(A) Weight Length Max Diameter Interface(s) 160g (5.64oz) 165mm (6.50'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.16,
+  "depth_mm": 165,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00929/Earthworks/TC20.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/TC20"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "made-in-usa"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2000,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

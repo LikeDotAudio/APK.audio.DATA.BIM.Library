@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mkh-800",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKH 800",
+ "name": "Sennheiser Electronics Corporation MKH 800",
+ "description": "The MKH 800 is an RF condenser microphone with a pair of back-to-back small-diameter capsules. The output of the two capsules is combined by the mic’s amplifier circuitry according to the 5-way pattern-selection switch on the body; the mic can produce omni, wide cardioid, wardioid, supercardioid, and figure-of-8 responses.\nA second switch on the microphone body enables a -6dB or -12dB pad.\nA third switch enables a fixed high-frequency EQ circuit, which can add +3dB or +6dB at 8000 Hz.\nA fourth switch is a high-pass filter; it attenuates the low-frequency response by -3dB or -6dB at 50Hz.\nThe pad, presence, and HPF circuits can all be bypassed via a 3rd position (“0dB”) on each switch.\nAs an RF Condenser, the MKH 800 has low self-noise of 10dBA. Read more about RF Condensers .\nThe mic’s capsules measure roughly 3/4'' in diameter. Sennheiser documentation describes their sound as neutral, without exaggerated highs or proximity effect when worked close.\nThe published frequency-response plots bear out this description; the Cardioid-pattern plot shows the mic’s response to be within 1dB of flat from 20Hz - 20kHz.\nAll five plots are drawn out to 50kHz, and all show a +5dB peak at about 35kHz.\nThe MKH 800 ships with a shockmount (p/n MZS 80) and a foam windscreen (p/n MZW 80).\nThe Sennheiser Electronics Corporation MKH 800 is also known as: MKH800, MKH 800 P48. The mic was released in 2002. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Frequency Response - Supercardioid Click Graph to Compare! Frequency Response - Wide Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (40 mV/Pa; 30 - 50,000 Hz) Cardioid\n                                             (40 mV/Pa; 30 - 50,000 Hz) Bidirectional\n                                             (40 mV/Pa; 30 - 50,000 Hz) Supercardioid\n                                             (40 mV/Pa; 30 - 50,000 Hz) Wide Cardioid\n                                             (40 mV/Pa; 30 - 50,000 Hz) Pad: -6dB (Via Switch) Pad: -12dB (Via Switch) Filter: HPF: -3dB @ 50Hz (Via Switch) Filter: HPF: -6dB @ 50Hz (Via Switch) Filter: Presence: +3dB @ 8kHz (Via Switch) Filter: Presence: +6dB @ 8kHz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 12.5mm Capsule diameter: 19mm 150 Ohms (Low) Max SPL: 142 dB Self-noise: 10.0 dB(A) Weight Length Max Diameter Interface(s) 135g (4.76oz) 176mm (6.93'') 27mm (1.06'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.135,
+  "depth_mm": 176,
+  "width_mm": 27
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00907/Sennheiser/MKH-800.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKH-800"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional",
+    "Supercardioid",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "multipattern",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "rf-condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "applied-electronics/e9-13-123",
+ "manufacturer": "Applied Electronics",
+ "maker": "applied-electronics",
+ "model": "E9-13-123",
+ "name": "Applied Electronics E9-13-123",
+ "description": "12ch 3PH DT Motor Controller",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "GROUND POST",
+   "block": "Ground",
+   "side": "input",
+   "connector": "Spade",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

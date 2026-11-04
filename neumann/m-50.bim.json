@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/m-50",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "M 50",
+ "name": "Neumann M 50",
+ "description": "Neumann’s M 50 was an omnidirectional tube mic based on the chassis and amplifier of the multipattern M 49. The primary difference between the two was the innovative capsule used in the M 50.\nThe M50 used a small omnidirectional transducer mounted on a 4cm-diameter acrylic sphere, such that the diaphragm of the capsule lay flush with the face of the sphere. Because sound flows differently around a sphere than around other surfaces, the microphone’s frequency response is altered by this capsule construction. Specifically, the M50 had a smoothly rising frequency response that looks nearly like a high-shelf EQ set to +5dB above 2500Hz.\nThe value of this response characteristic is beautifully explained by Stephen Paul in his classic survey of vintage mics:\nRelated to the effect of the rising frequency response is the directional characteristic of the microphone. Simply put, the mic — although technically speaking still an “omnidirectional” — is more directional at higher frequencies.\nNeumann changed components in the M50 several times during its production run from 1951–1971, although not all of the changes were indicated by a model-number designation. The following details are taken from Martin Schneider’s AES presentation on spherical omni microphones (see sidebar link):\nThe concept of altering an omnidirectional condenser transducer’s frequency response by embedding it into a Perspex sphere originated with the NWDR ( Nordwestdeutscher Rundfunk ) Laboratory, which was Northwest German Broadcast’s research institute, under the direction of Herbert Großkopf.\nNeumann has since released the TLM50, a transformerless interpretation of the spherical-omni-capsule concept.\nThe M 49 and M 50 shared a case and grille design — the grill employs Neumann’s traditional 3-layer metal mesh with a slanted, flattened face. The only visible exterior difference between the two mics is the color of the “jewel” above the Neumann logo on the body. On the M 50, the bead is white. On the M 49, the bead is red.\nThe amplifier circuitry for the M49 and M50 is “virtually identical,” according to Neumann historian Anselm Roessler, although the M49 employed a dual-diaphragm capsule with remote pattern-switching circuitry.\nOn both mics, the amplifier circuit board is shockmounted on a solid rubber disc. Both mic capsules are shockmounted (via rubber inserts) onto the acrylic cover above the circuit board.\nNeumann has created several newer microphones based on the technologies pioneered in the M 50. See the sidebar links to the M150 Tube and TLM 50 microphones.\nSummary of distinguishing characteristics of Neumann’s spherical-capsule microphones\nThe Neumann M 50 is also known as: M50. The mic was released in 1951. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (15 mV/Pa; 40 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 12mm n/a Max SPL: 114 dB Weight Length Max Diameter Interface(s) 800g (28.22oz) 163mm (6.42'') 80mm (3.15'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Omnidirectional Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 163,
+  "width_mm": 80
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00910/Neumann/M-50.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/M-50"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "condenser",
+    "pvc",
+    "ac701",
+    "kk83",
+    "msc2",
+    "spherical-capsule",
+    "kk50",
+    "kk53"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1951,
+   "max_spl_db": 114.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

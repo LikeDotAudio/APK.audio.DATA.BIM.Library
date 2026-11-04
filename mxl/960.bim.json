@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/960",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "960",
+ "name": "MXL 960",
+ "description": "The MXL 960 is a large-diaphragm tube microphone with a fixed Cardioid polar pattern. It is built by MXL exclusively for Guitar Center and its affiliated retail chains.\nIt is billed by Guitar Center as “One of the quietest tube microphones available,” but the self-noise spec is ironically misprinted at 20dBA, which would be reasonable but not quiet. According to MXL, the self-noise rating is 13dBA, which is indeed quiet for a tube microphone; compare to the premium Lewitt LCT 840 and 940 tube mics, which have self-noise figures of 9dBA and 12dBA respectively.\nThe single circuit board reveals the use of discrete components and through-hole construction technique. (The tube is mounted behind the PCB.) PCB photo from Jeff Laity\nThe mic ships with its power supply, a hard mount, a foam windscreen, a 7-pin Mogami cable, and a non-Mogami XLR audio cable, in an aluminum flightcase.\nThe MXL 960 is compatible with the MXL-60 elastic shockmount, which is not included. Permalink: MXL 960 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 135 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 794g (28.01oz) 220mm (8.66'') 58mm (2.28'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.794,
+  "depth_mm": 220,
+  "width_mm": 58
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01574/MXL/960.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/960"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformerless",
+    "center-terminated",
+    "12at7"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

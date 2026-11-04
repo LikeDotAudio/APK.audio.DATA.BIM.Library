@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/profile-usb",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "Profile USB",
+ "name": "Sennheiser Profile USB Microphone",
+ "description": "The Sennheiser Profile USB Microphone is a cardioid condenser mic powered by USB-C, tailored for streaming, podcasting, and vocal recording. Equipped with an award-winning KE 10 capsule, soft-touch gain, mix control, and headphone level knobs with LED ring indicators.",
+ "category": "Microphones",
+ "class": "Cardioid Condenser USB-C Streaming & Podcast Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.35,
+  "depth_mm": 152,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C (1)",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3.5mm Headphone Jack (1)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.sennheiser.com/en-us/catalog/products/microphones/profile-usb-microphone"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "usb-c",
+    "podcasting",
+    "streaming",
+    "vocal",
+    "headphone-monitoring",
+    "wireless-capsule"
+   ],
+   "form_factor": "Desktop Mount / Boom Arm",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 0,
+   "max_spl_db": 125,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

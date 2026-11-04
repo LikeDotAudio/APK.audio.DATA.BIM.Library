@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "haivision/s-292e-hdsdi1",
+ "manufacturer": "Haivision",
+ "maker": "haivision",
+ "model": "S-292E-HDSDI1",
+ "name": "Haivision S-292E-HDSDI1",
+ "description": "Makito X Single SDI Encoder Appliance - H.264 High Profile SIngle Channel IP Video Encoder with SRT Ð Single 3G/HD/SD-SDI or Composite input; up to 1080p60 HD Video; 32 kbps to 25 Mbps",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN-1",
+    "LAN-2"
+   ]
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.haivision.com/resources/data-sheet/makito-x-encoder/"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.haivision.com/products/makito-x-encoder/"
+   }
+  ],
+  "product_page": "https://www.haivision.com/products/makito-x-encoder/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

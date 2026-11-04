@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "visix/vx-c-crs",
+ "manufacturer": "Visix",
+ "maker": "visix",
+ "model": "VX-C-CRS",
+ "name": "Visix VX-C-CRS",
+ "description": "Networked room scheduling sign by Visix used to display meeting room status and schedules.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

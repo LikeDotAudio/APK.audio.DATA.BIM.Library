@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "signex/sig-2137",
+ "manufacturer": "Signex",
+ "maker": "signex",
+ "model": "SIG-2137",
+ "name": "Signex SIG-2137",
+ "description": "32-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Signex",
+   "type": "Video",
+   "portCount": 32,
+   "portPitchMm": 9.91,
+   "labelWindowHeightMm": 6.86,
+   "stripWidthMm": 430.0,
+   "datumMm": 61.4,
+   "retaining": "slide_in",
+   "index": 2137
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

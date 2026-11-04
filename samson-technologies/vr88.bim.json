@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/vr88",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "VR88",
+ "name": "Samson VR88",
+ "description": "The VR88 is a long-geometry active ribbon microphone. Its built-in amplifier circuit requires 48v phantom power and delivers 6-7 dB hotter output than typical passive ribbon mics.\nThe mic’s frequency response is typical of many ribbons, with the high-frequency rolloff beginning around 5kHz. The -3dB point is 7kHz.\nThe mic ships in an aluminum flight case, with included yoke mount, shock mount, right-angle XLR cable, and warranty.\nThe Samson VR88 is also known as: VR-88. The mic was released in 2006. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (10 mV/Pa; 30 - 16,000 Hz) Ribbon Construction Impedance SPL/Noise 2.5'', 2-micron aluminum ribbon 200 Ohms (Low) Max SPL: 138 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 178mm (7.01'') 32mm (1.26'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 178,
+  "width_mm": 32
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00554/Samson/VR88.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/VR88"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "neodymium",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

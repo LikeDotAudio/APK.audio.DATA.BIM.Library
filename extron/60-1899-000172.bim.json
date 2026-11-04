@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1899-000172",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1899-000172",
+ "name": "Extron 60-1899-000172",
+ "description": "Extron Quantum Ultra II 3U modular videowall processor configuration. The 3U chassis supports modular input/output cards; exact rear I/O depends on installed cards for this configured part number.",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-IN-1",
+    "AC-IN-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

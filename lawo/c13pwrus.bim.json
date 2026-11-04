@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawo/c13pwrus",
+ "manufacturer": "Lawo",
+ "maker": "lawo",
+ "model": "C13PWRUS",
+ "name": "Lawo C13PWRUS",
+ "description": "USA power cable: IEC 60320 C13 (equipment end) to NEMA 5-15P (mains). Included accessory for Lawo products.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15P (USA)",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "IEC C13",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C13",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

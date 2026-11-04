@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mm-435",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MM-435",
+ "name": "Sennheiser MM 435 Dynamic Wireless Capsule",
+ "description": "High-end dynamic wireless microphone capsule with light aluminum-copper voice coil.",
+ "category": "Other",
+ "class": "Sennheiser MM 435 Dynamic Wireless Capsule",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Sennheiser Thread Standard",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/mm-435"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "sennheiser",
+    "rf-gear",
+    "wireless-capsule"
+   ],
+   "form_factor": "wireless_capsule",
+   "release_year": 2020
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sna-display/brilliant-interior",
+ "manufacturer": "SNA Display",
+ "maker": "sna-display",
+ "model": "Brilliant Interior",
+ "name": "SNA Display Brilliant Interior",
+ "description": "Interior direct-view LED video display series by SNA Displays, comprising modular LED cabinets for indoor installations.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://snadisplays.com/products/brilliant/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

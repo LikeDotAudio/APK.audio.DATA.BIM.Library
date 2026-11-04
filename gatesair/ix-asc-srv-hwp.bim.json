@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "gatesair/ix-asc-srv-hwp",
+ "manufacturer": "GatesAir",
+ "maker": "gatesair",
+ "model": "IX-ASC-SRV-HWP",
+ "name": "GatesAir IX-ASC-SRV-HWP",
+ "description": "Enhanced 2RU server hardware platform for Intraplex Ascent. No software included. Dual power supplies and dual fans.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-1",
+    "PSU-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

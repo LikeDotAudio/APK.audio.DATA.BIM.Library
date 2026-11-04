@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvm-480",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVM 480",
+ "name": "Peavey PVM 480",
+ "description": "Directional super-cardioid condenser microphone with flat frequency response (available in black/white).",
+ "category": "Microphones",
+ "class": "Super-Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.21,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVM-480"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "peavey",
+    "condenser",
+    "supercardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "impedance_ohm": 200,
+   "max_spl_db": 138,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

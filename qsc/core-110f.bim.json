@@ -1,0 +1,138 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/core-110f",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "Core 110f",
+ "part_number": "CORE-110F",
+ "name": "Q-SYS Core 110f DSP",
+ "description": "Unified Core with 24 local audio I/O channels, 128x128 network I/O channels, dual LAN ports, POTS and VoIP telephony, 16x16 GPIO, 16 next-generation AEC processors, 1RU.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "depth_mm": 350,
+  "height_mm": 44.45
+ },
+ "power": {
+  "watts": 40,
+  "btu_hr": 136
+ },
+ "ports": [
+  {
+   "group": "Mic/Line In 1-4 (+48V)",
+   "terminal": "MIC_IN_1_4",
+   "side": "input",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Mic/Line In 5-8 (+48V)",
+   "terminal": "MIC_IN_5_8",
+   "side": "input",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Flex I/O 1-4 (Inputs)",
+   "terminal": "FLEX_IN_1_4",
+   "side": "input",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Line Out 1-4",
+   "terminal": "LINE_OUT_1_4",
+   "side": "output",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Analog Line Out 5-8",
+   "terminal": "LINE_OUT_5_8",
+   "side": "output",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Flex I/O 5-8 (Outputs)",
+   "terminal": "FLEX_OUT_5_8",
+   "side": "output",
+   "connector": "Terminal-Block",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "LAN A Q-LAN / AES67 Pri",
+   "terminal": "LAN_A_PRI",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Dante / AES67",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "LAN B Q-LAN / Redundancy",
+   "terminal": "LAN_B_AUX",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Dante / AES67",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "RS-232 Control Port",
+   "terminal": "RS232_PORT",
+   "side": "connection",
+   "connector": "Terminal-Block",
+   "signal": "RS-232 / 422",
+   "count": 1,
+   "domain": "control"
+  },
+  {
+   "group": "GPIO 8 Logic Pins",
+   "terminal": "GPIO_8CH",
+   "side": "connection",
+   "connector": "Terminal-Block",
+   "signal": "GPIO",
+   "count": 1,
+   "domain": "control"
+  },
+  {
+   "group": "USB Audio B (16x16)",
+   "terminal": "USB_AUDIO_DEV",
+   "side": "connection",
+   "connector": "USB-C",
+   "signal": "USB 3.0 / C",
+   "count": 1,
+   "domain": "usb"
+  },
+  {
+   "group": "AC Mains 100-240V IEC",
+   "terminal": "AC_MAINS",
+   "side": "input",
+   "connector": "IEC",
+   "signal": "AC Mains 120/240V",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy",
+  "device-editor",
+  "symbols-stub"
+ ]
+}

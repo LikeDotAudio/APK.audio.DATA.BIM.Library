@@ -1,0 +1,72 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comica-audio/vm40",
+ "manufacturer": "Comica Audio",
+ "maker": "comica-audio",
+ "model": "VM40",
+ "name": "Comica Audio VM40 Wireless Shotgun Microphone with 32-Bit Float Recording",
+ "description": "The Comica VM40 is an advanced wireless/wired dual-mode shotgun microphone incorporating a 2.4GHz RF module (up to 200m / 656ft range) and 48kHz/32-bit float onboard audio recording with 32GB internal storage (up to 40 hours of backup recording). It features a super-cardioid pickup pattern, -6dB safety track recording mode, CalMix noise reduction, 100Hz low-cut filter, high-frequency boost, real-time audio monitoring, and full remote control via the Comica Audio App. Its built-in rechargeable battery provides up to 32 hours of operating time in wired mode and 10 hours in wireless mode.",
+ "category": "Microphones",
+ "class": "Wired/Wireless Dual-Mode Shotgun Microphone with 48kHz/32-Bit Float Onboard Recording",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.115,
+  "depth_mm": 210,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3.5mm TRS / TRRS Output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C Digital Output / Charging",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "2.4GHz Digital Wireless (200m / 656ft Range)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://comica-audio.com/product/VM40"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "comica",
+    "shotgun",
+    "wireless-shotgun",
+    "32-bit-float",
+    "32gb-onboard-storage",
+    "wired-wireless-dual-mode",
+    "safety-track",
+    "calmix-denoise"
+   ],
+   "form_factor": "On-Camera Shotgun",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 600,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

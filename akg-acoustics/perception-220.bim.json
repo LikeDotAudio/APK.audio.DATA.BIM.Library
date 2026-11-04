@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/perception-220",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "Perception 220",
+ "name": "AKG Acoustics Perception 220",
+ "description": "AKG’s Perception 220 is a revised version of the Perception 200; both are fixed-cardioid, large-diaphragm FET condensers. The single obvious difference between the two mics is the pad; the -10dB pad on the 200 has been changed to a -20dB pad on the 220.\nThe Perception 220 is essentially a clone of the Neumann U87A circuit, including the negative feedback loop that provides corrective EQ to the capsule.\nThe published frequency plots for the 200 and 220 are identical. Note that despite the stated frequency range of 20Hz-20kHz, both the Perception 200 and 220 share a -3dB point around 50Hz.\nWe measure the capsule at 34mm OD, with a 26.7mm diaphragm. The two capsule backplates appear to be copies of the Neumann K67 design. The front diaphragm is sputtered and center-terminated; the rear half of the capsule is skinned with clear Mylar.\nLike all the large-diaphragm Perception microphones, the Perception 220 uses an output transformer. Aside from one FET and a few other components, the amplifier circuit uses surface-mount components.\nAccording to an analysis by Henry Spragens, the 220 uses a set of three connected PCBs: a FET input board, a DC power board, and the impedance converter/output board. High-frequency corrective EQ is produced by sending negative feedback to the “ground” side of the K67 capsule. (See the sidebar link to Henry’s analysis, which includes basic circuit diagrams.)\nSpragens’ circuit analysis reveals that the Perception 220’s circuit “slavishly” copies the U87A circuit, including unused power supply points on the U89 DC power circuit within the U87A. The duplication of unnecessary circuity suggests that the Perception 220 was copied somewhat blindly from a schematic rather than from an analysis of the working microphone.\nThe Perception 220 ships with an elastic shockmount (AKG p/n SH-100) in an aluminum flightcase.\nThe AKG Perception microphones are manufactured in China, but are subject to AKG’s quality control standards. The mics were designed by AKG in Vienna.\nThe Perception 220 was replaced in AKG’s product line with the P220. Permalink: AKG Acoustics Perception-220 The mic was released in 2008. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (18 mV/Pa; 20 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: HPF: -12dB/octave @ 300Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.7mm Capsule diameter: 34mm 200 Ohms (Low) Max SPL: 155 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 525g (18.52oz) 165mm (6.50'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.525,
+  "depth_mm": 165,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00718/AKG-Acoustics/Perception-220.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/Perception-220"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "surface-mount",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 155.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-fido-2t-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-FIDO-2T-12G",
+ "name": "AJA OG-FIDO-2T-12G",
+ "description": "2-channel 12G-SDI to single-mode LC fiber transmitter openGear card with DashBoard support. Converts two independent 12G-SDI inputs to fiber outputs; provides reclocked SDI loop outs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI IN 1",
+    "SDI IN 2"
+   ]
+  },
+  {
+   "group": "SDI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI LOOP 1",
+    "SDI LOOP 2"
+   ]
+  },
+  {
+   "group": "FIBER OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "FIBER OUT 1",
+    "FIBER OUT 2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

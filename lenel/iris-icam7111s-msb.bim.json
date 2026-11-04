@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lenel/iris-icam7111s-msb",
+ "manufacturer": "LENEL",
+ "maker": "lenel",
+ "model": "IRIS-ICAM7111S-MSB",
+ "name": "LENEL IRIS-ICAM7111S-MSB",
+ "description": "Lenel SKU: IRIS-ICAM7111S-MSB. IRIS ID iCAM7111S-H1B iris recognition reader preconfigured for Microsoft environments. Networked biometric device typically integrating with Lenel/OnGuard and Microsoft identity workflows.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.irisid.com/wp-content/uploads/2021/02/iCAM7S-Main.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "IrisAccess iCAM7S Series Datasheet",
+    "url": "https://www.irisid.com/products/irisaccess-icams-series/"
+   },
+   {
+    "type": "IrisAccess iCAM7S Installation/Guide (Product Page)",
+    "url": "https://www.irisid.com/products/irisaccess-icams-series/"
+   }
+  ],
+  "product_page": "https://www.irisid.com/products/irisaccess-icams-series/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

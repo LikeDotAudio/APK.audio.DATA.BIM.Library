@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blonder-tongue/dgt-4-24",
+ "manufacturer": "Blonder Tongue",
+ "maker": "blonder-tongue",
+ "model": "DGT-4-24",
+ "name": "Blonder Tongue DGT-4-24",
+ "description": "Digital Ready Directional Tap, Low Intermodulation, 4-output, 24 dB tap value for CATV RF distribution.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Rf",
+   "side": "input",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "block": "Rf",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "TAP",
+   "block": "Rf",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 4,
+   "labels": [
+    "TAP-1",
+    "TAP-2",
+    "TAP-3",
+    "TAP-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

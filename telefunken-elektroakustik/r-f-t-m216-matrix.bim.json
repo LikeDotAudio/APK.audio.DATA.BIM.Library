@@ -1,0 +1,73 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telefunken-elektroakustik/r-f-t-m216-matrix",
+ "manufacturer": "Telefunken Elektroakustik",
+ "maker": "telefunken-elektroakustik",
+ "model": "R-F-T M216 Matrix",
+ "name": "Telefunken Elektroakustik R-F-T M216 Matrix",
+ "description": "The M216 is a unique multipattern stereo tube microphone; it is essentially two of the company’s M16 mics built into one case.\nTwo 25mm large-diaphragm capsules are stacked vertically; the top one can be offset with respect to the bottom by 90%. Both capsules are dual-diaphragm, multipattern designs; the M916 power supply provides twin 9-position pattern selection controls.\nTelefunken USA calls the capsule design “TK67;” it is a 32mm version of the 34mm Neumann K67 capsule, and like the original is center-terminated. These capsules are believed to be sourced from an overseas supplier.\nThe mic is capable of multiple single-point stereo pickup options, including:\nEither capsule could be set to another pattern to tweak the stereo field; e.g., wider or narrower cardioid settings on the “mid” channel of a mid-side arrangement.\nThe power supply, designed by AMI, contains a mid-side decoder; in “Z40” mode, the two primary XLR outputs provide a L/R stereo feed when the mic is set for mid-side. This is a useful convenience for users whose preamps do not provide m-s decoding. (Mid-side signals could also be decoded with a 3-channel matrix in the DAW or console.)\nThe power supply also provides a “matrix” mode, in which a second pair of phase-reversed XLR outputs are activated. This produces a quadrasonic output, in that all four diaphragms are sending distinct outputs.\nThe mic body contains two separate amplifier circuits (one for each capsule), two AMI BV314 output transformers, and a single twin-triode tube that is described simultaneously as a “6072a General Electric JAN” (12AY7) and “New Old Stock ECC81” (12AT7).\nEach M216 microphone is supplied with a padded wooden storage case, M916 power supply, and a 10-meter Gotham Audio power cable. The mic carries a 5-year limited warranty. The Telefunken Elektroakustik R-F-T M216 Matrix is also known as: Matrix, M-216. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters X/Y Stereo\n                                             (14 mV/Pa; 20 - 20,000 Hz) Mid-Side Stereo\n                                             (14 mV/Pa; 20 - 20,000 Hz) Blumlein\n                                             (14 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 125 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 906g (31.96oz) 298mm (11.73'') 44mm (1.73'') 3-pin XLR male (4) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.906,
+  "depth_mm": 298,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 4
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00685/Telefunken-USA/M216.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Telefunken-USA/M216"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo",
+    "Mid-Side Stereo",
+    "Blumlein"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "stereo",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "bv314",
+    "center-terminated",
+    "mid-side",
+    "xy-stereo",
+    "6072a",
+    "12ay7",
+    "12at7",
+    "blumlein",
+    "tk67",
+    "ami"
+   ],
+   "tube": true,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 2008,
+   "max_spl_db": 125.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

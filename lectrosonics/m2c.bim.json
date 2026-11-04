@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lectrosonics/m2c",
+ "manufacturer": "Lectrosonics",
+ "maker": "lectrosonics",
+ "model": "M2C",
+ "name": "Lectrosonics M2C",
+ "description": "Active antenna combiner for analog or digital transmitters, 8 x 1",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS 1–8",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "ANTENNA OUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

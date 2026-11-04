@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sonifex/avn-dio10-12g",
+ "manufacturer": "Sonifex",
+ "maker": "sonifex",
+ "model": "AVN-DIO10-12G",
+ "name": "Sonifex AVN-DIO10-12G",
+ "description": "Dante to 12G/6G/3G/HD/SD-SDI embedder & de-embedder.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

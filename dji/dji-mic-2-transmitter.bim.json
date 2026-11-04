@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dji/dji-mic-2-transmitter",
+ "manufacturer": "DJI",
+ "maker": "dji",
+ "model": "DJI Mic 2 Transmitter",
+ "name": "DJI DJI Mic 2 Transmitter",
+ "description": "Compact wireless clip-on microphone transmitter with intelligent noise canceling and 32-bit float internal recording.",
+ "category": "Microphones",
+ "class": "Dual-Channel Wireless Microphone Transmitter with 32-bit Float Recording",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.028,
+  "depth_mm": 150,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "2.4GHz / 3.5mm TRS",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://dji.com/DJI-Mic-2-Transmitter"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "bodypack_transmitter",
+    "transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 0,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

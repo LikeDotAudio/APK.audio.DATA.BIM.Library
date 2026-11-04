@@ -1,0 +1,72 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9915da-2x16-xpt-12g",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9915DA-2x16-XPT-12G",
+ "name": "Cobalt Digital 9915DA-2x16-XPT-12G",
+ "description": "12G/3G/HD/SD-SDI dual-channel multi-rate reclocking distribution amplifier openGear card with 2x16 output crosspoint (outputs assignable to either input). Optional -DA-SFP provides SFP cages for optical/SDI modules.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-A",
+    "IN-B"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://cobaltdigital.com/products/9915da-2x16-xpt-12g/"
+   },
+   {
+    "type": "openGear Card Overview",
+    "url": "https://cobaltdigital.com/products-category/distribution-amplifiers/"
+   },
+   {
+    "type": "Retail Product Listing",
+    "url": "https://www.bhphotovideo.com/c/product/1640219-REG/cobalt_digital_9915da_2x16_xpt_12g_12g_sdi_dual_channel_reclocking.html"
+   }
+  ],
+  "product_page": "https://cobaltdigital.com/products/9915da-2x16-xpt-12g/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

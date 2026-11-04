@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/wfm7200",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "WFM7200",
+ "name": "Tektronix WFM7200",
+ "description": "Multi-Standard, Multi-Format Waveform Monitor, 2SDI Inputs (HD and SD-SDI support on the same inputs-auto detect); Base unit includes HD, SD and Dual-Link signal formats support: 3G-SDI Optional",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

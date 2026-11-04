@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-287-001-04",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.287.001.04",
+ "name": "Meyer Sound 09.287.001.04",
+ "description": "Self-powered point-source loudspeaker variant UL-rated with universal 100–240VAC powerCON 20, US cord, 3-pin XLR analog input with loop output, M8 rigging points, optional RMS monitoring.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "RMS",
+   "block": "Networking-Control",
+   "side": "connection",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON 20 A (in)",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC LOOP OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (out)",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

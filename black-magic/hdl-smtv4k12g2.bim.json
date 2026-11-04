@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/hdl-smtv4k12g2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "HDL-SMTV4K12G2",
+ "name": "Black Magic HDL-SMTV4K12G2",
+ "description": "Rack-mount 15.6-inch Ultra HD broadcast monitor with dual 12G‑SDI inputs and loop outputs, Ethernet control, and USB setup.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

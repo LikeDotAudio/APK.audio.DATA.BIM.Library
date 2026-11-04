@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/cbl-hd-30",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "CBL-HD-30",
+ "name": "Crestron CBL-HD-30",
+ "description": "Crestron Certified HDMI interface cable, High Speed 10.2 Gbps, 30 ft (9.1 m), HDMI Type A male-to-male.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI PLUG A",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI PLUG B",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/u-47",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "U 47",
+ "name": "Neumann U 47",
+ "description": "The original U 47, developed by Neumann in the mid-to-late 1940’s, was the first switchable pattern condenser microphone. It has become the most revered vocal microphone in history, and inspired dozens of attempts to recreate its sound.\nAccording to Oliver Archut, a prototype U47 was displayed at the Berlin Radio Show ( Berliner Funkausstellung ) in 1947. Whether that was a functional microphone, or whether its capsule and circuit were similar to what was commercially released, is not known.\nAccording to Klaus Heyne of German Masterworks, the first recorded commercial sale of a U47, serial number 72, was in December, 1949.\nThe U 47 could produce either a Cardioid or Omnidirectional pickup pattern. The pattern switch was located on the microphone body, and worked by disabling the polarization voltage to the rear diaphragm.\n(The U 48, introduced around 1957, was a U 47 that provided either Cardioid or Figure-of-8 patterns. The only difference between Omni and Figure-of-8 patterns is the polarity of the rear capsule.)\nThe U-47 did not maintain equal output levels across patterns. This is a characteristic that Neumann engineers sought to improve in later mics, such as the M 49. The U-47’s output was 5dB hotter in Cardioid mode than in Omni, because the capsule’s rear diaphragm was simply disconnected in Cardioid mode, avoiding the capacitance losses of having it in the circuit. See the history of the M49 for more information.\nThe original U47 employed a steel-jacketed Telefunken VF14 tube, developed by Telefunken specifically for use in microphones. According to Heyne, VF14 production began in 1946; because Telefunken was a 25% owner of Neumann, one could reasonably speculate both that Telefunken engineers played a role in U47 development, and further that the U47 was in simultaneous development by 1946.\nNon-microphonic VF14 tubes would become hard to find within a few years, leading to changes to the U47 design as well as the introduction of the U47fet, a FET condenser intended to sound the same as its tube-circuit sibling.\nEarly U47 (and U48) mics contained Neumann’s M7 capsule, in which the brass backplate was covered with a thin PVC diaphragm. PVC ages poorly, and as early as 1958 the Neumann factory was using the M7’s successor, a capsule known as the K47/49, which used a metallized polyester diaphragm.\nThe K47 capsule used a single, shared backplate, which caused tensioning challenges, in that both diaphragms would have to be tuned identically to produce balanced Figure-of-8 or Omni patterns.\nIn the original German-language Neumann documentation for the U47 and similar mics, the term “Niere” — literally “kidney” — is used to denote the Cardioid pattern. The term “Kugel,” which translates to “ball,” indicates Omnidirectional. Photo: SouthernTracks.com\nAccording to Andreas Grosser, at least 5 different models of output transformer were used within the U 47. Four of them were called the BV-08, despite differences in mounting, appearance, and construction.\nThe approximate physical dimensions of the U-47 are as follows:\nThe U47 was manufactured by Neumann, but initially distributed by Telefunken. Therefore, many early U47s bear the Telefunken logo. Neumann took over distribution in the 1950s; the mics distributed by Neumann bear a Neumann logo. The Neumann U 47 is also known as: U47. The mic was released in 1947. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (14 mV/Pa; 35 - 15,000 Hz) Cardioid\n                                             (25 mV/Pa; 35 - 15,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Weight Length Max Diameter Interface(s) 800g (28.22oz) 240mm (9.45'') 63mm (2.48'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 240,
+  "width_mm": 63
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00427/Neumann/U-47.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/U-47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "vf14",
+    "k47",
+    "m7",
+    "single-backplate"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1947,
+   "phantom": false,
+   "impedance_ohm": 200,
+   "max_spl_db": 120
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/mdp2hd4k60s",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "MDP2HD4K60S",
+ "name": "Startech MDP2HD4K60S",
+ "description": "Active Mini DisplayPort 1.2 (male) to HDMI 2.0 (female) video adapter supporting up to 4K 60Hz (3840x2160), HDCP 2.2/1.4, and multi-channel audio passthrough. Bus-powered via Mini DisplayPort; no external power required.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Mini DisplayPort",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

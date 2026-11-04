@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lowell-manufacturing/dcp5",
+ "manufacturer": "Lowell Manufacturing",
+ "maker": "lowell-manufacturing",
+ "model": "DCP5",
+ "name": "Lowell Manufacturing DCP5",
+ "description": "Multi-output 5VDC power supply with one bank of eight 5VDC outputs, integrated 6 ft AC line cord, and mounting brackets.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC LINE CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "5VDC OUTPUTS",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telestream/v-25gbesfp-dual",
+ "manufacturer": "Telestream",
+ "maker": "telestream",
+ "model": "V-25GBESFP-DUAL",
+ "name": "Telestream V-25GBESFP-DUAL",
+ "description": "Telestream kit: ATTO FastFrame N322 dual-port 10/25GbE PCIe 3.0 SmartNIC with two SFP28 transceivers included.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10/25GbE SFP28",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

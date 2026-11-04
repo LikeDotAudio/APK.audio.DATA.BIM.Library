@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leviton/lev-1547",
+ "manufacturer": "Leviton",
+ "maker": "leviton",
+ "model": "LEV-1547",
+ "name": "Leviton LEV-1547",
+ "description": "32-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Leviton",
+   "type": "Video",
+   "portCount": 32,
+   "portPitchMm": 15.24,
+   "labelWindowHeightMm": 8.38,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.62,
+   "retaining": "slide_in",
+   "index": 1547
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

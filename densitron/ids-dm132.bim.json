@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "densitron/ids-dm132",
+ "manufacturer": "Densitron",
+ "maker": "densitron",
+ "model": "IDS-DM132",
+ "name": "Densitron IDS-DM132",
+ "description": "1U dual rackmount professional monitor unit.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "VIDEO IN",
+   "block": "Video",
+   "side": "input",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

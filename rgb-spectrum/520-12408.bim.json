@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rgb-spectrum/520-12408",
+ "manufacturer": "RGB SPECTRUM",
+ "maker": "rgb-spectrum",
+ "model": "520 12408",
+ "name": "RGB SPECTRUM 520 12408",
+ "description": "DisplayPort to HDMI Adapter - 4K 60Hz",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

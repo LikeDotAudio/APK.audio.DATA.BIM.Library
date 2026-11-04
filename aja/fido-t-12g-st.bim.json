@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-t-12g-st",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FiDO-T-12G-ST",
+ "name": "AJA FiDO-T-12G-ST",
+ "description": "FiDO-T-12G-ST; 1-Channel 12G-SDI to Single Mode ST Fiber Transmitter",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI LOOP",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "STS-S",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "5-20V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (AJA)",
+    "url": "https://www.aja.com/products/fido-12g"
+   },
+   {
+    "type": "Product Page (B&H)",
+    "url": "https://www.bhphotovideo.com/c/product/1357782-REG/aja_fido_t_12g_st_1_channel_12g_sdi_to.html"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1357782-REG/aja_fido_t_12g_st_1_channel_12g_sdi_to.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

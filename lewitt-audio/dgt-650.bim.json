@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lewitt-audio/dgt-650",
+ "manufacturer": "Lewitt Audio",
+ "maker": "lewitt-audio",
+ "model": "DGT 650",
+ "name": "Lewitt Audio DGT 650",
+ "description": "The DGT 650 is Lewitt’s first USB microphone. Like many of the company’s products, it introduces a few innovative new features, while retaining familiar features from other Lewitt products.\nIn a nutshell, the mic is a switchable Cardioid / XY Stereo electret condenser plus a two-channel, 24-bit, 96 kHz ADC that can send output through a variety of output/connection options including iOS and USB. An included breakout box provides a headphone jack for monitoring as well as a stereo analog line in for recording an external instrument through the mic’s ADC.\nThe mic’s body and grille are the same as is found on most of the LCT studio condenser series. The DGT 650 utilizes a new approach to the backlit interface panel of most of the LCT series condensers; it allows configuration of the mic’s behavior via a “noiseless pushwheel.” Rolling the wheel side-to-side navigates among options, while pushing it selects a specific option or value.\nAcross the top of the interface panel are icons representing the four “recording modes:”\nThe mic’s two capsules are the same as are found in Lewitt’s LCT 140 pencil condenser. They are described as having a diameter of 17mm. They are mounted in a fixed 90-degree array.\nLike most of Lewitt’s LCT microphones, the DGT 650 offers 3-way pad and filter options. Pad values are -10dB or -20dB, and are implemented with capacitors. The high-pass filter is a 12dB cut at either 80Hz or 160Hz.\nThe mic contains a two-channel monitor system as well, enabling the user to independently set the playback volume level of the mic’s signal, the line in, or a track played back from the host computer. These volume levels are set via the pushwheel interface. When the monitor system is set to play back the mic’s signal exclusively, the front panel lights up the “direct” indicator. When monitoring is set to DAW playback exclusively, the panel lights up “return.” When set to any mix of these two sources, both indicators are lit.\nThe Lewitt logo on the mic’s front panel lights up to indicate that the input signal has clipped. (It is not yet clear whether this applies only to the mic’s signal, or also to the line-in signal.)\nThe mic has no onboard analog (XLR) nor USB output; rather, Lewitt uses a proprietary 19-pin connector. The mic must be used with the included breakout box, which provides 4 i/o connectors:\nBecause iOS hosts do not provide sufficient power to drive the microphone’s electronics, it has an onboard Li-ion battery that can be recharged via a mini-USB connector on the side of the microphone. Permalink: Lewitt Audio DGT-650 The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; 20 - 20,000 Hz) X/Y Stereo\n                                             (n/a mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 17mm n/a Weight Length Max Diameter Interface(s) 310g (10.93oz) 138mm (5.43'') n/a USB (1) Apple Lightning (iPhone 5) (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.31,
+  "depth_mm": 138
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple Lightning (iPhone 5)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01650/Lewitt/DGT-650.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lewitt/DGT-650"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid",
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "electret",
+    "multipattern",
+    "xy-stereo",
+    "24-bit",
+    "96-khz",
+    "ios"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2014,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

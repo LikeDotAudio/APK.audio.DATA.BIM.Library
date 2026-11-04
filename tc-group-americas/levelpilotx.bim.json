@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tc-group-americas/levelpilotx",
+ "manufacturer": "TC Group Americas",
+ "maker": "tc-group-americas",
+ "model": "LEVELPILOTX",
+ "name": "TC Group Americas LEVELPILOTX",
+ "description": "Passive desktop stereo volume controller with balanced XLR input and output for studio monitor control.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "IN-L",
+    "IN-R"
+   ]
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUT-L",
+    "OUT-R"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

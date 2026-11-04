@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-414-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-414-11",
+ "name": "Extron 70-414-11",
+ "description": "Single-space Extron AAP module with one RJ-45 female jack to rear 110 punchdown termination for Cat 6 cabling; black finish.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "110",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "110 Punch-down",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

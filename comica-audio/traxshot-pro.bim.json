@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comica-audio/traxshot-pro",
+ "manufacturer": "Comica Audio",
+ "maker": "comica-audio",
+ "model": "Traxshot PRO",
+ "name": "Comica Audio Traxshot PRO Transformable All-in-One Shotgun Microphone",
+ "description": "The Comica Traxshot PRO is an innovative transformable all-in-one super-cardioid shotgun microphone featuring dual mic capsules with four selectable pickup angles: Mono (Supercardioid), 30° Stereo, 90° Stereo, and 180° Stereo. It supports both USB digital output and intelligent auto-sensing 3.5mm analog output (compatible with both TRS and TRRS ports on cameras, phones, tablets, and computers). Features include stepless output gain and headphone monitoring volume control, two-stage low-cut filtering (75Hz/150Hz), intelligent auto power-on/off sensing, and a built-in rechargeable battery delivering up to 22 hours of operating time with USB-C charging while recording.",
+ "category": "Microphones",
+ "class": "Super Cardioid Transformable All-in-One Dual-Capsule Shotgun Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.13,
+  "depth_mm": 122,
+  "width_mm": 65
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Auto-Sensing 3.5mm TRS/TRRS Analog Output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C Digital Output / Charging",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://comica-audio.com/product/Traxshot-PRO"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid",
+    "Stereo"
+   ],
+   "tags": [
+    "comica",
+    "shotgun",
+    "transformable",
+    "dual-capsule",
+    "supercardioid",
+    "stereo-30",
+    "stereo-90",
+    "stereo-180",
+    "usb-digital",
+    "3.5mm-analog"
+   ],
+   "form_factor": "On-Camera Shotgun",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 2022,
+   "impedance_ohm": 600,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

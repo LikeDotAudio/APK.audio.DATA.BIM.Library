@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/amp-4600",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "AMP-4600",
+ "name": "Crestron AMP-4600",
+ "description": "4-Channel Power Amplifier rated at 600 W per channel.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CHANNEL INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH-1 IN",
+    "CH-2 IN",
+    "CH-3 IN",
+    "CH-4 IN"
+   ]
+  },
+  {
+   "group": "SPEAKER OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "SPK-1",
+    "SPK-2",
+    "SPK-3",
+    "SPK-4"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

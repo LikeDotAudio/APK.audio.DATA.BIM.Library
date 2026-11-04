@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/tlm-107",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "TLM 107",
+ "name": "Neumann TLM 107",
+ "description": "The TLM 107 is a multipattern condenser microphone with electronic controls for pattern selection, pad and filter. It is presented as a new all-purpose studio mic, with a more neutral voicing than the popular TLM 103 . See Neumann’s official introduction video for the TLM 107 at the bottom of this page .\nThe mic’s large-diaphragm capsule was developed specifically for this model. It is described as having been “inspired by” the capsule in the D 01 digital microphone. Both capsules are, somewhat unusually for Neumann, edge-terminated designs. (The company is most widely associated with its center-terminated large diaphragm designs, such as the K47 and K67 .)\nNew for Neumann is the joystick control on the back side of the microphone. This single “Navigation Switch” allows selection of pad, filter, and pattern. LED backlighting indicates the currently selected option, but fades out 15 seconds after the joystick is released, so as not to distract viewers or artists.\nWhen pressed to the left, the joystick toggles through the mic’s three pad settings: 0dB, -6dB, -12dB.\nWhen pressed to the right, the joystick toggles through three high-pass filter settings: flat, 40Hz, 100Hz. These values were chosen to suit specific environments and sources:\nWhen pressed down, toward the XLR jack, the joystick toggles among five polar patterns: Omni, Wide Cardioid, Cardioid, Hypercardioid, Figure-8.\nThe capsule’s rear diaphragm remains in the circuit for all patterns, even Cardioid. This means the TLM 107’s Cardioid mode has equal sensitivity (11mV/Pa) as all other polar patterns.\nAll these configuration changes — pad, filter, and pattern — are effected noiselessly, without clicks or thumps in the mic’s output signal. Slow, silent switching is done electronically; for example, the 6dB pad is engaged by gradually dropping the capsule’s polarization voltage from 60VDC to 30VDC. The 12dB pad setting causes the voltage to drop slowly by 50% again, to 15VDC.\nSimilarly, polar pattern switching requires that the polarization voltage to the rear half of the dual-backplate capsule be slowly ramped up or down to produce the requested pattern. All such voltage changes are applied to the backplates, rather than the diaphragms. Keeping both front and rear diaphragms at electrical ground (rather than at a positive voltage) is thought to reduce diaphragm contamination due to the attraction of moisture, dirt and dust.\nOnboard electronics retain the pad, filter, and pattern selections between sessions, even when phantom power is removed. This circuitry, including the audio circuit, is implemented with surface-mount components, and incorporates integrated circuit chips.\nThe audio circuit is linear above 20Hz; it does not apply equalization or frequency-specific attenuation or boosts to the audio circuit within the audible spectrum. Therefore the mic’s frequency response is entirely a function of the capsule and its acoustic environment, rather than of electronic manipulation.\nThe aesthetic design of the TLM 107 draws inspiration from the vintage M 49 and M 50 , but uses die-cast metalwork that is much less costly to manufacture than the lathed bodies of many other Neumann models.\nAccording to Neumann, the grille construction was optimized to reduce the wind blasts that cause P-pops.\nThe TLM 107 is available in Neumann’s traditional nickel (silver) or black finishes, with either a ring mount (known as the SG 2 swivel mount) or an elastic shockmount (p/n EA 4).\nBelow, see Neumann’s launch video for the TLM 107: The Neumann TLM 107 is also known as: TLM107. The mic was released in 2013. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (11 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (11 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (11 mV/Pa; 20 - 20,000 Hz) CHART Supercardioid\n                                             (11 mV/Pa; 20 - 20,000 Hz) CHART Wide Cardioid\n                                             (11 mV/Pa; 20 - 20,000 Hz) Pad: -6dB (Via Switch) Pad: -12dB (Via Switch) Filter: HPF @ 100Hz (Via Switch) Filter: HPF @ 40Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 6 microns 50 Ohms (Low) Max SPL: 153 dB Self-noise: 10.0 dB(A) Weight Length Max Diameter Interface(s) 445g (15.70oz) 145mm (5.71'') 64mm (2.52'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.445,
+  "depth_mm": 145,
+  "width_mm": 64
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01620/Neumann/TLM-107.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/TLM-107"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional",
+    "Supercardioid",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "hpf",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2013,
+   "max_spl_db": 153.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

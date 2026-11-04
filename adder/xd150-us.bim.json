@@ -1,0 +1,108 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/xd150-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "XD150-US",
+ "name": "Adder XD150-US",
+ "description": "Single-link DVI and USB 2.0 KVM extender kit (Transmitter + Receiver) over CATx up to 150 m. US variant; mains lead not included.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 2.0 (HOST)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB 2.0 (DEVICE PORTS)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2",
+    "USB-A-3",
+    "USB-A-4"
+   ]
+  },
+  {
+   "group": "DVI-D IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DVI-D OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LINK",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX-LINK",
+    "RX-LINK"
+   ]
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "TX-DC-IN",
+    "RX-DC-IN"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.adder.com/en/products/adderlink-xd150"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://www.adder.com/en/products/adderlink-xd150"
+   }
+  ],
+  "product_page": "https://www.adder.com/en/products/adderlink-xd150"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

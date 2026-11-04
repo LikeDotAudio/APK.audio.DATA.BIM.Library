@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "red-microphones/type-a",
+ "manufacturer": "Red Microphones",
+ "maker": "red-microphones",
+ "model": "Type A",
+ "name": "Red Microphones Type A",
+ "description": "The Red Type A was manufactured by Blue Mics as one of a pair of low-cost microphone bodies that served as the foundation for a system of interchangeable capsules. The Type A was a tube condenser; the Type B was a FET condenser. The tube was an ECC88; this is a dual-triode tube. The output circuit is transformerless; it uses 3 transistors (presumably one phase-splitter and two bipolars) to produce balanced output. The Red mic line was discontinued in 2008, and rebranded by Blue as the Stage 1 and Stage 2; the capsules are now called Bottle Rockets. The Red Microphones Type A is also known as: typea. Specifications Compatible Capsules Blue Microphones B0 Large Diaphragm Bottlecap 24mm large diaphragm Cardioid capsule Sensitivity:  mV/Pa CHART Freq. VIN12 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN26 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN27 27mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN44 26mm large diaphragm Bidirectional capsule Sensitivity: n/a mV/Pa CHART Freq. VIN47 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN55 26mm large diaphragm Omnidirectional capsule Sensitivity: n/a mV/Pa CHART Freq. VIN67 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN89 22mm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00707/Red/Type-A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Red/Type-A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformerless",
+    "detachable-capsule",
+    "condenser",
+    "ecc88"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 139.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

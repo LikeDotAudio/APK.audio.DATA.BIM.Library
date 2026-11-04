@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bing-carbon-microphones/carbon-microphone",
+ "manufacturer": "Bing Carbon Microphones",
+ "maker": "bing-carbon-microphones",
+ "model": "Carbon Microphone",
+ "name": "Bing Carbon Microphones Carbon Microphone",
+ "description": "The Bing Carbon Microphone is a true carbon transducer, made by adapting the carbon element from an old telephone.\nThe frequency response of this transducer is limited; the microphone is intended as an “effects” mic, often paired with a higher-fidelity microphone on a single source.\nThe transducer takes high sound pressure levels without damage. In fact, if the mic’s sensitivity drops, the recommended solution is to unscrew the transducer and drop it onto a table from a height of 12''. The resulting impact redistributes the carbon granules, restoring the microphone’s intended performance level.\nThe mic ships with an external power supply, which powers the mic and provides a transformer-balanced 150Ω output signal (capable of driving a long XLR audio cable). The power supply can be powered by 9V battery, or wall wart. Permalink: Bing Carbon Microphones Carbon Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; n/a) Coil Diameter Impedance SPL/Noise n/a 150 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01087/Bing/Carbon.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Bing/Carbon"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "transformer-coupled",
+    "end-address",
+    "yoke-mount",
+    "carbon"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

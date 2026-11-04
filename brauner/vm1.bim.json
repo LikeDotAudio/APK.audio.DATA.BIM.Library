@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brauner/vm1",
+ "manufacturer": "Brauner",
+ "maker": "brauner",
+ "model": "VM1",
+ "name": "Brauner VM1",
+ "description": "The Brauner VM1 is a large-diaphragm, multipattern tube condenser microphone. Designed to provide the most detailed and realistic sound possible, it is the flagship microphone within Brauner’s series of “natural” tube mics.\nThe capsule is a large-diaphragm, center-terminated design, reportedly built by MBHO.\nThe mic’s amplifier circuit is built around a NOS Telefunken EF806S (EF86-type) vacuum tube. This circuit produces an exceptionally low self-noise figure of 11dBA.\nSwitches on the VM1 power supply provide a -10dB pad and continuously-variable polar pattern selection. There is also a 3-position ground lift.\nThe VM1 ships with its power supply and cable, an elastic shockmount (Brauner p/n BMS1), a pop screen, and an aluminum flight case.\nSee links in the sidebar for information on derivative versions of the VM1, such as the VM1 Pure Cardioid, the stereo VM1S, and the VM1 KHE (Klaus Heyne Edition).\nPermalink: Brauner VM1 The mic was released in 1994. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (28 mV/Pa; 18 - 24,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 142 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) n/a 222mm (8.74'') n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 222
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01235/Brauner/VM1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Brauner/VM1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformer-coupled",
+    "center-terminated",
+    "ef86",
+    "condenser",
+    "ef806s",
+    "continuously-variable"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1994,
+   "max_spl_db": 142.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

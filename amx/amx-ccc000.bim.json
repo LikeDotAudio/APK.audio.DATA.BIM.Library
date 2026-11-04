@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amx/amx-ccc000",
+ "manufacturer": "AMX",
+ "maker": "amx",
+ "model": "AMX-CCC000",
+ "name": "AMX AMX-CCC000",
+ "description": "AMX MUSE Automation Controller with PoE power and dedicated ICSLan port for network-isolated control of AMX AV devices.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN (PoE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ICSLan",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.amx.com/en/products/mu-1000"
+   },
+   {
+    "type": "Product Family",
+    "url": "https://www.amx.com/en/product_families/muse-automation-controllers"
+   }
+  ],
+  "product_page": "https://www.amx.com/en/products/mu-1000"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

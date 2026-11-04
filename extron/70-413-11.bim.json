@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-413-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-413-11",
+ "name": "Extron 70-413-11",
+ "description": "Extron AAP double-space plate with Neutrik etherCON RJ-45 (Cat 5e) front jack to 110-style punchdown rear termination; black finish. Passive connectivity module for Ethernet terminations in Extron AAP frames.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ-45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PUNCHDOWN",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "110 Punch-down",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

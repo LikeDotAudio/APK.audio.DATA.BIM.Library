@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdt-615c",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDT-615C",
+ "name": "Middle Atlantic PDT-615C",
+ "description": "Slim vertical rack power distribution strip with 6 NEMA 5-15R outlets, 15A rating, corded input with surge protection.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Specification Sheet",
+    "url": "https://www.middleatlantic.com/media/assets/documents/specification-sheets/pdt_ss.pdf"
+   }
+  ],
+  "product_page": "https://www.middleatlantic.com/products/power/power-distribution/vertical-power-distribution/pdt.aspx"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

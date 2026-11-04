@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mojave-audio/ma-37",
+ "manufacturer": "Mojave Audio",
+ "maker": "mojave-audio",
+ "model": "MA-37",
+ "name": "Mojave Audio MA-37",
+ "description": "The MA-37 is a large-diaphragm tube condenser with a mechanically adjustable single-diaphragm capsule based on the Sony C-37A — in which a control on the back of the microphone grille adjusts the vent size on an acoustic chamber behind the capsule, providing Omni and Cardioid polar patterns.\nThe mic’s circuit uses a pentode vacuum tube, cited as either EF86 or EF806. The output transformer is provided by Lundahl.\nThe included power supply includes a 3-way high-pass filter switch; the two filter modes have -6dB points at either 50 Hz (“V1”) or 100 Hz (“V2”). Permalink: Mojave Audio MA-37 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (5 mV/Pa; 30 - 18,000) Cardioid\n                                             (5 mV/Pa; 30 - 18,000) Filter: HPF: M (flat) (Via Switch) Filter: HPF: V1 (-6dB @ 50Hz) (Via Switch) Filter: HPF: V2 (-6dB @ 100Hz) (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 170 Ohms (Low) Max SPL: 134 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a 152mm (5.98'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 152,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01912/Mojave-Audio/MA-37.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mojave-Audio/MA-37"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "ef86",
+    "yoke-mount",
+    "ef806"
+   ],
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

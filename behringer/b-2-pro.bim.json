@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "behringer/b-2-pro",
+ "manufacturer": "Behringer",
+ "maker": "behringer",
+ "model": "B-2 Pro",
+ "name": "Behringer B-2 Pro",
+ "description": "The Behringer B-2 Pro is a multipattern large diaphragm FET condenser. It appears to be identical internally to the NT2S from 797 Audio.\nThe circuit board is built with through-hole components, facilitating DIY mods and upgrades.\nThe mic uses a dual-diaphragm capsule that is shockmounted within the headbasket. A switch on the mic body allows selection of three polar patterns: Cardioid, Omni, or Figure-8.\nA -10dB attenuation and 125Hz low cut are available via switches on rear of the mic body.\nIncluded accessories for the B-2 Pro: aluminum case, foam wind filter, shock mount. Permalink: Behringer B-2Pro The mic was released in 2002. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (18 mV/Pa; 20 - 20,000) Pad: -10 dB (Via Switch) Filter: 150 HPF (6dB/Octave) (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 100 Ohms (Low) Max SPL: 149 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 550g (19.40oz) 210mm (8.27'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.55,
+  "depth_mm": 210,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01214/Behringer/B-2Pro.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Behringer/B-2Pro"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser",
+    "tripolar",
+    "mutlipattern"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 149.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

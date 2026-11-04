@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/qsfp-100g-sr4",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "QSFP-100G-SR4",
+ "name": "Arista QSFP-100G-SR4",
+ "description": "100GBASE-SR4 QSFP28 multimode optical transceiver module with MPO-12 interface at 850 nm; supports up to 100 m on OM4 and 70 m on OM3 multimode fiber.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MPO-12",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "MP12S",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

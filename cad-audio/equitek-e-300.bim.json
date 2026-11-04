@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/equitek-e-300",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "Equitek E-300",
+ "name": "CAD Audio Equitek E-300",
+ "description": "The Equitek E-300 is a large-diaphragm, multipattern solid-state condenser manufactured in Conneaut, OH by CAD in the late 1990s.\nIt used a proprietary, center-terminated capsule that was imported from China. A later revision of this microphone, the E-350, used an “Optema” capsule built in CAD’s factory in Conneaut, OH.\nAs part of the original Equitek product line, the E-300 was powered by a pair of internal rechargeable batteries, and used Op Amps in place of FETs within the amplifier circuit. Its output circuit was transformerless.\nFour switches below the headbasket allow the following controls:\nBy late 2001, the E-300 had been replaced in CAD’s product line by the E-350, which was physically identical (aside from the badge).\nThe E-300 shipped with a stand adapter (CAD p/n SM1) and an elastic shockmount (p/n ZM1), packed into a padded plastic storage case.\nPermalink: CAD Audio Equitek-E300 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) CHART Cardioid\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) Bidirectional\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) Pad: -20dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm 200 Ohms (Low) Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 855g (30.16oz) 227mm (8.94'') 63mm (2.48'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (NiCad)",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.855,
+  "depth_mm": 227,
+  "width_mm": 63
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01167/CAD/Equitek-E300.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/Equitek-E300"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "battery-power",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

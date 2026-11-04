@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "behringer/c-1u",
+ "manufacturer": "Behringer",
+ "maker": "behringer",
+ "model": "C-1U",
+ "name": "Behringer C-1U",
+ "description": "The C-1U is the USB version of the side-address C-1 condenser. Both are small-diaphragm FET microphones.\nIn the C-1U, the XLR connector has been replaced with a USB jack. The onboard DAC is capable of 16 bit, 44.1 kHz conversion.\nUnlike most USB microphones, the C-1U does not include a low-latency headphone jack; monitoring must be done via the host computer.\nA blue LED on the front indicates power from computer.\nThe C-1 ships with plastic hardmount and plastic foam-lined case. The Behringer C-1U is also known as: C1U. The mic was released in 2009. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 16mm n/a Max SPL: 136 dB Weight Length Max Diameter Interface(s) 530g (18.70oz) 169mm (6.65'') 54mm (2.13'') USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.53,
+  "depth_mm": 169,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01221/Behringer/C-1U.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Behringer/C-1U"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "condenser",
+    "16-bit",
+    "44.1-khz"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 136.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

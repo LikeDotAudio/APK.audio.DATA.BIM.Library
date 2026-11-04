@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/f90",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "F90",
+ "name": "Audix F90",
+ "description": "The Audix F90 is a miniature condenser microphone with a gooseneck mount and drum rim clamp. It is part of the Audix Fusion Series, and is intended for drums, percussion, and brass.\nThe F90 has relatively high self-noise (29dB A-weighted)and low sensitivity (8.8mV/Pa) compared with other condensers. However, at its intended placement 2-3 inches away from loud sources (such as drums), the self-noise is unlikely to create problems.\nThe microphone itself is built into a 15mmx30mm brass tube. The condenser capsule has a diameter of approximately 10-12mm, and is believed to be an electret condenser due to the microphones low minimum power requirement of 9V.\nA 6ft cable is attached, terminating in a mini-XLR-f connector. The cable attaches to included APS90 phantom power adapter for 9-52V operation and connection to external preamp/mixer/recorder etc. The Audix F90 is also known as: F-90. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (8.8 mV/Pa; 50 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 15mm 250 Ohms (Low) Max SPL: 135 dB Self-noise: 29.0 dB(A) Weight Length Max Diameter Interface(s) 170g (6.00oz) 147mm (5.79'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.17,
+  "depth_mm": 147
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01357/Audix/F90.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/F90"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "gooseneck",
+    "rim-mount"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

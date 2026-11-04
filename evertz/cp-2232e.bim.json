@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/cp-2232e",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "CP-2232E",
+ "name": "Evertz CP-2232E",
+ "description": "Full rack width router control panel with high resolution touch LCD screen, 8 shaft encoders and 32 LCD programmable buttons. Designed to operate with MAGNUM-Router.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-1",
+    "ETH-2"
+   ]
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-232C",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

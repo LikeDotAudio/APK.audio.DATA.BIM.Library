@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pinanson/pin-1197",
+ "manufacturer": "Pinanson",
+ "maker": "pinanson",
+ "model": "PIN-1197",
+ "name": "Pinanson PIN-1197",
+ "description": "48-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Pinanson",
+   "type": "Video",
+   "portCount": 48,
+   "portPitchMm": 8.13,
+   "labelWindowHeightMm": 8.13,
+   "stripWidthMm": 430.0,
+   "datumMm": 23.94,
+   "retaining": "slide_in",
+   "index": 1197
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

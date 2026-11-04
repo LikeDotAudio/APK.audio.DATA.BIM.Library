@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "optical-cable-corp/rc2u8llsiscspp82b",
+ "manufacturer": "Optical Cable Corp",
+ "maker": "optical-cable-corp",
+ "model": "RC2U8LLSISCSPP82B",
+ "name": "Optical Cable Corp RC2U8LLSISCSPP82B",
+ "description": "Angled bulkhead patch panel, 2RU, populated with eight EDW sockets. Passive rack I/O panel for fiber or data terminations.",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "EDW",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 8,
+   "labels": [
+    "EDW-1",
+    "EDW-2",
+    "EDW-3",
+    "EDW-4",
+    "EDW-5",
+    "EDW-6",
+    "EDW-7",
+    "EDW-8"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

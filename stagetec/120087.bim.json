@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stagetec/120087",
+ "manufacturer": "Stagetec",
+ "maker": "stagetec",
+ "model": "120087",
+ "name": "Stagetec 120087",
+ "description": "Board with 4 SFP+ module slots for optical links in STAGETEC NEXUS systems. Modules have to be ordered separately (refer to SFP table). Part no. 120087.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP+",
+   "block": "Card",
+   "card": "RFOC-LC SFP+ MODULE AREA",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "SFPI-1",
+    "SFPI-2",
+    "SFPI-3",
+    "SFPI-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

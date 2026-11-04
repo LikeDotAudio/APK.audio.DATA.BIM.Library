@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elation-mic-lab/km202",
+ "manufacturer": "Elation Mic Lab",
+ "maker": "elation-mic-lab",
+ "model": "KM202",
+ "name": "Elation Mic Lab KM202",
+ "description": "The KM202 is a transformerless condenser microphone designed specifically for kick drum.\nThe mic has very low sensitivity for a condenser, just 0.5 mV/Pa, and is therefore suitable for high SPL sources such as kick drum. The manufacturer claims a max SPL of 165dB, extraordinarily high for any microphone.\nThe following description of the KM202 was published on the web by one of Elation’s US distributors in the mid-2000s.\nThe Elation Mic Lab KM202 is also known as: KM-202. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (0.5 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 21.5mm n/a Max SPL: 165 dB Weight Length Max Diameter Interface(s) 70g (2.47oz) 120mm (4.72'') 24mm (0.94'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.07,
+  "depth_mm": 120,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00551/Elation/KM202.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Elation/KM202"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "transformerless",
+    "end-address",
+    "kick-drum",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 165.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

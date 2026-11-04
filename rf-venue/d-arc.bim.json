@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rf-venue/d-arc",
+ "manufacturer": "RF VENUE",
+ "maker": "rf-venue",
+ "model": "D-ARC",
+ "name": "RF VENUE D-ARC",
+ "description": "Diversity Architectural Antenna for wireless microphones. Passive dual-element panel antenna providing diversity reception via two BNC connections; designed for architectural wall/ceiling installations.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "A",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "B",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

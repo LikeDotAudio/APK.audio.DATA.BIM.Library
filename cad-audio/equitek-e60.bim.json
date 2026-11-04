@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/equitek-e60",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "equitek e60",
+ "name": "CAD Audio equitek e60",
+ "description": "The e60 is a medium-diaphragm solid-state condenser microphone in an unusually rugged package.\nThe capsule measures 16mm in diameter and utilizes a gold-sputtered diaphragm. It is a “true condenser” (externally biased) design.\nThe amplifier circuit is a next-generation version of CAD’s “equitek” circuit, which uses op-amps rather than transistors or transformers in the output circuit. Earlier mics from the equitek line required internal batteries to provide high current to the op-amps during transients, but in the e60 the circuit has been redesigned to run fine on 24V phantom power.\nIntended primarily as an instrument microphone, the e60 is suggested by CAD for use on drum OH, acoustic guitar, hi-hat, and brass.\nThe mic has a 4-way high-pass filter, providing selectable low-frequency rolloff at 6dB/octave at 40Hz, 85Hz, or 122Hz.\nA second switch provides a -10dB non-capacitive pad.\nThe mic was introduced at Summer NAMM 2004. Permalink: CAD Audio e60 The mic was released in 2004. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (8.9 mV/Pa; 30 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 40Hz (Via Switch) Filter: HPF: -6dB/octave @ 85Hz (Via Switch) Filter: HPF: -6dB/octave @ 122Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 16mm n/a Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 326g (11.50oz) 113mm (4.45'') 41mm (1.61'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24–48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.326,
+  "depth_mm": 113,
+  "width_mm": 41
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00867/CAD/e60.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/e60"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "externally-biased",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "hpf",
+    "equitek"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2004,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

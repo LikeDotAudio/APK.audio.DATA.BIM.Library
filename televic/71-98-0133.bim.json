@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "televic/71-98-0133",
+ "manufacturer": "Televic",
+ "maker": "televic",
+ "model": "71.98.0133",
+ "name": "Televic 71.98.0133",
+ "description": "Touch-enabled tabletop conferencing unit from Televic's Confidea FLEX line. Designed for participant speech, voting, and meeting control with a gooseneck microphone interface and local headphone monitoring.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HEADPHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "HPHN-1",
+    "HPHN-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "MIC",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "PLIXUS IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PLIXUS OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

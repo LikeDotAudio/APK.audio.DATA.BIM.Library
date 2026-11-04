@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sontronics/stc-2x",
+ "manufacturer": "Sontronics",
+ "maker": "sontronics",
+ "model": "STC-2X",
+ "name": "Sontronics STC-2X",
+ "description": "The STX-2X is a multipattern FET condenser microphone with a large-diaphragm capsule. It is a revision of Sontronics’ popular STC-2 microphone, and introduces the following changes to the STC-2:\nThe capsule is described as a one-inch design, which like most of the Sontronics line is very likely a 32mm center-terminated K67-type.\nThe mic is available in silver or black, and ships with an elastic shockmount in an aluminum flightcase.\nPermalink: Sontronics STC-2X The mic was released in 2010. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (11 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (11 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF @ 75Hz (Via Switch) Filter: HPF @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 125 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01129/Sontronics/STC-2X.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sontronics/STC-2X"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "iee/01-007141-00-00",
+ "manufacturer": "IEE",
+ "maker": "iee",
+ "model": "01-007141-00-00",
+ "name": "IEE 01-007141-00-00",
+ "description": "Industrial digital I/O module with 15 configurable channels for digital input and output.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DIGITAL I/O",
+   "block": "Gpio",
+   "side": "connection",
+   "domain": "control",
+   "count": 15,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8",
+    "CH-9",
+    "CH-10",
+    "CH-11",
+    "CH-12",
+    "CH-13",
+    "CH-14",
+    "CH-15"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

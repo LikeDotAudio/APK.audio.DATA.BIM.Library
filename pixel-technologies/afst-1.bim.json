@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pixel-technologies/afst-1",
+ "manufacturer": "Pixel Technologies",
+ "maker": "pixel-technologies",
+ "model": "AFST-1",
+ "name": "Pixel Technologies AFST-1",
+ "description": "AMFM1 KIT AM / FM Antenna Combo",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AM ANTENNA",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "FM ANTENNA",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

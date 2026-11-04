@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mn893ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MN893LL/A",
+ "name": "Apple MN893LL/A",
+ "description": "Apple TV 4K (3rd generation) streaming media device with HDMI output, built‑in Wi‑Fi and Gigabit Ethernet (128GB model), tvOS, Dolby Vision/Atmos support.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 93,
+  "height_mm": 31,
+  "depth_mm": 93,
+  "weight_kg": 0.214
+ },
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (online)",
+    "url": "https://support.apple.com/guide/appletv/welcome/tvos"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.apple.com/apple-tv-4k/"
+   },
+   {
+    "type": "Identify Your Apple TV Model",
+    "url": "https://support.apple.com/en-us/HT200008"
+   },
+   {
+    "type": "Tech Specs (Apple TV 4K page specs section)",
+    "url": "https://www.apple.com/apple-tv-4k/#specs"
+   }
+  ],
+  "product_page": "https://www.apple.com/apple-tv-4k/"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

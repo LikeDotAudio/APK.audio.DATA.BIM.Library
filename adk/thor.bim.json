@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adk/thor",
+ "manufacturer": "ADK",
+ "maker": "adk",
+ "model": "Thor",
+ "name": "ADK Thor",
+ "description": "The Thor is a multipattern FET condenser microphone that incorporates the high-SPL performance and the three tone colors of ADK’s S-7, S-7B, and S-7C into a single microphone, with the additional functionality of a 3-way polar pattern switch offering Cardioid, Omnidirectional, and Figure-8 patterns.\nThe Thor is essentially a multipattern version of the ADK Odin.\nA three-position high-frequency shelving filter offers attenuated, neutral, or “brilliant” HF EQ. The flat/neutral position reproduces the tone of the original ADK S-7. The enhanced/bright HF position reproduces the tone of the S-7C. The attenuated/dark HF position reproduces the tone of the S-7B.\nA second switch offers a three-way high-pass filter, with shelf frequencies of 100Hz or 150Hz.\nThe Thor was officially announced in 2010 as the “T-7,” but has been officially renamed after its development codename, “Thor.”\nThe ADK Thor is also known as: T-7. The mic was released in 2010. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (14 mV/Pa; 20 - 20,000 Hz) Pad: -8dB (Via Switch) Pad: -18dB (Via Switch) Filter: HPF: 100Hz (Via Switch) Filter: HPF: 150Hz (Via Switch) Filter: LPF: 12kHz (Via Switch) Filter: LPF: 15kHz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 150 Ohms (Low) Max SPL: 148 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00957/ADK/Thor.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ADK/Thor"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

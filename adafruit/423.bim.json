@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adafruit/423",
+ "manufacturer": "Adafruit",
+ "maker": "adafruit",
+ "model": "423",
+ "name": "Adafruit 423",
+ "description": "Passive mechanical footswitch with 2m attached cable. Switch can be configured as normally-open (NO) or normally-closed (NC). Intended for triggering or control inputs.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "FOOTSWITCH (NO/NC)",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "LEAD-1",
+    "LEAD-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adafruit.com/product/423"
+   }
+  ],
+  "product_page": "https://www.adafruit.com/product/423"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

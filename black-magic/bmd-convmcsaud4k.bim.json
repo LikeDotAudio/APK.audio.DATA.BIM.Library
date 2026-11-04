@@ -1,0 +1,78 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-convmcsaud4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-CONVMCSAUD4K",
+ "name": "Black Magic BMD-CONVMCSAUD4K",
+ "description": "12G-SDI audio de-embedder that extracts embedded SDI audio to 4 balanced analog outputs and up to 8 channels of AES/EBU audio, with SDI loop-through and USB setup.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AN-OUT-1",
+    "AN-OUT-2",
+    "AN-OUT-3",
+    "AN-OUT-4"
+   ]
+  },
+  {
+   "group": "AES/EBU OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES-1-2",
+    "AES-3-4",
+    "AES-5-6",
+    "AES-7-8"
+   ]
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "marshall-electronics/cv504-wp",
+ "manufacturer": "Marshall Electronics",
+ "maker": "marshall-electronics",
+ "model": "CV504-WP",
+ "name": "Marshall Electronics CV504-WP",
+ "description": "All-Weather Full-HD miniature camera with 3G-SDI output in an IP67 weatherproof housing.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12VDC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wave-central/axbdc-5g",
+ "manufacturer": "Wave Central",
+ "maker": "wave-central",
+ "model": "AXBDC-5G",
+ "name": "Wave Central AXBDC-5G",
+ "description": "5.8GHz block downconverter with outdoor housing for microwave receive systems.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "5.8GHz RF IN",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "IF OUT",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

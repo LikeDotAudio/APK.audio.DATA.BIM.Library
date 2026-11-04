@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/992",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "992",
+ "name": "MXL 992",
+ "description": "The MXL 992 is a large-diaphragm condenser mic with a transformerless circuit and a 32mm K67 capsule. It is essentially a large-body version of the MXL 2006, with the addition of switchable pad and filter. The capsule is MXL’s standard model, a K67 type with 32mm backplates. Only the front diaphragm is metallized. The mounting post is insulated from the capsule deck via rubber grommets, to reduce the influence of mechanical vibration. The circuit is based on MXL’s standard transformerless design, implemented on two through-hole PCBs. The JFET is a 2SK170, with the gate pin soldered directly to the capsule lead without a coupling cap. The switchable 10dB attenuator is noncapacitive, but does not actually increase headroom within the mic. Rather, it simply cuts the mic’s output level by 10dB. MXL’s published noise spec is 10dBA, although the specifications also show a s/n ratio of 80dB, which would suggest a noise floor of 14dBA. For reference, the 2006 (which uses the same circuit and capsule) has a noise spec of 16dBA. One difference between the 992 and the 2006 that could influence the noise floor is that the 992 uses a higher polarization voltage: 70VDC, in the sample we tested, rather than ~45 as is typical of transformerless MXL microphones. The higher polarization voltage raises the signal level without raising the noise floor, which effectively reduces the noise level. The 992 has a trimpot on the main circuit board; it can be used to adjust the polarization voltage over a ~45VDC range. Counter-clockwise movement raises the voltage. The MXL 992 is part of the company’s “900 series,” sold exclusively through Guitar Center and its affiliated brands. Thanks to Henry Spragens of AudioImprov for insights into the 992 circuitry Permalink: MXL 992 The mic was released in 2005. Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (15 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 10.0 dB(A) Weight Length Max Diameter Interface(s) 907g (31.99oz) 130mm (5.12'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.907,
+  "depth_mm": 130,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01718/MXL/992.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/992"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

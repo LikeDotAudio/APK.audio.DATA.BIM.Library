@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cameogear/cam-pwr-supply-201w-15v",
+ "manufacturer": "CameoGear",
+ "maker": "cameogear",
+ "model": "CAM-PWR-SUPPLY-201W-15V",
+ "name": "CameoGear CAM-PWR-SUPPLY-201W-15V",
+ "description": "Power Supply - 15V, 201W",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT 15V",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

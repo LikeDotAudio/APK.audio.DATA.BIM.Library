@@ -1,0 +1,157 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-dlive-dm32-rufx",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-DLIVE-DM32-RUFX",
+ "name": "Allen & Heath USA AH-DLIVE-DM32-RUFX",
+ "description": "dLive S Class MixRack with 32 mic/line inputs, 16 line outputs, 128x64 XCVI FPGA core, three option I/O Port slots, ME personal monitoring port, dual DX Expander links, and dual redundant PSUs.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "GigaACE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "GIGAACE-1",
+    "GIGAACE-2"
+   ]
+  },
+  {
+   "group": "DX LINK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "DX-1",
+    "DX-2"
+   ]
+  },
+  {
+   "group": "ME",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 32,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8",
+    "CH-9",
+    "CH-10",
+    "CH-11",
+    "CH-12",
+    "CH-13",
+    "CH-14",
+    "CH-15",
+    "CH-16",
+    "CH-17",
+    "CH-18",
+    "CH-19",
+    "CH-20",
+    "CH-21",
+    "CH-22",
+    "CH-23",
+    "CH-24",
+    "CH-25",
+    "CH-26",
+    "CH-27",
+    "CH-28",
+    "CH-29",
+    "CH-30",
+    "CH-31",
+    "CH-32"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16"
+   ]
+  },
+  {
+   "group": "WORD CLOCK IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "WORD CLOCK OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "PSU A",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "PSU B",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "safety-technology-international/ss2405em-en",
+ "manufacturer": "Safety Technology International",
+ "maker": "safety-technology-international",
+ "model": "SS2405EM-EN",
+ "name": "Safety Technology International SS2405EM-EN",
+ "description": "Blue Stopper Station momentary push button with \"EMERGENCY\" label for alert/access systems. Typically provides dry contact terminals for integration with control or alarm inputs.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SWITCH CONTACTS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "COM",
+    "NO",
+    "NC"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

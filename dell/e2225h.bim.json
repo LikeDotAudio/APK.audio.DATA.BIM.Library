@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dell/e2225h",
+ "manufacturer": "Dell",
+ "maker": "dell",
+ "model": "E2225H",
+ "name": "Dell E2225H",
+ "description": "22\" Full HD Monitor (1920×1080).",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DP",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

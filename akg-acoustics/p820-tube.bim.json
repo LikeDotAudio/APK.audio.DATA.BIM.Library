@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/p820-tube",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "P820 Tube",
+ "name": "AKG Acoustics P820 Tube",
+ "description": "The P820 is a reincarnation of the Perception 820 Tube microphone, with slightly different specs, a slightly revised circuit, and a black paint job.\nThe mic has a large-diaphragm K67-type capsule, a tube-based impedance conversion circuit, and a transformer-coupled output.\nFor more information, see the Perception 820 profile (linked from the sidebar). The AKG Acoustics P820 Tube is also known as: P820. The mic was released in 2014. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (20 mV/Pa; 25 - 20,000 Hz) CHART Cardioid\n                                             (20 mV/Pa; 25 - 20,000 Hz) CHART Bidirectional\n                                             (20 mV/Pa; 25 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 155 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 765g (26.98oz) 212mm (8.35'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.765,
+  "depth_mm": 212,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01684/AKG-Acoustics/P820-Tube.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/P820-Tube"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "dual-diaphragm",
+    "tube",
+    "externally-biased",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2014,
+   "max_spl_db": 155.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

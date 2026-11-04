@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/c800gpac",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "C800GPAC",
+ "name": "Sony C800GPAC",
+ "description": "The Sony C800G is a high-end tube vocal microphone. The mic was made popular for pop and R&B production by users like Dr. Dre, Mariah Carey, R. Kelly, Kelly Clarkson and many others.\nSony’s C800G capsule is based on the Neumann K67 design. Both are large-diaphragm, dual-diaphragm, center-terminated capsules; the C800G capsule retains the K67’s characteristic backplate drilling pattern.\nThe mic uses a 6AU6 tube in the body, with a large peltier external heatsink to keep the tube at the optimal temperature. Interestingly, the power supply uses an additional two 6AU6 tubes (as rectifiers).\nThe mic ships with:\nThe Sony C800GPAC is also known as: C-800G, C800G. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (17.8 mV/Pa; 20 - 18,000 Hz) CHART Cardioid\n                                             (25.1 mV/Pa; 20 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 100 Ohms (Low) Max SPL: 131 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 907g (31.99oz) 238mm (9.37'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.907,
+  "depth_mm": 238
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01462/Sony/C800G.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sony/C800G"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "condenser",
+    "6au6"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 131.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

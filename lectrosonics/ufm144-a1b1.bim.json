@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lectrosonics/ufm144-a1b1",
+ "manufacturer": "Lectrosonics",
+ "maker": "lectrosonics",
+ "model": "UFM144-A1B1",
+ "name": "Lectrosonics UFM144-A1B1",
+ "description": "UHF wideband RF amplifier with integrated filter for wireless microphone antenna systems; coverage 470–614 MHz (Bands A1+B1).",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RF IN",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "block": "Antenna",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

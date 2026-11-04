@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "foinnex/b07g796jf8",
+ "manufacturer": "Foinnex",
+ "maker": "foinnex",
+ "model": "B07G796JF8",
+ "name": "Foinnex B07G796JF8",
+ "description": "Active HDMI-to-DisplayPort converter for connecting an HDMI source to a DisplayPort monitor, supporting up to 4K resolution.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DisplayPort",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Power",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.amazon.com/dp/B07G796JF8"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

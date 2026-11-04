@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mkh-50",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKH 50",
+ "name": "Sennheiser Electronics Corporation MKH 50",
+ "description": "The Sennheiser MKH 50 is a supercardioid end-address pencil condenser. It is part of the MKH 20/30/40/50 family of fixed-pattern, RF-condenser-based microphones.\nSennheiser’s RF Condenser technology gives the MHK 50 high sensitivity (25 mV/Pa) and very low self-noise (12dBA).\nThe capsule used in these microphones has a 20mm diameter, with a 15.5mm diaphragm made of 3.5-micron Mylar.\nThe mic’s polar pattern is a textbook Supercardioid below 2kHz. The pattern narrows slightly at higher frequencies, but retains its characteristic shape, and the ±120° nulls that one would expect, through 16kHz. This means the mic does not have off-axis coloration, for its frequency response is relatively even across the audio spectrum.\nThe mic’s frequency response is nominally flat from 50–20,000 Hz with a smooth 2dB rise from 3–10kHz.\nTwo switches on the mic enable a pad (-10dB) and high-pass filter (-1dB/octave below 400Hz) — provided to compensate for proximity effects for sources within 0.5m. An internal, non-switchable filter attenuates subsonics below 30Hz.\nThe mic ships with the MZS 40 shockmount, and MZW 41 foam windscreen. The Sennheiser Electronics Corporation MKH 50 is also known as: MKH50. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (25 mV/Pa; 40 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 400 Hz 1dB/Oct (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 15.5mm Capsule diameter: 20mm Diaphragm gauge: 3.5 microns 150 Ohms (Low) Max SPL: 142 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 100g (3.53oz) 153mm (6.02'') 25mm (0.98'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Supercardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.1,
+  "depth_mm": 153,
+  "width_mm": 25
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01373/Sennheiser/MKH-50.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKH-50"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "rf-condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

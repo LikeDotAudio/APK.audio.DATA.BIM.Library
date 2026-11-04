@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dsan-corporation/pc-micro-as2",
+ "manufacturer": "DSan Corporation",
+ "maker": "dsan-corporation",
+ "model": "PC-MICRO-AS2",
+ "name": "DSan Corporation PC-MICRO-AS2",
+ "description": "Ultra compact cue light bundle including PerfectCue Micro base and PC-AS2 wireless transmitter; includes two USB (mini) cables and canvas carry pouch.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

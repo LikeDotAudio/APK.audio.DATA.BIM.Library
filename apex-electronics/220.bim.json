@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/220",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "220",
+ "name": "Apex Electronics 220",
+ "description": "The Apex 220 is an omnidirectional electret condenser. The 220 is intended for real time analyzer and test equipment use.\nIt uses a miniature (like ~6mm) electret omnidirectional capsule, and transformerless impedance conversion circuitry. It is designed to produce a flat/linear frequency response, which is useful for measuring the response of loudspeakers and rooms.\nThese microphones have many applications around the recording studio as well, although their high self-noise level (24dBA in the case of the Apex 220) usually precludes use on quiet acoustic sources. Permalink: Apex Electronics 220 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (0.7 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 250 Ohms (Low) Max SPL: 105 dB Self-noise: 24.0 dB(A) Weight Length Max Diameter Interface(s) 105g (3.70oz) 146mm (5.75'') 10mm (0.39'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 15 - 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.105,
+  "depth_mm": 146,
+  "width_mm": 10
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01545/Apex-Electronics/220.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/220"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "measurement",
+    "pencil-mic",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "small-diaphragm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 105.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

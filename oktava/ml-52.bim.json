@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "oktava/ml-52",
+ "manufacturer": "Oktava",
+ "maker": "oktava",
+ "model": "ML-52",
+ "name": "Oktava ML-52",
+ "description": "The ML-52 (aka ML-52-02) is a dual-ribbon microphone created by Oktava in the year 2000. A subsequent revision, in which the internal windscreen has been improved, has been released as the ML-52-01. Both mics feature the same ribbon motor: dual 2.5-micron aluminum ribbons measuring approximately 50mm in length, parallel in the magnetic field.\nPictured is the ML-52’s dual-ribbon motor construction, courtesy Larry Killip’s page on ribbon replacement — an interesting page, with input from David Royer, about sourcing, cutting, and corrugating replacement mic ribbons.\nLike most passive ribbon mics, the noise level of the microphone is virtually nonexistent, although due to its relatively low output level, this mic (like most ribbons) will more quickly reveal noise and distortion in the preamp than would any condenser mic.\nLike most inexpensive ribbon mics, the ML-52-02 responds well to basic mods, foremost among these replacing the stock transformer with a high-end part. The Lundahl LL2911 is known to work, although Marik warns that the dual-ribbon motor in combination with a 1:37 transformer can cause impedance-matching problems for the pre.\nDamping the mechanical resonances of the vertical grille and domed top is a challenge:\n…all of which goes a long way to explain why Oktava subsequently released the ML-53, which is the same mic as the ML-52-02 but with a more traditional (and less ringy) screened headbasket.\nML-52 owners interested in modding the mic on their own should see issue #44 (Nov. 2004) of Tape Op Magazine , which contains a howto article by Dave Fisher with detailed instructions for:\nBob Crowley, formerly of Crowley and Tripp Microphones, dissected a stock ML52 transformer, and concluded that it compares favorably with models from Jensen, Lundahl, and Sowter in terms of total efficiency.\nNonetheless, in September, 2009, Oktava retailer Oktava-Online began offering the ML-52-02-L, which swaps the stock transformer of ML-52(-02) with a Lundahl LL2912 transformer. The Oktava ML-52 is also known as: ML-52-02, ML52-02, ML52, ML-52-02-L. The mic was released in 2000. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (1.6 mV/Pa; 20 - 20,000 Hz) Ribbon Construction Impedance SPL/Noise dual 2.5-micron, 50mm aluminum ribbons 300 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) 590g (20.81oz) 185mm (7.28'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.59,
+  "depth_mm": 185,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00535/Oktava/ML-52.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Oktava/ML-52"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "dual-ribbon",
+    "lundahl"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2000,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/vhub-wsc-pro",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "VHUB/WSC/PRO",
+ "name": "Black Magic VHUB/WSC/PRO",
+ "description": "Rack-mount Ethernet hardware control panel for Blackmagic Videohub routers featuring 40 programmable illuminated buttons for direct source/destination control and macros.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

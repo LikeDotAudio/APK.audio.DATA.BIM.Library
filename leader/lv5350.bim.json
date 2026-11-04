@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leader/lv5350",
+ "manufacturer": "Leader",
+ "maker": "leader",
+ "model": "LV5350",
+ "name": "Leader LV5350",
+ "description": "Portable waveform monitor with two SDI inputs. AC adapter (GST90A12) not included.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "DC IN 12V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

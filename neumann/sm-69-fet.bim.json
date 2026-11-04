@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/sm-69-fet",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "SM 69 fet",
+ "name": "Neumann SM 69 fet",
+ "description": "The SM 69 fet was a second-generation large-diaphragm stereo microphone — essentially a FET version of the SM 69 tube microphone.\nBoth used a pair of capsules from Neumann’s K67 family, mounted one atop another, with the top capsule having the ability to be rotated 270° against the bottom (presumably, -90°–+180° like the USM 69). The capsule is Neumann’s K870, a 34mm design with dual 26mm diaphragms made of gold-plated Mylar. The same capsule is used in the U87.\nEach capsule could be switched among Omnidirectional, Cardioid, Figure-8, and six intermediate patterns including Hypercardioid and Wide Cardioid. Pattern switches were not on the microphone body, as with later designs such as the USM 69, but rather on an external power supply and switchbox.\nThe following external switchbox options were made:\nThe combination of multi-pattern support and a rotating top capsule assembly allows the SM 69 fet to support a variety of single-point stereo pickup patterns:\nHaving two capsules in close proximity yields additional benefits, such as having a backup if one capsule or amplifier or downstream input channel dies during a critical recording.\nThe microphone body contains two separate amplifier circuits; the output of each capsule is of course available separately via an XLR3M jack on the external power supply.\nHow does the SM 69 fet differ from the USM 69 ?\nThe published frequency-response graphs for the SM 69 fet and USM 69 are identical.\nThe SM 69 fet was available in two models:\nThe Neumann SM 69 fet is also known as: SM69. The mic was released in 1970. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (19 mV/Pa; 40 - 16,000 Hz) CHART Cardioid\n                                             (19 mV/Pa; 40 - 16,000 Hz) CHART Hypercardioid\n                                             (19 mV/Pa; 40 - 16,000 Hz) CHART Bidirectional\n                                             (19 mV/Pa; 40 - 16,000 Hz) CHART Wide Cardioid\n                                             (19 mV/Pa; 40 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 34mm 200 Ohms (Low) Max SPL: 123 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 465g (16.40oz) 260mm (10.24'') n/a 3-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.465,
+  "depth_mm": 260
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01063/Neumann/SM-69-fet.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/SM-69-fet"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "stereo",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "dual-capsule",
+    "mid-side",
+    "xy-stereo",
+    "k870"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 1970,
+   "max_spl_db": 123.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

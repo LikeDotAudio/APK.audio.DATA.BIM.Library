@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/mxa920w-s",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "MXA920W-S",
+ "name": "Shure MXA920W-S",
+ "description": "Square (24\") Ceiling Array Microphone with digitally steerable coverage, white finish, Dante/AES67 networked audio via RJ45 (PoE).",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 609.6,
+  "height_mm": 609.6
+ },
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (Online)",
+    "url": "https://pubs.shure.com/guide/MXA920/en-US"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/microphones/mxa920"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

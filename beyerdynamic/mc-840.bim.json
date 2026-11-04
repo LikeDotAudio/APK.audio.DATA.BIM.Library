@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "beyerdynamic/mc-840",
+ "manufacturer": "Beyerdynamic",
+ "maker": "beyerdynamic",
+ "model": "MC 840",
+ "name": "beyerdynamic MC 840",
+ "description": "The MC 840 is a large-diaphragm, multipattern FET condenser that operates on phantom power (minimum 11V). It is the successor to Beyerdynamic’s MC 740, another transformerless multipattern FET LDC.\nIt was designed for transparent rather than colored sound. The frequency graphs show a flat response from 50Hz to 2k, with ~3dB presence peak around 10k. The response is surprisingly uniform across the five available patterns (omni, wide cardioid, cardioid, hypercardioid, figure-of-8).\nA 5-way switch on the mic body controls the pickup pattern. A second switch enables a pad (flat, -10dB, -20dB). A third switch enables the high-pass filter (flat, -6dB/oct @ 80Hz or 160Hz). Note that the pad and filter switches can be found on the fixed-cardioid MC834.\nThe output circuit is transformerless. Note that the Beyerdynamic website and most catalog websites contain the description “impedance transformer without transducer,” suggesting the mic has a transformer. This is a translation mistake. The original German description reads, Rauscharmer Vorverstärker und Impedanzwandler ohne Übertrager, or “low-noise preamplifier and impedance conversion without transformer.”\nThe capsule, although described as “large-diaphragm,” has a ~20mm active diaphragm area (according to SOS). It is a dual-diaphragm design, and supports multiple pickup patterns. The same capsule was used in the multipattern MC740.\nThe headbasket is a 2-layer mesh design.\nThe mic’s circuit diagram (albeit without part numbers) can be found in the Datasheet.\nThe mic ships with an elastic suspension (p/n EA 37), a mic clip (p/n MKV 11), and a hardshell plastic case (p/n ZKK 740-833).\nThe beyerdynamic MC 840 is also known as: MC840. The mic was released in 2006. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Frequency Response - Wide Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (18 mV/Pa; 30 - 20,000 Hz) Cardioid\n                                             (18 mV/Pa; 30 - 20,000 Hz) Hypercardioid\n                                             (18 mV/Pa; 30 - 20,000 Hz) Bidirectional\n                                             (18 mV/Pa; 30 - 20,000 Hz) Wide Cardioid\n                                             (18 mV/Pa; 30 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF: -6 dB/octave @ 80Hz (Via Switch) Filter: HPF: -6 dB/octave @ 160Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 20.4mm 180 Ohms (Low) Max SPL: 147 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 286g (10.09oz) 165mm (6.50'') 37mm (1.46'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.286,
+  "depth_mm": 165,
+  "width_mm": 37
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00791/beyerdynamic/MC-840.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/beyerdynamic/MC-840"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

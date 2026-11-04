@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/e-100",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "E-100",
+ "name": "CAD Audio E-100",
+ "description": "CAD’s original E100 microphone was an inexpensive (for its time) multi-purpose studio condenser microphone, with an electret capsule and a neutral sound profile. Part of CAD’s “Equitek” series, the E100 had an innovative transformerless amplifier circuit design.\nThe OpAmp in the mic’s output circuit is an OPA2107, according to the schematics. The OPA2107 was manufactured by Burr-Brown, and is currently made by Texas Instruments.\nThe mic could be powered by 48V phantom power, or by two 9V user-supplied batteries (not to be confused with the rechargeable batteries built into the amp circuit).\nThe E100 was manufactured in the US; a revised version, the e100 2 , was manufactured in China.\nThe E100 capsule was a back-electret design manufactured by a company called Primo. (The capsule was eventually discontinued; the revised edition of the microphone used a different, smaller electret capsule.) The capsule was shockmounted within the microphone headbasket.\nThe E100 body was metal. The grille was made of brass. An inner, finer screen made of stainless steel acted as a pop and EMI filter. The Primo capsule also had an integrated pop filter of some sort.\nThe face of the microphone provided three switches: power, high-pass filter (@80Hz), and -20dB pad.\nThe E100 was also available in matched pairs, CAD p/n E100MP . This kit shipped in a padded hardshell plastic carrying case; the mics were hand-matched for output level and frequency response.\nThe E100 was discontinued in 2003, with the launch of the e100 2 in November of that year. The CAD Audio E-100 is also known as: E100. Specifications Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Supercardioid\n                                             (17.8 mV/Pa; 10 - 18,000 Hz) Pad: -20dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 148 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) n/a 152mm (5.98'') 62mm (2.44'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (2x 9V) Phantom voltage: 48–52v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 152,
+  "width_mm": 62
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00868/CAD/equitek-E100.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/equitek-E100"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser",
+    "opa2107",
+    "equitek"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

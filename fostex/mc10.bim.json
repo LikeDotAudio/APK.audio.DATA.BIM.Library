@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/mc10",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "MC10",
+ "name": "Fostex MC10",
+ "description": "Electret condenser microphone for studio vocals and acoustic instruments.",
+ "category": "Microphones",
+ "class": "Electret Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.18,
+  "depth_mm": 150,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/MC10"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "fostex",
+    "condenser",
+    "cardioid",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "impedance_ohm": 200,
+   "max_spl_db": 134,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "chandler-limited/redd-47",
+ "manufacturer": "Chandler Limited",
+ "maker": "chandler-limited",
+ "model": "REDD.47",
+ "name": "Chandler Limited REDD.47",
+ "description": "Official Abbey Road Studios REDD microphone featuring a custom platinum membrane capsule and onboard REDD.47 tube preamp circuit.",
+ "category": "Microphones",
+ "class": "Large Diaphragm Tube Condenser Microphone with Built-in REDD.47 Preamp",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.95,
+  "depth_mm": 250,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "7-pin XLR / 3-pin XLR out",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://chandlerlimited.com/REDD.47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid, Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "tube",
+    "abbey-road",
+    "redd47",
+    "preamp"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2017,
+   "impedance_ohm": 200,
+   "max_spl_db": 138,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

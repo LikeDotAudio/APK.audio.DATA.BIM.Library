@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "astatic/jt-30",
+ "manufacturer": "Astatic",
+ "maker": "astatic",
+ "model": "JT-30",
+ "name": "Astatic JT-30",
+ "description": "The Astatic JT-30 is legendary among blues harmonica players for its unique bullet shape and high-impedance gritty tone.",
+ "category": "Microphones",
+ "class": "Crystal / Dynamic Harmonica Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 90,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Amphenol / 1/4 inch TS",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Astatic/JT-30"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "crystal",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "crystal",
+    "omnidirectional",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1939,
+   "impedance_ohm": 10000,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

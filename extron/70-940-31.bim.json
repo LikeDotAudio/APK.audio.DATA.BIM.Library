@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-940-31",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-940-31",
+ "name": "Extron 70-940-31",
+ "description": "Four input board for Extron XTP CrossPoint switchers; accepts four XTP twisted pair inputs with 4K support, IR/RS-232 insertion capability, and 26 W remote power.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XTP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/xtpcp4i4k"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

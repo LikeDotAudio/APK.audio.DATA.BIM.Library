@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fourier-audio/x-fa-te",
+ "manufacturer": "Fourier Audio",
+ "maker": "fourier-audio",
+ "model": "X-FA-TE",
+ "name": "Fourier Audio X-FA-TE",
+ "description": "Networked audio plug-in processing engine for live sound workflows with Dante I/O.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://fourieraudio.com/transform-engine"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

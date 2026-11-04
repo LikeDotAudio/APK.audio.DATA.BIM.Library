@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/perception-150",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "Perception 150",
+ "name": "AKG Acoustics Perception 150",
+ "description": "The Perception 150 is an inexpensive small-diaphragm FET condenser microphone with a fixed cardioid pattern and transformerless output. It has been replaced in the Perception product family by the Perception 170, which appears to be identical in every feature and spec aside from the pad (and therefore the max SPL).\nAlthough AKG states the mic’s frequency range as 20Hz - 20kHz, the frequency plot stops at 50Hz on the low end. It dips -2dB at 20Hz and 5kHz, with a presence peak (+6dB) at 10kHz, sloping back to -2dB at 20kHz. This plot is identical to that of the Perception 170.\nNote the differences in capsule vent size and shape of the Perception 150 (left) and Perception 170 (right). Although subtle, these differences could have an effect on the high-frequency response of the two microphones, despite the identical response graphs.\nA switch on the body of the Perception 150 enables the -10dB pad. (On the Perception 170, the pad gives 20dB rather than 10dB of attenuation.)\nIt ships with a storage pouch and a mic clip.\nThe Perception 150, like the rest of the Perception series, is manufactured in China to AKG’s specs and standards. Permalink: AKG Acoustics Perception-150 The mic was released in 2007. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (12 mV/Pa; 50 - 20,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 12.5mm 200 Ohms (Low) Max SPL: 145 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 130g (4.59oz) 160mm (6.30'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.13,
+  "depth_mm": 160,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00722/AKG-Acoustics/Perception-150.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/Perception-150"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "externally-biased",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2007,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

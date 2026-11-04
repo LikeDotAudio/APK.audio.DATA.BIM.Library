@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hes/wt-2",
+ "manufacturer": "HES",
+ "maker": "hes",
+ "model": "WT-2",
+ "name": "HES WT-2",
+ "description": "Wiegand Test Box with LCD display for troubleshooting and testing integrated Wiegand locking devices during installation and service.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WIEGAND TERMINALS",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "Terminal Block 6-pin",
+   "domain": "control",
+   "count": 6,
+   "labels": [
+    "D0",
+    "D1",
+    "LED",
+    "BUZZ",
+    "+V",
+    "GND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

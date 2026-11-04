@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "milab-microphones/lsr-3000",
+ "manufacturer": "Milab Microphones",
+ "maker": "milab-microphones",
+ "model": "LSR-3000",
+ "name": "Milab Microphones LSR-3000",
+ "description": "Milab LSR-3000 is a transformerless handheld condenser mic designed for detailed live vocal applications.\nThe mic features a rubber isolated condenser capsule with a cardioid pattern and, according to the manufacturer, excellent feedback rejection. It can handle high sound pressure levels up to 138dB and 150 with switchable -12dB pad.\nThe LSR-3000 ships in padded case with stand mount and foam windscreen. The Milab Microphones LSR-3000 is also known as: LSR3000. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (13 mV/Pa; 20 - 20,000 Hz) Pad: -12dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 150 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 295g (10.41oz) 185mm (7.28'') 47mm (1.85'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.295,
+  "depth_mm": 185,
+  "width_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01322/Milab/LSR-3000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Milab/LSR-3000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "transformerless",
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

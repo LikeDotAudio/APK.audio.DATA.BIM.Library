@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/ud1-universal-dynamic",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "UD1 Universal Dynamic",
+ "name": "Reslo UD1 Universal Dynamic",
+ "description": "Late 1960s handheld dynamic mic used by Bob Dylan at the 1969 Isle of Wight festival.",
+ "category": "Microphones",
+ "class": "Universal Handheld Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 165,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/UD1-Universal-Dynamic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "reslo",
+    "dynamic",
+    "cardioid",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Handheld Dynamic",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1968,
+   "impedance_ohm": 250,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

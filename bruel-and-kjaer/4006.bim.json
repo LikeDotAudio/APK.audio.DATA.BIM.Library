@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bruel-and-kjaer/4006",
+ "manufacturer": "Brüel & Kjær",
+ "maker": "bruel-and-kjaer",
+ "model": "4006",
+ "name": "Brüel & Kjær 4006 Omnidirectional Condenser Microphone",
+ "description": "The Brüel & Kjær 4006 is one of the most famous reference omnidirectional measurement and studio condenser microphones in audio history. Renowned for its flat frequency response, wide bandwidth (10Hz–40kHz), and extreme transparency. The acoustic design was later transitioned to DPA Microphones.",
+ "category": "Microphones",
+ "class": "Precision 1/2-inch Omnidirectional Condenser Studio Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.15,
+  "depth_mm": 165,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "130V Preamplifier / 3-pin XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.bksv.com"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "omni",
+    "measurement",
+    "acoustic",
+    "reference",
+    "studio"
+   ],
+   "form_factor": "Small Diaphragm Pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1982,
+   "impedance_ohm": 75,
+   "max_spl_db": 143,
+   "self_noise_db": 15,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

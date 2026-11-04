@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-r-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FiDO-R-12G",
+ "name": "AJA FiDO-R-12G",
+ "description": "1-Channel Single-Mode LC Fiber to 12G-SDI Receiver. Converts single-mode LC optical SDI to dual 12G-SDI coax outputs; supports up to 12G-SDI (4K/UltraHD up to 60p).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "FIBER IN (LC, Single-Mode)",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "5–20V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

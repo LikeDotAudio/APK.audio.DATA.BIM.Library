@@ -1,0 +1,226 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-swatemscn4-1me4-8k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-SWATEMSCN4/1ME4/8K",
+ "name": "Black Magic BMD-SWATEMSCN4/1ME4/8K",
+ "description": "Live production switcher with 40x 12G-SDI inputs, 24x 12G-SDI assignable outputs, up to 4 multiview outputs, MADI audio I/O, reference sync, Ethernet/USB control, and RS‑422 remote control.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-422 REMOTE",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "REMOTE-1",
+    "REMOTE-2",
+    "REMOTE-3",
+    "REMOTE-4"
+   ]
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 40,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12",
+    "IN-13",
+    "IN-14",
+    "IN-15",
+    "IN-16",
+    "IN-17",
+    "IN-18",
+    "IN-19",
+    "IN-20",
+    "IN-21",
+    "IN-22",
+    "IN-23",
+    "IN-24",
+    "IN-25",
+    "IN-26",
+    "IN-27",
+    "IN-28",
+    "IN-29",
+    "IN-30",
+    "IN-31",
+    "IN-32",
+    "IN-33",
+    "IN-34",
+    "IN-35",
+    "IN-36",
+    "IN-37",
+    "IN-38",
+    "IN-39",
+    "IN-40"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 24,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16",
+    "OUT-17",
+    "OUT-18",
+    "OUT-19",
+    "OUT-20",
+    "OUT-21",
+    "OUT-22",
+    "OUT-23",
+    "OUT-24"
+   ]
+  },
+  {
+   "group": "MULTIVIEW OUT",
+   "block": "Mv",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "MV-1",
+    "MV-2",
+    "MV-3",
+    "MV-4"
+   ]
+  },
+  {
+   "group": "MADI IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "MADI-IN-1",
+    "MADI-IN-2",
+    "MADI-IN-3",
+    "MADI-IN-4"
+   ]
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Madi",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "MADI-OUT-1",
+    "MADI-OUT-2",
+    "MADI-OUT-3",
+    "MADI-OUT-4"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 2,
+   "labels": [
+    "REF-1",
+    "REF-2"
+   ]
+  },
+  {
+   "group": "REF OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 2,
+   "labels": [
+    "REF-OUT-1",
+    "REF-OUT-2"
+   ]
+  },
+  {
+   "group": "TALLY/GPI",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "DB-25 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "ATEM Switchers Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Switchers_Manual.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1490003-REG/blackmagic_design_swatemscn4_1me4_8k_atem_constellation_8k.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

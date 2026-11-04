@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ningbo-alctron-electronics-co-ltd/hst-11a",
+ "manufacturer": "Ningbo Alctron Electronics Co., Ltd.",
+ "maker": "ningbo-alctron-electronics-co-ltd",
+ "model": "HST-11A",
+ "name": "Ningbo Alctron Electronics Co., Ltd. HST-11A",
+ "description": "The Alctron HST-11A is a Chinese tube mic that has been rebranded and sold as the Apex 460, Carvin CTM-100, BadAax T11-A, Nady TCM1150, and probably others.\nIt is often referred to, incorrectly, as a “clone” of the AKG C12 . But in fact it differs in nearly every way from the C12: it has a 32mm K67 rather than 34mm CK12 capsule, a CCDA (dual triode) circuit rather than single triode, and often a 12AX7 tube instead of a 6072.\nSee also the ShuaiYin SYT-1200 (see link in sidebar), which shares a basic circuit design and body style, but adds switches for HPF and pad.\nThe performance of these microphones depends largely on component quality, which varies. Some capsules are bright and thin. Some, less frequently, are more balanced. Some of the transformers work as expected, while some have very high distortion.\nDue to the generally poor quality of components, these microphones tend to respond well to aftermarket upgrades, although mic owners must be wary of combining “upgrade” suggestions culled from the Internet, as there are many mod recipes that are incompatible with others. One key distinction is that some upgrade ideas retain the series-triode CCDA topology, while some disable the second triode in favor of restoring the mic to a true C12 style circuit. Regardless of one’s favored topology, superior results require that the entire circuit be designed toward a single design.\nSpecial caution should be used when replacing the mic’s transformer, both because that’s rarely the biggest problem in the mic, and because the most commonly recommended aftermarket part has entirely the wrong turns ratio for the stock circuit. (The stock circuit works best with a 6-7:1 ratio, whereas the popular “upgrade” transformer has a 10-11:1 ratio; that component reduces circuit output unnecessarily.) The Ningbo Alctron Electronics Co., Ltd. HST-11A is also known as: T11A, T-11A, HST11, HST11A. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (25 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (25 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (25 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 120 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 824g (29.07oz) 240mm (9.45'') 46mm (1.81'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.824,
+  "depth_mm": 240,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00451/Alctron/HST-11A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Alctron/HST-11A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "alctron",
+    "multipattern",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

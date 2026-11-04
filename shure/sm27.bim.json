@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sm27",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SM27",
+ "name": "Shure SM27",
+ "description": "The SM27 is a large-diaphragm FET condenser with a fixed cardioid pickup pattern.\nIt is a revision and upgrade of the KSM27, and shares the same edge-terminated single-diaphragm capsule. The capsule membrane measures 25mm in diameter and is made of 2.5-micron, gold-plated Mylar. A dual-diaphragm version of this capsule can be found in the KSM44, KSM44A, and KSM42.\nThe mic has a 3-position high-pass filter:\nA second switch enables a -15dB pad.\nThe amplifier circuit is a Class A, discrete, transformerless design. It incorporates a non-switchable subsonic filter to remove audio noise below 17Hz.\nHow does the SM27 differ from the KSM27?\nThe mics’ capsules, 3-layer grilles, and most other specifications are otherwise identical. The mics’ frequency-response charts are identical.\nThe SM27 ships in two configurations:\nThe shockmount, a foam windscreen (p/n A32WS), and a PopperStopper™ pop filter (p/n PS6) are available as accessories.\nThe Shure SM27 is also known as: SM27-LC, SM27-SC. The mic was released in 2010. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (14.1 mV/Pa; 40 - 20,000 Hz) Pad: -15dB (Via Switch) Filter: HPF: -6dB/octave @ 115Hz (Via Switch) Filter: HPF: -18dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 2.5 microns 140 Ohms (Low) Max SPL: 148 dB Self-noise: 9.5 dB(A) Weight Length Max Diameter Interface(s) 642g (22.65oz) 156mm (6.14'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.642,
+  "depth_mm": 156,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01043/Shure/SM27.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/SM27"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "edge-terminated",
+    "hpf",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

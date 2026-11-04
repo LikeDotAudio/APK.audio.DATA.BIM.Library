@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mobileconnect-station",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MobileConnect Station",
+ "name": "Sennheiser MobileConnect Station",
+ "description": "Sennheiser MobileConnect Station for assistive listening/audio streaming with dual Dante interfaces and PoE power.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN (PoE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE INTERFACES",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "DANTE-1",
+    "DANTE-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

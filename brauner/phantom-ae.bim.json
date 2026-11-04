@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brauner/phantom-ae",
+ "manufacturer": "Brauner",
+ "maker": "brauner",
+ "model": "Phantom AE",
+ "name": "Brauner Phantom AE",
+ "description": "The Phantom AE, or Anniversary Edition, was a limited production run of the company’s Phantom C microphone, created to celebrate the 10th anniversary of Brauner Microphones. Both models are fixed-cardioid, large-diaphragm FET condenser mics. It was initially announced as a run of 1000 mics with black bodies, and later doubled in size to include a second run of 1000 nickel-plated mics. Nonetheless, details are hard to pin down; e.g.: The capsule in all these mics is a large-diaphragm (25mm) design with a 6-micron membrane. It shipped with a shockmount, a Vovox mic cable, and an aluminum flight case. The Brauner Phantom AE is also known as: Phantom Anniversary. The mic was released in 2005. Specifications Pickup Patterns Pads & Filters Cardioid                                              (28 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 6 microns n/a Max SPL: 142 dB Self-noise: 8.0 dB(A) Weight Length Max Diameter Interface(s) 617g (21.76oz) 162mm (6.38'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.617,
+  "depth_mm": 162,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00768/Brauner/Phantom-AE.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Brauner/Phantom-AE"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

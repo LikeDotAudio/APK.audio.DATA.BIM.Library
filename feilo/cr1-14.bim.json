@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "feilo/cr1-14",
+ "manufacturer": "Feilo",
+ "maker": "feilo",
+ "model": "CR1-14",
+ "name": "Feilo CR1-14",
+ "description": "The CR1-14 is a pencil condenser mic with a fixed cardioid capsule. Onboard switches providing a 10 or 20dB pad and a HPF at 75 or 150 Hz provide versatility in studio settings.\nThis mic is available under a variety of brand names.\nA version of this microphone with detachable capsules (offering alternative pickup patterns) is available from Advanced Audio Microphones and from Peluso Microphone Lab . Permalink: Feilo CR1-14 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 30 - 18,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF @ 75 Hz (Via Switch) Filter: HPF @ 150 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 20mm 200 Ohms (Low) Max SPL: 137 dB Weight Length Max Diameter Interface(s) 135g (4.76oz) 137mm (5.39'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.135,
+  "depth_mm": 137,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00461/Feilo/CR1-14.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Feilo/CR1-14"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "feilo",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 137.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

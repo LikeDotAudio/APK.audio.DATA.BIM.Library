@@ -1,0 +1,78 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/xpn-1ru-m9",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "XPN-1RU-M9",
+ "name": "Ross Video XPN-1RU-M9",
+ "description": "Ross Video XPression 1RU HD-SDI graphics engine chassis for real-time broadcast graphics with HD-SDI I/O.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "XPression User Guide",
+    "url": "https://www.rossvideo.com/support/documentation/"
+   },
+   {
+    "type": "XPression Studio Product Page",
+    "url": "https://www.rossvideo.com/products-services/graphics/xpression/xpression-studio/"
+   }
+  ],
+  "product_page": "https://www.rossvideo.com/products-services/graphics/xpression/xpression-studio/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rgb-spectrum/qv-ipx",
+ "manufacturer": "RGB SPECTRUM",
+ "maker": "rgb-spectrum",
+ "model": "QV IPX",
+ "name": "RGB SPECTRUM QV IPX",
+ "description": "QuadView IPX multi‐window system with 4 baseband inputs and up to 8 IP stream decodes with display of up to four windows in any configuration on a single output up to 4kp60",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

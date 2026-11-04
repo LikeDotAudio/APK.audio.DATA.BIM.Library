@@ -1,0 +1,93 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/ccs-pro8-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "CCS-PRO8-US",
+ "name": "Adder CCS-PRO8-US",
+ "description": "Adder Command and Control Switch, 8-port USB keyboard/mouse and audio switching with Free-Flow.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "KEYBOARD",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MOUSE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB PORTS",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 8,
+   "labels": [
+    "USB-1",
+    "USB-2",
+    "USB-3",
+    "USB-4",
+    "USB-5",
+    "USB-6",
+    "USB-7",
+    "USB-8"
+   ]
+  },
+  {
+   "group": "UPGRADE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "AUDIO-1",
+    "AUDIO-2",
+    "AUDIO-3",
+    "AUDIO-4",
+    "AUDIO-5",
+    "AUDIO-6",
+    "AUDIO-7",
+    "AUDIO-8"
+   ]
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

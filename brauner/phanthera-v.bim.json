@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brauner/phanthera-v",
+ "manufacturer": "Brauner",
+ "maker": "brauner",
+ "model": "Phanthera V",
+ "name": "Brauner Phanthera V",
+ "description": "The Phanthera V is a multipattern version of the company’s fixed-cardioid Phanthera. Both are large-diaphragm FET condensers, designed “reference quality microphone which could stand beside the sound characteristics of the coveted tube models VMA and VMX.”\nIn other words, the Phanthera  mics are FET condensers voiced to reproduce tube-mic characteristics.\nThe V includes a 3-way pattern selection switch on the mic body, enabling the selection of cardioid, omnidirectional, or bidirectional (figure-of-8) patterns. Unlike the Phanthera, it also includes a -10dB pad (switched from the mic body).\nThe following review of the cardioid-only Phanthera is likely descriptive of the V as well:\nPermalink: Brauner Phanthera-V The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (33 mV/Pa; 20 - 22,000 Hz) Cardioid\n                                             (33 mV/Pa; 20 - 22,000 Hz) Bidirectional\n                                             (33 mV/Pa; 20 - 22,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 142 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) n/a 170mm (6.69'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 170,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00706/Brauner/Phanthera-V.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Brauner/Phanthera-V"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "center-terminated",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

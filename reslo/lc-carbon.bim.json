@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/lc-carbon",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "LC Carbon",
+ "name": "Reslo LC Carbon",
+ "description": "Very early carbon button microphone produced around 1937.",
+ "category": "Microphones",
+ "class": "Carbon Button Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 90,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Screw Terminal",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/LC-Carbon"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "carbon",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "reslo",
+    "carbon",
+    "omnidirectional",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Handheld Dynamic",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1937,
+   "impedance_ohm": 1000,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

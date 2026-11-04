@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "maono/pd400x",
+ "manufacturer": "Maono",
+ "maker": "maono",
+ "model": "PD400X",
+ "name": "Maono PD400X",
+ "description": "The Maono PD400X is a dual-connect XLR/USB dynamic podcast mic with digital touch panel, customizable EQ, and companion desktop software.",
+ "category": "Microphones",
+ "class": "Dual USB/XLR Dynamic Podcasting Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.7,
+  "depth_mm": 175,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR / USB-C",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Maono/PD400X"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2022,
+   "impedance_ohm": 320,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

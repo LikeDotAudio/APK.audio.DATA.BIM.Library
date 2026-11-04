@@ -1,0 +1,158 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/avantis-solo",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AVANTIS-SOLO",
+ "name": "Allen & Heath USA AVANTIS-SOLO",
+ "description": "96kHz FPGA processing digital mixer with 64 input channels, 12 faders / 6 layers, 42 mix busses, and a single 15.6\" full HD capacitive touchscreen.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS M",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-B",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB-A",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "SLink",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SLINK-A",
+    "SLINK-B"
+   ]
+  },
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "MIC/LINE IN-1",
+    "MIC/LINE IN-2",
+    "MIC/LINE IN-3",
+    "MIC/LINE IN-4",
+    "MIC/LINE IN-5",
+    "MIC/LINE IN-6",
+    "MIC/LINE IN-7",
+    "MIC/LINE IN-8",
+    "MIC/LINE IN-9",
+    "MIC/LINE IN-10",
+    "MIC/LINE IN-11",
+    "MIC/LINE IN-12"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "LINE OUT-1",
+    "LINE OUT-2",
+    "LINE OUT-3",
+    "LINE OUT-4",
+    "LINE OUT-5",
+    "LINE OUT-6",
+    "LINE OUT-7",
+    "LINE OUT-8",
+    "LINE OUT-9",
+    "LINE OUT-10",
+    "LINE OUT-11",
+    "LINE OUT-12"
+   ]
+  },
+  {
+   "group": "TALKBACK",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "FOOTSWITCH 1",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "FOOTSWITCH 2",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "WORD CLOCK IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "WORD CLOCK OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

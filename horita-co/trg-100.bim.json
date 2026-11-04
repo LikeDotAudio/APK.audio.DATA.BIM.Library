@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "horita-co/trg-100",
+ "manufacturer": "Horita Co",
+ "maker": "horita-co",
+ "model": "TRG-100",
+ "name": "Horita Co TRG-100",
+ "description": "SMPTE/EBU time code reader/generator (LTC).",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE OUT",
+   "block": "Sync",
+   "side": "output",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tannoy/qflex16wp",
+ "manufacturer": "Tannoy",
+ "maker": "tannoy",
+ "model": "QFLEX16WP",
+ "name": "Tannoy QFLEX16WP",
+ "description": "Digitally steerable powered column array loudspeaker with 16 independently controlled drivers, integrated DSP and BeamEngine GUI control for installation applications (Weather Protected).",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VNET IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "VNET OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO LINK",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

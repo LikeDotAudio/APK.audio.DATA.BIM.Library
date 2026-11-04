@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/ha5-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "HA5-12G",
+ "name": "AJA HA5-12G",
+ "description": "HDMI 2.0 to 12G-SDI mini-converter providing up to 4K/UltraHD 60p conversion with dual 12G-SDI outputs and embedded audio.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "MI-UA/UB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI OUT 1",
+    "SDI OUT 2"
+   ]
+  },
+  {
+   "group": "5–20V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/ha5-12g"
+   },
+   {
+    "type": "Support/Downloads",
+    "url": "https://www.aja.com/products/ha5-12g#support"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1343724-REG/aja_ha5_12g_hdmi_2_0_to_12g_sdi.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

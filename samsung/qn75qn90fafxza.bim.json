@@ -1,0 +1,90 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/qn75qn90fafxza",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "QN75QN90FAFXZA",
+ "name": "Samsung QN75QN90FAFXZA",
+ "description": "75-inch NeoQLED 4K display (3840x2160) with 120Hz panel, Wi‑Fi, LAN, HDMI inputs, optical audio output, and RS‑232C control via EX‑LINK.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI IN 1",
+    "HDMI IN 2",
+    "HDMI IN 3 (eARC/ARC)",
+    "HDMI IN 4"
+   ]
+  },
+  {
+   "group": "DIGITAL AUDIO OUT (OPTICAL)",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "TOSLINK",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "EX-LINK (RS-232C)",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "ANT IN",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Support Page",
+    "url": "https://www.samsung.com/us/support/owners/product/qn75qn90fafxza/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

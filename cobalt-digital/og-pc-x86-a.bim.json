@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/og-pc-x86-a",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "OG-PC-x86-A",
+ "name": "Cobalt Digital OG-PC-x86-A",
+ "description": "Cobalt Digital openGear x86 PC card providing embedded compute within an openGear frame. Designed for broadcast applications and DashBoard integration.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.cobaltdigital.com/products/og-pc-x86-a"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

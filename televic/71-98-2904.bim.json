@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "televic/71-98-2904",
+ "manufacturer": "Televic",
+ "maker": "televic",
+ "model": "71.98.2904",
+ "name": "Televic 71.98.2904",
+ "description": "Televic Plixus Audio Engine with built-in recording capabilities and Dante audio networking, 19\" rack-mountable, one power supply included.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.televic-conference.com/en/products/plixus-ae-r"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

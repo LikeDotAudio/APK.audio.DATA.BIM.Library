@@ -1,0 +1,90 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/ccs-mv4224",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "CCS-MV4224",
+ "name": "Adder CCS-MV4224",
+ "description": "ADDERView CCS-MV 4224 4-port DP/HDMI to HDMI multi-viewer KVM switch enabling simultaneous viewing of up to four sources on one or more HDMI displays and seamless control via a single keyboard/mouse.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "DP-IN-1",
+    "DP-IN-2",
+    "DP-IN-3",
+    "DP-IN-4"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI-IN-1",
+    "HDMI-IN-2",
+    "HDMI-IN-3",
+    "HDMI-IN-4"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Mv",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-OUT-1",
+    "HDMI-OUT-2"
+   ]
+  },
+  {
+   "group": "USB DEVICE IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "USB-IN-1",
+    "USB-IN-2",
+    "USB-IN-3",
+    "USB-IN-4"
+   ]
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.adder.com/en/products/ccs-mv-4224"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

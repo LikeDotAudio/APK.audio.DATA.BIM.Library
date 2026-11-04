@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "studio-projects/c1-797",
+ "manufacturer": "Studio Projects",
+ "maker": "studio-projects",
+ "model": "C1 (797)",
+ "name": "Studio Projects C1 (797)",
+ "description": "The original Studio Projects C1 microphone is a transformerless FET condenser with a large-diaphragm K67-style capsule and switchable pad and filter. The mic was revised in 2006; the newer version shows the Studio Projects logo, but no cobranding from 797 Audio.\nThe capsule is a 34mm O.D. K67 derivative. The rear backplate is not brass, but perforated plastic. The rear diaphragm is clear Mylar.\nA single 3-way switch on the rear of the microphone body enables either a high-pass filter or -10dB pad. The middle position of the switch disables both features. (To be clear, it is not possible to engage both the pad and filter simultaneously.)\nThe circuit powers the capsule’s backplate with 43.5VDC. This value does not change when the pad is engaged; the pad is created by switching a 150pF ceramic capacitor into the high-impedance circuit.\nThe entire circuit is implemented on a single PCB.\nThe JFET is a 2N5457. The presence of the trimmer on the circuit board suggests that the JFET was biased after installation.\nThe original C1 was commonly compared to the Neumann U-87 , despite the fact that the circuits of these two microphones are very different from each other.\nPermalink: Studio Projects C1-original Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 150 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 34mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 142 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 610g (21.52oz) 222mm (8.74'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.61,
+  "depth_mm": 222,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01668/Studio-Projects/C1-original.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Studio-Projects/C1-original"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elite-core/pd-pc6",
+ "manufacturer": "Elite Core",
+ "maker": "elite-core",
+ "model": "PD-PC6",
+ "name": "Elite Core PD-PC6",
+ "description": "Power drop box with PowerCON In/Through and six PowerCON Outs. Features a PowerCON A (blue) input, a PowerCON B (grey) through, and six PowerCON B (grey) output connectors for distributed AC power on stage.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "POWERCON IN",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (in)",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWERCON THRU",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (out)",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWERCON OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (out)",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

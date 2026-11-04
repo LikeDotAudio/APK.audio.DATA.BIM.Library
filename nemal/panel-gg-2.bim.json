@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-gg-2",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-GG-2",
+ "name": "Nemal PANEL-GG-2",
+ "description": "1RU rack I/O panel with 16 XLR female (3-pin) connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "XLRF 3-PIN",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

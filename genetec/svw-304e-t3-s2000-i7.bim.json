@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genetec/svw-304e-t3-s2000-i7",
+ "manufacturer": "Genetec",
+ "maker": "genetec",
+ "model": "SVW-304E-T3-S2000-I7",
+ "name": "Genetec SVW-304E-T3-S2000-I7",
+ "description": "Genetec Streamvault 304E Series 3-bay tower workstation with Intel Core i7-11700K, 16GB RAM, 256GB M.2 SSD, 1TB SATA, NVIDIA Quadro 2000 series GPU, 1x 1GbE RJ45, 550W PSU, Windows 10 Embedded, 5-year NBD Keep Your Hard Drive warranty.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN 1GbE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.genetec.com/products/streamvault"
+   },
+   {
+    "type": "Streamvault Series Overview",
+    "url": "https://www.genetec.com/products/hardware-appliances/streamvault"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

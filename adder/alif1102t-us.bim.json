@@ -1,0 +1,102 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/alif1102t-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "ALIF1102T-US",
+ "name": "Adder ALIF1102T-US",
+ "description": "AdderLink Infinity 1000 single-head DisplayPort transmitter (IP KVM) node for transmitting DisplayPort video, USB, audio, and serial over IP.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN-A",
+    "LAN-B"
+   ]
+  },
+  {
+   "group": "SFP",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP-A",
+    "SFP-B"
+   ]
+  },
+  {
+   "group": "SERIAL (RS-232)",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "USB TO HOST",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-HOST-1",
+    "USB-HOST-2"
+   ]
+  },
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "CIR1P/S",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/adderlink-infinity-1102"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1419849-REG/adder_alif1102t_us_adderlink_infinity_1102_displayport.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

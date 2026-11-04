@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/6301ne",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "6301NE",
+ "name": "Fostex 6301NE",
+ "description": "Compact active monitor loudspeaker with electronically balanced XLR and unbalanced 1/4-inch inputs.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BALANCED INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "UNBALANCED INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

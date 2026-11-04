@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "karma-audio/k-micro",
+ "manufacturer": "Karma Audio",
+ "maker": "karma-audio",
+ "model": "K-Micro",
+ "name": "Karma Audio K-Micro",
+ "description": "Scarcely larger than a standard mic clip, the K-Micro is a mini-condenser microphone. Note that, despite being advertised as a cardioid microphone, the absence of any venting to the rear of the capsule suggests that these mics have an omnidirectional pickup pattern. The K-Micro is currently available in two packages: The Karma Audio K-Micro is also known as: Micro, Silver Bullet. Specifications Pickup Patterns Pads & Filters Cardioid                                              (20 mV/Pa; 50 - 13,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 145 dB Weight Length Max Diameter Interface(s) n/a 49mm (1.93'') 17mm (0.67'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 49,
+  "width_mm": 17
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00692/Karma/K-Micro.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Karma/K-Micro"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

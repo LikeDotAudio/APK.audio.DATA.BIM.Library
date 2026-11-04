@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panduit/pan-0196",
+ "manufacturer": "Panduit",
+ "maker": "panduit",
+ "model": "PAN-0196",
+ "name": "Panduit PAN-0196",
+ "description": "12-point bantam patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Panduit",
+   "type": "Bantam",
+   "portCount": 12,
+   "portPitchMm": 16.26,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 125.57,
+   "retaining": "direct_adhesive",
+   "index": 196
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

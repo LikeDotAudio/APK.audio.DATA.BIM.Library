@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cs-cam-ptz4k",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CS-CAM-PTZ4K=",
+ "name": "Cisco CS-CAM-PTZ4K=",
+ "description": "Cisco Webex PTZ 4K camera for conferencing systems; 4K pan-tilt-zoom imaging for Cisco Room devices.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

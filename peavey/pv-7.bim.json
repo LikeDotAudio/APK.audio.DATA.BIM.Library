@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pv-7",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PV 7",
+ "name": "Peavey PV 7",
+ "description": "Entry-level dynamic vocal microphone included in PV MSP1 and MSP2 complete microphone kits.",
+ "category": "Microphones",
+ "class": "Entry-Level Dynamic Vocal Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.28,
+  "depth_mm": 170,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PV-7"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "impedance_ohm": 500,
+   "max_spl_db": 130,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

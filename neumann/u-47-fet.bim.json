@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/u-47-fet",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "U 47 fet",
+ "name": "Neumann U 47 fet",
+ "description": "Designed to capture the legendary U 47 tone using solid-state circuitry. Because it could handle massive sound pressure levels, it became an industry standard for capturing kick drums and heavy bass amplifiers. Interchangeable Parts: Utilizes a fixed K 47 capsule; features an internal pop filter but no external swappable parts.",
+ "category": "Microphones",
+ "class": "Large Diaphragm FET Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.71,
+  "depth_mm": 160,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.neumann.com/en-en/products/microphones/U-47-fet"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "neumann",
+    "fet",
+    "u47fet",
+    "k47",
+    "kick-drum",
+    "bass-amp",
+    "high-spl"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1972,
+   "impedance_ohm": 150,
+   "max_spl_db": 137,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/xdip-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "XDIP-US",
+ "name": "Adder XDIP-US",
+ "description": "Single-link HDMI and USB KVM extender over IP. US kit includes PSU and US power lead. Endpoint can be deployed to extend HDMI video, USB HID/USB 2.0, and analog audio over a standard 1 GbE network.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "5V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 1-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Installation & User Guide",
+    "url": "https://support.adder.com/hc/en-us/articles/360012116900-ADDERLink-X-DIP-Installation-and-User-Guide"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.adder.com/sites/default/files/pdf/datasheets/AdderLink_X-DIP_Datasheet_EN.pdf"
+   }
+  ],
+  "product_page": "https://www.adder.com/en/products/adderlink-x-dip"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

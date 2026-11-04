@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bittree/bit-1925",
+ "manufacturer": "Bittree",
+ "maker": "bittree",
+ "model": "BIT-1925",
+ "name": "Bittree BIT-1925",
+ "description": "96-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Bittree",
+   "type": "Data",
+   "portCount": 96,
+   "portPitchMm": 17.78,
+   "labelWindowHeightMm": 7.87,
+   "stripWidthMm": 430.0,
+   "datumMm": 8.89,
+   "retaining": "slide_in",
+   "index": 1925
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

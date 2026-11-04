@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/cuf-hdbnc-bnc",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "CUF-HDBNC-BNC",
+ "name": "Ross Video CUF-HDBNC-BNC",
+ "description": "HDBNC to BNC kit with 8 cables; 75Ω HD‑BNC male to standard BNC male fanout harness for video coax interconnection.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDBNC PLUGS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "HDBNC-1",
+    "HDBNC-2",
+    "HDBNC-3",
+    "HDBNC-4",
+    "HDBNC-5",
+    "HDBNC-6",
+    "HDBNC-7",
+    "HDBNC-8"
+   ]
+  },
+  {
+   "group": "BNC PLUGS",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3",
+    "BNC-4",
+    "BNC-5",
+    "BNC-6",
+    "BNC-7",
+    "BNC-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

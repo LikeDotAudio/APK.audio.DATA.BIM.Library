@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dalite/21806ls",
+ "manufacturer": "Dalite",
+ "maker": "dalite",
+ "model": "21806LS",
+ "name": "Dalite 21806LS",
+ "description": "Ceiling-recessed, tensioned electric projection screen from Da-Lite’s Advantage series. Listed as 109D (109-inch diagonal) with HD1.1 surface designation; includes low-voltage control terminals for 3-button wall switch.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LOW VOLTAGE CONTROL (3-BUTTON WALL SWITCH)",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "UP",
+    "DOWN",
+    "STOP"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

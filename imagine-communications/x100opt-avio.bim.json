@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "imagine-communications/x100opt-avio",
+ "manufacturer": "Imagine Communications",
+ "maker": "imagine-communications",
+ "model": "X100OPT-AVIO",
+ "name": "Imagine Communications X100OPT-AVIO",
+ "description": "Plug-in dual-channel analog video input and output module option for the Imagine Communications Selenio X100 platform.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ANALOG VIDEO IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "ANALOG VIDEO OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

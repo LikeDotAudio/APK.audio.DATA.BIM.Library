@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at4033-cl",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT4033/CL",
+ "name": "Audio-Technica AT4033/CL",
+ "description": "The AT4033/CL is a side-address electret condenser microphone with a transformerless FET amplifier circuit.\nA switch on the mic body provides access to a high-pass filter (80Hz).\nThe small-diaphragm electret capsule uses a 2-micron diaphragm measuring 11.5mm in diameter.\nAccording to the manufacturer: The AT4033a is the same microphone as the AT4033/CL. The AT4033a comes equipped with the AT8449a shock mount whereas the AT4033/CL included the AT8449 shock mount. The Audio-Technica AT4033/CL is also known as: AT4033-CL, AT4033CL, AT4033. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (25.1 mV/Pa; 30-20,000 Hz) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 11.5mm Diaphragm gauge: 2 microns 100 Ohms (Low) Max SPL: 145 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 380g (13.40oz) 170mm (6.69'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.38,
+  "depth_mm": 170,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00016/Audio-Technica/AT4033-CL.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT4033-CL"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "surface-mount",
+    "40-series"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

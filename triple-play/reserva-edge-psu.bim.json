@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "triple-play/reserva-edge-psu",
+ "manufacturer": "Triple Play",
+ "maker": "triple-play",
+ "model": "RESERVA-EDGE-PSU",
+ "name": "Triple Play RESERVA-EDGE-PSU",
+ "description": "Power supply accessory for RESERVA-EDGE-10T-W room signage panel.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

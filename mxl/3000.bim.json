@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/3000",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "3000",
+ "name": "MXL 3000",
+ "description": "The MXL 3000 is a large-diaphragm condenser with a transformer-coupled output circuit. It is part of MXL’s 900 series, an OEM series of mics for Guitar Center and affiliated companies.\nIts capsule is MXL’s standard 32mm K67-style, a large-diaphragm center-terminated capsule with a pronounced high-frequency peak.\nThe circuit is a 2-stage transistor design with a low-ratio output transformer. It is nearly identical to the MXL 2001 / V67G circuit, with a 2SK170 JFET and 2SA1015 transistor driving the the transformer. However, the MXL 3000 version of the circuit is upgraded in at least two significant ways from the 2001/V67G:\nThis circuit almost certainly has negative feedback, as found in the 2001/V67G, to perform corrective EQ on the capsule.\nAs with the 2001/V67G that we’ve seen, the 3000 uses a polarization voltage of +35VDC. This relatively low voltage level is a result of the mic’s lack of a DC converter/multiplier; the 48V phantom supply feeds the two transistor stages, and what is left (~35V) is what biases the capsule.\nThe MXL 3000 ships in a variety of packages. Some include a hard mount and flight case. Others forgo both these in favor of a shockmount and metal-mesh pop filter (as found in MXL’s “Vocalist Studio Recording” package, also billed simply as the “MXL 3000 Bundle”). Permalink: MXL 3000 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 430g (15.17oz) 215mm (8.46'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.43,
+  "depth_mm": 215,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01635/MXL/3000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/3000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

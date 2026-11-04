@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-3g-ama",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-3G-AMA",
+ "name": "AJA OG-3G-AMA",
+ "description": "openGear 3G-SDI 4-channel analog audio embedder/disembedder card with DashBoard support for remote control.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "ANALOG AUDIO I/O",
+   "block": "Audio Analog",
+   "side": "connection",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

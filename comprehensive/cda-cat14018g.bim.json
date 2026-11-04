@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comprehensive/cda-cat14018g",
+ "manufacturer": "Comprehensive",
+ "maker": "comprehensive",
+ "model": "CDA-CAT14018G",
+ "name": "Comprehensive CDA-CAT14018G",
+ "description": "Pro AV/IT 4K UHD HDMI to HDBaseT 1x4 Distribution Amplifier up to 492ft",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDBT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

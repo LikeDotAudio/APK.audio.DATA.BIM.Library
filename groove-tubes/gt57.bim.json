@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "groove-tubes/gt57",
+ "manufacturer": "Groove Tubes",
+ "maker": "groove-tubes",
+ "model": "GT57",
+ "name": "Groove Tubes GT57",
+ "description": "The GT57 is a multipattern FET condenser, designed by Aspen Pittman.\nThree switches around the base of the grille allowed selection of:\nThe mic used Pittman’s disk resonator capsule. This was a 32mm, center-terminated capsule believed to be based on the Neumann K67 backplate design. A small metal disk is attached to the center termination screw to increase the capsule’s sensitivity to high-frequency sounds.\nThe mic’s impedance conversion circuit was built with through-hole components. It used a custom-wound output transformer with a nickel core.\nThe published self-noise figure is relatively high for a FET mic, at 22dBA. The GT57 also had very high sensitivity of 32mV/Pa.\nThe mic’s body as all brass, nickel-plated and painted black. The grille is made of stainless steel. Permalink: Groove Tubes GT57 Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (32 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (32 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (32 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 75Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 144 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) n/a 19mm (0.75'') 64mm (2.52'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 19,
+  "width_mm": 64
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01396/groovetubes/GT57.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/groovetubes/GT57"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "class-a",
+    "tripolar",
+    "disk-resonator"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

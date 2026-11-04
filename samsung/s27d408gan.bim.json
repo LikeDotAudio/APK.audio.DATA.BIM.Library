@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/s27d408gan",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "S27D408GAN",
+ "name": "Samsung S27D408GAN",
+ "description": "27\" (S40GD) borderless business monitor with IPS panel, 100 Hz refresh, integrated speakers, height-adjustable stand (HAS), and USB hub. EPEAT and ENERGY STAR certified.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB UPSTREAM",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

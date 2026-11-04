@@ -1,0 +1,91 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1696-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1696-01",
+ "name": "Extron 60-1696-01",
+ "description": "DTP3 CrossPoint 884, 4K/60 presentation matrix switcher with reversible DTP3 I/O (Standard Model)",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "HDMI OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  },
+  {
+   "group": "DTP3 I/O",
+   "block": "Video",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "DTP3-IO-1",
+    "DTP3-IO-2",
+    "DTP3-IO-3",
+    "DTP3-IO-4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

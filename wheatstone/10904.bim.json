@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/10904",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "10904",
+ "name": "Wheatstone 10904",
+ "description": "Voice-1 -- Broadband Digital Voice Processor w/ WheatNet IP",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WheatNet-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-2r",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FIDO-2R",
+ "name": "AJA FIDO-2R",
+ "description": "Dual channel LC optical fiber to 3G-SDI receiver/converter. Two optical inputs feed mirrored 3G-SDI outputs per channel for SDI distribution up to 3G (1080p).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OPTICAL IN 1",
+    "OPTICAL IN 2"
+   ]
+  },
+  {
+   "group": "3G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI OUT 1A",
+    "SDI OUT 1B",
+    "SDI OUT 2A",
+    "SDI OUT 2B"
+   ]
+  },
+  {
+   "group": "5-20VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/fido-2r"
+   },
+   {
+    "type": "FiDO Family Page (Tech Specs)",
+    "url": "https://www.aja.com/products/fido"
+   },
+   {
+    "type": "Retail Product Page (Specs/Images)",
+    "url": "https://www.bhphotovideo.com/c/product/903878-REG/AJA_FIDO_2R_Dual_Channel_LC_Optical.html"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/fido-2r"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

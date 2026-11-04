@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "line-6/relay-g10tii",
+ "manufacturer": "Line 6",
+ "maker": "line-6",
+ "model": "Relay G10TII",
+ "name": "Line 6 Relay G10TII",
+ "description": "Plug-and-play 2.4GHz wireless guitar transmitter with automatic channel selection.",
+ "category": "Other",
+ "class": "Wireless Instrument Transmitter Puck",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.05,
+  "depth_mm": 150,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "1/4 inch TS",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://line6.com/Relay-G10TII"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "bodypack_transmitter",
+    "transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 0,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

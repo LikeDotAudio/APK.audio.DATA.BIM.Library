@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "liberty-wire-and-cable/ardp4khf",
+ "manufacturer": "Liberty Wire & Cable",
+ "maker": "liberty-wire-and-cable",
+ "model": "ARDP4KHF",
+ "name": "Liberty Wire & Cable ARDP4KHF",
+ "description": "4K DisplayPort to HDMI adapter (DP source to HDMI sink).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

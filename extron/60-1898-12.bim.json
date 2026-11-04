@@ -1,0 +1,79 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1898-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1898-12",
+ "name": "Extron 60-1898-12",
+ "description": "Quantum Ultra Connect 128, 12 Input, 8 Output 4K Videowall Processor",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 12,
+   "labels": [
+    "INPUT 1",
+    "INPUT 2",
+    "INPUT 3",
+    "INPUT 4",
+    "INPUT 5",
+    "INPUT 6",
+    "INPUT 7",
+    "INPUT 8",
+    "INPUT 9",
+    "INPUT 10",
+    "INPUT 11",
+    "INPUT 12"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "OUTPUT 1",
+    "OUTPUT 2",
+    "OUTPUT 3",
+    "OUTPUT 4",
+    "OUTPUT 5",
+    "OUTPUT 6",
+    "OUTPUT 7",
+    "OUTPUT 8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

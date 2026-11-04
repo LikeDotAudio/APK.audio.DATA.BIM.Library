@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/sapphire-bidi-2h2s",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "Sapphire BIDI-2H2S",
+ "name": "Cobalt Digital Sapphire BIDI-2H2S",
+ "description": "Dual-channel bidirectional converter between HDMI and SDI. Each channel can convert HDMI to SDI or SDI to HDMI simultaneously.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "connection",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  },
+  {
+   "group": "SDI",
+   "block": "Video",
+   "side": "connection",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-1",
+    "SDI-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://cobaltdigital.com/products/sapphire-bidi-2h2s/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

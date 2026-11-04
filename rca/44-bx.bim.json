@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rca/44-bx",
+ "manufacturer": "RCA",
+ "maker": "rca",
+ "model": "44-BX",
+ "name": "RCA 44-BX Velocity Ribbon Microphone",
+ "description": "The RCA 44-BX is arguably the most famous ribbon velocity microphone in broadcast and recording history. Featuring a large Alnico magnet assembly and classic pill-shaped housing, it delivered unmatched warmth for voice and orchestral recording.",
+ "category": "Microphones",
+ "class": "Bidirectional Velocity Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 3.8,
+  "depth_mm": 300,
+  "width_mm": 120
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR pigtail / RCA screw terminal",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/RCA/44-BX"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "ribbon",
+    "vintage",
+    "figure-8",
+    "broadcast",
+    "studio",
+    "rca"
+   ],
+   "form_factor": "Yoke Mount Studio",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1940,
+   "impedance_ohm": 250,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

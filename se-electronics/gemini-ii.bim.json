@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/gemini-ii",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "Gemini II",
+ "name": "SE Electronics Gemini II",
+ "description": "The Gemini II is the second edition of sE’s popular Gemini dual-tube microphone . Like the original, it uses a second dual-triode tube on the output circuit, where most mics would use a transformer or a transistor-based “transformerless” circuit.\nThe differences between the original and the II include:\nThe Gemini II is no smaller than the original — at 80mm in diameter and 230mm tall, it’s among the largest mics we’ve seen. Its 1200g (2.6 lbs) weight will challenge inferior mic stands.\nAs in the Gemini, the two tubes in the II are a 12AX7/ECC83 on the input stage (capsule preamplification) and a 12AU7/ECC82 on the output (impedance conversion). Both are dual-triode tubes and are installed in sockets, easing repair/upgrades. Because the second tube is handling impedance conversion, there is no transformer in the circuit.\nThe amplifier circuit is built on a pair of densely-populated PCBs, using through-hole components. Switches on the mic body provide access to the aforementioned -10dB pad and high-pass filter.\nThe mic ships with a wooden storage case, a shockmount, the dedicated power supply, a power cable, and an aluminum flight case. Permalink: SE Electronics Gemini-II Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (12.6 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm 200 Ohms (Low) Max SPL: 135 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 1200g (42.33oz) 230mm (9.06'') 80mm (3.15'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.2,
+  "depth_mm": 230,
+  "width_mm": 80
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00665/SE-Electronics/Gemini-II.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/Gemini-II"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformerless",
+    "12ax7",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "ecc83",
+    "socketed",
+    "dual-tube",
+    "12au7",
+    "ecc82"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

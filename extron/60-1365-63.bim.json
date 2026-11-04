@@ -1,0 +1,76 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1365-63",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1365-63",
+ "name": "Extron 60-1365-63",
+ "description": "Two‑input DTP transmitter for HDMI with audio embedding in a decorator‑style wallplate; transmits HDMI with embedded audio up to 230 feet (70 m) over a single shielded twisted pair to compatible Extron DTP receivers or switchers.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI IN 1",
+    "HDMI IN 2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AUDIO IN 1",
+    "AUDIO IN 2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "DTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtpthwp232d"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/userguides/dtp_t_dwp_232_d_dtp_t_hwp_232_d_ug.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/brochure/dtpthwp232d_ds.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtpthwp232d"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

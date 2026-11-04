@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lg/65um340e0uz",
+ "manufacturer": "LG",
+ "maker": "lg",
+ "model": "65UM340E0UZ",
+ "name": "LG 65UM340E0UZ",
+ "description": "65-inch UHD display with ATSC TV tuner, three HDMI inputs, one USB port, RJ45 LAN, Wi‑Fi, Android 11.0 (AOSP), and built-in speakers.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2",
+    "HDMI-3"
+   ]
+  },
+  {
+   "group": "ANTENNA IN (ATSC)",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sterling-audio/st31-fet",
+ "manufacturer": "Sterling Audio",
+ "maker": "sterling-audio",
+ "model": "ST31 FET",
+ "name": "Sterling Audio ST31 FET",
+ "description": "The Sterling ST31 is an inexpensive pencil condenser with a hypercardioid polar pattern.\nThe mic body is nickel-plated brass, with a painted black finish. The head and grille are stainless steel, and unlike on some competitive models, are not interchangeable.\nCompared to the other pencil mics in the Sterling line, the ST31 has significantly higher noise (28dB) and lower sensitivity (5mV/Pa), making it best suited to close-miking loud sources such as drums and brass. Its max SPL is 146dB.\nThe mic also lacks the pad and filter options, as well as the transformer-coupled output found on the ST33 and ST44 pencil mics.\nIt ships with the HM-1 hard mount and a storage pouch. Permalink: Sterling Audio ST31 Specifications Pickup Patterns Pads & Filters CHART Hypercardioid\n                                             (5 mV/Pa; 20 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 146 dB Self-noise: 28.0 dB(A) Weight Length Max Diameter Interface(s) 209g (7.37oz) 177mm (6.97'') 30mm (1.18'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Hypercardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.209,
+  "depth_mm": 177,
+  "width_mm": 30
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01438/Sterling/ST31.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sterling/ST31"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 146.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

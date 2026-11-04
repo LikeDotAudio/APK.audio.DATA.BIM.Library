@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/alif102t-dp",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "ALIF102T-DP",
+ "name": "Adder ALIF102T-DP",
+ "description": "ZeroU IP KVM transmitter with DisplayPort video, USB connection to host computer, and Gigabit Ethernet (PoE) for the AdderLink Infinity 100 series.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET (PoE)",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/adderlink-infinity-100"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

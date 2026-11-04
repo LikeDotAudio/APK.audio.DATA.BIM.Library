@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1259-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1259-01",
+ "name": "Extron 70-1259-01",
+ "description": "12 V, 2 A external power supply featuring ZipClip mounting.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "12V DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

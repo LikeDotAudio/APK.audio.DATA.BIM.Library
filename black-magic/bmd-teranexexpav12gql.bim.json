@@ -1,0 +1,190 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-teranexexpav12gql",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-TERANEXEXPAV12GQL",
+ "name": "Black Magic BMD-TERANEXEXPAV12GQL",
+ "description": "12G-SDI/HDMI 2.0 standards converter for live AV and broadcast with low-latency processing, reference and timecode I/O, AES/EBU, balanced and HiFi analog audio, RS-422 control, and Ethernet/USB management.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "BALANCED ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "BAL-IN-L",
+    "BAL-IN-R"
+   ]
+  },
+  {
+   "group": "BALANCED ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "BAL-OUT-L",
+    "BAL-OUT-R"
+   ]
+  },
+  {
+   "group": "HIFI IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "HIFI-IN-L",
+    "HIFI-IN-R"
+   ]
+  },
+  {
+   "group": "HIFI OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "HIFI-OUT-L",
+    "HIFI-OUT-R"
+   ]
+  },
+  {
+   "group": "AES/EBU IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AES/EBU OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://www.blackmagicdesign.com/support"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/teranexav"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

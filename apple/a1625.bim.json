@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/a1625",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "A1625",
+ "name": "Apple TV HD (4th gen)",
+ "category": "Computing",
+ "class": "Media Player",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10/100BASE-T Ethernet",
+   "terminal": "NET_ETH",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Gigabit PoE+",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "HDMI 1.4b (1080p60)",
+   "terminal": "HDMI_OUT",
+   "side": "output",
+   "connector": "HDMI",
+   "signal": "HDMI 2.1",
+   "count": 1,
+   "domain": "video"
+  },
+  {
+   "group": "AirPlay 2 MIMO 802.11ac",
+   "terminal": "WIFI_AIRPLAY",
+   "side": "input",
+   "connector": "Blank",
+   "signal": "RF Coax",
+   "count": 1,
+   "domain": "rf"
+  },
+  {
+   "group": "AC Mains (C7 2-Prong)",
+   "terminal": "AC_MAINS",
+   "side": "input",
+   "connector": "IEC",
+   "signal": "AC Mains 120/240V",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy"
+ ]
+}

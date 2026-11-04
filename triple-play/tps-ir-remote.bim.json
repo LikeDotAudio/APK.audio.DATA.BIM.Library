@@ -1,0 +1,24 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "triple-play/tps-ir-remote",
+ "manufacturer": "Triple Play",
+ "maker": "triple-play",
+ "model": "TPS_IR-REMOTE",
+ "name": "Triple Play TPS_IR-REMOTE",
+ "description": "Customized IR Remote Control for use with BrightSign, SP1, P1 and P2 players. Includes 3.5mm IR sensor for BrightSign/SP1.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IR SENSOR",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

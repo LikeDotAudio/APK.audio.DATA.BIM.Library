@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/psm-3",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PSM 3",
+ "name": "Peavey PSM 3",
+ "description": "Electret condenser boundary microphone designed for surveillance or boardroom conferencing.",
+ "category": "Microphones",
+ "class": "Boundary Electret Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.2,
+  "depth_mm": 85,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PSM-3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Half-Cardioid"
+   ],
+   "tags": [
+    "peavey",
+    "condenser",
+    "half-cardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "impedance_ohm": 200,
+   "max_spl_db": 125,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

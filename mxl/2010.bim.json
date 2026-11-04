@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/2010",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "2010",
+ "name": "MXL 2010",
+ "description": "The MXL 2010 is a three-pattern, large diaphragm FET condenser microphone with switchable pad and filter.\nThe capsules are MXL’s K67-style, dual-sided model, with a 32mm diameter backplate and twin 25mm diaphragms made of 6-micron Mylar.\nA switch on the front of the microphone body provides access to three pickup patterns: Cardioid, Omni, Bidirectional.\nTwo switches on the rear of the body enable the high-pass filter and -10dB pad.\nThe amplifier circuitry is Class “A” and is transformerless. In the sample mic we’ve seen, the circuit is built onto two through-hole PCBs. It has a single JFET stage, and electronically balanced output that is presumably derived from the Schoeps design.\nPCB photo credit: David Miles Huber\nAlthough the published frequency response graph for this mic is identical to the graph for the 2006, it is unlikely that both are accurate, given the significant differences in the circuits.\nThe MXL 2006 and 2010 together would make a well-matched pair of mics for Mid-Side stereo applications, in which the 2010 set to figure-of-8 would provide the “side” channel to the 2006’s “mid” channel.\nThe mic ships with an elastic shockmount (p/n MXL 56) and a foam windscreen. Permalink: MXL 2010 The mic was released in 2006. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (15 mV/Pa; 30 - 20,000 Hz) Cardioid\n                                             (15 mV/Pa; 30 - 20,000 Hz) Bidirectional\n                                             (15 mV/Pa; 30 - 20,000 Hz) Pad: -10 dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) 526g (18.55oz) 190mm (7.48'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.526,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00409/MXL/2010.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/2010"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "k67",
+    "transformerless",
+    "condenser",
+    "mogami",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

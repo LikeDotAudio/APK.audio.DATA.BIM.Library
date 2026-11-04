@@ -1,0 +1,71 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1301-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1301-01",
+ "name": "Extron 60-1301-01",
+ "description": "Four-channel, bridgeable output power amplifier delivering 100 W per channel or 200 W per bridged pair. Extron part number 60-1301-01.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "INPUT 1",
+    "INPUT 2",
+    "INPUT 3",
+    "INPUT 4"
+   ]
+  },
+  {
+   "group": "SPEAKER OUTPUTS 1/2 (BRIDGEABLE)",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  },
+  {
+   "group": "SPEAKER OUTPUTS 3/4 (BRIDGEABLE)",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "CH-3",
+    "CH-4"
+   ]
+  },
+  {
+   "group": "REMOTE STANDBY",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS 100-240V~ 50/60Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

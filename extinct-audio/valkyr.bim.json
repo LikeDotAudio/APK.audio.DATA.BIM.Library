@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extinct-audio/valkyr",
+ "manufacturer": "Extinct Audio",
+ "maker": "extinct-audio",
+ "model": "Valkyr",
+ "name": "Extinct Audio Valkyr",
+ "description": "The Valkyr from Extinct Audio, also known as the BMx2, is a stereo version of the company’s flagship BM9.\nIt features the same 1.8-micron ribbons and custom-wound transformers. The ribbons are precisely matched, with one mounted at a 90Â° rotation relative to the other, enabling single-mic Blumlein stereo recording.\nAs with all Extinct Audio mics, the ribbons and transformers are made in-house.\nThe Valkyr ships with a 4-meter XLR5 cable, a Fenrir vibration mount, a stereo breakout box (XLR5 in, 2x XLR3 out), and a molded travel case.\nThe microphone includes a one-year warranty on the ribbon and a lifetime warranty to the original owner on all mechanical parts. The Extinct Audio Valkyr is also known as: BMx2. Specifications Pickup Patterns Pads & Filters Blumlein\n                                             (2.23 mV/Pa; 30-15,000 Hz) Ribbon Construction Impedance SPL/Noise Gauge: 1.8 microns 300 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) 488g (17.21oz) n/a n/a 5-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Blumlein Ribbon Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.488
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01904/Extinct-Audio/Valkyr.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Extinct-Audio/Valkyr"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Blumlein"
+   ],
+   "tags": [
+    "stereo",
+    "transformer-coupled",
+    "passive-ribbon",
+    "blumlein"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

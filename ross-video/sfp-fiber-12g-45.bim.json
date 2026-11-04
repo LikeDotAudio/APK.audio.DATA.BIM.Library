@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/sfp-fiber-12g-45",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "SFP-FIBER-12G-45",
+ "name": "Ross Video SFP-FIBER-12G-45",
+ "description": "SFP Tx/Rx, 12G, CWDM, 1450nm, standard sensitivity receiver",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TX",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RX",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/r102-mkii",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "R102 MKII",
+ "name": "Superlux R102 MKII",
+ "description": "The Superlux R102 MKII is an active ribbon microphone. It is a modified R102, with the primary difference being the extended high-frequency response in the MK II.\nWhereas the original R102 rolls off sharply above 5kHz, the Mk II has its -3dB point around 13kHz. The difference is in the design of the ribbon transducer; the Mk II’s electronics are identical to the original R102. In other words, the extended HF is not due to electronic equalization.\nThe body design for both microphones is the same, save that the Mk II uses a gold, rather than silver grille.\nThe R102 Mk II ships with the HM31 Shock mount, HM63 metal windscreen, aluminum case, a 6M mic cable, cloth pouch, and U-bracket mount. Permalink: Superlux R102-MKII Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (10 mV/Pa; 20 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise 250 Ohms (Low) Max SPL: 138 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 196mm (7.72'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 196
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01435/Superlux/R102-MKII.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/R102-MKII"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

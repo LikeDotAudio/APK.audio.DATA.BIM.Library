@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/eco8000-a0",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "ECO8000 A0",
+ "name": "Tektronix ECO8000 A0",
+ "description": "North America power cord option (A0) for Tektronix ECO8000. Accessory cable with NEMA 5-15P to IEC C13 for powering the instrument.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NORTH AMERICA PLUG (A0)",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "IEC C13",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C13",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/933-1731",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "933-1731",
+ "name": "Planar 933-1731",
+ "description": "LED wall controller with 2x HDMI 2.0 inputs and 4x 10G fiber outputs (5G downstream), providing scaling and windowing via ColorAdept software. Region: US.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "FIBER OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

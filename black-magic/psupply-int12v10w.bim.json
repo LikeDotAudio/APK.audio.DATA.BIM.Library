@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/psupply-int12v10w",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "PSUPPLY-INT12V10W",
+ "name": "Black Magic PSUPPLY-INT12V10W",
+ "description": "International 12V 10W power supply for Blackmagic Design Mini Converters.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin M",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.bhphotovideo.com/c/product/1278922-REG/blackmagic_design_psupply_int12v10w_power_supply_12v_10w.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

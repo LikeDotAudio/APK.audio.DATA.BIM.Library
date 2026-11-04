@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/pga181",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "PGA181",
+ "name": "Shure PGA181",
+ "description": "Compact side-address condenser microphone ideal for instruments and acoustic sources.",
+ "category": "Microphones",
+ "class": "Side-Address Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://shure.com/PGA181"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

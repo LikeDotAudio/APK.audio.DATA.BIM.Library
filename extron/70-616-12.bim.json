@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-616-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-616-12",
+ "name": "Extron 70-616-12",
+ "description": "Extron Architectural Adapter Plate (AAP), single-space, with one HDMI female-to-female pass-through on a 10-inch pigtail; black finish.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Architectural Adapter Plates Brochure",
+    "url": "https://media.extron.com/public/download/files/brochures/aap_brochure.pdf"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

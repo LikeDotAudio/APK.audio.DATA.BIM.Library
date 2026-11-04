@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "atlas-sound/as2phx-1m-xlr",
+ "manufacturer": "Atlas Sound",
+ "maker": "atlas-sound",
+ "model": "AS2PHX-1M-XLR",
+ "name": "Atlas Sound AS2PHX-1M-XLR",
+ "description": "XLR to Phoenix style connector cable, 1 meter length, 5.5mm Phoenix connector for use with Atlas Sound/AtlasIED AA Series amplifiers.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XLR",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "PHOENIX 5.5 mm",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

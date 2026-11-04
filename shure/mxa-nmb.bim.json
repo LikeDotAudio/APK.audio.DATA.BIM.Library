@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/mxa-nmb",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "MXA-NMB",
+ "name": "Shure MXA-NMB",
+ "description": "Network Mute Button for Shure Microflex Advance systems. PoE-powered RJ45 network button with configurable LED ring, integrates via Shure Designer to mute/unmute audio or trigger presets on compatible Shure devices.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://pubs.shure.com/guide/MXA-NMB/en-US"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/accessories/mxa-nmb"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

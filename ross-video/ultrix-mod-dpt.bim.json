@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultrix-mod-dpt",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRIX-MOD-DPT",
+ "name": "Ross Video ULTRIX-MOD-DPT",
+ "description": "DisplayPort output sub-module for ULTRIX-MODX-IO within the Ross Ultrix routing platform.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "DP-OUT-1",
+    "DP-OUT-2",
+    "DP-OUT-3",
+    "DP-OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

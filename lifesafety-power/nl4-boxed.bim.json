@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lifesafety-power/nl4-boxed",
+ "manufacturer": "LifeSafety Power",
+ "maker": "lifesafety-power",
+ "model": "NL4-BOXED",
+ "name": "LifeSafety Power NL4-BOXED",
+ "description": "LifeSafety Power NetLink NL4 boxed module providing IP-based monitoring and management for up to four compatible LifeSafety Power systems.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PORT 1–4",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

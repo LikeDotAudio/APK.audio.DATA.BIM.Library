@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/hd-rx-101-c-e",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "HD-RX-101-C-E",
+ "name": "Crestron HD-RX-101-C-E",
+ "description": "DM Lite – HDMI over CATx receiver, surface-mount form factor. Pairs with compatible Crestron DM Lite transmitters to extend HDMI over a single CATx cable. Provides HDMI output and analog audio de-embed.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DM LITE IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "24V 0.75A",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.crestron.com/Products/Video/DigitalMedia-Technology/DM-Lite/HD-RX-101-C-E"
+   },
+   {
+    "type": "Specification Sheet",
+    "url": "https://www.crestron.com/specs/HD-RX-101-C-E.pdf"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Products/Video/DigitalMedia-Technology/DM-Lite/HD-RX-101-C-E"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

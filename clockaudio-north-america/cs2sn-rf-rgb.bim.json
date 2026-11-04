@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clockaudio-north-america/cs2sn-rf-rgb",
+ "manufacturer": "Clockaudio North America",
+ "maker": "clockaudio-north-america",
+ "model": "CS2SN RF RGB",
+ "name": "Clockaudio North America CS2SN RF RGB",
+ "description": "Dual-element RF-resistant table-top boundary microphone with integrated RGB indicator ring, Satin Nickel finish.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC ELEMENT OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "MIC-OUT-1",
+    "MIC-OUT-2"
+   ]
+  },
+  {
+   "group": "RGB LED CONTROL",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DC POWER IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

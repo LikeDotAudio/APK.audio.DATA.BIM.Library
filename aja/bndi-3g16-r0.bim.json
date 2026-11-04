@@ -1,0 +1,100 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/bndi-3g16-r0",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "BNDI-3G16-R0",
+ "name": "AJA BNDI-3G16-R0",
+ "description": "BRIDGE NDI 3G -- High Density HD and 4K/UltraHD Conversion Gateway for SDI to NDI and NDI to SDI",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 3.0",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB 3 A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-FRONT-1",
+    "USB-FRONT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "10GbE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "10GbE-1",
+    "10GbE-2"
+   ]
+  },
+  {
+   "group": "3G-SDI",
+   "block": "Video",
+   "side": "connection",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4",
+    "SDI-5",
+    "SDI-6",
+    "SDI-7",
+    "SDI-8",
+    "SDI-9",
+    "SDI-10",
+    "SDI-11",
+    "SDI-12",
+    "SDI-13",
+    "SDI-14",
+    "SDI-15",
+    "SDI-16"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

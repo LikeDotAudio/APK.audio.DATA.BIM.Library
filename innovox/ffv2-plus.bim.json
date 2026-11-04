@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "innovox/ffv2-plus",
+ "manufacturer": "Innovox",
+ "maker": "innovox",
+ "model": "FFV2 Plus",
+ "name": "Innovox FFV2 Plus",
+ "description": "2-channel vertical line array loudspeaker designed for video display integration; passive (non-powered).",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Speaker Post",
+   "side": "input",
+   "connector": "Phoenix 4-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "L+",
+    "L-",
+    "R+",
+    "R-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

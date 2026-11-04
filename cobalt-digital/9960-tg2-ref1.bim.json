@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9960-tg2-ref1",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9960-TG2-REF1",
+ "name": "Cobalt Digital 9960-TG2-REF1",
+ "description": "Dual 3G/HD/SD-SDI test signal generator card for openGear frames with single reference input (genlock).",
+ "category": "Test & Measurement",
+ "class": "Instrument",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

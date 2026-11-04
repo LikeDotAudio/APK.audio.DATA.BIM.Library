@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stagetec/120017",
+ "manufacturer": "Stagetec",
+ "maker": "stagetec",
+ "model": "120017",
+ "name": "Stagetec 120017",
+ "description": "Fibre optic interface board for interconnecting Stage Tec base devices; provides 4 SFP+ cages for modular optical transceivers. Different types of SFP modules can be combined as desired and can be fitted on site. Part number: 120017.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP+",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "SFP+-1",
+    "SFP+-2",
+    "SFP+-3",
+    "SFP+-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

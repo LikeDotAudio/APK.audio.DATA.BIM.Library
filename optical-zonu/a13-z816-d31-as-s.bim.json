@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "optical-zonu/a13-z816-d31-as-s",
+ "manufacturer": "OPTICAL ZONU",
+ "maker": "optical-zonu",
+ "model": "A13-Z816-D31-AS-S",
+ "name": "OPTICAL ZONU A13-Z816-D31-AS-S",
+ "description": "Top Level, 6GHz Tx Module, SMA, CWDM1310, SC-APC, SM",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SMA",
+   "block": "Rf",
+   "side": "output",
+   "connector": "SMA",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "SC-APC CWDM1310 SM",
+   "block": "Fiber",
+   "side": "output",
+   "connector": "SCA-S",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

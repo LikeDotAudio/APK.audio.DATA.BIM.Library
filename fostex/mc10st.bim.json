@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/mc10st",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "MC10ST",
+ "name": "Fostex MC10ST",
+ "description": "Factory matched stereo pair of MC10 electret condenser microphones.",
+ "category": "Microphones",
+ "class": "Matched Stereo Pair Electret Condenser Microphones",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.36,
+  "depth_mm": 150,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male (x2)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/MC10ST"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Stereo Pair"
+   ],
+   "tags": [
+    "fostex",
+    "condenser",
+    "stereo pair",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 2008,
+   "impedance_ohm": 200,
+   "max_spl_db": 134,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

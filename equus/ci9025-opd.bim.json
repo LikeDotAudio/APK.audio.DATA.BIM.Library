@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "equus/ci9025-opd",
+ "manufacturer": "EQUUS",
+ "maker": "equus",
+ "model": "CI9025-OPD",
+ "name": "EQUUS CI9025-OPD",
+ "description": "Optical transceiver module associated with OpenDrives F4 platform slot F04.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL",
+   "block": "Card",
+   "card": "Open Drives - F4 Module",
+   "side": "connection",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

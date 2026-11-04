@@ -1,0 +1,82 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/rm-3",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "RM-3",
+ "name": "Fostex RM-3",
+ "description": "Rackmount stereo audio monitor with analog balanced inputs and digital inputs including AES/EBU, S/PDIF coaxial, and optical; built-in speakers and front-panel headphone output.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "ANALOG IN (BALANCED)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "LINE OUT (BALANCED)",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "DIGITAL IN AES/EBU",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL IN COAXIAL",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "SPDIF",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL IN OPTICAL",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "TOSLINK",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

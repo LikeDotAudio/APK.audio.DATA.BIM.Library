@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-x-ps",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-X-PS",
+ "name": "AJA OG-X-PS",
+ "description": "Additional power supply module for AJA OG‑X‑FR openGear frame providing redundant, hot‑swappable AC power.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "a-i-r/liberator",
+ "manufacturer": "A.I.R",
+ "maker": "a-i-r",
+ "model": "Liberator",
+ "name": "A.I.R Liberator",
+ "description": "The A.I.R Liberator is a multipattern tube condenser with a transformer coupled output. It uses a 2-stage circuit that uses both triodes in the 12AX7 tube; its transformer ratio is approximately 10:1.\nThe capsule is a 32mm K67 type, as can be found in most low-cost microphones.\nExternal switches provide independent high-pass filter and pad capabilities.\nThe Liberator is internally identical to that of the Avantone CV-12, although the CV-12 has metal switches rather than plastic. Both of these mics differ from the popular Apex 460, both because these microphones have switches, and because the output capacitor here is upgraded from an electrolytic to a film type.\nPhotos courtesy Congi Thu Permalink: A.I.R Liberator Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm Diaphragm gauge: 6 microns n/a Weight Length Max Diameter Interface(s) n/a n/a 46mm (1.81'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01711/AIR/Liberator.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AIR/Liberator"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "12ax7",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

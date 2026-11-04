@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "listen-technologies/lpt-a117",
+ "manufacturer": "Listen Technologies",
+ "maker": "listen-technologies",
+ "model": "LPT-A117",
+ "name": "Listen Technologies LPT-A117",
+ "description": "Remote Power Supply Kit for Listen Technologies systems.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

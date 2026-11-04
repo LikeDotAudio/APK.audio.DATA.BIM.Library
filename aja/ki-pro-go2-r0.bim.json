@@ -1,0 +1,120 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/ki-pro-go2-r0",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "KI-PRO-GO2-R0",
+ "name": "AJA KI-PRO-GO2-R0",
+ "description": "Multi-Channel HD H.264 AVC / H.265 HEVC Recorder/Player (Storage not included)",
+ "category": "Video",
+ "class": "Player / Recorder",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "USB-1",
+    "USB-2",
+    "USB-3",
+    "USB-4"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2",
+    "SDI-IN-3",
+    "SDI-IN-4"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI-IN-1",
+    "HDMI-IN-2",
+    "HDMI-IN-3",
+    "HDMI-IN-4"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-OUT-1",
+    "HDMI-OUT-2"
+   ]
+  },
+  {
+   "group": "BALANCED ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AN-IN-1",
+    "AN-IN-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apogee-electronics/mic",
+ "manufacturer": "Apogee Electronics",
+ "maker": "apogee-electronics",
+ "model": "MiC",
+ "name": "Apogee Electronics MiC",
+ "description": "The MiC is a small-diaphragm studio condenser microphone designed for use with Apple’s portable digital devices, such as the iPhone and iPad.\nIt was designed for ease of use, and has minimal controls: a gain knob on the side controls the input level, and a single LED lights up in one of five colors:\nThe MiC’s circuit includes an analog preamp with 40dB of gain, and an analog-digital converter (ADC) that can operate at a maximum resolution of 24 bit, 48 kHz.\nThe MiC has no headphone jack; to monitor during recording, headphones must be attached to the host device.\nThe connector on the bottom of the MiC is a multi-pin locking design that is proprietary to Apogee. The MiC ships with three interface cables:\nA small desktop tripod stand is also included in the box.\nAccording to Apogee, the MiC is compatible with all Apple iPads, and with iPhones version 4 and newer.\nAs a Core Audio compatible device, it can be used with Pro Tools versions 9 and newer, via a USB input.\nThe MiC was discontinued after the release of the 96k version of the device; see the MiC 96k profile . Permalink: Apogee Electronics MiC Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; n/a) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Weight Length Max Diameter Interface(s) n/a 116mm (4.57'') 39mm (1.54'') USB (1) Apple 30-pin (iPhone 4) (1) Apple Lightning (iPhone 5) (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 116,
+  "width_mm": 39
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple 30-pin (iPhone 4)",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple Lightning (iPhone 5)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01627/Apogee/MiC.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apogee/MiC"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "condenser",
+    "24-bit",
+    "48-khz",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

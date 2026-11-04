@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "angry-audio/991025",
+ "manufacturer": "Angry Audio",
+ "maker": "angry-audio",
+ "model": "991025",
+ "name": "Angry Audio 991025",
+ "description": "Microphone tally interface device used in broadcast applications to provide a visual tally/on-air indication associated with a mic channel.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MIC OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "TALLY OUT",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

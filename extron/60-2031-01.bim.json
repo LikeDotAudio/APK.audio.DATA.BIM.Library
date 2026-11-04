@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-2031-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-2031-01",
+ "name": "Extron 60-2031-01",
+ "description": "Modular digital matrix switcher frame for Extron XTP Systems, configurable from 4x4 up to 16x16 using XTP II I/O boards; includes control interfaces and redundant power capability. Frame only; no I/O boards installed.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN 1",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC IN 2",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (XTP II CrossPoint Series)",
+    "url": "https://www.extron.com/download/files/userman/xtpii_crosspoint_series_ug.pdf"
+   },
+   {
+    "type": "XTP Systems Design Guide",
+    "url": "https://www.extron.com/download/files/brochure/xtp-systems-design-guide.pdf"
+   },
+   {
+    "type": "XTP II CrossPoint Series Datasheet",
+    "url": "https://www.extron.com/download/files/prodmedia/xtp-ii-crosspoint-series_ds.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/xtpiicp1600"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/xtpiicp1600"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

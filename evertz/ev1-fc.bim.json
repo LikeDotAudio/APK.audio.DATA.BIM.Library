@@ -1,0 +1,24 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/ev1-fc",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "ev1-FC",
+ "name": "Evertz ev1-FC",
+ "description": "Frame controller module for the ev1-FR. Provides Ethernet interface for external control and monitoring of the ev1 platform.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

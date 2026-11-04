@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pro-video-instruments/649070905749",
+ "manufacturer": "Pro Video Instruments",
+ "maker": "pro-video-instruments",
+ "model": "649070905749",
+ "name": "Pro Video Instruments 649070905749",
+ "description": "VECODER ULTRA-12 - Twelve Channels HDMI to IP Streaming Hardware Encoder",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 12,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

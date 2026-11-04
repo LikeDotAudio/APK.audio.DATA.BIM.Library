@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/c-391-b",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "C 391 B",
+ "name": "AKG Acoustics C 391 B",
+ "description": "Versatile cardioid condenser microphone comprising an SE 300 B powering/output module and CK 91 cardioid capsule, foam windscreen, and stand adapter. The AKG Acoustics C 391 B is also known as: C391B, C 391 B. Specifications Compatible Capsules AKG Acoustics CK 91 Cardioid capsule Sensitivity: 10 mV/Pa (-40 dBV) CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.115,
+  "depth_mm": 146,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00275/AKG-Acoustics/C-391-B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/C-391-B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "hpf",
+    "wireless-capsule"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/wa-t09",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "WA-T09",
+ "name": "Evertz WA-T09",
+ "description": "50' interface cable for GPSII",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GPSII I/F",
+   "block": "Cable",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "HOST I/F",
+   "block": "Cable",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/q7",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "Q7",
+ "name": "Samson Q7",
+ "description": "The Samson Q7 is a handheld supercardioid stage vocal mic.\nIt shares numerous features with its sibling, the Q8:\nMost of the text describing the Q7 is reproduced verbatim for the Q8, yet the published frequency response and polar pattern differ. The Q7 has a smoother high-frequency response (or, at least, a more smoothed response plot), which rolls off at a higher bass frequency and a lower treble frequency. The Q8, in contrast, has a fuller response plot, and a flatter midrange.\nThe mic ships with a stand clip and plastic case. Permalink: Samson Q7 Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (2.2 mV/Pa; 80 - 12,000 Hz) Coil Diameter Impedance SPL/Noise n/a 200 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 370g (13.05oz) 155mm (6.10'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.37,
+  "depth_mm": 155,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01491/Samson/Q7.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/Q7"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

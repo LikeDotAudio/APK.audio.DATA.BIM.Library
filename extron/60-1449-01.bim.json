@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1449-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1449-01",
+ "name": "Extron 60-1449-01",
+ "description": "One-channel 70 V distributed audio power amplifier rated at 60 W RMS.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "OUTPUT 70 V",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.extron.com/download/files/brochures/mpa601-70v_mpa601-100v_ds.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://www.extron.com/product/mpa601-70v"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/mpa601-70v"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

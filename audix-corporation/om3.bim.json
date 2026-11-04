@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/om3",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "OM3",
+ "name": "Audix OM3",
+ "description": "The Audix OM3 is a handheld vocal dynamic with a Hypercardioid polar pattern.\nLike the other OM-series vocal mics, the OM3 uses a durable body made of zinc alloy, coated in black “E-coat” non-glare finish. The grille is a steel mesh, with internal blast filtering.\nThe published specs for the OM3 are very similar to the OM2; the OM3 has a subtly different frequency response, is slightly more directional at high frequencies, and is more sensitive than the OM2 (2.5 mV/Pa vs. 1.7 mV/Pa).\nAccording to Audix, the OM3 has less proximity effect, a slightly tighter pickup pattern, and more clarity in the mids than the OM2, all of which combine to sound better than the OM2 on large PA systems. The Audix OM3 is also known as: OM3S. Specifications Pickup Patterns Pads & Filters CHART Hypercardioid\n                                             (2.5 mV/Pa; 50 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 250 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 307g (10.83oz) 176mm (6.93'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Hypercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.307,
+  "depth_mm": 176,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01421/Audix/OM3.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/OM3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "vlm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

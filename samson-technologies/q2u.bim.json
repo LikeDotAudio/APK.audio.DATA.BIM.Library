@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/q2u",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "Q2U",
+ "name": "Samson Q2U",
+ "description": "The Samson Q2U is a dynamic microphone with dual outputs: analog XLR and digital USB. It also features a headphone jack for monitoring.\nThe mic has a cardioid pattern and frequency response of 50–15kHz.\nThe onboard headphone amplifier provides direct monitoring via 1/8'' jack.\nThe A/D converter operates at 16-bit, 48kHz. Class compliant USB connection requires no drivers for Windows or OSX.\nThe mic ships with a mini desktop tripod, HP20 headphones, 10ft USB cable, 10ft XLR cable, mic clip, and Cakewalk Music Creator software. Permalink: Samson Q2U Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (2 mV/Pa; 50 - 15,000 Hz) Coil Diameter Impedance SPL/Noise n/a n/a SPL n/a Weight Length Max Diameter Interface(s) 317g (11.18oz) 190mm (7.48'') 55mm (2.17'') 3-pin XLR male (1) USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.317,
+  "depth_mm": 190,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01541/Samson/Q2U.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/Q2U"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "usb",
+    "handheld",
+    "16-bit",
+    "48-khz",
+    "headphone-jack",
+    "dual-output"
+   ],
+   "form_factor": "handheld",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

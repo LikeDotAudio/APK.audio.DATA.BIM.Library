@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "commscope/com-1350",
+ "manufacturer": "Commscope",
+ "maker": "commscope",
+ "model": "COM-1350",
+ "name": "Commscope COM-1350",
+ "description": "24-point data patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "CommScope",
+   "type": "Data",
+   "portCount": 24,
+   "portPitchMm": 8.89,
+   "labelWindowHeightMm": 9.4,
+   "stripWidthMm": 430.0,
+   "datumMm": 112.76,
+   "retaining": "slide_in",
+   "index": 1350
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

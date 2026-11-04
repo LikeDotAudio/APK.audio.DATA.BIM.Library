@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/mma10g-trs4k-12g",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "MMA10G-TRS4K-12G",
+ "name": "Evertz MMA10G-TRS4K-12G",
+ "description": "Standalone 4K 12G-SDI to 10GE gateway within the Evertz MMA10G platform, providing bidirectional conversion between 12G-SDI and 10GbE IP media networks.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "10GE A",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "10GE B",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.evertz.com/products/MMA10G-TRS4K-12G"
+   }
+  ],
+  "product_page": "https://www.evertz.com/products/MMA10G-TRS4K-12G"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/26-712-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "26-712-01",
+ "name": "Extron 26-712-01",
+ "description": "DisplayPort Male to HDMI Female active adapter for converting DisplayPort sources to HDMI displays, supporting up to 4K/60 (4:4:4) and HDCP.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

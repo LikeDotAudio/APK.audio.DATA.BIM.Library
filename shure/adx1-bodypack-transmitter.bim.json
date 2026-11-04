@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/adx1-bodypack-transmitter",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "ADX1 Bodypack Transmitter",
+ "name": "Shure Axient Digital ADX1 Bodypack Transmitter",
+ "description": "Axient Digital ADX1 bodypack transmitter featuring ShowLink remote control, interference detection, and wideband tuning.",
+ "category": "Other",
+ "class": "Wireless Bodypack Transmitter",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "TA4F / LEMO3",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Shure/ADX1-Bodypack-Transmitter"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "bodypack_transmitter",
+    "N/A",
+    "TA4F / LEMO3",
+    "transmitter",
+    "bodypack-transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2024,
+   "impedance_ohm": 0,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11102",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11102",
+ "name": "Wheatstone 11102",
+ "description": "WheatNet-IP BLADE-4 Analog/Digital I/O BLADE providing 8 analog inputs, 8 analog outputs, 4 AES3 digital inputs, 4 AES3 digital outputs, and 12 universal GPIO ports.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS M",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "WHEATNET-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-A",
+    "ETH-B"
+   ]
+  },
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "ANALOG OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "AES3 IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "AES3 OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "UNIVERSAL GPIO",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "DB-25 F",
+   "domain": "control",
+   "count": 12,
+   "labels": [
+    "GPIO-1",
+    "GPIO-2",
+    "GPIO-3",
+    "GPIO-4",
+    "GPIO-5",
+    "GPIO-6",
+    "GPIO-7",
+    "GPIO-8",
+    "GPIO-9",
+    "GPIO-10",
+    "GPIO-11",
+    "GPIO-12"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://wheatstone.com/products/wheatnet-ip/aoip-blades/ip88-4ad"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "behringer/monitor1",
+ "manufacturer": "Behringer",
+ "maker": "behringer",
+ "model": "MONITOR1",
+ "name": "Behringer MONITOR1",
+ "description": "Premium passive stereo monitor controller with large volume knob and mono/mute switches; balanced 1/4\" TRS stereo input and balanced 1/4\" TRS stereo output to studio monitors.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "INPUT-L",
+    "INPUT-R"
+   ]
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUTPUT-L",
+    "OUTPUT-R"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nevaton/mc49-c",
+ "manufacturer": "Nevaton",
+ "maker": "nevaton",
+ "model": "MC49-C",
+ "name": "Nevaton MC49-C",
+ "description": "The MC49 is a small-diaphragm pencil condenser microphone. It has a fixed cardioid pickup pattern.\nThe original version of this microphone had a unique dual-diaphragm capsule; each membrane was connected to its own amplifier circuit. This architecture raised the mic’s sensitivity to 20 mV/Pa.\nThe capsule designed changed around 2010, to a more-traditional single-diaphragm design.\nThe capsule is shockmounted to reduce handling noise.\nThe body is brass, finished in a dark gray epoxy paint.\nThe mic ships in a padded hardwood box. A shockmount is included, as is a frequency-response plot for the individual microphone.\nAll Nevaton microphones are manufactured in St. Petersburg, Russia. The Nevaton MC49-C is also known as: MK49, MC49-C. The mic was released in 1987. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 20mm 50 Ohms (Low) Max SPL: 140 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 200g (7.05oz) 195mm (7.68'') 23mm (0.91'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.2,
+  "depth_mm": 195,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00828/Nevaton/MC49.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nevaton/MC49"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dual-diaphragm",
+    "pencil-mic",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1987,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/cmh8e",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "CMH8E",
+ "name": "Superlux CMH8E",
+ "description": "The Superlux CMH8E is a large-diaphragm FET condenser designed for broadcast use. Its end-address design, combined with its integrated yoke mount, facilitate desktop stand placement for podcasting and broadcasting.\nThe large-diaphragm capsule appears to be a K67 copy: a dual-diaphragm, center-terminated, dual-backplate model, presumably 34mm in diameter. The diaphragm material is 3-micron Mylar.\nA 3-position switch controls the low-frequency response. With the low-cut filter disabled, the mic’s response has a -3dB point at 50Hz. The first level cut has a -3dB point at 70Hz. The second level cut has a -3dB point at 130Hz.\nA second switch enables a -10dB pad.\nThe mic’s frequency response is very flat from 80Hz-12kHz, with two wide, smooth presence boosts: +1dB at 4.5kHz, and +2dB at 10kHz. The Superlux CMH8E is also known as: CM-H8E. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (12 mV/Pa; 50 - 18,000 Hz) Pad: -10dB Pad (Via Switch) Filter: HPF: -6dB/Oct (Via Switch) Filter: low rolloff 12dB/Oct (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 145 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01433/Superlux/CMH8E.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/CMH8E"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

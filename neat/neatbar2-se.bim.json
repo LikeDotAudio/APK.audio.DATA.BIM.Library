@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neat/neatbar2-se",
+ "manufacturer": "Neat",
+ "maker": "neat",
+ "model": "NEATBAR2-SE",
+ "name": "Neat NEATBAR2-SE",
+ "description": "Generation 2 collaboration bar with integrated camera, microphone array, and speakers for Zoom Rooms/Microsoft Teams Rooms.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://neat.no/products/neat-bar"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

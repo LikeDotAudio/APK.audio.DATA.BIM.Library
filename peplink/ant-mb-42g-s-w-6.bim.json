@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peplink/ant-mb-42g-s-w-6",
+ "manufacturer": "Peplink",
+ "maker": "peplink",
+ "model": "ANT-MB-42G-S-W-6",
+ "name": "Peplink ANT-MB-42G-S-W-6",
+ "description": "7-in-1 5G-ready low-profile antenna system with magnetic base: 4x LTE/5G, 2x Wi-Fi, 1x GPS. 600–6000 MHz cellular/Wi-Fi coverage, IP68-rated, SMA male pigtails, white radome, 2 m (6.5 ft) cable length.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LTE/5G",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "SMA",
+   "domain": "rf",
+   "count": 4,
+   "labels": [
+    "LTE/5G-1",
+    "LTE/5G-2",
+    "LTE/5G-3",
+    "LTE/5G-4"
+   ]
+  },
+  {
+   "group": "Wi-Fi",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "SMA",
+   "domain": "rf",
+   "count": 2,
+   "labels": [
+    "Wi-Fi-1",
+    "Wi-Fi-2"
+   ]
+  },
+  {
+   "group": "GPS",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "SMA",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (Mobility 42G)",
+    "url": "https://www.peplink.com/products/mobility-antenna-series/mobility-42g/"
+   },
+   {
+    "type": "Datasheet – Pepwave Mobility Antenna Series",
+    "url": "https://download.peplink.com/resources/datasheet_pepwave_mobility_antenna_series.pdf"
+   }
+  ],
+  "product_page": "https://www.peplink.com/products/mobility-antenna-series/mobility-42g/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

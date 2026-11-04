@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panasonic/ia-70a",
+ "manufacturer": "Panasonic",
+ "maker": "panasonic",
+ "model": "IA-70A",
+ "name": "Panasonic IA-70A",
+ "description": "70W AC adaptor power supply with 4-pin XLR DC output for broadcast/video cameras; universal 100–240V AC input.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "X4P/S",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

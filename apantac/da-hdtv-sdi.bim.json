@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apantac/da-hdtv-sdi",
+ "manufacturer": "Apantac",
+ "maker": "apantac",
+ "model": "DA-HDTV-SDI",
+ "name": "Apantac DA-HDTV-SDI",
+ "description": "HDMI 1.3 to SDI converter with 2x1 auto-detect selection between HDMI and RJ45 HDMI-over-CATx inputs. Provides an active HDMI loop output and two identical SDI outputs. Supports up to 8 channels of embedded audio with minimal processing latency.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OVER CATx IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

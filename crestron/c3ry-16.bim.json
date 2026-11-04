@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/c3ry-16",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "C3RY-16",
+ "name": "Crestron C3RY-16",
+ "description": "3-Series Control Card – 16 Relay Ports providing dry-contact closures for device and system control.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RELAY PORTS",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 16,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

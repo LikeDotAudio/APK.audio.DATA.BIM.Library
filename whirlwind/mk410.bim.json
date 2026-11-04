@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/mk410",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "MK410",
+ "name": "Whirlwind MK410",
+ "description": "Microphone cable, MK4 series, XLRF to XLRM, 10 ft, Accusonic+2",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XLRF",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "XLRM",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

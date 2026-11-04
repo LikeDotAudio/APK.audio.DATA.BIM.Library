@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cab-ac",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CAB-AC",
+ "name": "Cisco CAB-AC",
+ "description": "AC Power Cord (North America): NEMA 5-15P to IEC C13 for Cisco equipment",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15P",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "IEC C13",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C13",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

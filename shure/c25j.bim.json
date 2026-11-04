@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/c25j",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "C25J",
+ "name": "Shure C25J",
+ "description": "25-foot Hi-Flex microphone cable with chrome XLR 3-pin connectors (XLR3F to XLR3M).",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XLR 3-pin MALE",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "XLR 3-pin FEMALE",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

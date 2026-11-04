@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wave-central/btx-rxd3d-8",
+ "manufacturer": "Wave Central",
+ "maker": "wave-central",
+ "model": "BTX-RXD3D-8",
+ "name": "Wave Central BTX-RXD3D-8",
+ "description": "DBS 8way Diversity H.265 HEVC receiver (does not include 4K license).",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RF IN",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 8,
+   "labels": [
+    "RF-1",
+    "RF-2",
+    "RF-3",
+    "RF-4",
+    "RF-5",
+    "RF-6",
+    "RF-7",
+    "RF-8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

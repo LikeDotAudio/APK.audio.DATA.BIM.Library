@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mke-212",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKE 212",
+ "name": "Sennheiser Electronics Corporation MKE 212",
+ "description": "The MKE 212 is a boundary microphone with several powering and connection options.\nBoundary microphones combine omnidirectional transducers with reflective surfaces, such as the direct and reflected sound combine to yield a +6dB increase in signal strength. The size of the surface to which the transducer is coupled determines the low-frequency rolloff of the microphone; larger surfaces provide lower frequency reproduction.\nThe MKE 212 was available in several configurations:\nThe plate of the MKE 212 measures 165 x 165mm. The top of the microphone grille stands at a height of 10mm.\nSpecs shown in the table below correspond to the MKE 212 R. Permalink: Sennheiser Electronics Corporation MKE-212 Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise n/a 50 Ohms (Low) Max SPL: 124 dB Self-noise: 27.0 dB(A) Weight Length Max Diameter Interface(s) 850g (29.98oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12&endash48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Boundary Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.85
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00997/Sennheiser/MKE-212.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKE-212"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "boundary",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "boundary",
+    "wireless-capsule"
+   ],
+   "form_factor": "boundary",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 124.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

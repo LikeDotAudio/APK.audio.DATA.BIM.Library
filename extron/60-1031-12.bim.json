@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1031-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1031-12",
+ "name": "Extron 60-1031-12",
+ "description": "Four-port USB 2.0 hub in Extron AAP form factor, black finish.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "USB-1",
+    "USB-2",
+    "USB-3",
+    "USB-4"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB UPSTREAM",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "POWER 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

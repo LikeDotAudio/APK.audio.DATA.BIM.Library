@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/rm20-9911da-a",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "RM20-9911DA-A",
+ "name": "Cobalt Digital RM20-9911DA-A",
+ "description": "Rear I/O module for the Cobalt Digital openGear 9911DA-8-BPX SDI distribution amplifier. Provides 1x SDI input with loop-through and 8x SDI outputs on 75Ω BNC.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LOOP",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/perception-200",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "Perception 200",
+ "name": "AKG Acoustics Perception 200",
+ "description": "The Perception 200 is a fixed-cardioid, large-diaphragm FET condenser microphone. It is identical to the Perception 100, with the addition of a high-pass filter and switchable pad.\nThe pad and filter are engaged via switches on the microphone body.\nThe frequency graphs for the Perception 100 and Perception 200 are identical, with flat response from 80Hz to 5000Hz, and a +2dB rise centered at 10kHz. Note that although AKG’s published frequency range starts at 20Hz, the mic’s -3dB point is closer to 50Hz.\nAccording to mic modder Michael Joly, the Perception 200 capsule is a derivative of the Neumann K67, with the characteristic backplate drilling pattern and high-frequency rise associated with that capsule design.\nThe mic, like all the large-diaphragm Perception microphones, uses an output transformer.\nIt ships with an elastic shockmount in an aluminum flight case.\nAKG’s Perception microphones were designed in Vienna, and are manufactured in China “under strict quality control” (according to AKG). The AKG Acoustics Perception 200 is also known as: Perception200, Perception 200. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (18 mV/Pa; 50 to 20,000 Hz) Pad: -10 dB (Via Switch) Filter: -12 dB/oct @ 300 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 200 Ohms (Low) Max SPL: 145 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 525g (18.52oz) 160mm (6.30'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.525,
+  "depth_mm": 160,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00333/AKG-Acoustics/Perception-200.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/Perception-200"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "externally-biased",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "wireless-capsule"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

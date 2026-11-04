@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "purelink/pm-hos4s-u",
+ "manufacturer": "PureLink",
+ "maker": "purelink",
+ "model": "PM-HOS4S-U",
+ "name": "PureLink PM-HOS4S-U",
+ "description": "PureMedia 4-port HDMI output board with per-output scaling for Ultra HD signals; designed for use in PureLink PM-series modular matrix switchers.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

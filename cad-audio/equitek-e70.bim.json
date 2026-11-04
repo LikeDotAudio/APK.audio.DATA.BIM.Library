@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/equitek-e70",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "equitek e70",
+ "name": "CAD Audio equitek e70",
+ "description": "The e70 is a dual-capsule pencil condenser intended for instrument miking — hi-hats, overheads, acoustic guitar, etc. The frequency response graphs are flat from 40Hz to about 5kHz, with presence peaks that vary according to which of the two included capsules is installed, cardioid or omni. It utilizes the Schoeps-type amplifier circuit that is common to Chinese condenser microphones. This circuit has a FET input, usually a 2SK170 although unknown in the case of the e70, and two discrete transistors for the output stage. The e70 competes with numerous other mics in this niche; a few that even match the e70’s dual capsules, 3-way pad, and 3-way HPF include: The e70 is a part of CAD’s Al Di Meola Acoustic Mic Pack . Although the e70 bears the “Equitek” name, it does not actually employ the Equitek amplifier circuit. Permalink: CAD Audio e70 The mic was released in 2005. Specifications Compatible Capsules CAD Audio E70 Cardioid 13mm Cardioid capsule Sensitivity: 11 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.216,
+  "depth_mm": 156,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00486/CAD/e70.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/e70"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "condenser",
+    "hpf",
+    "equitek"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

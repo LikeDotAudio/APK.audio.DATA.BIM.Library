@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/msc-rf-adapt-720",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "MSC-RF-ADAPT-720",
+ "name": "Evertz MSC-RF-ADAPT-720",
+ "description": "RF GNSS Receiver for the use of a GNSS RF Antenna with Evertz 5800MSC, 5700MSC and MIO-PTP. To be used with MSC-RF-HEAD-720 GNSS head sold separately.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GNSS RF ANTENNA",
+   "block": "Sync",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "GNSS RF OUT",
+   "block": "Sync",
+   "side": "output",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

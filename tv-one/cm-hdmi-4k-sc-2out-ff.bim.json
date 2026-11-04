@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tv-one/cm-hdmi-4k-sc-2out-ff",
+ "manufacturer": "TV One",
+ "maker": "tv-one",
+ "model": "CM-HDMI-4K-SC-2OUT-FF",
+ "name": "TV One CM-HDMI-4K-SC-2OUT-FF",
+ "description": "CORIOmodule HDMI 4K 2-output (Factory Fit) for CORIOmaster systems; provides two HDMI 4K outputs with integrated scaling.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

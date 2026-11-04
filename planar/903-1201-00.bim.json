@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/903-1201-00",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "903-1201-00",
+ "name": "Planar 903-1201-00",
+ "description": "Receiver cable for IR remote control, accessory for Planar displays to enable remote operation when the built-in IR sensor is obstructed.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IR RECEIVER HEAD",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "control",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "IR PLUG",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

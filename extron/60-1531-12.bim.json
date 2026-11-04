@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1531-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1531-12",
+ "name": "Extron 60-1531-12",
+ "description": "Extron DTP twisted pair HDMI receiver in decorator-style wallplate, black finish, up to 230 feet (70 m) over CATx for 1080p; part of the DTP 4K family.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DTP",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtprhwp4k231d"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/datasheets/dtprhwp4k231d_ds.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/usermanuals/dtprhwp4k231_um.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtprhwp4k231d"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

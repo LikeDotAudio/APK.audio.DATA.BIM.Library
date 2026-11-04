@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "beyerdynamic/tg-d71",
+ "manufacturer": "Beyerdynamic",
+ "maker": "beyerdynamic",
+ "model": "TG D71",
+ "name": "beyerdynamic TG D71",
+ "description": "High-SPL boundary condenser microphone optimized for kick drums and cajons.",
+ "category": "Microphones",
+ "class": "Boundary Condenser Microphone for Kick Drums",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://beyerdynamic.com/TG-D71"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Half-Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "half-cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

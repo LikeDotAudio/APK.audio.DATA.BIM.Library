@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1791-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1791-12",
+ "name": "Extron 60-1791-12",
+ "description": "Extron 17-inch wall-mount TouchLink Pro capacitive touchpanel with network control via LAN/PoE and local 12 VDC power option.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "12VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/tlppro1720mg"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/tlppro1720mg"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

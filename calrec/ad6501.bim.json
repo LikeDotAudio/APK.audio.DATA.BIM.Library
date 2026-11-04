@@ -1,0 +1,92 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "calrec/ad6501",
+ "manufacturer": "Calrec",
+ "maker": "calrec",
+ "model": "AD6501",
+ "name": "Calrec AD6501",
+ "description": "1U combo audio I/O box with 8 Mic/Line inputs, 8 Line outputs, 4 AES I/O, and 6 GPIO.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "MIC/LINE-1",
+    "MIC/LINE-2",
+    "MIC/LINE-3",
+    "MIC/LINE-4",
+    "MIC/LINE-5",
+    "MIC/LINE-6",
+    "MIC/LINE-7",
+    "MIC/LINE-8"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "LINE-1",
+    "LINE-2",
+    "LINE-3",
+    "LINE-4",
+    "LINE-5",
+    "LINE-6",
+    "LINE-7",
+    "LINE-8"
+   ]
+  },
+  {
+   "group": "AES IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES IN-1",
+    "AES IN-2",
+    "AES IN-3",
+    "AES IN-4"
+   ]
+  },
+  {
+   "group": "AES OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES OUT-1",
+    "AES OUT-2",
+    "AES OUT-3",
+    "AES OUT-4"
+   ]
+  },
+  {
+   "group": "GPIO",
+   "block": "Gpio",
+   "side": "connection",
+   "domain": "control",
+   "count": 6,
+   "labels": [
+    "GPIO-1",
+    "GPIO-2",
+    "GPIO-3",
+    "GPIO-4",
+    "GPIO-5",
+    "GPIO-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

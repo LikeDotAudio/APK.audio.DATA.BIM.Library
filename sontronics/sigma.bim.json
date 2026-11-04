@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sontronics/sigma",
+ "manufacturer": "Sontronics",
+ "maker": "sontronics",
+ "model": "Sigma",
+ "name": "Sontronics Sigma",
+ "description": "The Sigma is a phantom-powered ribbon microphone with high sensitivity (18mV/Pa), designed primarily for quiet, acoustic sources.\nIt ships in a padded ABS (plastic) or aluminum carrying case with the microphone’s visually-distinctive shockmount.\nPermalink: Sontronics Sigma The mic was released in 2006. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (18 mV/Pa; 20 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise aluminum ribbon < 2 microns thick 150 Ohms (Low) Max SPL: 135 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 495g (17.46oz) 165mm (6.50'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.495,
+  "depth_mm": 165
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00514/Sontronics/Sigma.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sontronics/Sigma"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "transformerless",
+    "symmetrical"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

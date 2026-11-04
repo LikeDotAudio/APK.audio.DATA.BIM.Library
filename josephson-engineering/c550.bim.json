@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "josephson-engineering/c550",
+ "manufacturer": "Josephson Engineering",
+ "maker": "josephson-engineering",
+ "model": "C550",
+ "name": "Josephson Engineering C550",
+ "description": "The C550 is an omnidirectional measurement mic, offered in two configurations:\nThe high-sensitivity variant, the C550L (described in the Josephson Series Five cutsheet), has been discontinued.\nAll models exhibit flat frequency response for on-axis sound.\nThe capsule in the Series 5 mics was originally a Panasonic WM-60AY, a 6mm omnidirectional capsule with a 3.5 micron polyester diaphragm metallized with a nickel-chromium alloy. This is similar to the capsule found in the Earthworks mics, and the Avenson STO-2 .\nWhen the WM-60AY became unavailable, Josephson sourced an alternative capsule, parts of which are machined and assembled in the US in order to achieve the necessary tolerances.\nAdditional, but dated information about the C550 mics can be found in the following rec.audio.pro discussion about Earthworks’ early OM1 omni:\nThe “Series Six” mics have lower noise and higher SPL capabilities, due to the use of “lab grade” metal-diaphragm mic capsules. The Josephson Engineering C550 is also known as: C550L, C550H, C550F. The mic was released in 1989. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 6mm n/a Weight Length Max Diameter Interface(s) 140g (4.94oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.14
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00505/Josephson/C550.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Josephson/C550"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "measurement",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1989,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

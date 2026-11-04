@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jensen-transformers/pi-2xx",
+ "manufacturer": "Jensen Transformers",
+ "maker": "jensen-transformers",
+ "model": "PI-2XX",
+ "name": "Jensen Transformers PI-2XX",
+ "description": "Iso-Max PI-2XX - 2-Channel Line-Input Isolator (XLR In/Out)",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "INPUT-1",
+    "INPUT-2"
+   ]
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUTPUT-1",
+    "OUTPUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

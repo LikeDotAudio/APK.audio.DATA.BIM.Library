@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "draper/c112-127",
+ "manufacturer": "Draper",
+ "maker": "draper",
+ "model": "C112.127",
+ "name": "Draper C112.127",
+ "description": "Two-channel Decora-style wireless RTS wall switch kit for controlling Draper projection screens or shades equipped with Somfy RTS receivers. Ivory finish. Battery-powered with no external I/O connectors.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CHANNEL 1 BUTTONS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 3,
+   "labels": [
+    "UP-1",
+    "STOP-1",
+    "DOWN-1"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "CHANNEL 2 BUTTONS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 3,
+   "labels": [
+    "UP-2",
+    "STOP-2",
+    "DOWN-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/avantis-w-dpack",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AVANTIS-W-dPACK",
+ "name": "Allen & Heath USA AVANTIS-W-dPACK",
+ "description": "96kHz FPGA processing digital mixer with 64 input channels, 42 mix busses, dual 15.6\" full HD capacitive touchscreens, 24 faders across 6 layers; Avantis W bundle with dPack included (DEEP processing) and Waves card option in I/O Port.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-B",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "FOOTSWITCH",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "SLink",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LOCAL INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "LOCAL-IN-1",
+    "LOCAL-IN-2",
+    "LOCAL-IN-3",
+    "LOCAL-IN-4",
+    "LOCAL-IN-5",
+    "LOCAL-IN-6",
+    "LOCAL-IN-7",
+    "LOCAL-IN-8",
+    "LOCAL-IN-9",
+    "LOCAL-IN-10",
+    "LOCAL-IN-11",
+    "LOCAL-IN-12"
+   ]
+  },
+  {
+   "group": "LOCAL OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "LOCAL-OUT-1",
+    "LOCAL-OUT-2",
+    "LOCAL-OUT-3",
+    "LOCAL-OUT-4",
+    "LOCAL-OUT-5",
+    "LOCAL-OUT-6",
+    "LOCAL-OUT-7",
+    "LOCAL-OUT-8",
+    "LOCAL-OUT-9",
+    "LOCAL-OUT-10",
+    "LOCAL-OUT-11",
+    "LOCAL-OUT-12"
+   ]
+  },
+  {
+   "group": "TALKBACK MIC",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "SOUNDGRID",
+   "block": "Card",
+   "card": "I/O PORT",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

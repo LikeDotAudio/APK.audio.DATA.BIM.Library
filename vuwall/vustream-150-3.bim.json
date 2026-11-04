@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vuwall/vustream-150-3",
+ "manufacturer": "Vuwall",
+ "maker": "vuwall",
+ "model": "VuStream-150-3",
+ "name": "Vuwall VuStream-150-3",
+ "description": "Single Channel H.264 Encoder with UHD60 Input and Encodes with Zero-Latency Pass-Through. Supports Dual Streaming and up to 3840x2160@60Hz Resolution Encoding with 4:2:2. PoE Support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

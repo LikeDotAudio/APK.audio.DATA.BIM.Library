@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "analog-way/upd-aql-vpu",
+ "manufacturer": "ANALOG WAY",
+ "maker": "analog-way",
+ "model": "UPD-AQL-VPU",
+ "name": "ANALOG WAY UPD-AQL-VPU",
+ "description": "Video Processing Card Upgrade Kit for Aquilon systems; increases per-card mixing capacity up to 4x 4K60p layers or 8x Dual/2K60p layers.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIXING LAYERS 4K60p",
+   "block": "Card",
+   "card": "AQL VPU Upgrade",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "MIXING LAYERS Dual/2K60p",
+   "block": "Card",
+   "card": "AQL VPU Upgrade",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

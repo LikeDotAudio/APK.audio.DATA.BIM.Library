@@ -1,0 +1,82 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "polycom/7200-85860-001",
+ "manufacturer": "Polycom",
+ "maker": "polycom",
+ "model": "7200-85860-001",
+ "name": "Polycom 7200-85860-001",
+ "description": "Poly G7500 4K video conferencing codec base unit without camera. Supports dual HDMI inputs and outputs, network connectivity, and USB peripherals for conferencing.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-OUT-1",
+    "HDMI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-IN-1",
+    "HDMI-IN-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.poly.com/us/en/products/video-conferencing/g7500"
+   },
+   {
+    "type": "Support Page",
+    "url": "https://www.poly.com/us/en/support/products/g7500"
+   }
+  ],
+  "product_page": "https://www.poly.com/us/en/products/video-conferencing/g7500"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

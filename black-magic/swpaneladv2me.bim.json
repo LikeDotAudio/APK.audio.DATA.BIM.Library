@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swpaneladv2me",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWPANELADV2ME",
+ "name": "Black Magic SWPANELADV2ME",
+ "description": "Professional hardware control panel for Blackmagic ATEM switchers, featuring dual M/E rows, transition control, macro control and networked operation.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETHERNET-1",
+    "ETHERNET-2"
+   ]
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "ATEM Switchers Operation Manual (PDF)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Switchers_Manual.pdf"
+   },
+   {
+    "type": "ATEM Advanced Control Panels – Tech Specs",
+    "url": "https://www.blackmagicdesign.com/products/atem-advanced-control-panels/techspecs"
+   },
+   {
+    "type": "ATEM Advanced Control Panels – Product Page",
+    "url": "https://www.blackmagicdesign.com/products/atem-advanced-control-panels"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/atem-advanced-control-panels"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

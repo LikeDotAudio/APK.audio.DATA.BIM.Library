@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "kramer/ad-hf-hf",
+ "manufacturer": "Kramer",
+ "maker": "kramer",
+ "model": "AD-HF/HF",
+ "name": "Kramer AD-HF/HF",
+ "description": "HDMI female-to-female inline adapter (coupler) for joining two HDMI male cables.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI FEMALE",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

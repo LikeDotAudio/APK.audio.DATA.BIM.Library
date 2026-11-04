@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/atr50",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "ATR50",
+ "name": "Audio-Technica ATR50",
+ "description": "The ATR50 is an inexpensive handheld dynamic vocal microphone in the traditional “ball microphone” form factor. It has a fixed cardioid pickup pattern and an on-off switch.\nIt includes a 15' detachable XLR cable and a mic clip. Permalink: Audio-Technica ATR50 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (1.7 mV/Pa; 70 - 14,000 Hz) Coil Diameter Impedance SPL/Noise n/a 500 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 270g (9.52oz) n/a n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Omnidirectional Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.27
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00074/Audio-Technica/ATR50.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/ATR50"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

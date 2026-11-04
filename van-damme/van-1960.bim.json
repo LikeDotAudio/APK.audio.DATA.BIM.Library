@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "van-damme/van-1960",
+ "manufacturer": "Van Damme",
+ "maker": "van-damme",
+ "model": "VAN-1960",
+ "name": "Van Damme VAN-1960",
+ "description": "48-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Van Damme",
+   "type": "Data",
+   "portCount": 48,
+   "portPitchMm": 8.89,
+   "labelWindowHeightMm": 9.14,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.08,
+   "retaining": "slide_in",
+   "index": 1960
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

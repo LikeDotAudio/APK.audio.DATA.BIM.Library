@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1017-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1017-02",
+ "name": "Extron 70-1017-02",
+ "description": "Single-space Extron AAP module with one HDMI female-to-female on 10-inch pigtail and one 3.5 mm stereo mini jack wired to a rear captive screw terminal. Color: Black.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "3.5 mm STEREO",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI (10\" PIGTAIL)",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "CAPTIVE SCREW (STEREO)",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

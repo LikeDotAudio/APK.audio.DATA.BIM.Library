@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/42-999-001615",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "42-999-001615",
+ "name": "Extron 42-999-001615",
+ "description": "Extron travelers bundle including Cable Cubby 1202 tabletop enclosure, AC 104 US Cord power module, AAP Blank Plate (Black), and two Cable Pass-Through AAPS plates for large conference room table connectivity.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC 104 US",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "CABLE PASS-THROUGH",
+   "block": "Front Panel",
+   "side": "connection",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "PASS-1",
+    "PASS-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC MAINS CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

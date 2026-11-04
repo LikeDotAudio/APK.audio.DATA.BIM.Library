@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/7700ada6-eq-l-plus-3ru",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "7700ADA6-EQ-L+3RU",
+ "name": "Evertz 7700ADA6-EQ-L+3RU",
+ "description": "Equalizing Analog Video Distribution Amplifier card for Evertz 7700 series frames with loop-thru input and 3RU rear module. Provides one equalized input, passive loop-thru, and six 75Ω analog video outputs.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LOOP",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.evertz.com/products/7700ADA6-EQ"
+   }
+  ],
+  "product_page": "https://www.evertz.com/products/7700ADA6-EQ"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

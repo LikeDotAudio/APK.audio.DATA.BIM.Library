@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "thor-broadcast/f-plc-1x4-sc-apc",
+ "manufacturer": "Thor Broadcast",
+ "maker": "thor-broadcast",
+ "model": "F-PLC-1x4-SC/APC",
+ "name": "Thor Broadcast F-PLC-1x4-SC/APC",
+ "description": "1x4 fiber optic PLC splitter (coupler) with SC/APC singlemode connectors; typical insertion loss ~7.4 dB per output; passive optical distribution for fiber transport.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Fiber I/O",
+   "side": "input",
+   "connector": "SCA-S",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "block": "Fiber I/O",
+   "side": "output",
+   "connector": "SCA-S",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

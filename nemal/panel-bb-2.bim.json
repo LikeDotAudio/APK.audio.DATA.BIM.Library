@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb-2",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB-2",
+ "name": "Nemal PANEL-BB-2",
+ "description": "1RU rack I/O panel with 2 x XLR male and 14 x RJ45 connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "XLRM",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "XLRM-1",
+    "XLRM-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "RJ45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 14,
+   "labels": [
+    "RJ45-1",
+    "RJ45-2",
+    "RJ45-3",
+    "RJ45-4",
+    "RJ45-5",
+    "RJ45-6",
+    "RJ45-7",
+    "RJ45-8",
+    "RJ45-9",
+    "RJ45-10",
+    "RJ45-11",
+    "RJ45-12",
+    "RJ45-13",
+    "RJ45-14"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/ipr-10g2-sdi",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "IPR-10G2-SDI",
+ "name": "AJA IPR-10G2-SDI",
+ "description": "Single-channel SMPTE ST 2110 video/audio IP decoder with dual 10GbE inputs (ST 2022-7 hitless switching) to 3G-SDI outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "10GbE SFP+",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP A",
+    "SFP B"
+   ]
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI OUT 1",
+    "SDI OUT 2"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF LOOP",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/ipr-10g2-sdi"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/ipr-10g2-sdi"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

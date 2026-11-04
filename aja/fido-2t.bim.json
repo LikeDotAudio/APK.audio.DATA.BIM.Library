@@ -1,0 +1,81 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-2t",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FIDO-2T",
+ "name": "AJA FIDO-2T",
+ "description": "Dual-channel 3G-SDI to optical fiber transmitter (LC), converting two independent 3G/HD/SD-SDI inputs to fiber outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN 1",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI IN 2",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT 1",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL OUT 2",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "5–20VDC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/fido-2t"
+   },
+   {
+    "type": "Mini-Config (Software Page)",
+    "url": "https://www.aja.com/products/mini-config"
+   },
+   {
+    "type": "Retail Product Page (Specs/Images)",
+    "url": "https://www.bhphotovideo.com/c/product/815679-REG/AJA_FIDO_2T_FiDO_2T_3G_SDIX2_to_Optical.html"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/fido-2t"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

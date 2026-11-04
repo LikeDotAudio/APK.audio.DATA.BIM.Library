@@ -1,0 +1,86 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1631-63",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1631-63",
+ "name": "Extron 60-1631-63",
+ "description": "HDMI 4K/60 (4:4:4) DTP2 receiver with audio de-embedding. Receives Extron DTP2 over twisted pair and provides HDMI output plus analog and S/PDIF audio outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "DTP2 IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "S/PDIF",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "POWER 12V 1.0A MAX",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtp2r211"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtp2r211"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

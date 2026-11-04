@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/catx-usb",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "CATX-USB",
+ "name": "Adder CATX-USB",
+ "description": "USB and VGA Computer Access Module for Adder CATx KVM systems. Connects a computer's VGA video and USB keyboard/mouse to an RJ45 CATx link for use with AdderView CATx switches and compatible extenders. USB-powered; no external PSU.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD15P",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "RJ45",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://static.bhphoto.com/images/images500x500/adder_catx_usb_catx_usb.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://static.bhphoto.com/images/images500x500/adder_catx_usb_catx_usb.jpg"
+   }
+  ],
+  "product_page": "https://www.adder.com/en/products/catx-usb"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

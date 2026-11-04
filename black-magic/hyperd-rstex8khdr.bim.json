@@ -1,0 +1,162 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/hyperd-rstex8khdr",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "HYPERD/RSTEX8KHDR",
+ "name": "Black Magic HYPERD/RSTEX8KHDR",
+ "description": "Rackmount broadcast recorder/player supporting 8K HDR ProRes and H.265 with quad link 12G‑SDI I/O, HDMI monitor output, analog audio I/O, timecode and reference, RS‑422 and Ethernet control, and USB‑C external disk support.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-IN-A",
+    "SDI-IN-B",
+    "SDI-IN-C",
+    "SDI-IN-D"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-OUT-A",
+    "SDI-OUT-B",
+    "SDI-OUT-C",
+    "SDI-OUT-D"
+   ]
+  },
+  {
+   "group": "SDI MON OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AN-IN-1",
+    "AN-IN-2"
+   ]
+  },
+  {
+   "group": "ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AN-OUT-1",
+    "AN-OUT-2"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "HyperDeck Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/HyperDeckManual.pdf"
+   },
+   {
+    "type": "Support Page (Disk Recorders)",
+    "url": "https://www.blackmagicdesign.com/support/family/diskrecorders"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/hyperdeckextreme/gallery"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/stereo-videomic",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "Stereo VideoMic",
+ "name": "RØDE Stereo VideoMic",
+ "description": "The Stereo VideoMic is an XY-stereo condenser mic designed for use atop a video camera. The body design includes a hotshoe mount, and the onboard FET amplifier can be battery powered.\nThe SVM, as Rode calls it, shares an amplifier circuit with the mono VideoMic (aka VM). Additional features include an LED to indicate battery status, a high-pass filter switch, and a switchable -10dB pad. The RØDE Stereo VideoMic is also known as: SVM. Specifications Pickup Patterns Pads & Filters X/Y Stereo\n                                             (15mV mV/Pa; 40 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: -12dB @ 80 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 134 dB Weight Length Max Diameter Interface(s) n/a 250mm (9.84'') 102mm (4.02'') Stereo 3.5mm mini jack male (1) Power Specifications Has battery compartment (9V)",
+ "category": "Microphones",
+ "class": "X/Y Stereo Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 250,
+  "width_mm": 102
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Stereo 3.5mm mini jack male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00360/Rode/Stereo-VideoMic.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/Stereo-VideoMic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "stereo",
+    "end-address",
+    "condenser",
+    "xy-stereo",
+    "hpf",
+    "battery-power",
+    "9v",
+    "video-camera"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 134.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

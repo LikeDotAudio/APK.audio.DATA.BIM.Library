@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wohler/opt-madi-anlg-tos",
+ "manufacturer": "Wohler",
+ "maker": "wohler",
+ "model": "OPT-MADI/ANLG/TOS",
+ "name": "Wohler OPT-MADI/ANLG/TOS",
+ "description": "Wohler option enabling monitoring of 8 analog channels via DB-25, one MADI64 input via BNC, and an optical TOSLINK input.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "DB25P",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "MADI64 IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "TOSLINK IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "TOSLINK",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

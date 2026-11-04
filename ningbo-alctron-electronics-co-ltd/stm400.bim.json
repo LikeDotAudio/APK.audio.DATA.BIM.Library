@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ningbo-alctron-electronics-co-ltd/stm400",
+ "manufacturer": "Ningbo Alctron Electronics Co., Ltd.",
+ "maker": "ningbo-alctron-electronics-co-ltd",
+ "model": "STM400",
+ "name": "Ningbo Alctron Electronics Co., Ltd. STM400",
+ "description": "The STM400 is a stereo condenser microphone with two large-diaphragm capsules mounted in a coincident array. The top capsule can be rotated 90°, and the polar pattern of both capsules can be independently set to Cardioid, Omnidirectional, or Figure-8. This gives the microphone the ability to produce single-point stereo patterns including Blumlein (crossed figure-8s) and Mid-Side (Cardioid mid, Fig-8 side), as well as XY stereo.\nTwo switches, located beneath the headbasket, provide the aforementioned individual 3-way pattern controls. A third switch enables a -10dB pad for both capsules.\nThe mic has a 5-pin XLRM output jack. It is intended to be used with its included breakout box, which accepts audio via an XLR5F and provides two XLR3M outputs. The box requires AC power, and provides 48V phantom power to the microphone.\nThe mic contains two individual circuits, each on its own circuit board. These are marked “STM400D01” in the sample we’ve seen. The boards use through-hole, discrete components, and are two-layer boards with through-hole plating.\nThe two capsules are 32mm K67 types, common for Chinese condenser microphones.\nThe mic ships with a velvet-lined wooden storage case, which fits into a diecut-foam padded aluminum flight case along with the mic’s other accessories: the powered breakout box and its IEC power cord, a 5-pin XLR cable, and an elastic shockmount. Permalink: Ningbo Alctron Electronics Co., Ltd. STM400 Specifications Pickup Patterns Pads & Filters X/Y Stereo\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Mid-Side Stereo\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Blumlein\n                                             (15.8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm n/a Max SPL: 145 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 740g (26.10oz) 260mm (10.24'') 46mm (1.81'') 5-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.74,
+  "depth_mm": 260,
+  "width_mm": 46
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01609/Alctron/STM400.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Alctron/STM400"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo",
+    "Mid-Side Stereo",
+    "Blumlein"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "stereo",
+    "multipattern",
+    "k67",
+    "transformerless",
+    "dual-capsule",
+    "mid-side",
+    "xy-stereo",
+    "blumlein",
+    "tripolar",
+    "fet"
+   ],
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "max_spl_db": 145.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

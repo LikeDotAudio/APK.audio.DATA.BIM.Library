@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mkh-30",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKH 30",
+ "name": "Sennheiser Electronics Corporation MKH 30",
+ "description": "The MKH 30 is a bidirectional condenser with symmetrical polar response. The mic has a pencil style body like the others in the MKH 00 line, but is side-address.\nThe MKH 30 is a popular mic for use as the ‘side’ channel of Mid-Side field recordings. Its published polar graph shows a nearly perfect figure-8 pattern, consistent from 125Hz–8kHz, narrowing only slightly (~1dB) at 16kHz.\nThe switchable high-pass filter is unusual, in that it attenuates frequencies progressively below ~700Hz, then plateaus to a flat -5dB level from 40kHz–150Hz.\nWith the filter disabled, the mic’s frequency response is flat from 40Hz–17kHz, falling to -2dB at 20kHz.\nThe mic uses Sennheiser’s RF Condenser technology, which uses a low polarization voltage and loose diaphragm tension to produce a very low self-noise (13dBA — excellent for a small-diaphragm condenser), high-sensitivity (25 mV/Pa) transducer.\nLike the other microphones in the MKH 20/30/40/50 series, the MKH 30 uses a 20mm (outside diameter) capsule, with a 15.5mm diaphragm made of 3.5-micron Mylar.\nThe mic ships with Sennheiser’s MZS 80 shock mount, and the MZW 41 foam windscreen. The Sennheiser Electronics Corporation MKH 30 is also known as: MKH30. Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (25 mV/Pa; 40 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF: -2dB/oct @ 700Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 15.5mm Capsule diameter: 20mm Diaphragm gauge: 3.5 microns 150 Ohms (Low) Max SPL: 142 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 110g (3.88oz) 174mm (6.85'') 25mm (0.98'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.11,
+  "depth_mm": 174,
+  "width_mm": 25
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01371/Sennheiser/MKH-30.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKH-30"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "condenser",
+    "rf-condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

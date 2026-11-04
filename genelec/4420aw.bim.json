@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/4420aw",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "4420AW",
+ "name": "Genelec 4420AW",
+ "description": "Active Smart IP installation loudspeaker (white finish) that receives audio, power, and control via a single Ethernet connection using PoE.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK (PoE)",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

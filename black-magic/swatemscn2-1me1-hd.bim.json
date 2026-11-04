@@ -1,0 +1,111 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swatemscn2-1me1-hd",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWATEMSCN2/1ME1/HD",
+ "name": "Black Magic SWATEMSCN2/1ME1/HD",
+ "description": "1 M/E 3G‑SDI live production switcher with 10 SDI inputs, 6 assignable SDI aux outputs, dedicated SDI multiview, reference input, and Ethernet/USB control.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MIC",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 10,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10"
+   ]
+  },
+  {
+   "group": "AUX",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "AUX-1",
+    "AUX-2",
+    "AUX-3",
+    "AUX-4",
+    "AUX-5",
+    "AUX-6"
+   ]
+  },
+  {
+   "group": "MULTIVIEW",
+   "block": "Mv",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leviton/lev-0332",
+ "manufacturer": "Leviton",
+ "maker": "leviton",
+ "model": "LEV-0332",
+ "name": "Leviton LEV-0332",
+ "description": "64-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Leviton",
+   "type": "Video",
+   "portCount": 64,
+   "portPitchMm": 9.14,
+   "labelWindowHeightMm": 8.64,
+   "stripWidthMm": 430.0,
+   "datumMm": 4.57,
+   "retaining": "slide_in",
+   "index": 332
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

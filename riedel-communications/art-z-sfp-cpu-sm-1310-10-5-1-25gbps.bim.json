@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "riedel-communications/art-z-sfp-cpu-sm-1310-10-5-1-25gbps",
+ "manufacturer": "Riedel Communications",
+ "maker": "riedel-communications",
+ "model": "ART-Z-SFP-CPU-SM-1310-10,5-1,25Gbps",
+ "name": "Riedel Communications ART-Z-SFP-CPU-SM-1310-10,5-1,25Gbps",
+ "description": "Fibre Optic SFP transceiver module: Singlemode 1310 nm, 1.25 Gbps, 10.5 km reach; intended for Artist CPU/host hardware LC-duplex optical interface.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "1310 nm SM LC DUPLEX",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

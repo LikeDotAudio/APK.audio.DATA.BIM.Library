@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amx/uvc1-4k",
+ "manufacturer": "AMX",
+ "maker": "amx",
+ "model": "UVC1-4K",
+ "name": "AMX UVC1-4K",
+ "description": "4K HDMI to USB UVC capture device that converts an HDMI source to a USB video class stream for use with AMX touch panels and PCs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.amx.com/products/uvc1-4k"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

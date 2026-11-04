@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "scalable-display-technologies/wide-angle-lens-90x70-fov",
+ "manufacturer": "Scalable Display Technologies",
+ "maker": "scalable-display-technologies",
+ "model": "Wide Angle Lens 90x70 FOV",
+ "name": "Scalable Display Technologies Wide Angle Lens 90x70 FOV",
+ "description": "GigE calibration camera with wide-angle lens providing 90×70 FOV for projection calibration workflows.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GigE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

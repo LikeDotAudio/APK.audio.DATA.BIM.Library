@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at2020",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT2020",
+ "name": "Audio-Technica AT2020",
+ "description": "The AT2020 is an inexpensive condenser microphone with a fixed Cardioid polar pattern.\nThe capsule is an electret, officially described as a “fixed-charge back plate, permanently polarized condenser”. In simpler terms, this means the mic circuit does not need to provide polarization voltage to the capsule.\nThe circuit is very simple, and uses surface-mount electronics. The mic also incorporates the smallest transformer we have ever seen.\nThe entire audio circuit and transformer fit on a 44mm diameter PCB that also supports the capsule mounting post. The lower half of the mic body is empty, save for a die-cut foam insert that presumably serves to eliminate body resonance.\nThe mic’s self-noise is somewhat high at 20dBA. With its moderate sensitivity (14.1 mV/Pa), this mic is likely  better suited to loud sources than to distant miking or quiet acoustic instruments.\nWhat is the AT2041SP “Studio miking essentials” Pack?\nThe AT2020 is bundled with a second small-diaphragm mic, the AT2021 , in the AT2041SP “Studio Pack.” The AT2041SP bundle includes two stand mounts, two storage pouches, and a copy of SONAR LE recording software.\nPermalink: Audio-Technica AT2020 Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 16mm 100 Ohms (Low) Max SPL: 144 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 345g (12.17oz) 162mm (6.38'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.345,
+  "depth_mm": 162,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00010/Audio-Technica/AT2020.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT2020"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformer-coupled",
+    "condenser",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

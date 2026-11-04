@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/ipad",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "iPad",
+ "name": "Apple iPad",
+ "description": "Apple iPad (4th generation) Wi‑Fi model with 9.7-inch Retina display and Lightning connector. No cellular/SIM slot.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 185.7,
+  "height_mm": 241.2,
+  "depth_mm": 9.4,
+  "weight_kg": 0.652
+ },
+ "ports": [
+  {
+   "group": "Lightning connector",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "3.5 mm headphone jack",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "M-TRRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Technical Specifications",
+    "url": "https://support.apple.com/kb/SP662"
+   },
+   {
+    "type": "Identify your iPad model",
+    "url": "https://support.apple.com/en-us/HT201471"
+   },
+   {
+    "type": "iPad User Guide",
+    "url": "https://support.apple.com/guide/ipad/welcome/ipados"
+   }
+  ],
+  "product_page": "https://everymac.com/systems/apple/ipad/specs/apple-ipad-4th-gen-a1458.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

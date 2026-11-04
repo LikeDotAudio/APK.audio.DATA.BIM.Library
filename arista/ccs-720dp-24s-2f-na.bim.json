@@ -1,0 +1,77 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/ccs-720dp-24s-2f-na",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "CCS-720DP-24S-2F-NA",
+ "name": "Arista CCS-720DP-24S-2F-NA",
+ "description": "Arista 720DP campus switch with 24 x 1G PoE access ports and 4 x 10G SFP+ uplinks, front-to-rear airflow, dual 460W AC power supplies, NA power cord.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "1G POE PORTS",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 24,
+   "labels": [
+    "P-1",
+    "P-2",
+    "P-3",
+    "P-4",
+    "P-5",
+    "P-6",
+    "P-7",
+    "P-8",
+    "P-9",
+    "P-10",
+    "P-11",
+    "P-12",
+    "P-13",
+    "P-14",
+    "P-15",
+    "P-16",
+    "P-17",
+    "P-18",
+    "P-19",
+    "P-20",
+    "P-21",
+    "P-22",
+    "P-23",
+    "P-24"
+   ]
+  },
+  {
+   "group": "10G SFP+ UPLINKS",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "SFP+-1",
+    "SFP+-2",
+    "SFP+-3",
+    "SFP+-4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

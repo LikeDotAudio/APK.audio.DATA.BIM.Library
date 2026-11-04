@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/pvi-3-xlr",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "PVi 3 XLR",
+ "name": "Peavey PVi 3 XLR",
+ "description": "Super-cardioid dynamic vocal microphone offering enhanced off-axis feedback rejection.",
+ "category": "Microphones",
+ "class": "Super-Cardioid Handheld Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 175,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/PVi-3-XLR"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "supercardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "impedance_ohm": 300,
+   "max_spl_db": 138,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

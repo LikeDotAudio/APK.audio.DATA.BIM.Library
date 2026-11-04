@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/ntk",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NTK",
+ "name": "RØDE NTK",
+ "description": "The NTK is a transformerless tube microphone, with Rode’s proprietary “HF2” edge-terminated capsule.\nThe output stage of the mic — unusually for a tube microphone, in our experience — uses bipolar transistors rather than a bobbin transformer. We speculate that this reduces distortion as compared to a transformer-coupled design.\nThe tube is reportedly a hand-selected Sovtek 6922.\nThe NTK comes with a dedicated power supply, stand mount, zip pouch and a 30' power cable.\nPermalink: RØDE NTK Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 760 Ohms (Low) Max SPL: 158 dB Weight Length Max Diameter Interface(s) n/a 208mm (8.19'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 208,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00358/Rode/NTK.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NTK"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformerless",
+    "edge-terminated",
+    "6922",
+    "pressure-gradient",
+    "condenser",
+    "sovtek",
+    "socketed",
+    "hf2",
+    "dual-triode"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 158.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

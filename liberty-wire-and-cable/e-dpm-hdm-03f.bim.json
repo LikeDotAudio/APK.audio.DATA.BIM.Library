@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "liberty-wire-and-cable/e-dpm-hdm-03f",
+ "manufacturer": "Liberty Wire & Cable",
+ "maker": "liberty-wire-and-cable",
+ "model": "E-DPM-HDM-03F",
+ "name": "Liberty Wire & Cable E-DPM-HDM-03F",
+ "description": "3' Economy Molded DisplayPort to HDMI cable (DisplayPort male to HDMI male).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

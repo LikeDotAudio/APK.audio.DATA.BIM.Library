@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sheng-yue/bm-700",
+ "manufacturer": "Sheng Yue",
+ "maker": "sheng-yue",
+ "model": "BM-700",
+ "name": "Sheng Yue BM-700",
+ "description": "The BM-700 is an small-diaphragm condenser microphone with a fixed Cardioid polar pattern.\nThe circuit is implemented with two small surface-mount PCBs.\nThe exterior metalwork is identical to the Nady SCM-800.\nThe mic ships with an elastic shockmount, a foam windscreen, and an unbalanced XLR-to-1/8'' cord. Permalink: Sheng Yue BM-700 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (12.6 mV/Pa; 20 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 132 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) n/a 151mm (5.94'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 151,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01625/ShengYue/BM-700.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ShengYue/BM-700"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "condenser",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

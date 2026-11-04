@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hand-crafted-laboratories/faust-f2",
+ "manufacturer": "Hand Crafted Laboratories",
+ "maker": "hand-crafted-laboratories",
+ "model": "Faust F2",
+ "name": "Hand Crafted Laboratories Faust F2",
+ "description": "The Faust F2 is a multipattern tube microphone, based on the fixed-cardioid HCL Faust.\nThe only differences between the Faust and F2 are the capsule and power supply, plus circuitry to support the multipattern capsule.\nBoth mics use a large-diaphragm, dual-backplate capsule with a backplate drilling pattern derived from Neumann’s K67. The Faust uses a single-diaphragm capsule (although the rear of the capsule probably has a dummy membrane on it), whereas the F2 uses a dual-diaphragm version of the capsule. In all cases, the capsule uses gold-sputtered, center-terminated, 7-micron Mylar diaphragms measuring 26mm in diameter. Outside capsule diameter is 34mm.\nThe amplifier circuit uses a 6S3P triode tube, hand-selected for low noise and linear frequency response. The circuit uses discrete components, and is populated by hand in the HCL facility. The basic circuit design is based on the amplifier in the Neumann U-47 .\nHCL mics, as the brand name implies, are built by hand. Nearly every component of the F2 is made by HCL, including the microphone body, capsule, and circuitry. The output transformer is supplied by Cinemag.\nBoth mics include an external power supply for the tube amp circuit in the microphone. The F2 version of the PSU includes an 11-position pot for adjusting the mic’s pickup pattern. (9-way pots are more common; they offer Figure-8, Cardioid, and Omni, with three positions between each pair. The F2 splits the same range into finer increments, offering four positions between Figure-8 and Cardioid, and four more between Cardioid and Omni.)\nThe Faust F2 ships with a tube power supply and cable, an elastic shockmount, and a padded metal flightcase. The Hand Crafted Laboratories Faust F2 is also known as: F2. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (44 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 34mm Diaphragm gauge: 7 microns 200 Ohms (Low) Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 800g (28.22oz) 210mm (8.27'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 210,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00921/Hand-Crafted-Laboratories/Faust-F2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Hand-Crafted-Laboratories/Faust-F2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "cinemag",
+    "dual-backplate",
+    "6s3p"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-602-ii",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 602 II",
+ "name": "Sennheiser Electronics Corporation e 602 II",
+ "description": "The e 602 II is a large-diaphragm dynamic mic designed for bass instruments such as kick drum, floor tom, bass cab, and tuba. It is the revision to Sennheiser’s original e602.\nBoth versions are Cardioid dynamics with a “mid-scoop” EQ curve, intended for bass instrument reproduction. The primary differences between the two models are summarized below:\nThe lighter weight is due to the use of an aluminum body; the change was intentional, to make the mic easier to mount at the end of a boom arm reaching into a kick drum.\nThe II presents a much deeper mid-frequency scoop than does the original mic, with a narrower and higher-amplitude HF boost. The low-frequency boost in the II is, conversely, broader, with deeper LF extension.\nBoth versions of the microphone are only nominally Cardioid; in both cases, the polar pattern becomes omnidirectional at low frequencies. The rear rejection on the original e602 is somewhat better than on the II, although when placed inside a kick drum this should not affect performance in any meaningful way.\nBoth mics have an integrated stand mount. Both use a humbucking coil to reduce EMI/RFI noise.\nThe Sennheiser Electronics Corporation e 602 II is also known as: e602-II. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (0.9 mV/Pa; 20 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 350 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 318g (11.22oz) 153mm (6.02'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.318,
+  "depth_mm": 153,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01340/Sennheiser/e-602-II.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/e-602-II"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "large-diaphragm",
+    "end-address",
+    "kick-drum",
+    "humbucking-coil",
+    "evolution"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

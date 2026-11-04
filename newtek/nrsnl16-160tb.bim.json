@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "newtek/nrsnl16-160tb",
+ "manufacturer": "Newtek",
+ "maker": "newtek",
+ "model": "NRSNL16-160TB",
+ "name": "Newtek NRSNL16-160TB",
+ "description": "NewTek Remote Storage NRS16 Nearline, powered by Studio Network Solutions (SNS). 16-bay, 160TB nearline shared storage system with 2 x 10 GbE connectivity.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10 GbE",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "10G-1",
+    "10G-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

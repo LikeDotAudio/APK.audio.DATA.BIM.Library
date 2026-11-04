@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "imagine-communications/8-gpi-io",
+ "manufacturer": "Imagine Communications",
+ "maker": "imagine-communications",
+ "model": "8-GPI-IO",
+ "name": "Imagine Communications 8-GPI-IO",
+ "description": "8-GPI Inputs and Outputs (eBox GPI8) for Imagine Router Applications",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GPI INPUTS",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "GPI-IN-1",
+    "GPI-IN-2",
+    "GPI-IN-3",
+    "GPI-IN-4",
+    "GPI-IN-5",
+    "GPI-IN-6",
+    "GPI-IN-7",
+    "GPI-IN-8"
+   ]
+  },
+  {
+   "group": "GPI OUTPUTS",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "GPI-OUT-1",
+    "GPI-OUT-2",
+    "GPI-OUT-3",
+    "GPI-OUT-4",
+    "GPI-OUT-5",
+    "GPI-OUT-6",
+    "GPI-OUT-7",
+    "GPI-OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

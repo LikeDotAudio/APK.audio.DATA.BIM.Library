@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "motorola/pmln6588",
+ "manufacturer": "Motorola",
+ "maker": "motorola",
+ "model": "PMLN6588",
+ "name": "Motorola PMLN6588",
+ "description": "Motorola 6-unit desktop rapid charger for MOTOTRBO R2, CP200/CP200d, and PR400 portable two-way radios; charges radios or batteries in six bays.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CHARGING BAYS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 6,
+   "labels": [
+    "BAY-1",
+    "BAY-2",
+    "BAY-3",
+    "BAY-4",
+    "BAY-5",
+    "BAY-6"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.twowaydirect.com/motorola-pmln6588-multi-unit-charger/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

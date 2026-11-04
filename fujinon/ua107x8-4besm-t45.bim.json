@@ -1,0 +1,75 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fujinon/ua107x8-4besm-t45",
+ "manufacturer": "Fujinon",
+ "maker": "fujinon",
+ "model": "UA107x8.4BESM-T45",
+ "name": "Fujinon UA107x8.4BESM-T45",
+ "description": "FUJINON UA107x8.4 BESM-T45 is a 2/3\" 4K broadcast ultra-telephoto box lens with 107x zoom, 8.4–900mm focal length (16.8–1800mm with 2x extender), optical image stabilization, and servo control system for zoom/focus/iris.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ZOOM",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "HR20S",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "FOCUS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "HR20S",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "IRIS",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "HR20S",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "VIRTUAL",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "HR20S",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.bhphotovideo.com/images/images500x500/fujinon_ua107x8_4besm_ua107x8_4_box_type_4k.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://fujinonbroadcast.com/wp-content/uploads/2020/02/UA107x8.4BESM.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Product Page (Global)",
+    "url": "https://www.fujifilm.com/products/optical_devices/broadcast/"
+   },
+   {
+    "type": "Series Overview (UA 4K)",
+    "url": "https://fujinonbroadcast.com/ua-series/"
+   },
+   {
+    "type": "Dealer Product Page (B&H)",
+    "url": "https://www.bhphotovideo.com/c/product/1353288-REG/fujinon_ua107x8_4besm_ua107x8_4_box_type_4k.html"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

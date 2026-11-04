@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultricool-ps",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRICOOL-PS",
+ "name": "Ross Video ULTRICOOL-PS",
+ "description": "Power supply for ULTRICOOL cooling system used with Ross Video Ultrix routers.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

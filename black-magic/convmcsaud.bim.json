@@ -1,0 +1,89 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convmcsaud",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVMCSAUD",
+ "name": "Black Magic CONVMCSAUD",
+ "description": "Compact SDI audio de-embedder that extracts embedded SDI audio to four 1/4\" balanced analog outputs or four 1/4\" AES/EBU digital outputs (selectable). Includes SDI input with loop-through and USB for configuration/firmware.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH-1-2",
+    "CH-3-4",
+    "CH-5-6",
+    "CH-7-8"
+   ]
+  },
+  {
+   "group": "AES/EBU AUDIO OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AES-CH-1-2",
+    "AES-CH-3-4",
+    "AES-CH-5-6",
+    "AES-CH-7-8"
+   ]
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/Blackmagic_Mini_Converter_Manual.pdf"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs/W-CONM-03"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/miniconverters"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/pak-dock-pro",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "PAK-DOCK-PRO",
+ "name": "AJA PAK-DOCK-PRO",
+ "description": "External dock for AJA PAK media modules providing a USB 3.2 Gen2 (10Gbps) USB-C connection to a host computer for fast offload and access.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PAK MEDIA SLOT",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB 3.2 Gen2 (USB-C)",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

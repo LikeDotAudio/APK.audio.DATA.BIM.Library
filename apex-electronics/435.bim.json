@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/435",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "435",
+ "name": "Apex Electronics 435",
+ "description": "The Apex 435 is a large-diaphragm, fixed-cardioid condenser mic with a small form factor — just ~150mm tall. It appears to be a rebadged Alctron HSMC001W, and shares a circuit design with the CAD GXL2200 and Nady SCM-800. Yet the MC001 and SCM-800 use a small-diaphragm capsule, while the 435 and GXL2200 use a 32mm K67.\nThe capsule has only one diaphragm metallized (which is typically true for inexpensive Cardioid condenser mics).\nThere is a switchable high pass filter, but accessing it requires opening the mic to reach a switch on the circuit board. The manufacturer recommends leaving the switch engaged “in virtually all recording and live sound applications.”\nThe two circuit boards in the samples we’ve seen utilize the well-known Schoeps-style transformerless circuit, with the addition of the aforementioned high-pass filter (-6dB @ 100Hz).\nThe body is made of machined brass with a scratch-resistant anodized finish, and ships with an elastic shockmount (Apex p/n IMC-3) and soft storage pouch. Permalink: Apex Electronics 435 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Filter: HPF: -6dB @ 100hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 140 dB Weight Length Max Diameter Interface(s) 330g (11.64oz) 152mm (5.98'') 44mm (1.73'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.33,
+  "depth_mm": 152,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00481/Apex-Electronics/435.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/435"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "alctron",
+    "k67",
+    "transformerless",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

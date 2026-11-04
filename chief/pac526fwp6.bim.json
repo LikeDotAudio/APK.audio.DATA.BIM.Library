@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "chief/pac526fwp6",
+ "manufacturer": "Chief",
+ "maker": "chief",
+ "model": "PAC526FWP6",
+ "name": "Chief PAC526FWP6",
+ "description": "In-Wall Storage Box with 6 Receptacle Filter & Surge",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "6 RECEPTACLE FILTER & SURGE",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "REC-1",
+    "REC-2",
+    "REC-3",
+    "REC-4",
+    "REC-5",
+    "REC-6"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

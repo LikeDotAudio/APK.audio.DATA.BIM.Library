@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/nt3",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NT3",
+ "name": "RØDE NT3",
+ "description": "The NT3 is a fixed-cardioid FET condenser mic that is unique in its ability to provide an externally-biased, “true” condenser capsule that can be powered by a 9V battery (or 12, 24 or 48V phantom power).\nThe 3/4'' capsule (roughly 19mm) is internally shockmounted. The internal preamp is designed for high RF rejection, and incorporates a (transformerless) bipolar-transistor-based output circuit.\nThe body is metal. The mic is supplied in a zip pouch with a foam windshield, stand mount and thread adaptor.\nThe mic is compatible with Rode SM3, SM4 and SM5 shockmounts and with the Rode Blimp windscreen. The RØDE NT3 is also known as: NT-3. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm 200 Ohms (Low) Max SPL: 140 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 371g (13.09oz) 206mm (8.11'') 32mm (1.26'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (9V) Phantom voltage: 12v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.371,
+  "depth_mm": 206,
+  "width_mm": 32
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00352/Rode/NT3.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NT3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "externally-biased",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "battery-power",
+    "9v"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

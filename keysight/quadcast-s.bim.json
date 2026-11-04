@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/quadcast-s",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "QuadCast S",
+ "name": "HyperX / HP QuadCast S",
+ "description": "Popular standalone USB condenser gaming microphone with anti-vibration shock mount, tap-to-mute sensor, and dynamic RGB lighting.",
+ "category": "Microphones",
+ "class": "USB Stand Condenser Microphone with RGB Lighting",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.254,
+  "depth_mm": 210,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C / 3.5mm Headphone",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://hyperx.com/QuadCast-S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid, Omnidirectional, Stereo, Bidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "usb",
+    "gaming",
+    "rgb",
+    "streaming"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 32,
+   "max_spl_db": 110,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

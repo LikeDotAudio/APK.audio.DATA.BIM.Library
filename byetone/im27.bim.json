@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "byetone/im27",
+ "manufacturer": "Byetone",
+ "maker": "byetone",
+ "model": "IM27",
+ "name": "Byetone IM27",
+ "description": "The IM27 is a general-purpose dynamic instrument microphone, similar in application to the Shure SM57. Permalink: Byetone IM27 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (1.6 mV/Pa; 60 - 17,000 Hz) Coil Diameter Impedance SPL/Noise n/a 150 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 350g (12.35oz) 175mm (6.89'') 41mm (1.61'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.35,
+  "depth_mm": 175,
+  "width_mm": 41
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00590/Byetone/IM27.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Byetone/IM27"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

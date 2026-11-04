@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "groove-tubes/gt67",
+ "manufacturer": "Groove Tubes",
+ "maker": "groove-tubes",
+ "model": "GT67",
+ "name": "Groove Tubes GT67",
+ "description": "The GT-67 is a multipattern tube condenser — essentially, a multipattern version of the GT-66 Cardioid tube condenser. It was for several years the flagship microphone in the Groove Tubes line.\nThe GT-67 uses components familiar to the GT product line: a 32mm, center-terminated true condenser capsule with Aspen Pittman’s disk resonator system, a custom-wound nickel-core output transformer, and a GT6205M vacuum tube-based impedance conversion circuit.\nThe mic has very high sensitivity, 35 mV/Pa, making it useful for quiet sources at the possible expense of clipping on very loud sources. The mic has a switchable -10dB pad to provide extra headroom in such cases, giving it a max SPL (padded) of 140dB.\nA switchable high-pass filter provides a -12dB rolloff below 75Hz.\nThe mic provided four polar patterns: Cardioid, Omni, Hypercardioid, and Figure-8. From what we can discern, the polar pattern is selectable via a pair of mini toggle switches on the rear of the microphone body (confirmation forthcoming), rather than from the power supply.\nCosmetic changes during the course of the product’s lifetime included subtle finish and logo changes, and a change to the outer layer of grille material.\nThe GT67 included an elastic shockmount (p/n SM4), a power supply, a 25-foot cable, and a hard mount (p/n HM1).\nThe Groove Tubes GT67 is also known as: GT-67. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (35 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (35 mV/Pa; 20 - 20,000 Hz) CHART Hypercardioid\n                                             (35 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (35 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 75Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 140 dB Self-noise: 23.0 dB(A) Weight Length Max Diameter Interface(s) 680g (23.99oz) 190mm (7.48'') n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.68,
+  "depth_mm": 190
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01397/groovetubes/GT67.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/groovetubes/GT67"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "hpf",
+    "class-a",
+    "6205",
+    "gt6205m",
+    "disk-resonator"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

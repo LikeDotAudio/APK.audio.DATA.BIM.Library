@@ -1,0 +1,117 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mqh73z123",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MQH73Z123",
+ "name": "Apple MQH73Z123",
+ "description": "Apple Mac Studio desktop computer (CTO Z17Z) configured with 64GB unified memory and 2TB SSD. Front: USB‑C (2), SDXC card slot. Rear: Thunderbolt 4 (4), HDMI, 10Gb Ethernet (RJ45), USB‑A (2), 3.5 mm headphone output, AC power inlet.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 197,
+  "height_mm": 95,
+  "depth_mm": 197
+ },
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-C-1",
+    "USB-C-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "SDXC",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Thunderbolt 4",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "TB4-1",
+    "TB4-2",
+    "TB4-3",
+    "TB4-4"
+   ]
+  },
+  {
+   "group": "USB-A",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ]
+  },
+  {
+   "group": "Ethernet",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HEADPHONE",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Mac Studio — Technical Specifications",
+    "url": "https://www.apple.com/mac-studio/specs/"
+   },
+   {
+    "type": "Mac Studio User Guide",
+    "url": "https://support.apple.com/guide/mac-studio/welcome/mac"
+   },
+   {
+    "type": "Mac Studio Support",
+    "url": "https://support.apple.com/mac/mac-studio"
+   }
+  ],
+  "product_page": "https://www.apple.com/mac-studio/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

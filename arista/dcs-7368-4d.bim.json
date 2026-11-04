@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7368-4d",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7368-4D",
+ "name": "Arista DCS-7368-4D",
+ "description": "7368X-4D line card for Arista 7368X Series modular switches providing 4x 400GbE QSFP-DD ports (Spare).",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QSFP-DD 400GbE",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fiberlc-2tx-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FIBERLC-2TX-12G",
+ "name": "AJA FIBERLC-2TX-12G",
+ "description": "Dual 12G-SDI fiber LC transmitter SFP set for AJA FS4; provides two 12G-SDI optical outputs via LC connectors.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI FIBER OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (FS4)",
+    "url": "https://www.aja.com/products/fs4"
+   },
+   {
+    "type": "Fiber SFP Options",
+    "url": "https://www.aja.com/products/fiber"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

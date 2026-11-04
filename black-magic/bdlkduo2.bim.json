@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkduo2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKDUO2",
+ "name": "Black Magic BDLKDUO2",
+ "description": "PCIe 2.0 x4 multi-channel SDI capture and playback card featuring four independent 3G‑SDI inputs and four 3G‑SDI outputs on DIN 1.0/2.3 mini‑BNC connectors, supporting up to 1080p60, 10‑bit 4:2:2 video and embedded audio.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "DIN1",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "SDI OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "DIN1",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.bhphotovideo.com/images/images2500x2500/blackmagic_design_bdlkduo2_decklink_duo_2_pcie_capture_1188221.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.bhphotovideo.com/images/images2500x2500/blackmagic_design_bdlkduo2_decklink_duo_2_pcie_capture_1188221.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Desktop Video Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/DesktopVideoManual.pdf"
+   },
+   {
+    "type": "Product Page (B&H)",
+    "url": "https://www.bhphotovideo.com/c/product/1188221-REG/blackmagic_design_bdlkduo2_decklink_duo_2_pcie_capture.html"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

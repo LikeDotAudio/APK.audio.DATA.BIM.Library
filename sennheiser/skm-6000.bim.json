@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/skm-6000",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "SKM-6000",
+ "name": "Sennheiser SKM 6000 Digital Handheld Transmitter",
+ "description": "Digital handheld transmitter compatible with Sennheiser and Neumann capsule heads.",
+ "category": "Other",
+ "class": "Sennheiser SKM 6000 Digital Handheld Transmitter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Sennheiser Evolution Thread",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/skm-6000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "sennheiser",
+    "rf-gear",
+    "handheld-transmitter"
+   ],
+   "form_factor": "handheld_transmitter",
+   "release_year": 2020
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

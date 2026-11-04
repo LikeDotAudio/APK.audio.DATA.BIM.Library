@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "biamp/voltera-a-600-4",
+ "manufacturer": "Biamp",
+ "maker": "biamp",
+ "model": "Voltera A 600.4",
+ "name": "Biamp Voltera A 600.4",
+ "description": "Four-channel, 600-watt analog power amplifier for commercial audio installations.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "waves/axis",
+ "manufacturer": "Waves",
+ "maker": "waves",
+ "model": "AXIS",
+ "name": "Waves AXIS",
+ "description": "Waves Qualified Host (2U half-rack form factor) for hosting Waves audio processing plugins and applications.",
+ "category": "Test & Measurement",
+ "class": "Instrument",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

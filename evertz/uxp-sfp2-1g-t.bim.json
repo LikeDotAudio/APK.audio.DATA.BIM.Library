@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/uxp-sfp2-1g-t",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "UXP-SFP2-1G-T",
+ "name": "Evertz UXP-SFP2-1G-T",
+ "description": "UXP 1GE RJ45 SFP+ module. To be used with Nucleus UXP gateways",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "1GE RJ45",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP+ EDGE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://evertz.com/products/UXP-SFP2-1G-T"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

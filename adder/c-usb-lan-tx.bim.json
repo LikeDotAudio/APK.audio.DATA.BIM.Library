@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/c-usb-lan-tx",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "C-USB-LAN-TX",
+ "name": "Adder C-USB-LAN-TX",
+ "description": "C-USB LAN USB2.0 extender over Gigabit Ethernet LAN (Transmitter). Host-side unit providing USB 2.0 connection to a computer and Ethernet LAN connectivity for extension to a receiver.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HOST",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/adderlink-c-usb-lan"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.adder.com/en/resources/adderlink-c-usb-lan-data-sheet"
+   }
+  ],
+  "product_page": "https://www.adder.com/en/products/adderlink-c-usb-lan"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adc/adc-1169",
+ "manufacturer": "ADC",
+ "maker": "adc",
+ "model": "ADC-1169",
+ "name": "ADC ADC-1169",
+ "description": "64-point jack patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "ADC",
+   "type": "Jack",
+   "portCount": 64,
+   "portPitchMm": 10.67,
+   "labelWindowHeightMm": 10.67,
+   "stripWidthMm": 430.0,
+   "datumMm": 5.33,
+   "retaining": "direct_adhesive",
+   "index": 1169
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

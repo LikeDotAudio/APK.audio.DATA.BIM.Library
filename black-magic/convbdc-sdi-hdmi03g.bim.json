@@ -1,0 +1,75 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convbdc-sdi-hdmi03g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVBDC/SDI/HDMI03G",
+ "name": "Black Magic CONVBDC/SDI/HDMI03G",
+ "description": "Compact bidirectional converter providing simultaneous SDI↔HDMI conversion up to 3G-SDI (1080p60), with support for camera control conversion for Blackmagic ATEM workflows. Features dedicated SDI IN/OUT and HDMI IN/OUT plus USB‑C for power and setup.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual (Micro Converters 3G)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicMicroConverters3GManual.pdf"
+   },
+   {
+    "type": "Tech Specs (Micro Converters)",
+    "url": "https://www.blackmagicdesign.com/products/microconverters/techspecs"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/microconverters"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1672212-REG/blackmagic_design_convbdc_sdi_hdmi03g_micro_converter_bidirectional.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

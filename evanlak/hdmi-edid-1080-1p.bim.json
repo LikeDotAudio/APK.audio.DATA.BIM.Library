@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evanlak/hdmi-edid-1080-1p",
+ "manufacturer": "Evanlak",
+ "maker": "evanlak",
+ "model": "HDMI EDID 1080-1P",
+ "name": "Evanlak HDMI EDID 1080-1P",
+ "description": "Inline HDMI EDID emulator passthrough adapter supporting 1080p. Male-to-female HDMI to stabilize EDID between source and display.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

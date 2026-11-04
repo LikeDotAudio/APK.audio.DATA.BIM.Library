@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/atr2500-usb",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "ATR2500-USB",
+ "name": "Audio-Technica ATR2500-USB",
+ "description": "The ATR2500-USB is an inexpensive large-diaphragm condenser microphone intended for home recording and podcasting.\nTwo pushbutton controls on the front of the microphone adjust the volume of the onboard headphone jack. By attaching headphones to the microphone, the input signal can be directly monitored without latency.\nThere are no onboard controls for input gain; the mic’s gain must be set via its driver software on the host computer.\nThe onboard ADC (analog to digital converter) is capable of 16 bit operation at either 44.1 or 48 kHz. There is no onboard DAC, so far as we can tell, so there is no way to play back prerecorded tracks through the headphone jack for the purposes of overdubbing with this microphone.\nAn LED below the mic’s grille glows blue to indicate that power is being received from the host computer via the USB cable. This LED does not change color to indicate input signal level.\nThe mic ships with a tripod desk stand, a mic clip, and a 1.8m (~6 foot) mini USB cable. Permalink: Audio-Technica ATR2500-USB The mic was released in 2011. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (n/a mV/Pa; 30 - 15,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Weight Length Max Diameter Interface(s) 366g (12.91oz) 155mm (6.10'') 50mm (1.97'') USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.366,
+  "depth_mm": 155,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01172/Audio-Technica/ATR2500-USB.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/ATR2500-USB"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "large-diaphragm",
+    "condenser",
+    "16-bit",
+    "48-khz"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

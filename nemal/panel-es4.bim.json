@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-es4",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-ES4",
+ "name": "Nemal PANEL-ES4",
+ "description": "4-gang fiber I/O panel with four MTP-12 (MPO) female feed-through connectors.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MTP-12",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "MP12/S",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "MTP-1",
+    "MTP-2",
+    "MTP-3",
+    "MTP-4"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

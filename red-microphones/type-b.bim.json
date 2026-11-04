@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "red-microphones/type-b",
+ "manufacturer": "Red Microphones",
+ "maker": "red-microphones",
+ "model": "Type B",
+ "name": "Red Microphones Type B",
+ "description": "The Red’s Type B was an inexpensive Class A discrete solid state (FET) mic designed for Red by Blue Microphones as a foundation for interchangeable capsules. The mic was packaged with a neutrally-voiced capsule initially known as the Red Lollipop Capsule, later renamed the R8, still later relaunched as the Blue B8 Bottlecap. Its non-colored sound was recommended for “applications ranging from vocals to electric and acoustic guitars, close-miking of drums, drum overheads, percussion, piano, horns, strings and any other applications where crystal-clear sound quality and detail is of the upmost concern.” The Type B kit also included the Type B Accessory Pak, with Blue’s 20-AWG Cranberry mic cable and Type B Shockmount. The Type B head amp has a bayonet mount that can accommodate a variety of capsules, from BLUE (branded either BLUE or RED), from Violet Design, and vintage Neumann/Gefell capsules. Compared to similar microphones, The Type B has a very low self noise specification (<7.5dB) and high output level (+12dBV). The Type B employs a transformerless Class A discrete amplifier circuit; the output employs three transistors in lieu of a transformer. Note: the Red Type B does not need an external power supply — just phantom power. What color is your microphone? In 2008, the Red Type B was relaunched as the Blue Bottle Rocket Stage One; the nine Red R0-R8 capsules, including the Red Lollipop Capsule (which became the R8), have been rebranded as the Blue Bottle Caps, B0-B8. To add to the rainbow, some of Violet Designs’ VIN series of “Vintage” capsules are likely identical to some of the Blue capsules. The B2 appears to be a VIN44; the B3 appears to be a VIN89; the B5 appears to be a VIN55, although in all cases, construction and sound may well differ. The Red Microphones Type B is also known as: typeb. Specifications Compatible Capsules Blue Microphones B0 Large Diaphragm Bottlecap 24mm large diaphragm Cardioid capsule Sensitivity:  mV/Pa CHART Freq. VIN12 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN26 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN27 27mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN44 26mm large diaphragm Bidirectional capsule Sensitivity: n/a mV/Pa CHART Freq. VIN47 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN55 26mm large diaphragm Omnidirectional capsule Sensitivity: n/a mV/Pa CHART Freq. VIN67 26mm large diaphragm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq. VIN89 22mm Cardioid capsule Sensitivity: n/a mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.472,
+  "depth_mm": 200,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00183/Red/Type-B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Red/Type-B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "detachable-capsule",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

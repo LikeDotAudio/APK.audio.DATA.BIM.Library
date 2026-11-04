@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jbl/psb-1",
+ "manufacturer": "JBL",
+ "maker": "jbl",
+ "model": "PSB-1",
+ "name": "JBL PSB-1",
+ "description": "2.0-channel commercial-grade powered soundbar designed for hospitality and commercial TV installations, providing multiple audio input options with robust, tamper-resistant features.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AUX IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "OPTICAL IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "TOSLINK",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "COAX IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "SPDIF",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC IN 24V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://jblpro.com/en/products/psb-1"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

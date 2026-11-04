@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ksm32",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "KSM32",
+ "name": "Shure KSM32",
+ "description": "The Shure KSM32 is a side-address, cardioid condenser microphone. It uses an electret capsule design and transformerless output.\nThe single diaphragm is a gold-layered 2.5 micron Mylar design. It is not a large diaphragm, according to the traditional definition of “large” as “1 inch diameter.” However, Shure claims the 0.75''-diameter diaphragm in the KSM32 confers other benefits:\nThe Mylar diaphragm is embossed — stamped to produce a textured surface — increasing the surface area. This increases the low-frequency response of the diaphragm, and makes it better able to withstand changes in environmental conditions such as temperature and humidity * .\nAs on the KSM27 and KSM44, a 3-stage mesh pop filter built into the headbasket reduces breath and wind noise. An internal shock mount reduces handling noise. In addition, a 15dB pad switch is available on the mic body, as well as a 3-position high pass filter:\nAs with the other KSM mics, the electronics are Class A; the FET preamp does not use a transformer. *\nThe KSM32 is packaged two ways:\nNote that the grille design of the KSM32 has changed slightly since its introduction. To differentiate it visually from the KSM44, a coarser grille design replaced the original. Shure claims this change is purely cosmetic. *\nHow is the KSM-32 different from the KSM-27? How is the KSM-32 different from the KSM-44?\nThe KSM27 and KSM44 are very similar, and both differ from the KSM32 in several respects, so we’ll address these questions together.\nThe KSM32 is an electret, or permanently polarized condenser design, whereas the KSM27 and KSM44 use an externally-polarized or “true” condenser design * .\nThe KSM27 and KSM44 are billed as having a “warm” sound, whereas the KSM32 is described as “neutral.” *\nAll three KSM mics have a gold-plated 2.5 micron Mylar diaphragm, but it is smaller (0.75'') in the KSM32. Further, the KSM32 diaphragm is embossed as described above.\nThe KSM27 and KSM32 have comparable levels of self-noise, whereas the KSM44 is 5 dB quieter * .\nThe KSM32 and KSM44 bodies are nearly identical in size, shape, and weight. The KSM27 is smaller but heavier. The Shure KSM32 is also known as: KSM-32, KSM32/SL, KSM32/CG. The mic was released in 1998. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: -15dB (Via Switch) Filter: HPF: -15dB/oct @ 80Hz (Via Switch) Filter: HPF: -6dB/oct @ 115Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 19mm 150 Ohms (Low) Max SPL: 154 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 490g (17.28oz) 187mm (7.36'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.49,
+  "depth_mm": 187,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00220/Shure/KSM32.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/KSM32"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "ksm",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1998,
+   "max_spl_db": 154.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

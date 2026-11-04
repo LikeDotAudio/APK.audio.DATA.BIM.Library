@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "plura-broadcast-inc/ud-126-8t",
+ "manufacturer": "Plura Broadcast, Inc.",
+ "maker": "plura-broadcast-inc",
+ "model": "UD-126-8T",
+ "name": "Plura Broadcast, Inc. UD-126-8T",
+ "description": "8x 126mm RGB digits under-monitor display with tally indicators.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TALLY",
+   "block": "Tally",
+   "side": "input",
+   "domain": "control",
+   "count": 8,
+   "labels": [
+    "TALLY-1",
+    "TALLY-2",
+    "TALLY-3",
+    "TALLY-4",
+    "TALLY-5",
+    "TALLY-6",
+    "TALLY-7",
+    "TALLY-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

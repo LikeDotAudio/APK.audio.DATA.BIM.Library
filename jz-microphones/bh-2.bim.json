@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jz-microphones/bh-2",
+ "manufacturer": "JZ Microphones",
+ "maker": "jz-microphones",
+ "model": "BH-2",
+ "name": "JZ Microphones BH-2",
+ "description": "The BH-2 was designed to be a less-expensive version of the BH-1 . It retains the unique body style of the BH-1 (albeit with a second-generation shockmount/damper design), omits one of the two capsules in the BH-1, and has a fixed cardioid pickup pattern in place of the BH-1’s 3-way, two-diaphragm design.\nThe capsule in the BH-2 (and BH-3) is JZ’s GDC1 , a large-diaphragm design with a single 27mm diaphragm. The polyester film membrane is sputtered with the company’s proprietary “golden drop” variable sputtering technique, in which irregularly-sized drops of JZ’s proprietary gold alloy are applied to the film substrate.\nThe hole in the microphone body is designed to reduce unwanted reverberation off of the face of the microphone.\nAll the Black Hole mics are packaged identically: with the original BH-1 spring shockmount, in a padded hardwood box that seals shut magnetically. The JZ Microphones BH-2 is also known as: Black Hole SE, BH2. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (21 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm 50 Ohms (Low) Max SPL: 134 dB Self-noise: 6.5 dB(A) Weight Length Max Diameter Interface(s) 270g (9.52oz) 203mm (7.99'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.27,
+  "depth_mm": 203,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00472/JZ/BH-2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/JZ/BH-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "edge-terminated",
+    "condenser",
+    "variable-sputtering",
+    "golden-drop",
+    "gdc1"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdcool-1120r",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDCOOL-1120R",
+ "name": "Middle Atlantic PDCOOL-1120R",
+ "description": "PowerCool Series rackmounted power and cooling system with integrated power distribution and thermostatically controlled cooling, rated 20A with 50 CFM fan capacity.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-20P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-20R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 9,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Specification Sheet",
+    "url": "https://www.middleatlantic.com/media/assets/documents/specification-sheets/pdcool_ss.pdf"
+   },
+   {
+    "type": "Installation Guide",
+    "url": "https://www.middleatlantic.com/media/assets/docs/installation-manuals/pdcool_instructions.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/332144-REG/Middle_Atlantic_PDCOOL_1120R_PDCOOL_1120R_Power_Cool.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

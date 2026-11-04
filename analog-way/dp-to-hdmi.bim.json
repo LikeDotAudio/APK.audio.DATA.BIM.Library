@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "analog-way/dp-to-hdmi",
+ "manufacturer": "ANALOG WAY",
+ "maker": "analog-way",
+ "model": "DP-TO-HDMI",
+ "name": "ANALOG WAY DP-TO-HDMI",
+ "description": "DisplayPort to HDMI Active Adapter (DisplayPort plug to HDMI socket).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Accessory Overview",
+    "url": "https://www.analogway.com/products/accessories/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

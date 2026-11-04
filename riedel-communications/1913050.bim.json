@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "riedel-communications/1913050",
+ "manufacturer": "Riedel Communications",
+ "maker": "riedel-communications",
+ "model": "1913050",
+ "name": "Riedel Communications 1913050",
+ "description": "Coaxial HD/3G/12G-SDI dual outputs, reclocked, HD-BNC connectors; MediorNet SFP video output module.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HD-BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bittree/bit-0035",
+ "manufacturer": "Bittree",
+ "maker": "bittree",
+ "model": "BIT-0035",
+ "name": "Bittree BIT-0035",
+ "description": "12-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Bittree",
+   "type": "Data",
+   "portCount": 12,
+   "portPitchMm": 17.53,
+   "labelWindowHeightMm": 7.11,
+   "stripWidthMm": 430.0,
+   "datumMm": 118.58,
+   "retaining": "snap_in",
+   "index": 35
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

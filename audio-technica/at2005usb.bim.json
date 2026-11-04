@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at2005usb",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT2005USB",
+ "name": "Audio-Technica AT2005USB",
+ "description": "The AT2005USB is a handheld dynamic with USB and XLR output. It is one of only a very few dynamic USB microphones we have seen.\nThe mic has a cardioid pattern, and strong uppermid boost from 2–12kHz.\nThe mic’s onboard ADC outputs a digital audio signal at a max of 16 bit resolution, 48 kHz sample rate. The mic’s analog XLR output allows use with standard analog consoles and audio interfaces.\nAn onboard 3.5mm headphone jack allows monitoring during USB recording. The mic has a volume control for the headphones. However, the mic does not appear to have an onboard DAC, which means its headphones cannot be used to monitor prerecorded tracks for the purpose of multitrack recording.\nThe AT2005 USB appears to use the same moving-coil cartridge as the ATR2100 USB.\nThe mic ships with stand clamp, tripod desk stand, 2m mini-usb cable, and 3m XLR cable. Permalink: Audio-Technica AT2005USB Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (n/a mV/Pa; 50 - 15,000 Hz) Coil Diameter Impedance SPL/Noise n/a n/a SPL n/a Weight Length Max Diameter Interface(s) 286g (10.09oz) 183mm (7.20'') 51mm (2.01'') 3-pin XLR male (1) USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.286,
+  "depth_mm": 183,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01523/Audio-Technica/AT2005USB.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT2005USB"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "usb",
+    "end-address",
+    "handheld",
+    "16-bit",
+    "48-khz"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

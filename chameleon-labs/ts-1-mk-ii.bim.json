@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "chameleon-labs/ts-1-mk-ii",
+ "manufacturer": "Chameleon Labs",
+ "maker": "chameleon-labs",
+ "model": "TS-1 Mk II",
+ "name": "Chameleon Labs TS-1 Mk II",
+ "description": "The TS-1 Mk II is a minor revision of the tube condenser designed by Terry Setter, the TS-1 . The mic uses a plate-loaded tube amplifier circuit based on a “milspec” 5840 tube, and a transformer-balanced output. It accepts three small-diaphragm capsules from Chameleon Labs, and a new large-diaphragm multipattern capsule (switchable between Cardioid and Omni). Via an optional adapter (p/n ADP-1), most of AKG’s vintage CK-series capsules can be used as well. What is the difference between the TS-1 and TS-1 Mk II? The old TS-1 power supply has been replaced with the PSU designed by Terry Setter for the Chameleon Labs TS-2 . It is as “overbuilt” as the original TS-1 supply (which used 7-stage filtering), and incorporates a heater voltage control that allows the mic to be over- or under-driven to alter the circuit’s sonic quality (at the possible expense of damaging the tube over long periods). The TS-1 Mk II microphone is nearly identical to the original TS-1; the only change, aside from the name on the body, is to a resistor inside the circuit to allow the tube’s heater voltage to be controlled remotely. (This means that the original TS-1 is not compatible with the TS-2 power supply.) The TS-1 Mk II ships with two small-diameter capsules (Cardioid and Omnidirectional), a foam windscreen, an elastic shockmount, and the tube power supply in a padded, locking suitcase. Permalink: Chameleon Labs TS1-MkII The mic was released in 2010. Specifications Compatible Capsules AKG Acoustics CK-1 Cardioid capsule Sensitivity: 9.5 mV/Pa Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01107/Chameleon-Labs/TS1-MkII.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Chameleon-Labs/TS1-MkII"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional",
+    "Shotgun"
+   ],
+   "tags": [
+    "tube",
+    "pencil-mic",
+    "detachable-capsule",
+    "5840",
+    "transformer-coupled",
+    "condenser",
+    "plate-loaded",
+    "hybrid-mic",
+    "variable-tube-voltage",
+    "dual-voice"
+   ],
+   "form_factor": "pencil",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

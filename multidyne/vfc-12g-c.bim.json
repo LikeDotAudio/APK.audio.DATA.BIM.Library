@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multidyne/vfc-12g-c",
+ "manufacturer": "Multidyne",
+ "maker": "multidyne",
+ "model": "VFC-12G-C",
+ "name": "Multidyne VFC-12G-C",
+ "description": "2-channel 12G-SDI copper video card for the MultiDyne VF-9000 modular fiber transport frame; provides up to two 12G video connections on BNC connectors.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (VF-9000 Platform)",
+    "url": "https://www.multidyne.com/products/vf-9000"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

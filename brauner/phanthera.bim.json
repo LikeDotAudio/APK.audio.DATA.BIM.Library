@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brauner/phanthera",
+ "manufacturer": "Brauner",
+ "maker": "brauner",
+ "model": "Phanthera",
+ "name": "Brauner Phanthera",
+ "description": "The Brauner Phanthera is a fixed-cardioid, Large Diaphragm FET Condenser.\nBrauner’s solid-state microphones are designed to match the sound of their tube mics. Brauner lists the Phanthera as “charming” as opposed to “Natural” for the Phantom Classic.\nAccording to Dirk Brauner, the Phanthera and Phantom series use the same capsule, but different circuitry.\nIn 2008 the Phanthera was nominated for a TEC award.\nThe Phanthera ships with: Aluminum case, VOVOX XLR Cable, and BMS-2 Suspension mount.\nThe Phanthera is also available in a “Basic Edition” without accessories besides a non-shock absorbing mount. The Brauner Phanthera is also known as: Phanthera Basic. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (33 mV/Pa; 20 - 22,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 142 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) n/a 170mm (6.69'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 170,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01228/Brauner/Phanthera.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Brauner/Phanthera"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "center-terminated",
+    "condenser",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

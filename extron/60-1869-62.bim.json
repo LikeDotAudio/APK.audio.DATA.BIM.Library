@@ -1,0 +1,100 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1869-62",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1869-62",
+ "name": "Extron 60-1869-62",
+ "description": "4K/60 (4:4:4) HDMI DTP3 transmitter with input loop-through and analog audio embedding. Transmits HDMI, embedded audio, and bidirectional RS‑232/IR over a single shielded twisted pair to a DTP3 receiver.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP3 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "AUDIO-L",
+    "AUDIO-R"
+   ]
+  },
+  {
+   "group": "12V DC 1.0A MAX",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1,
+   "labels": [
+    "12V",
+    "GND"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtp3t202"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.extron.com/download/files/brochure/dtp3t202_ds.pdf"
+   },
+   {
+    "type": "Setup Guide",
+    "url": "https://www.extron.com/download/files/userman/dtp3t202_sg.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtp3t202"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

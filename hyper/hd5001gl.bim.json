@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hyper/hd5001gl",
+ "manufacturer": "Hyper",
+ "maker": "hyper",
+ "model": "HD5001GL",
+ "name": "Hyper HD5001GL",
+ "description": "Portable USB4 (40Gbps) M.2 NVMe SSD enclosure with USB-C interface; bus-powered external storage accessory.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB BUS POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

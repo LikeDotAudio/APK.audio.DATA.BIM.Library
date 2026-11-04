@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/td1-panel",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "TD1-PANEL",
+ "name": "Ross Video TD1-PANEL",
+ "description": "Ross Video TouchDrive 1 M/E control panel for Ross Carbonite/Graphite-class production switchers. Desktop operator panel with touch interface; connects to switcher over Ethernet.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rossvideo.com/products-services/production-switchers/touchdrive/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "triple-play/tps-sp1-4-psu",
+ "manufacturer": "Triple Play",
+ "maker": "triple-play",
+ "model": "TPS_SP1-4-PSU",
+ "name": "Triple Play TPS_SP1-4-PSU",
+ "description": "External AC-DC power supply unit for Triple Play TPS Signage Player (SP1-4). For TPS Signage player only.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/sfp-hdm-in-12g",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "SFP-HDM-IN-12G",
+ "name": "Ross Video SFP-HDM-IN-12G",
+ "description": "12G HDMI Input SFP module providing a single 12G/HDMI 2.0 input via an SFP form factor for compatible Ross platforms.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

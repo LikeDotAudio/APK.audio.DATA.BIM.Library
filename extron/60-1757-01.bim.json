@@ -1,0 +1,81 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1757-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1757-01",
+ "name": "Extron 60-1757-01",
+ "description": "Two-channel bridgeable Dante/AES67 network audio power amplifier, 200 W x2 or 400 W bridged mono.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "IN 1",
+    "IN 2"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUTPUT 1",
+    "OUTPUT 2"
+   ]
+  },
+  {
+   "group": "REMOTE",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

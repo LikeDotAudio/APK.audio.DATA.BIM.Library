@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "karma-audio/trinity",
+ "manufacturer": "Karma Audio",
+ "maker": "karma-audio",
+ "model": "Trinity",
+ "name": "Karma Audio Trinity",
+ "description": "The Trinity is a 3-pattern FET condenser with a large-diaphragm capsule. It is built in a bottle-style case, with an oversized headbasket to minimize reflections around the capsule.\nThe grille has a domed face made of 2-layer metal mesh. Its shape avoids the use of parallel surfaces that could create standing waves between the inside of the grille and the capsule diaphragm. The capsule is shockmounted within the head of the microphone.\nThe capsule is a K67-style, center-terminated large diaphragm design. Both front and back diaphragms are wired to the circuit, as this is a multipattern microphone.\nThree switches are located at the top of the microphone body:\nPermalink: Karma Audio Trinity The mic was released in 2011. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (17.7 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (17.7 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (17.7 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 140 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01150/Karma/Trinity.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Karma/Trinity"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "surface-mount",
+    "bottle",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "idx/ia-200a",
+ "manufacturer": "IDX",
+ "maker": "idx",
+ "model": "IA-200a",
+ "name": "IDX IA-200a",
+ "description": "100W AC Adaptor Power Supply Dual output power supply.  13.8V Dimensions: 4.53 (W) x 1.97 (H) x 10.63 (D) inches Weight: approx. 2.9 lbs",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT 13.8V",
+   "block": "Power",
+   "side": "output",
+   "connector": "XLR-4 F",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "DC OUT 1",
+    "DC OUT 2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

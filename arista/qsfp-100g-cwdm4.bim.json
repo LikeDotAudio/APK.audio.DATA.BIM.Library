@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/qsfp-100g-cwdm4",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "QSFP-100G-CWDM4",
+ "name": "Arista QSFP-100G-CWDM4",
+ "description": "100GBASE-CWDM4 QSFP28 optical transceiver module for single-mode fiber up to 2 km; LC duplex interface; 4x25G CWDM lanes aggregated to 100GbE.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "100GBASE-CWDM4 OPTICAL I/O",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fluxlight/xdacbl1-5m-fl",
+ "manufacturer": "FluxLight",
+ "maker": "fluxlight",
+ "model": "XDACBL1.5M-FL",
+ "name": "FluxLight XDACBL1.5M-FL",
+ "description": "Intel-compatible 10G SFP+ to SFP+ passive Direct Attach Copper (twinax) cable, 1.5 meters.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP+ DAC",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "DAC",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP+-A",
+    "SFP+-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

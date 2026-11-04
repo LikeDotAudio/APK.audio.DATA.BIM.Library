@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "surgex/sx-ds-158",
+ "manufacturer": "SurgeX",
+ "maker": "surgex",
+ "model": "SX-DS-158",
+ "name": "SurgeX SX-DS-158",
+ "description": "15A 120V rack-mount surge protector and power distribution (Defender Series).",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 120,
+  "current_a": 15
+ },
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

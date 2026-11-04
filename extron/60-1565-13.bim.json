@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1565-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1565-13",
+ "name": "Extron 60-1565-13",
+ "description": "10-inch capacitive tabletop TouchLink Pro touchpanel, white finish, networked control via Ethernet with PoE. Designed for Extron control systems.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN (PoE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SETUP",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

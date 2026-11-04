@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/175-0993-00",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "175-0993-00",
+ "name": "Planar 175-0993-00",
+ "description": "DC power loop cable assembly, 8 ft length.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PWR DC LOOP",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "PWR DC LOOP",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

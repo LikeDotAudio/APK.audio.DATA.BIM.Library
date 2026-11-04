@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/om11",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "OM11",
+ "name": "Audix OM11",
+ "description": "The Audix OM11 is a reissue of the OM1, originally in production in 1985. The mic is a handheld dynamic, with a hypercardioid polar pattern.\nThe OM11 uses the VLM (Very Low Mass) diaphragm, which Audix claims produces a superior transient response.\nThe mic’s frequency range is 50 Hz–18kHz, although the low-frequency -3dB point is closer to 80Hz. The published graph shows slightly increased sensitivity from 100-800Hz and 2k-12kHz, with highest peak at 12kHz; however, the measurement distance is not provided.\nThe OM11 is built in by Audix in the USA. The Audix OM11 is also known as: OM1. The mic was released in 2003. Specifications Pickup Patterns Pads & Filters CHART Hypercardioid\n                                             (2.3 mV/Pa; 50 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 200 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 370g (13.05oz) 179mm (7.05'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Hypercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.37,
+  "depth_mm": 179
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01472/Audix/OM11.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/OM11"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2003,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

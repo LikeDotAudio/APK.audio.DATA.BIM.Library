@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/psupply-5v10wusbc",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "PSUPPLY-5V10WUSBC",
+ "name": "Black Magic PSUPPLY-5V10WUSBC",
+ "description": "5V 10W USB‑C AC power supply for Blackmagic Micro Converter series. Provides regulated 5V DC via USB‑C to power compatible Micro Converters.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 5,
+  "current_a": 2
+ },
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "USB-C 5V/10W",
+   "block": "Power",
+   "side": "output",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/microconverters"
+   },
+   {
+    "type": "Retail Page (B&H)",
+    "url": "https://www.bhphotovideo.com/c/product/1525397-REG/blackmagic_design_psupply_5v10wusbc_power_supply_for_micro.html"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1525397-REG/blackmagic_design_psupply_5v10wusbc_power_supply_for_micro.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

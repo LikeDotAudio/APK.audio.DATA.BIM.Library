@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlogics/sl-lan-pciex4-gbe-quad-i350",
+ "manufacturer": "SuperLogics",
+ "maker": "superlogics",
+ "model": "SL-LAN-PCIEx4-GbE-QUAD-I350",
+ "name": "SuperLogics SL-LAN-PCIEx4-GbE-QUAD-I350",
+ "description": "PCIe x4 quad-port 10/100/1000BASE-T network adapter based on the Intel I350 chipset. Includes full-height and low-profile brackets.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PORTS",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

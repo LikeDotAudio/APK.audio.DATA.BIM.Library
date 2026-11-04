@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lewitt-audio/lct-540",
+ "manufacturer": "Lewitt Audio",
+ "maker": "lewitt-audio",
+ "model": "LCT 540",
+ "name": "Lewitt Audio LCT 540",
+ "description": "The Lewitt Audio Authentica LCT 540 is large-diaphragm FET condenser microphone with a fixed cardioid pickup pattern.\nIt shares a body design and much of its feature set with Lewitt’s LCT 640, a multipattern mic with additional pad and filter options.\nThe capsule in the LCT 540 and LCT 640 is a large-diaphragm design whose backplate drilling pattern closely resembles the Neumann K67. Both mics employ 4-micron, gold-sputtered Mylar membranes measuring 25.4mm within a capsule whose diameter is 33mm. The fixed-cardioid LCT 540 uses a “dummy” rear membrane of blank Mylar.\nTwo pushbutton switches on the body of the microphone provide a 3-way pad (0dB, -10dB, -20dB) and a 3-way high-pass filter (-12dB/octave @ 40Hz, -6dB/octave @ 300Hz, or flat).\nThe pushbutton switches operate silently. The current pad and filter selection are indicated by LED backlighting, behind the faceplate.\nThe mic’s PCB employs surface-mount components.\nThe transformerless amplifier circuit is very low-noise, rated at 8dBA. Note that the multipattern version of this mic, the LCT 640, has slightly lower noise (7dBA).\nThe unusually open mesh grille is made of “ruthenium-galvanized” steel, backed by a fine-gauge screen.\nThe LCT 540 is packaged identically to the multipattern LCT 640 (pictured at right); both ship with a shockmount (Lewitt p/n LCT 40 SHx), foam windscreen (p/n LCT 40 Wx), leather storage pouch (p/n DTP 40 Lb), and a foam-lined black aluminum flightcase.\nAs of early 2015, the LCT-540 is being replaced within the Authentica product line, by two newer products:\nPermalink: Lewitt Audio LCT-540 The mic was released in 2010. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: -12dB/octave @ 40Hz (Via Switch) Filter: -6 dB/octave @ 300Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Capsule diameter: 33mm Diaphragm gauge: 4 microns 150 Ohms (Low) Max SPL: 163 dB Self-noise: 8.0 dB(A) Weight Length Max Diameter Interface(s) 425g (14.99oz) 158mm (6.22'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.425,
+  "depth_mm": 158
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00972/Lewitt/LCT-540.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lewitt/LCT-540"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "k67",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "single-diaphragm",
+    "surface-mount",
+    "authentica"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 163.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

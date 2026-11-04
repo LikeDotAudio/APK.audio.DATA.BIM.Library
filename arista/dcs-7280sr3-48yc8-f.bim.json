@@ -1,0 +1,143 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7280sr3-48yc8-f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7280SR3-48YC8-F",
+ "name": "Arista DCS-7280SR3-48YC8-F",
+ "description": "Arista 7280R3 fixed switch/router with 48x 25GbE SFP28 and 8x 100GbE QSFP28, front-to-rear airflow (F), dual hot-swappable AC power supplies.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MGMT",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP28 25G PORTS",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 48,
+   "labels": [
+    "ETH-1",
+    "ETH-2",
+    "ETH-3",
+    "ETH-4",
+    "ETH-5",
+    "ETH-6",
+    "ETH-7",
+    "ETH-8",
+    "ETH-9",
+    "ETH-10",
+    "ETH-11",
+    "ETH-12",
+    "ETH-13",
+    "ETH-14",
+    "ETH-15",
+    "ETH-16",
+    "ETH-17",
+    "ETH-18",
+    "ETH-19",
+    "ETH-20",
+    "ETH-21",
+    "ETH-22",
+    "ETH-23",
+    "ETH-24",
+    "ETH-25",
+    "ETH-26",
+    "ETH-27",
+    "ETH-28",
+    "ETH-29",
+    "ETH-30",
+    "ETH-31",
+    "ETH-32",
+    "ETH-33",
+    "ETH-34",
+    "ETH-35",
+    "ETH-36",
+    "ETH-37",
+    "ETH-38",
+    "ETH-39",
+    "ETH-40",
+    "ETH-41",
+    "ETH-42",
+    "ETH-43",
+    "ETH-44",
+    "ETH-45",
+    "ETH-46",
+    "ETH-47",
+    "ETH-48"
+   ]
+  },
+  {
+   "group": "QSFP28 100G PORTS",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "ETH-49",
+    "ETH-50",
+    "ETH-51",
+    "ETH-52",
+    "ETH-53",
+    "ETH-54",
+    "ETH-55",
+    "ETH-56"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-1",
+    "PSU-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R3_Datasheet.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.arista.com/en/products/7280r3-series"
+   }
+  ],
+  "product_page": "https://www.arista.com/en/products/7280r3-series"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

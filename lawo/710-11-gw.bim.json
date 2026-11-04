@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawo/710-11-gw",
+ "manufacturer": "Lawo",
+ "maker": "lawo",
+ "model": "710/11-GW",
+ "name": "Lawo 710/11-GW",
+ "description": "Lawo Power Core IP audio engine configured with the Gateway software package, enabling multi-MADI to RAVENNA/AES67 audio bridging and routing for broadcast applications.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RAVENNA/AES67",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "MADI SFP",
+   "block": "Madi",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "MADI-1",
+    "MADI-2",
+    "MADI-3",
+    "MADI-4",
+    "MADI-5",
+    "MADI-6",
+    "MADI-7",
+    "MADI-8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-A",
+    "PSU-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

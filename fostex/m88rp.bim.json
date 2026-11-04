@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/m88rp",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "M88RP",
+ "name": "Fostex M88RP",
+ "description": "Classic bidirectional figure-8 printed ribbon microphone.",
+ "category": "Microphones",
+ "class": "Classic Bidirectional Printed Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.35,
+  "depth_mm": 175,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/M88RP"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "fostex",
+    "ribbon",
+    "figure-8",
+    "rp-series"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1985,
+   "impedance_ohm": 250,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

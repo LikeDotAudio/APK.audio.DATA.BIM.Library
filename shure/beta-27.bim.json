@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/beta-27",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "Beta 27",
+ "name": "Shure Beta 27",
+ "description": "The Beta 27 is a large-diaphragm FET condenser with a supercardioid pickup pattern, very low self-noise, and high SPL capabilities. It is intended as an all-purpose stage or studio condenser.\nThe capsule in the Beta 27 is essentially the same as is found in many of the company’s one-inch LDCs — namely, it uses a 2.5-micron, gold-sputtered diaphragm in an edge-terminated design. The capsules are made in-house by Shure, and because of the company’s tight tolerances, vary less than 0.5dB in frequency response from one another.\nThe Beta 27, like its namesakes the KSM27 and SM27, uses a single-diaphragm capsule. It achieves its supercardioid response through an acoustic resistance network or the rear side of the capsule.\nIts frequency response is nominally flat from ~60Hz to 3kHz, with two small HF peaks (+2dB or less) at 5500Hz and 9kHz. The HF -3dB point is above 15kHz. This is generally a flatter response than is produced by Shure’s similar LDCs — for example, the SM27 has a +4dB peak at 6500Hz.\nThe mic’s supercardioid pickup pattern is extremely consistent below 6400Hz, with no sign of opening to omnidirectional at low frequencies. Above 6400Hz, the mic’s polar pattern narrows, becoming more directional. At all frequencies, the nulls at 120° are deep and consistent. This behavior makes the mic suitable for environments where isolation is valuable, such as onstage or in a live tracking situation with multiple instruments.\nThe mic’s 3-layer mesh grille is the same as is found in many of the other LDCs, such as the KSM42, KSM44A, and SM27.\nThe Beta 27 ships with a mic clip (p/n A32SM) and a padded storage pouch (p/n A27ZB).\nThe Shure Beta 27 is also known as: Beta27. The mic was released in 2010. Specifications Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Supercardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Pad: -15dB (Via Switch) Filter: HPF: -6dB/octave @ 115Hz (Via Switch) Filter: HPF: -18dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 2.5 microns 160 Ohms (Low) Max SPL: 154 dB Self-noise: 8.5 dB(A) Weight Length Max Diameter Interface(s) 428g (15.10oz) 156mm (6.14'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.428,
+  "depth_mm": 156,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01047/Shure/Beta-27.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/Beta-27"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "single-diaphragm",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 154.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

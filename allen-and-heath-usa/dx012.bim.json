@@ -1,0 +1,76 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/dx012",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "DX012",
+ "name": "Allen & Heath USA DX012",
+ "description": "12 XLR output audio expander for Allen & Heath dLive/Avantis/SQ systems. Outputs can be configured as 12 analog line, 8 analog + 4 stereo AES3, or 4 analog + 8 stereo AES3. AES3 outputs provide sample-rate conversion with switchable 44.1/48/88.2/96 kHz compatibility. Connection via DX Link (EtherCon/RJ45).",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DX IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DX OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (DX012)",
+    "url": "https://www.allen-heath.com/products/dx012/"
+   },
+   {
+    "type": "DX Expanders User Guide",
+    "url": "https://www.allen-heath.com/resources/"
+   }
+  ],
+  "product_page": "https://www.fullcompass.com/prod/603327-allen-heath-dx012-12-xlr-output-expander-stagebox"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

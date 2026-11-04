@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "studio-technologies/m5682-02",
+ "manufacturer": "Studio Technologies",
+ "maker": "studio-technologies",
+ "model": "M5682-02",
+ "name": "Studio Technologies M5682-02",
+ "description": "SMPTE ST 2110-30/AES67 to Dante audio bridge. Provides translation and routing between ST 2110 IP audio streams and Dante domains.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ST 2110 NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ST2110-A",
+    "ST2110-B"
+   ]
+  },
+  {
+   "group": "Dante NETWORK",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "DANTE-PRI",
+    "DANTE-SEC"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://studio-tech.com/products/model-5682-dante-to-st-2110-bridge/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/n9340b",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "N9340B",
+ "name": "N9340B",
+ "description": "Handheld spectrum analyzer, 100 kHz to 3 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RF IN",
+   "terminal": "RF IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "N-type female",
+   "signal": "the spectrum under analysis, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "TG OUT",
+   "terminal": "TG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "N-type female",
+   "signal": "tracking generator, where the option is fitted",
+   "count": 1
+  },
+  {
+   "group": "EXT REF IN",
+   "terminal": "EXT REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "external 10 MHz reference",
+   "count": 1
+  },
+  {
+   "group": "VGA OUT",
+   "terminal": "VGA OUT",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15",
+   "signal": "the screen, out to a monitor",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "SCPI over LAN",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "USBTMC",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "storage",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "DC barrel from PSU",
+   "signal": "external supply, or the battery it charges",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/20250623/python-spectrum-analyzer/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2025/06/cd6e1f5f-b5a5-4a6a-bbc5-dc9ccee7a06c.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.keysight.com/us/en/assets/9018-02058/user-manuals/9018-02058.pdf"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://www.keysight.com/us/en/assets/9018-02059/programming-guides/9018-02059.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent Technologies",
+  "Keysight",
+  "RIGOL TECHNOLOGIES"
+ ],
+ "sources": [
+  "os-bim"
+ ],
+ "note": "N9340B user's guide, front and side panel — declared, not measured"
+}

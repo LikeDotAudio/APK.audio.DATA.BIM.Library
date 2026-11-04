@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mu9e3ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MU9E3LL/A",
+ "name": "Apple MU9E3LL/A",
+ "description": "Mac Mini with Apple M4 chip (10‑core CPU, 10‑core GPU, 16‑core Neural Engine), 16GB unified memory, 512GB SSD storage.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Ethernet",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3.5 mm headphone",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Thunderbolt 4",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "TB4-1",
+    "TB4-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB-A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

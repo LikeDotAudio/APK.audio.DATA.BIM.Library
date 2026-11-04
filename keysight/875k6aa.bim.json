@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/875k6aa",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "875K6AA",
+ "name": "Keysight 875K6AA",
+ "description": "External AC-to-DC power supply for Poly Studio E70 camera, Poly Group 310/500, and Trio VisualPro systems. HP part 875K6AA. Ships without region-specific AC power cord.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

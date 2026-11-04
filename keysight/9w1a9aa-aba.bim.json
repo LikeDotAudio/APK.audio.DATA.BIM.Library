@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/9w1a9aa-aba",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "9W1A9AA#ABA",
+ "name": "Keysight 9W1A9AA#ABA",
+ "description": "Regional power accessory kit for HP Poly Studio E60 camera (United States/Canada, English). Provides external power for the E60 when required.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

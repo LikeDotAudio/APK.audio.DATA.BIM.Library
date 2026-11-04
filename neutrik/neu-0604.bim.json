@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neutrik/neu-0604",
+ "manufacturer": "Neutrik",
+ "maker": "neutrik",
+ "model": "NEU-0604",
+ "name": "Neutrik NEU-0604",
+ "description": "32-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Neutrik",
+   "type": "Jack",
+   "portCount": 32,
+   "portPitchMm": 9.14,
+   "labelWindowHeightMm": 7.87,
+   "stripWidthMm": 430.0,
+   "datumMm": 73.33,
+   "retaining": "direct_adhesive",
+   "index": 604
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

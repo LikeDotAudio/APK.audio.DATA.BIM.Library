@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "van-damme/van-0115",
+ "manufacturer": "Van Damme",
+ "maker": "van-damme",
+ "model": "VAN-0115",
+ "name": "Van Damme VAN-0115",
+ "description": "96-point data patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Van Damme",
+   "type": "Data",
+   "portCount": 96,
+   "portPitchMm": 18.03,
+   "labelWindowHeightMm": 8.89,
+   "stripWidthMm": 430.0,
+   "datumMm": 9.02,
+   "retaining": "slide_in",
+   "index": 115
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

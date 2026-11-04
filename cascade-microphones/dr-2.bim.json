@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cascade-microphones/dr-2",
+ "manufacturer": "Cascade Microphones",
+ "maker": "cascade-microphones",
+ "model": "DR-2",
+ "name": "Cascade Microphones DR-2",
+ "description": "The Cascade DR-2 is a passive, dual-ribbon design with a symmetrical figure-of-8 pickup pattern. Unlike offset ribbon designs, this microphone produces equal (but out-of-phase) response from the front and back sides of the motor, making it useful as the “side” channel in a mid-side setup, or within a Blumlein array.\nFor more information about the dual-ribbon motor design found in this mic, see the analysis here .\nThe dual ribbon motor is similar to that found in numerous microphones, such as the Trion 7000 and the various ShuaiYin SYR50 clones, such as the Apex 215 and Avant CR-14.\nThe mic is available in two configurations:\nBoth models include a suspension shockmount and an aluminum storage case. The Cascade Microphones DR-2 is also known as: DR2. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (1.4 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise dual 2.5 micron pure aluminum ribbons n/a Max SPL: 165 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00632/Cascade/DR-2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Cascade/DR-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "symmetrical",
+    "dual-ribbon",
+    "lundahl"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

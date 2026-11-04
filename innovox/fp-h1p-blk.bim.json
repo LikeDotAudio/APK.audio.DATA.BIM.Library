@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "innovox/fp-h1p-blk",
+ "manufacturer": "Innovox",
+ "maker": "innovox",
+ "model": "FP-H1P blk",
+ "name": "Innovox FP-H1P blk",
+ "description": "Horizontal single-channel video display loudspeaker with integral 100W amplifier, black finish.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

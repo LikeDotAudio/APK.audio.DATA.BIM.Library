@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pixera/pxz-a-dp12-hdmi204k",
+ "manufacturer": "Pixera",
+ "maker": "pixera",
+ "model": "PXZ-A-DP12-HDMI204K",
+ "name": "Pixera PXZ-A-DP12-HDMI204K",
+ "description": "DisplayPort 1.2 to HDMI 2.0 4K adapter cable (pigtail), 15 cm length; converts DP source to HDMI display.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT 1.2",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI 2.0",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

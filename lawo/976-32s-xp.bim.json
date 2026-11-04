@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawo/976-32s-xp",
+ "manufacturer": "Lawo",
+ "maker": "lawo",
+ "model": "976/32S_xp",
+ "name": "Lawo 976/32S_xp",
+ "description": "Lawo mc²36 MKII 32‑fader xp studio console surface (control surface variant). Designed for broadcast audio mixing with IP workflows; xp surface operates with external core and does not provide onboard audio I/O.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS M",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NET-A",
+    "NET-B"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "PSU-1",
+    "PSU-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://lawo.com/products/audio-production/mc236"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

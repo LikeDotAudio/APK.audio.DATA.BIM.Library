@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/hd-wp-4k-401-c",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "HD-WP-4K-401-C",
+ "name": "Crestron HD-WP-4K-401-C",
+ "description": "4K multi-window video processor with four HDMI inputs and dual outputs (HDBaseT and HDMI) for simultaneous mirrored display. Designed for Crestron control integration.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDBaseT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

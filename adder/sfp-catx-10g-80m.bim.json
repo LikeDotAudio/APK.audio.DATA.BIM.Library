@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/sfp-catx-10g-80m",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "SFP-CATX-10G-80M",
+ "name": "Adder SFP-CATX-10G-80M",
+ "description": "SFP+ RJ45 copper transceiver module for 10 Gigabit Ethernet over Category cabling, specified to 80 meters.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ45 10GbE",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP+",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

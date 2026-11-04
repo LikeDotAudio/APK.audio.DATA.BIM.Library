@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/qsfp25g-sfp25g",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "QSFP25G-SFP25G",
+ "name": "Evertz QSFP25G-SFP25G",
+ "description": "QSFP 25G to SFP 25G Adapter for use in broadcast/IP systems; enables an SFP25G module to interface with a QSFP25G port.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QSFP25G",
+   "block": "Networking-Media",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP25G",
+   "block": "Networking-Media",
+   "side": "output",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

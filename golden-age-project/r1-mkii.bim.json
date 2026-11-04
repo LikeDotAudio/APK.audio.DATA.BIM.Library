@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "golden-age-project/r1-mkii",
+ "manufacturer": "Golden Age Project",
+ "maker": "golden-age-project",
+ "model": "R1 MKII",
+ "name": "Golden Age Project R1 MKII",
+ "description": "The GAP R1 (Mk II) is a passive ribbon microphone, manufactured in China. It is a long-geometry ribbon, with the same motor and yoke-mount assembly as a variety of microphones from Nady, Apex, and other importers. Permalink: Golden Age Project R1-MKII Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (2.5 mV/Pa; 30 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise Length: 50mm Width: 5mm Gauge: 2 microns 600 Ohms (Low) Max SPL: 160 dB Weight Length Max Diameter Interface(s) 1400g (49.38oz) 185mm (7.28'') 69mm (2.72'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.4,
+  "depth_mm": 185,
+  "width_mm": 69
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01476/GoldenAge/R1-MKII.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/GoldenAge/R1-MKII"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "yoke-mount",
+    "passive-ribbon"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 160.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

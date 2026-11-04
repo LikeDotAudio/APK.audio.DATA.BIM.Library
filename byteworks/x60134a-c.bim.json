@@ -1,0 +1,27 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "byteworks/x60134a-c",
+ "manufacturer": "BYTEWORKS",
+ "maker": "byteworks",
+ "model": "X60134A-C",
+ "name": "BYTEWORKS X60134A-C",
+ "description": "IO Module with 2 ports of 100GbE supporting iWARP RDMA (-C variant).",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "2PT 100GbE iWARP",
+   "block": "Networking-Media",
+   "side": "connection",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

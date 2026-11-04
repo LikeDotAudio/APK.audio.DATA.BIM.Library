@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "avantone-pro/ck-40",
+ "manufacturer": "Avantone Pro",
+ "maker": "avantone-pro",
+ "model": "CK-40",
+ "name": "Avantone Pro CK-40",
+ "description": "Avant’s CK-40 is a dual-large-diaphragm stereo FET condenser that is capable of mid-side, Blumlein, or coincident XY-stereo recording.\nTwo dual-diaphragm, 35mm center-terminated capsules are mounted one atop the other; the top capsule rotates 270 degrees. Both capsules can be switched among cardioid, omni, or figure-of-8. This provides a variety of stereo miking options, including:\nAlthough previously described here as a transformer-coupled  mic, the schematic and circuit board photos that we’ve seen show the transformerless circuit (derived from the Schoeps circuit) that is common to many transformerless Chinese-made microphones.\nThe CK-40 includes a vinyl pouch for the mic, a suspension shockmount, a splitter box (5-pin XLRF into two 3-pin XLRM), foam windscreen, a 30' 5-pin mic cable, a padded flight case, and a 5-year warranty.\nThe mic was announced at Winter NAMM 2007, and began shipping mid-year. The Avantone Pro CK-40 is also known as: CK40. The mic was released in 2007. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) X/Y Stereo\n                                             (10 mV/Pa; 20 - 20,000 Hz) Mid-Side Stereo\n                                             (10 mV/Pa; 20 - 20,000 Hz) Blumlein\n                                             (10 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 35mm 200 Ohms (Low) Max SPL: 147 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 950g (33.51oz) 276mm (10.87'') 49mm (1.93'') 3-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.95,
+  "depth_mm": 276,
+  "width_mm": 49
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00693/Avant/CK-40.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Avant/CK-40"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid",
+    "X/Y Stereo",
+    "Mid-Side Stereo",
+    "Blumlein"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "stereo",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "dual-capsule",
+    "mid-side",
+    "xy-stereo",
+    "blumlein"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 2007,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

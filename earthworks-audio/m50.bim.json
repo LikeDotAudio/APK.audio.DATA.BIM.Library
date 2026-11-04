@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/m50",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "M50",
+ "name": "Earthworks Audio M50",
+ "description": "The M50 is Earthworks’ flagship measurement mic. Like all the company’s omnidirectional mics, it uses a 6mm electret condenser capsule, selected and tuned to produce an extended frequency response. The mic is intended for high resolution acoustic measurement and testing applications.\nThe mic’s published frequency response is linear from 6Hz to 50kHz (although the measurement distance is not specified).\nLike all Earthworks mics, the M50 uses a transformerless output circuit.\nEarthworks M-series mics are made in USA, and carry a 15-year warranty. As of 2012, the company’s measurement mics can be supplied with electronic calibration data. Permalink: Earthworks Audio M50 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (30 mV/Pa; 3 - 50,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 6mm 600 Ohms (Low) Max SPL: 142 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 225g (7.94oz) 229mm (9.02'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.225,
+  "depth_mm": 229,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01501/Earthworks/M50.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/M50"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "measurement",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

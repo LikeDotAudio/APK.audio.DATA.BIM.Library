@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/podcaster",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "Podcaster",
+ "name": "RØDE Podcaster",
+ "description": "The Podcaster is a large-diaphragm fixed-cardioid broadcast mic with built-in analog-digital converters and a USB jack.\nThe Podcaster is one of only a very few USB microphones with dynamic moving-coil cartridges . (Most USB mics are condensers.)\nThe mic has a 3.5mm headphone jack, plus a rotary volume control, built into the mic body, enabling latency-free monitoring of the audio source.\nThe Podcaster’s cartridge is a 28mm-diameter moving coil element with Neodymium magnets.\nUsing power supplied by the USB bus, the onboard ADC is capable of producing 18-bit resolution at sampling rates from 8kHz to 48kHz.\nThe mic includes a 3m USB cable and a 10-year warranty. An optional shockmount (p/n PSM-1) is available separately.\nPermalink: RØDE Podcaster Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (2.8 mV/Pa; 40 - 14,000 Hz) Coil Diameter Impedance SPL/Noise n/a n/a Max SPL: 115 dB Weight Length Max Diameter Interface(s) 610g (21.52oz) 215mm (8.46'') 56mm (2.20'') USB (1) Stereo 3.5mm mini jack male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.61,
+  "depth_mm": 215,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Stereo 3.5mm mini jack male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00593/Rode/Podcaster.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/Podcaster"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "usb",
+    "neodymium",
+    "48-khz",
+    "18-bit"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 115.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

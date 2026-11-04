@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dpa-microphones/6060-core",
+ "manufacturer": "DPA Microphones",
+ "maker": "dpa-microphones",
+ "model": "6060 CORE",
+ "name": "DPA 6060 CORE",
+ "description": "Subminiature 3mm omnidirectional lavalier microphone with CORE technology for theater, film, and broadcast.",
+ "category": "Microphones",
+ "class": "Subminiature Lavalier Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.012,
+  "depth_mm": 3,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "MicroDot",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/DPA/6060 CORE"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "omnidirectional",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2019,
+   "impedance_ohm": 100,
+   "max_spl_db": 134,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

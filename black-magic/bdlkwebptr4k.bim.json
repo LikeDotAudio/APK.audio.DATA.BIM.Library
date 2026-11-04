@@ -1,0 +1,80 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkwebptr4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKWEBPTR4K",
+ "name": "Black Magic BDLKWEBPTR4K",
+ "description": "Ultra HD live streaming encoder with 12G-SDI and HDMI inputs, USB‑C webcam/tether, Gigabit Ethernet streaming, and dedicated monitoring output.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-C-1",
+    "USB-C-2"
+   ]
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.bhphotovideo.com/c/product/1661301-REG/blackmagic_design_bdlkwebptr4k_web_presenter_4k.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

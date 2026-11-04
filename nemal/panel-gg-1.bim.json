@@ -1,0 +1,75 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-gg-1",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-GG-1",
+ "name": "Nemal PANEL-GG-1",
+ "description": "1RU rack-mount bulkhead panel with 16 BNC connectors (front and rear), suitable for coaxial video/timing interconnects.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 16,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3",
+    "BNC-4",
+    "BNC-5",
+    "BNC-6",
+    "BNC-7",
+    "BNC-8",
+    "BNC-9",
+    "BNC-10",
+    "BNC-11",
+    "BNC-12",
+    "BNC-13",
+    "BNC-14",
+    "BNC-15",
+    "BNC-16"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "BNC (REAR)",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "BNC-R-1",
+    "BNC-R-2",
+    "BNC-R-3",
+    "BNC-R-4",
+    "BNC-R-5",
+    "BNC-R-6",
+    "BNC-R-7",
+    "BNC-R-8",
+    "BNC-R-9",
+    "BNC-R-10",
+    "BNC-R-11",
+    "BNC-R-12",
+    "BNC-R-13",
+    "BNC-R-14",
+    "BNC-R-15",
+    "BNC-R-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

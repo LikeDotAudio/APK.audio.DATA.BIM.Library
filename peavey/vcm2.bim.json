@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/vcm2",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "VCM2",
+ "name": "Peavey VCM2",
+ "description": "Condenser lavalier microphone for wireless clip-on vocal applications.",
+ "category": "Microphones",
+ "class": "Lavalier Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.015,
+  "depth_mm": 20,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "TA4F / 3.5mm",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/VCM2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "peavey",
+    "condenser",
+    "omnidirectional",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "impedance_ohm": 2000,
+   "max_spl_db": 120,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

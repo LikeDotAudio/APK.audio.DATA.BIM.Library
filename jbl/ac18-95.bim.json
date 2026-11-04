@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jbl/ac18-95",
+ "manufacturer": "JBL",
+ "maker": "jbl",
+ "model": "AC18/95",
+ "name": "JBL AC18/95",
+ "description": "Compact 2-way loudspeaker with 1 x 8\" LF and 1\" HF compression driver, 90° x 50° rotatable coverage, passive crossover.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT NL4",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "speakON NL4",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "NL4-1",
+    "NL4-2"
+   ]
+  },
+  {
+   "group": "INPUT BARRIER STRIP",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "BS-+",
+    "BS--"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Specification Sheet",
+    "url": "https://jblpro.com/en/products/ac18-95"
+   }
+  ],
+  "product_page": "https://jblpro.com/en/products/ac18-95"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

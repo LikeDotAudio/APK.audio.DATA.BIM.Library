@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-835",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 835",
+ "name": "Sennheiser e 835",
+ "description": "Workhorse handheld cardioid dynamic vocal microphone.",
+ "category": "Microphones",
+ "class": "Cardioid Live Vocal Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/e-835"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1998,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

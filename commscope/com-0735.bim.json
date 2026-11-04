@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "commscope/com-0735",
+ "manufacturer": "Commscope",
+ "maker": "commscope",
+ "model": "COM-0735",
+ "name": "Commscope COM-0735",
+ "description": "24-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "CommScope",
+   "type": "Data",
+   "portCount": 24,
+   "portPitchMm": 16.26,
+   "labelWindowHeightMm": 11.18,
+   "stripWidthMm": 430.0,
+   "datumMm": 28.01,
+   "retaining": "slide_in",
+   "index": 735
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blue-microphones/spark-digital",
+ "manufacturer": "Blue Microphones",
+ "maker": "blue-microphones",
+ "model": "Spark Digital",
+ "name": "Blue Microphones Spark Digital",
+ "description": "The Blue Spark Digital is a USB/iPad condenser mic based on the Spark FET condenser.\nIt uses an edge-terminated true condenser capsule with a 23mm diaphragm (25mm capsule). The mic features the “Focus” switch introduced on the original Spark; it incorporates a high-pass filter and subtle frequency-response changes by modifying the capsule’s polarization voltage. (See the Spark profile for more information.)\nThe Spark Digital connects to PC or Mac via USB2, or to iPad via Apple 30-pin cable. According to Blue, it is the first microphone to offer both USB and iPad connectivity.\nA subsequent version of the mic, the “Spark Digital Lightning,” includes an Apple Lightning cable, for direct connectivity to modern iPhones and iPads.\nAn onboard headphone jack provides zero-latency monitoring of the recorded signal. Headphone volume, mic gain, and mute are all controllable from the microphone.\nThe ADC (Analog-Digital converter) runs at 16 bits, with a maximum resolution of 44.1 kHz. The Blue Microphones Spark Digital is also known as: Spark Digital Lightn. The mic was released in 2012. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (28 mV/Pa; 26 - 20,000 Hz) Filter: Focus (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 23mm Capsule diameter: 25mm n/a Max SPL: 128 dB Self-noise: 10.0 dB(A) Weight Length Max Diameter Interface(s) n/a 197mm (7.76'') 45mm (1.77'') USB (1) Apple Lightning (iPhone 5) (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 197,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple Lightning (iPhone 5)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01296/Blue-Microphones/Spark-Digital.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Blue-Microphones/Spark-Digital"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "transformerless",
+    "condenser",
+    "16-bit",
+    "headphone-jack",
+    "ipad"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "max_spl_db": 128.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

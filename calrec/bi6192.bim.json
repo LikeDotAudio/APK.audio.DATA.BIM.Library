@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "calrec/bi6192",
+ "manufacturer": "Calrec",
+ "maker": "calrec",
+ "model": "BI6192",
+ "name": "Calrec BI6192",
+ "description": "Calrec 64-channel Dante audio networking bridge module providing redundant Primary/Secondary Ethernet connections for audio-over-IP interoperability with Dante-compatible systems.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

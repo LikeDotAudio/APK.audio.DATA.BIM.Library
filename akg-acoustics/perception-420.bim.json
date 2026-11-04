@@ -1,0 +1,68 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/perception-420",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "Perception 420",
+ "name": "AKG Acoustics Perception 420",
+ "description": "The Perception 420 is a large-diaphragm, multipattern FET condenser microphone. It is an update to AKG’s Perception 400; the primary difference seems to be that the pad is now -20dB rather than -10dB.\nThe mic provides three pickup patterns (omni, cardioid, and figure-of-8) via a switch below the headbasket.\nThe frequency response graph for the 420 and 400 in Cardioid mode is identical, suggesting that the mics’ internals are the same.\nLike the rest of the large-diaphragm Perception microphones, the Perception 420’s circuit is based on the U87 Ai; it is a single JFET circuit with negative feedback, powering a small output transformer.\nThe circuit is implemented with surface-mount parts, with the exception of the JFET, high-value (1G Ω) resistors, input coupling cap, and pad capacitor.\nAKG’s Perception microphones were designed by AKG in Vienna. Manufacturing is done in China, under AKG’s “strict quality control.”\nThe Perception 420 was removed from AKG’s product line in 2014, but simultaneously (re)introduced as the P420, which is nearly identical save for the color of the body. Permalink: AKG Acoustics Perception-420 The mic was released in 2008. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (28 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (28 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (28 mV/Pa; 20 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: HPF: -12dB/octave @ 300Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.7mm Capsule diameter: 34mm 200 Ohms (Low) Max SPL: 155 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 525g (18.52oz) 165mm (6.50'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.525,
+  "depth_mm": 165,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00716/AKG-Acoustics/Perception-420.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/Perception-420"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "tripolar",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 155.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

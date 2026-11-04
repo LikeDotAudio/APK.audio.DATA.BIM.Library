@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/usb2200a",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "USB2200a",
+ "name": "SE Electronics USB2200a",
+ "description": "The USB 2200a is a variant of sE’s 2200a large-diaphragm FET condenser. It incorporates digital output via USB 2.0, but can also be used with phantom power and a standard XLR cable.\nBoth mics use the same center-terminated, large-diaphragm condenser capsule.\nAudio is output via both connectors (analog XLR, digital USB) simultaneously.\nThe onboard ADC/DAC is a 24-bit unit, but the mic’s digital output is a 16-bit stream. The ADC operates at 44.1kHz or 48kHz.\nA headphone jack on the mic body allows “zero-latency monitoring.” The mic’s electronics contain a USB audio output device; the user’s DAW can be set to output a prerecorded track to the mic via USB for monitoring through headphones attached to the microphone. The sound recorded by the mic is mixed with the prerecorded track and output to the headphones. A mix knob on the rear of the mic adjusts the relative volumes of the two audio streams.\nFour controls appear on the rear of the mic body:\nPermalink: SE Electronics USB-2200a Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (14.1 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 200 Ohms (Low) Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) USB (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01028/SE-Electronics/USB-2200a.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/USB-2200a"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "large-diaphragm",
+    "center-terminated",
+    "condenser",
+    "16-bit",
+    "48-khz",
+    "dual-output"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/ntg-3",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NTG-3",
+ "name": "RØDE NTG-3",
+ "description": "NTG-3 is a short shotgun microphone with a high sensitivity and supercardioid polar pattern.\nThe mic uses Rode’s RF Bias technology, making it resistant to temperature and humidity changes.\nThe NTG-3 has a wider, more forgiving polar pattern than other shotgun microphones, making it easier for booming.\nThe NTG-3 ships with a protective aluminum tube case, RM5 hard mount, foam windscreen, and a leather storage pouch. The RØDE NTG-3 is also known as: NTG3. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (31.60 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 25 Ohms (Low) Max SPL: 130 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 163g (5.75oz) 255mm (10.04'') 19mm (0.75'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 44–52v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.163,
+  "depth_mm": 255,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01307/Rode/NTG-3.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NTG-3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "externally-biased",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "shotgun",
+    "rf-condenser",
+    "video-camera"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

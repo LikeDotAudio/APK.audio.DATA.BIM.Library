@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-838",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 838",
+ "name": "Sennheiser Electronics Corporation e 838",
+ "description": "The Sennheiser e 838 is a handheld dynamic microphone with a cardioid polar pattern.\nThis mic is in the professional line of Sennheiser’s “evolution” series, and is the only mic with silver finish. Nonetheless it is otherwise identical to the e840.\nLike all the handheld vocal dynamics in the series, the e838 features a shockmounted capsule to reduce handling noise, and a humbucking coil to reduce EMI/RFI (electromagnetic and radio-frequency interference).\nThe mic’s frequency response (measured at 1m, much farther than the live performance applications for which it was intended) is nominally flat from 150Hz–2kHz, Between 2kHz and 10kHz, the mic has a +4dB presence boost.\nProximity effect likely creates a much fuller low-frequency response than is indicated by the mic’s published rolloff below 150Hz.\nThe e800 series vocal microphones can be distinguished as follows:\nAccording to Sennheiser, all these microphones share a basic moving-coil cartridge design, but differ in the size and shape of their diaphragms, the coil windings, damping elements, and resonators. The Sennheiser Electronics Corporation e 838 is also known as: e838, evolution 838. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (2 mV/Pa; 40 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 350 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 330g (11.64oz) 181mm (7.13'') 47mm (1.85'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.33,
+  "depth_mm": 181,
+  "width_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01329/Sennheiser/e-838.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/e-838"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "humbucking-coil",
+    "evolution",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

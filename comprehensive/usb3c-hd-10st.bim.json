@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comprehensive/usb3c-hd-10st",
+ "manufacturer": "Comprehensive",
+ "maker": "comprehensive",
+ "model": "USB3C-HD-10ST",
+ "name": "Comprehensive USB3C-HD-10ST",
+ "description": "USB Type-C to 4K HDMI cable, 10 ft length. Connects USB-C devices supporting DisplayPort Alt Mode to HDMI displays.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Cable",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Cable",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

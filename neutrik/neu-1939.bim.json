@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neutrik/neu-1939",
+ "manufacturer": "Neutrik",
+ "maker": "neutrik",
+ "model": "NEU-1939",
+ "name": "Neutrik NEU-1939",
+ "description": "32-point jack patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Neutrik",
+   "type": "Jack",
+   "portCount": 32,
+   "portPitchMm": 11.43,
+   "labelWindowHeightMm": 7.37,
+   "stripWidthMm": 430.0,
+   "datumMm": 37.84,
+   "retaining": "direct_adhesive",
+   "index": 1939
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

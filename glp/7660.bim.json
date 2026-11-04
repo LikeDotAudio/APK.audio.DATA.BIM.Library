@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "glp/7660",
+ "manufacturer": "GLP",
+ "maker": "glp",
+ "model": "7660",
+ "name": "GLP 7660",
+ "description": "GLP impression X4 Bar 10 is a motorized tilting LED batten with 10 RGBW high-power LEDs and DMX/RDM control, black housing variant (part no. 7660).",
+ "category": "Video",
+ "class": "Lighting",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DMX IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DMX OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "XLR-5 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "POWER IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.germanlightproducts.com/products/impression-x4-bar-10/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

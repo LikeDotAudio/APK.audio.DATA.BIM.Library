@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dortronics/7202xl2-hwrxcsw",
+ "manufacturer": "Dortronics",
+ "maker": "dortronics",
+ "model": "7202XL2-HWRXCSW",
+ "name": "Dortronics 7202XL2-HWRXCSW",
+ "description": "LED Indicator, 1 Inch Diameter, Waterproof, (1) High Intensity Green LED, (1) High Intensity Red LED, (1) PIEZO, Mounted On Dual Gang Plate, Stainless Steel",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "High Intensity Green LED",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "High Intensity Red LED",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PIEZO",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "listen-technologies/la-422",
+ "manufacturer": "Listen Technologies",
+ "maker": "listen-technologies",
+ "model": "LA-422",
+ "name": "Listen Technologies LA-422",
+ "description": "USB-A male to Micro USB-B male cable for charging and data connection of Listen Technologies devices.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-A",
+   "block": "Connectors",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MICRO USB-B",
+   "block": "Connectors",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

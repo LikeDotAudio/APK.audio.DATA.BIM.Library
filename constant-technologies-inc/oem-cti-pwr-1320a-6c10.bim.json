@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "constant-technologies-inc/oem-cti-pwr-1320a-6c10",
+ "manufacturer": "Constant Technologies. Inc.",
+ "maker": "constant-technologies-inc",
+ "model": "OEM-CTI-PWR-1320A-6C10",
+ "name": "Constant Technologies. Inc. OEM-CTI-PWR-1320A-6C10",
+ "description": "Power Strip for upper wire trays: 13\" length, 20A, 6 outlets, 10' cord with molded plug.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

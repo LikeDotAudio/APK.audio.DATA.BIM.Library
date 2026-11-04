@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "poetexas/at-8-56v120w",
+ "manufacturer": "POETexas",
+ "maker": "poetexas",
+ "model": "AT-8-56V120W",
+ "name": "POETexas AT-8-56V120W",
+ "description": "8-port active Gigabit Mode A PoE injector midspan with included 56 V 120 W power supply; 802.3af/at compliant; provides PoE on data pairs (pins 1-2/3-6).",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "LAN-1",
+    "LAN-2",
+    "LAN-3",
+    "LAN-4",
+    "LAN-5",
+    "LAN-6",
+    "LAN-7",
+    "LAN-8"
+   ]
+  },
+  {
+   "group": "PoE",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "PoE-1",
+    "PoE-2",
+    "PoE-3",
+    "PoE-4",
+    "PoE-5",
+    "PoE-6",
+    "PoE-7",
+    "PoE-8"
+   ]
+  },
+  {
+   "group": "DC IN 56V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

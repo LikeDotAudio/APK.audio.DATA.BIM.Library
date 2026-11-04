@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/bczd1",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "BCZD1",
+ "name": "Sony BCZD1",
+ "description": "Dual battery charger for Sony Z-series batteries (NP-FZ100). Charges two Z batteries simultaneously.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "BATTERY SLOT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "SLOT-1",
+    "SLOT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

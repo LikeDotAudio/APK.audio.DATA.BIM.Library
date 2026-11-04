@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-dd-2",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-DD-2",
+ "name": "Nemal PANEL-DD-2",
+ "description": "7in x 2in vertical panel with 3 BNC connectors.",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 50.8,
+  "height_mm": 177.8
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

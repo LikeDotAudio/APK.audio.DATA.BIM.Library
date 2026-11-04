@@ -1,0 +1,116 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8330-lse-triple-sam",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8330.LSE Triple SAM",
+ "name": "Genelec 8330.LSE Triple SAM",
+ "description": "Bundle consisting of two Genelec 8330A Smart Active Monitors, one Genelec 7350A SAM subwoofer, and the GLM v2.0 User Kit with volume control.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GLM NETWORK (MONITORS)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "OUT-1",
+    "IN-2",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "GLM NETWORK (SUBWOOFER)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "IN",
+    "OUT"
+   ]
+  },
+  {
+   "group": "ANALOG INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "ANALOG-IN-1",
+    "ANALOG-IN-2"
+   ]
+  },
+  {
+   "group": "INPUTS (SUBWOOFER)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "LFE-IN"
+   ]
+  },
+  {
+   "group": "OUTPUTS (SUBWOOFER)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 5,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5"
+   ]
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "AC-SPK-1",
+    "AC-SPK-2",
+    "AC-SUB"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page — 8330A",
+    "url": "https://www.genelec.com/8330a"
+   },
+   {
+    "type": "Product Page — 7350A",
+    "url": "https://www.genelec.com/7350a"
+   },
+   {
+    "type": "GLM System Page",
+    "url": "https://www.genelec.com/glm"
+   }
+  ],
+  "product_page": "https://www.genelec.com/8330a"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

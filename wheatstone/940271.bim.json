@@ -1,0 +1,84 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/940271",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "940271",
+ "name": "Wheatstone 940271",
+ "description": "16-port managed Gigabit Layer 2 PoE switch (fanless). Wheatstone part 940271; based on Cisco Catalyst 1000 16-port PoE model with 2x 1G SFP uplinks.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONSOLE",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PORTS 1–16",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 16,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  },
+  {
+   "group": "SFP UPLINK",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP-1",
+    "SFP-2"
+   ]
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Hardware Installation Guide (Cisco Catalyst 1000 Series)",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst1000/hardware/c1000_hig/b_c1000_hig.html"
+   },
+   {
+    "type": "Product Page (Cisco Catalyst 1000 Series)",
+    "url": "https://www.cisco.com/c/en/us/products/switches/catalyst-1000-series-switches/index.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/switches/catalyst-1000-series-switches/index.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

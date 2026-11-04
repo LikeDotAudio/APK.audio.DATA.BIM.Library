@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8050bpm",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8050BPM",
+ "name": "Genelec 8050BPM",
+ "description": "Genelec 8050B Producer Finish active studio monitor with ISS (Intelligent Signal Sensing) power management. 8\" woofer 150 W LF amplifier and 1\" tweeter 120 W HF amplifier.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 286,
+  "height_mm": 452,
+  "depth_mm": 278,
+  "weight_kg": 14.4
+ },
+ "ports": [
+  {
+   "group": "ANALOG INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.genelec.com/8050b"
+   },
+   {
+    "type": "Operating Manual (8050B)",
+    "url": "https://www.genelec.com/sites/default/files/media/Studio%20monitors/8050B/8050B_Operating_Manual_EN.pdf"
+   },
+   {
+    "type": "Data Sheet (8050B)",
+    "url": "https://www.genelec.com/sites/default/files/media/Studio%20monitors/8050B/8050B_Data_Sheet_EN.pdf"
+   }
+  ],
+  "product_page": "https://www.genelec.com/8050b"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

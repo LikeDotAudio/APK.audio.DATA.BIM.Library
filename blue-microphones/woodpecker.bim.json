@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "blue-microphones/woodpecker",
+ "manufacturer": "Blue Microphones",
+ "maker": "blue-microphones",
+ "model": "Woodpecker",
+ "name": "Blue Microphones Woodpecker",
+ "description": "The Woodpecker is a phantom-powered ribbon mic, following the model of Royer’s R122 (which was the first “active” ribbon design). The pickup pattern is bidirectional. The ribbon is not offset, so the sound from the front and back of the mic is the same. The frequency response plot shows an exaggerated low-end response, peaking around +6dB at 30Hz, and a bump between 5k and 10k. Reviewers commend the mic’s low noise floor; due to the active electronics, less preamp gain is needed for typical uses. The mic ships in a Cherry wood box with a brass shockmount. Note that the mic’s finish has changed over its production runs; the metal finish varies from a dull copper tone to highly polished brass. The wood veneer body has changed species, color, and finish as well. We have also noticed a possible discrepancy, or possibly a change in the microphone’s weight. Originally specified at 725g, our review sample weighed just 455g, which might indicate a change in body composition or internal components. Permalink: Blue Microphones Woodpecker The mic was released in 2007. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional                                              (26 mV/Pa; 20 - 20,000 Hz) Ribbon Construction Impedance SPL/Noise Aluminum ribbon 50 Ohms (Low) Max SPL: 136 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 725g (25.57oz) 227mm (8.94'') 45mm (1.77'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.725,
+  "depth_mm": 227,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00498/Blue-Microphones/Woodpecker.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Blue-Microphones/Woodpecker"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "transformerless",
+    "symmetrical"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2007,
+   "max_spl_db": 136.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

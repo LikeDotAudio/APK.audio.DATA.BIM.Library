@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/if025r",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "IF025R",
+ "name": "Samsung IF025R",
+ "description": "Indoor P2.5 direct-view LED signage cabinet (IF Series). Designed for modular installation and cabinet-to-cabinet daisy-chained power and signal.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SIGNAL IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SIGNAL OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "POWER OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "radial-engineering/dan-rx2",
+ "manufacturer": "Radial Engineering",
+ "maker": "radial-engineering",
+ "model": "DAN-RX2",
+ "name": "Radial Engineering DAN-RX2",
+ "description": "DINET AES67/Dante two-channel network audio receiver with balanced XLR L/R outputs and headphone monitoring. PoE-powered over Ethernet.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DANTE / AES67",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LEFT OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "RIGHT OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

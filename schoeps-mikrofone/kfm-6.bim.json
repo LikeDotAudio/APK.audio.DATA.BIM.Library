@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "schoeps-mikrofone/kfm-6",
+ "manufacturer": "Schoeps Mikrofone",
+ "maker": "schoeps-mikrofone",
+ "model": "KFM 6",
+ "name": "Schoeps Mikrofone KFM 6",
+ "description": "The KFM 6 is a stereo microphone built into a 20cm sphere, modeled in some ways after a “dummy head” binaural mic, but intended to record sound that can be played back over loudspeakers. (In contrast, true binaural recordings are intended only for headphone playback.)\nThe mic was developed in 1990 by Dr. Günther Theile, of the Institut für Rundfunktechnik GmbH (Munich’s IRT, the Broadcast Technology Institute).\nAs with a dummy head, the spherical KFM 6 body acts as an acoustic baffle, altering the pickup pattern and frequency response of the two omnidirectional (pressure) transducers mounted on its surface.\nThe microphone capsules are modified versions of Schoeps’ “Colette” series, using gold-plated 13mm Mylar diaphragms within a 20mm housing. The capsules are mounted more than 180° apart; their combined output produces a stereo image 90° wide.\nThe capsules and internal electronics were engineered to produce an “essentially flat” response, both on-axis and off. The output level of the two capsules (summed) is consistent as a source moves around the sphere. Directionality is consistent across the frequency spectrum.\nAn LED is built into the mic housing, midway between the mic capsules, to aid in positioning the mic — even at a distance.\nThe KFM 6 includes the following accessories:\nA foam windscreen and wooden storage case are available separately. Permalink: Schoeps Mikrofone KFM-6 The mic was released in 1990. Specifications Frequency Response - Binaural Click Graph to Compare! Pickup Patterns Pads & Filters Binaural\n                                             (100 mV/Pa; 18 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 13mm Capsule diameter: 20mm 60 Ohms (Low) Max SPL: 123 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 200mm (7.87'') 200mm (7.87'') 3-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 12–48v",
+ "category": "Microphones",
+ "class": "Binaural Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 200,
+  "width_mm": 200
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00942/Schoeps/KFM-6.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Schoeps/KFM-6"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Binaural"
+   ],
+   "tags": [
+    "stereo",
+    "transformerless",
+    "spherical",
+    "condenser",
+    "externally-polarized"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "release_year": 1990,
+   "max_spl_db": 123.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

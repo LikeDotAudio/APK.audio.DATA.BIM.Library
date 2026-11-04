@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9910da-2q-3g-rck",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9910DA-2Q-3G-RCK",
+ "name": "Cobalt Digital 9910DA-2Q-3G-RCK",
+ "description": "3G/HD/SD/ASI dual-channel multi-rate reclocking distribution amplifier with x4 output crosspoint for openGear frames.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/nv-21-psu",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "NV-21-PSU",
+ "name": "QSC NV-21-PSU",
+ "description": "12 VDC, 10 A auxiliary power supply for Q-SYS NV-21-HU to enable USB-C device charging (Power Delivery).",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "12VDC 10A",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

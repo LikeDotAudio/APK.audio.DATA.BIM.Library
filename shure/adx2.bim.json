@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/adx2",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "ADX2",
+ "name": "Shure Axient Digital ADX2 Handheld Transmitter",
+ "description": "Handheld digital wireless transmitter compatible with interchangeable Shure wireless capsules.",
+ "category": "Other",
+ "class": "Shure Axient Digital ADX2 Handheld Transmitter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Wireless 1.25/28-thread",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.shure.com/en-US/products/transmitters/adx2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "shure",
+    "rf-gear",
+    "handheld-transmitter"
+   ],
+   "form_factor": "handheld_transmitter",
+   "release_year": 2021
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

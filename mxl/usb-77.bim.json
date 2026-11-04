@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/usb-77",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "USB-77",
+ "name": "MXL USB-77",
+ "description": "The USB-77 is a USB condenser with a retro pill style body and yoke mount.\nThe USB-77 is class compliant for OSX and Windows and operates at 16-bit (presumably at 44.1kHz sample rate). A gain control on the rear of the microphone controls input gain (before A-to-D conversion). A stereo headphone jack on the rear allows for low latency monitoring.\nThe mic ships with a microfiber cleaning cloth, USB cable, desktop stand, and aluminum briefcase.\nFew specifications for this microphone have been released; we will update this profile as more data is made available. The MXL USB-77 is also known as: USB77. The mic was released in 2009. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm n/a Weight Length Max Diameter Interface(s) n/a 222mm (8.74'') 114mm (4.49'') USB (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 222,
+  "width_mm": 114
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01313/MXL/USB-77.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/USB-77"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "large-diaphragm",
+    "condenser",
+    "yoke-mount",
+    "16-bit",
+    "headphone-jack"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

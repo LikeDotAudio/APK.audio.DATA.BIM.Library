@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1933-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1933-01",
+ "name": "Extron 60-1933-01",
+ "description": "Compact tabletop cable access enclosure with one US AC power outlet and cable pass-through openings; black finish.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "US AC OUTLET",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC POWER CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Cut Sheet",
+    "url": "https://www.extron.com/product/cablecubby100"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/cablecubby100"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

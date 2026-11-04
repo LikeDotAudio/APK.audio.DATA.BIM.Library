@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "behringer/t-1",
+ "manufacturer": "Behringer",
+ "maker": "behringer",
+ "model": "T-1",
+ "name": "Behringer T-1",
+ "description": "The Behringer T-1 is a side-address, vacuum tube condenser, designed to be an affordable option for home studios.\nThe T-1 uses a 9mm miniature electret condenser capsule, mounted within a 16mm-diameter perforated metal ring. Although the Behringer website claims the T-1 is a large-diaphragm microphone, it is not.\nThe T-1 is a poor choice for a capsule-swap modification, because the impedance circuitry supplies no polarization voltage to the capsule.\nA 12AX7 tube is used in the internal amplification circuit.\nA switch on the side of the microphone body enables a -20dB pad. A switch on the power supply enables a high-pass filter (-12dB/octave @ 100Hz).\nBehringer has not published a frequency-response graph for this microphone.\nCapsule photo by Juan Villar Buzón\nThe T-1 includes 30ft cable, shockmount, aluminum case, foam wind filter, external power supply. The Behringer T-1 is also known as: T1. The mic was released in 2009. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: 100 Hz HPF 12dB/Octave (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 9mm 200 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) 770g (27.16oz) 211mm (8.31'') 68mm (2.68'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.77,
+  "depth_mm": 211,
+  "width_mm": 68
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01222/Behringer/T-1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Behringer/T-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "tube",
+    "12ax7",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

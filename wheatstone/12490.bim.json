@@ -1,0 +1,153 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/12490",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "12490",
+ "name": "Wheatstone 12490",
+ "description": "Stagebox One -- WheatNet-IP Stagebox with 32 Mic/Line Inputs, 16 Analog Line Outputs, 8 AES Inputs, 8 AES Outputs, 12 GPIO Ports",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC/LINE INPUTS",
+   "block": "Preamp/Line",
+   "side": "input",
+   "domain": "audio",
+   "count": 32,
+   "labels": [
+    "MIC-1",
+    "MIC-2",
+    "MIC-3",
+    "MIC-4",
+    "MIC-5",
+    "MIC-6",
+    "MIC-7",
+    "MIC-8",
+    "MIC-9",
+    "MIC-10",
+    "MIC-11",
+    "MIC-12",
+    "MIC-13",
+    "MIC-14",
+    "MIC-15",
+    "MIC-16",
+    "MIC-17",
+    "MIC-18",
+    "MIC-19",
+    "MIC-20",
+    "MIC-21",
+    "MIC-22",
+    "MIC-23",
+    "MIC-24",
+    "MIC-25",
+    "MIC-26",
+    "MIC-27",
+    "MIC-28",
+    "MIC-29",
+    "MIC-30",
+    "MIC-31",
+    "MIC-32"
+   ]
+  },
+  {
+   "group": "ANALOG LINE OUTPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "LINE-OUT-1",
+    "LINE-OUT-2",
+    "LINE-OUT-3",
+    "LINE-OUT-4",
+    "LINE-OUT-5",
+    "LINE-OUT-6",
+    "LINE-OUT-7",
+    "LINE-OUT-8",
+    "LINE-OUT-9",
+    "LINE-OUT-10",
+    "LINE-OUT-11",
+    "LINE-OUT-12",
+    "LINE-OUT-13",
+    "LINE-OUT-14",
+    "LINE-OUT-15",
+    "LINE-OUT-16"
+   ]
+  },
+  {
+   "group": "AES INPUTS",
+   "block": "Audio Digital",
+   "side": "output",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "AES-IN-1",
+    "AES-IN-2",
+    "AES-IN-3",
+    "AES-IN-4",
+    "AES-IN-5",
+    "AES-IN-6",
+    "AES-IN-7",
+    "AES-IN-8"
+   ]
+  },
+  {
+   "group": "AES OUTPUTS",
+   "block": "Audio Digital",
+   "side": "input",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "AES-OUT-1",
+    "AES-OUT-2",
+    "AES-OUT-3",
+    "AES-OUT-4",
+    "AES-OUT-5",
+    "AES-OUT-6",
+    "AES-OUT-7",
+    "AES-OUT-8"
+   ]
+  },
+  {
+   "group": "GPIO",
+   "block": "Gpio",
+   "side": "connection",
+   "domain": "control",
+   "count": 12,
+   "labels": [
+    "GPIO-1",
+    "GPIO-2",
+    "GPIO-3",
+    "GPIO-4",
+    "GPIO-5",
+    "GPIO-6",
+    "GPIO-7",
+    "GPIO-8",
+    "GPIO-9",
+    "GPIO-10",
+    "GPIO-11",
+    "GPIO-12"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Category Page",
+    "url": "https://wheatstone.com/products/wheatnet-ip-aoip"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "argosy/arg-0373",
+ "manufacturer": "Argosy",
+ "maker": "argosy",
+ "model": "ARG-0373",
+ "name": "Argosy ARG-0373",
+ "description": "64-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Argosy",
+   "type": "Termination Panel",
+   "portCount": 64,
+   "portPitchMm": 12.45,
+   "labelWindowHeightMm": 9.91,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.22,
+   "retaining": "slide_in",
+   "index": 373
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

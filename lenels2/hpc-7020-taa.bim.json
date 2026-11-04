@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lenels2/hpc-7020-taa",
+ "manufacturer": "LenelS2",
+ "maker": "lenels2",
+ "model": "HPC-7020-TAA",
+ "name": "LenelS2 HPC-7020-TAA",
+ "description": "TAA compliant PC workstation for LenelS2 security platforms.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

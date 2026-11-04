@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "klipsch-group/1071997",
+ "manufacturer": "Klipsch Group",
+ "maker": "klipsch-group",
+ "model": "1071997",
+ "name": "Klipsch Group 1071997",
+ "description": "5.25\" Short-Can Professional In-Ceiling Speaker with 70V/100V transformer",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "INPUT +",
+    "INPUT -"
+   ]
+  },
+  {
+   "group": "THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "THRU +",
+    "THRU -"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

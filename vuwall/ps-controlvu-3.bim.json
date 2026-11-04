@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vuwall/ps-controlvu-3",
+ "manufacturer": "Vuwall",
+ "maker": "vuwall",
+ "model": "PS-ControlVu-3",
+ "name": "Vuwall PS-ControlVu-3",
+ "description": "Power supply for ControlVu-10-3 touch panel",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin M",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "milab-microphones/dm-1001",
+ "manufacturer": "Milab Microphones",
+ "maker": "milab-microphones",
+ "model": "DM-1001",
+ "name": "Milab Microphones DM-1001",
+ "description": "The Milab DM-1001 digital microphone system consists of dual-diaphragm condenser microphone, remote control box, and PC software.\nThe DM1001 microphone features a large dual rectangular diaphragm capsule. The output of each diaphragm connects to an onboard Analog-to-Digital converter operating at 24bit, 48kHz. A 5-pin XLR connects to the remote box.\nIn addition to digital connectivity, the PPU01 remote box allows for computer-free operation of the DM1001 microphone. Featured on the front of the box: power switch, error indicator, and 12 position rotary switch for polar pattern selection, user presets, mute and test signal. Power, RS232 , 5-pin XLR microphone input, 3-pin XLR (AES) digital output connections are on the rear of the remote control unit.\nFive polar patterns are switchable on the remote box:\nAdditional patterns are available via the four user-presets. The final switch position outputs each diaphragm signal on discrete channels.\nThe PC-only Acoustic Design software adds additional functionality to the DM1001 system but is not required for normal operation. To utilize the in-between polar pattern, pad and filter options, presets must be stored to the remote box.\nThe Milab Microphones DM-1001 is also known as: DM1001. The mic was released in 1999. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 - 20,000 Hz) CHART Cardioid\n                                             (20 - 20,000 Hz) Bidirectional\n                                             (20 - 20,000 Hz) Supercardioid\n                                             (20 - 20,000 Hz) Wide Cardioid\n                                             (20 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: 12dB/octave @ 40Hz HPF (Via Switch) Filter: 12dB/octave @ 80Hz HPF (Via Switch) Filter: 12dB/octave @ 120Hz HPF (Via Switch) Filter: 6dB/octave @ 120Hz HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 124 dB Weight Length Max Diameter Interface(s) 730g (25.75oz) 237mm (9.33'') 48mm (1.89'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.73,
+  "depth_mm": 237,
+  "width_mm": 48
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01310/Milab/DM-1001.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Milab/DM-1001"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "dual-diaphragm",
+    "condenser",
+    "24-bit",
+    "48-khz",
+    "rectangular-diaphragm",
+    "digital"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1999,
+   "max_spl_db": 124.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

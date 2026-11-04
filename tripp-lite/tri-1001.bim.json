@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/tri-1001",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "TRI-1001",
+ "name": "Tripp Lite TRI-1001",
+ "description": "64-point bantam patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Tripp Lite",
+   "type": "Bantam",
+   "portCount": 64,
+   "portPitchMm": 16.51,
+   "labelWindowHeightMm": 8.38,
+   "stripWidthMm": 430.0,
+   "datumMm": 8.26,
+   "retaining": "direct_adhesive",
+   "index": 1001
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

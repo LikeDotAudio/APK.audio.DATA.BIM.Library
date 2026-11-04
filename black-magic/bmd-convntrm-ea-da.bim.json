@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-convntrm-ea-da",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-CONVNTRM/EA/DA",
+ "name": "Black Magic BMD-CONVNTRM/EA/DA",
+ "description": "12G‑SDI distribution amplifier with 1x SDI input and 8x reclocked SDI outputs. Supports SD, HD, 3G, 6G, and 12G‑SDI video standards; part of the Teranex Mini series.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "SDI OUT 1",
+    "SDI OUT 2",
+    "SDI OUT 3",
+    "SDI OUT 4",
+    "SDI OUT 5",
+    "SDI OUT 6",
+    "SDI OUT 7",
+    "SDI OUT 8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.bhphotovideo.com/c/product/1205438-REG/blackmagic_design_convntrm_ea_da_teranex_mini_sdi_distribution.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

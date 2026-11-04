@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1219-03",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1219-03",
+ "name": "Extron 70-1219-03",
+ "description": "Extron single-space Architectural Adapter Plate with two HDMI female-to-female pass-through connectors on 10-inch pigtails; white finish.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "PIGTAIL-1",
+    "PIGTAIL-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

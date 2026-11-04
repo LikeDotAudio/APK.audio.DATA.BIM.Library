@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "visionary-solutions/duet-d-2",
+ "manufacturer": "Visionary Solutions",
+ "maker": "visionary-solutions",
+ "model": "Duet D-2",
+ "name": "Visionary Solutions Duet D-2",
+ "description": "AV over IP decoder from Visionary Solutions’ PacketAV Duet series, receiving video over Gigabit Ethernet and outputting via HDMI.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shuaiyin/syc3000",
+ "manufacturer": "ShuaiYin",
+ "maker": "shuaiyin",
+ "model": "SYC3000",
+ "name": "ShuaiYin SYC3000",
+ "description": "ShuaiYin’s SYC3000 is pictured on the company website, but no specifications are published. The mic is manufactured exclusively for one of ShuaiYin’s OEM clients — presumably CAD, as this mic is believed to be the Trion 6000.\nThe mic’s self-noise is 20dBA. The ShuaiYin SYC3000 is also known as: SYC-3000. The mic was released in 2005. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (13 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (13 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (13 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -6dB@100 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 220 Ohms (Low) Max SPL: 138 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00540/ShuaiYin/SYC3000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ShuaiYin/SYC3000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

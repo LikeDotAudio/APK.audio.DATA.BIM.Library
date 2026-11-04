@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "applied-microphone-technology/404",
+ "manufacturer": "Applied Microphone Technology",
+ "maker": "applied-microphone-technology",
+ "model": "404",
+ "name": "Applied Microphone Technology 404",
+ "description": "The AMT is a transformerless FET condenser mic in traditional pencil-mic form factor. It has a fixed cardioid pickup pattern, although the cardioid capsules can be detached from the preamplifier body.\nThe mic has no high-pass filter or pad.\nThe 22mm microphone capsule most likely houses a ~17mm diaphragm, similar to the MXL 603S/604 and other mics listed in the sidebar.\nThe AMT404 ships in pairs with mic clips in a hard-shell carrying case. Permalink: Applied Microphone Technology 404 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (14 mV/Pa; 50 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 137 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 128g (4.52oz) 137mm (5.39'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.128,
+  "depth_mm": 137,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00889/AMT/404.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AMT/404"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "condenser"
+   ],
+   "form_factor": "pencil",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 137.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neat/neatpad-se",
+ "manufacturer": "Neat",
+ "maker": "neat",
+ "model": "NEATPAD-SE",
+ "name": "Neat NEATPAD-SE",
+ "description": "Neat Pad Schedule Controller: wall/table-mounted touch panel for room scheduling and control for Zoom/Teams rooms.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

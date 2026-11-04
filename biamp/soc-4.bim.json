@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "biamp/soc-4",
+ "manufacturer": "Biamp",
+ "maker": "biamp",
+ "model": "SOC-4",
+ "name": "Biamp SOC-4",
+ "description": "Tesira 4-channel analog line output card for Biamp SERVER/IO systems. Provides four balanced line-level outputs on pluggable terminal (Euroblock) connectors.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet (Tesira I/O Cards)",
+    "url": "https://www.biamp.com/docs/default-source/data-sheets/tesira-io-cards-datasheet.pdf"
+   },
+   {
+    "type": "Installation Guide (SERVER-IO)",
+    "url": "https://www.biamp.com/docs/default-source/manuals/tesira-server-io-installation-guide.pdf"
+   }
+  ],
+  "product_page": "https://www.biamp.com/products/tesira/soc-4"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

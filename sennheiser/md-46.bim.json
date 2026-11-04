@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/md-46",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MD 46",
+ "name": "Sennheiser Electronics Corporation MD 46",
+ "description": "Built for field reporting / ENG use, the MD46 is a rugged Cardioid dynamic in a handheld form factor.\nThe mic is longer that it might appear: nearly 10 inches (250mm) total. Its all-metal body is designed for reliability in unfavorable and challenging locations.\nIt was initially developed at the request of NBC, for use at the 2000 Summer Olympics in Sydney.\nThe mic’s pickup pattern is nominally Cardioid; like most unidirectional microphones, the MD 46 becomes increasingly omnidirectional below 1kHz, and more narrowly Cardioid at high frequencies.\nThe published frequency-response graph shows a rolloff below 100Hz, and a relatively strong presence peak (+8dB) at 4–5kHz, with a secondary peak at 12kHz, followed by a steep HF rolloff above 12kHz.\nThe MD 46 ships in a padded hard-shell travel case.\nPermalink: Sennheiser Electronics Corporation MD-46 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (2 mV/Pa; 40 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 350 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 360g (12.70oz) 250mm (9.84'') 49mm (1.93'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.36,
+  "depth_mm": 250,
+  "width_mm": 49
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01137/Sennheiser/MD-46.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MD-46"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

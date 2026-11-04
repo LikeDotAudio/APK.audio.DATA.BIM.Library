@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "resi/e4310",
+ "manufacturer": "Resi",
+ "maker": "resi",
+ "model": "E4310",
+ "name": "Resi E4310",
+ "description": "Enterprise-Grade Single-Channel or Dual-Channel Encoder; 2 SDI In - 1 Channel 4K (12G) or 2 Channel HD (6G). Ingest 1-Channel of Video at 4K UHD up to 2160p60 (12G).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

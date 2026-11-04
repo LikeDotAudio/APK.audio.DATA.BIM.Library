@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/hd-conv-usb-300",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "HD-CONV-USB-300",
+ "name": "Crestron HD-CONV-USB-300",
+ "description": "USB Converter with HDMI and Analog Audio Input",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

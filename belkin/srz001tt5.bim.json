@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "belkin/srz001tt5",
+ "manufacturer": "Belkin",
+ "maker": "belkin",
+ "model": "SRZ001tt5",
+ "name": "Belkin SRZ001tt5",
+ "description": "Compact 2-outlet AC charging station for wall outlets.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC PLUG",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

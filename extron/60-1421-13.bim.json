@@ -1,0 +1,73 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1421-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1421-13",
+ "name": "Extron 60-1421-13",
+ "description": "Decorator‑style DTP transmitter for HDMI up to 230 feet (70 m) over shielded twisted pair; supports up to 4K/30 4:4:4, HDCP 2.2, and embedded bidirectional RS‑232/IR over a single DTP link. Remote power over DTP or local 12 VDC input.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 5,
+   "labels": [
+    "TX",
+    "RX",
+    "G",
+    "IR",
+    "G"
+   ]
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "DTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "+12V",
+    "GND"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/dtpthwp4k231d"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

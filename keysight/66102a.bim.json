@@ -1,0 +1,108 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/66102a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "66102A",
+ "name": "Agilent 66102A",
+ "description": "DC power module for the 66000A modular power system",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔌",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "mount": "rack",
+  "height_mm": 133.35
+ },
+ "ports": [
+  {
+   "group": "DC OUT +",
+   "terminal": "DC OUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "the rail the supply delivers",
+   "count": 1
+  },
+  {
+   "group": "DC OUT -",
+   "terminal": "DC OUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "the return leg",
+   "count": 1
+  },
+  {
+   "group": "SENSE +",
+   "terminal": "SENSE +",
+   "side": "input",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense — what the supply reads back from the load",
+   "count": 1
+  },
+  {
+   "group": "SENSE -",
+   "terminal": "SENSE -",
+   "side": "input",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense return",
+   "count": 1
+  },
+  {
+   "group": "MPS BUS",
+   "terminal": "MPS BUS",
+   "side": "connection",
+   "domain": "control",
+   "connector": "mainframe backplane",
+   "signal": "the modular power system bus the mainframe addresses it on",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "mainframe backplane",
+   "signal": "AC drawn through the mainframe",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/20240616/hp-agilent-66000a-modular-power-supply/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2024/06/image-11.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKSHZOc252Ml82cXM"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKQm5oTEFlZFpwNU0"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcElectricGenerator",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "os-bim"
+ ],
+ "note": "66000A modular power system manual, module rear terminals — declared, not measured"
+}

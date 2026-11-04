@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "zoom/zdm-1",
+ "manufacturer": "Zoom",
+ "maker": "zoom",
+ "model": "ZDM-1",
+ "name": "Zoom ZDM-1",
+ "description": "The Zoom ZDM-1 is a supercardioid dynamic broadcast microphone tuned for podcasting and vocal clarity with internal shockmounting.",
+ "category": "Microphones",
+ "class": "Large-Diaphragm Dynamic Podcast Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.4,
+  "depth_mm": 150,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Zoom/ZDM-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "supercardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cyanview/cy-ci0",
+ "manufacturer": "Cyanview",
+ "maker": "cyanview",
+ "model": "CY-CI0",
+ "name": "Cyanview CY-CI0",
+ "description": "Camera Control Interface for IP-based remote control and shading of broadcast cameras. Typically deployed near cameras to bridge camera-control protocols to a Cyanview RCP/ecosystem over Ethernet (PoE).",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET (PoE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

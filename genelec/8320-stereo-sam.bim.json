@@ -1,0 +1,116 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8320-stereo-sam",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8320 Stereo SAM",
+ "name": "Genelec 8320 Stereo SAM",
+ "description": "Stereo package including two Genelec 8320A SAM compact active studio monitors and the GLM 2.0 User Kit with Volume Control.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONTROL NETWORK",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "A-NET-1",
+    "A-NET-2",
+    "B-NET-1",
+    "B-NET-2"
+   ]
+  },
+  {
+   "group": "CONTROL NETWORK",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "GLM-NET-1",
+    "GLM-NET-2"
+   ]
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MIC IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "VOLUME CONTROL",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "ANALOG INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "A-ANALOG-IN",
+    "B-ANALOG-IN"
+   ]
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "A-AC-IN",
+    "B-AC-IN"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "8320A/8330A Operating Manual",
+    "url": "https://www.genelec.com/documents/8320a_8330a_operating_manual.pdf"
+   },
+   {
+    "type": "8320A Data Sheet",
+    "url": "https://www.genelec.com/documents/8320a_datasheet.pdf"
+   },
+   {
+    "type": "GLM 2.0 User Guide",
+    "url": "https://www.genelec.com/documents/glm_2_0_user_guide.pdf"
+   },
+   {
+    "type": "GLM Product Page",
+    "url": "https://www.genelec.com/glm"
+   },
+   {
+    "type": "8320A Product Page",
+    "url": "https://www.genelec.com/8320a"
+   }
+  ],
+  "product_page": "https://www.genelec.com/8320a"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

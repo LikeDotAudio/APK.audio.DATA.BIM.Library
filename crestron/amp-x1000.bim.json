@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/amp-x1000",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "AMP-X1000",
+ "name": "Crestron AMP-X1000",
+ "description": "X-Series power amplifier, 1000 W. Specific connector layout and I/O not verified.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Family Page (X-Series Amplifiers)",
+    "url": "https://www.crestron.com/Products/Audio/Amplifiers/X-Series-Amplifiers"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evs-broadcast-equipment/ccp-8002-c",
+ "manufacturer": "EVS Broadcast Equipment",
+ "maker": "evs-broadcast-equipment",
+ "model": "CCP-8002-C",
+ "name": "EVS Broadcast Equipment CCP-8002-C",
+ "description": "CCP-8002C+PSU EL; CRBM Control Panel 2RU 80 LCD buttons",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

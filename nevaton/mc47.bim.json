@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nevaton/mc47",
+ "manufacturer": "Nevaton",
+ "maker": "nevaton",
+ "model": "MC47",
+ "name": "Nevaton MC47",
+ "description": "The MC47 is a FET condenser microphone with two large-diaphragm capsules shockmounted on a unique parallel-swivel device that allows the capsules to be offset from 0° to ±45°.\nTh swivel control is marked with four numbered positions, with intermediate steps in between. There are no detents; operation from one extreme to the other is smooth.\nThe “1” position points both capsules directly forward (0°). The “2” position rotates one capsule clockwise 15° and the other counter-clockwise 15°, creating a 30° spread. Position “3” creates a 60° spread. Position “4” creates a 90° spread (with the two capsules pointing ±45° from the LED marking the front-center of the microphone).\nAt 90°, the two capsules produce an XY stereo pickup pattern.\nThe mic has a 5-pin XLRM jack and is supplied with a Y-cable so that the signal from each capsule can be recorded separately.\nThe mic has an innovative “mono mode” that sums the outputs of both capsules. This allows the creation of an infinite variety of cardioid pickup patterns, from 0° to 90°\nMono mode effectively doubles the mic’s sensitivity (to 20 mV/Pa) without affecting the noise level. The switch for this is labeled “mV/Pa,” with the two available options marked “10” and “20.”\nThe mic therefore has two cardioid pickup options: either single capsule (at 10mV/Pa) or the sum of both, at 0° (20mV/Pa).\nBoth capsules have 25mm diaphragms made of 3-micron polyethylene-terephtalate film (aka Mylar).\nThe amplifier circuits are class-A transformerless, like most of Nevaton’s microphones.\nThe mic ships in a padded hardwood box with an “isolation” mic clip and an individual frequency-response plot.\nAll Nevaton microphones are manufactured in St. Petersburg, Russia. The Nevaton MC47 is also known as: MK47. The mic was released in 1987. Specifications Frequency Response - Cardioid Click Graph to Compare! Frequency Response - X/Y Stereo Click Graph to Compare! Frequency Response - Wide Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) X/Y Stereo\n                                             (10 mV/Pa; 20 - 20,000 Hz) Wide Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 3 microns 50 Ohms (Low) Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 249mm (9.80'') n/a 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 249
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00836/Nevaton/MC47.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nevaton/MC47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid",
+    "X/Y Stereo",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "stereo",
+    "transformerless",
+    "condenser",
+    "dual-capsule",
+    "xy-stereo"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 1987,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

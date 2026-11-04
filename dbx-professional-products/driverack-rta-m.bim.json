@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dbx-professional-products/driverack-rta-m",
+ "manufacturer": "DBX Professional Products",
+ "maker": "dbx-professional-products",
+ "model": "DriveRack RTA-M",
+ "name": "dbx Professional Products DriveRack RTA-M",
+ "description": "Omnidirectional real-time analyzer measurement microphone for PA system tuning.",
+ "category": "Microphones",
+ "class": "Real-Time Acoustic Measurement Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://dbxpro.com/DriveRack-RTA-M"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "omnidirectional"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2004,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

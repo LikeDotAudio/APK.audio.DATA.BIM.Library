@@ -1,0 +1,83 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/cinstudmft-uhd-mrg2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CINSTUDMFT/UHD/MRG2",
+ "name": "Black Magic CINSTUDMFT/UHD/MRG2",
+ "description": "Ultra-compact live production camera with MFT lens mount, 4K UHD support, 12G-SDI program return and output, and HDMI output for integration with ATEM switchers and other live workflows.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "MIC",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/microstudiocamera4k"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.blackmagicdesign.com/products/microstudiocamera4k/techspecs"
+   },
+   {
+    "type": "Support",
+    "url": "https://www.blackmagicdesign.com/support"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/microstudiocamera4k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

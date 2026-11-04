@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at3525",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT3525",
+ "name": "Audio-Technica AT3525",
+ "description": "The AT3525 was an early back-electret condenser microphone, released around 1998.\nThe mic had a relatively flat frequency response, and high max SPL of 156dB with the onboard -10dB pad enabled. A second switch on the mic body enabled a high-pass filter (-12dB/octave @ 80Hz).\nThe mic shipped with an isolation yoke-mount and a storage pouch.\nPermalink: Audio-Technica AT3525 The mic was released in 1998. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (3.9 mV/Pa; 30 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: =12dB/Oct @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 100 Ohms (Low) Max SPL: 156 dB Weight Length Max Diameter Interface(s) 231g (8.15oz) 119mm (4.69'') 48mm (1.89'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.231,
+  "depth_mm": 119,
+  "width_mm": 48
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01405/Audio-Technica/AT3525.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT3525"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "condenser",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1998,
+   "max_spl_db": 156.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

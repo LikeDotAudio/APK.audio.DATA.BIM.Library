@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crown/dci4-1250n",
+ "manufacturer": "Crown",
+ "maker": "crown",
+ "model": "DCI4-1250N",
+ "part_number": "DCI4-1250N",
+ "name": "Crown DCi 4|1250N DriveCore Network Amplifier",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "depth_mm": 359,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "power": {
+  "watts": 850,
+  "btu_hr": 2900
+ },
+ "ports": [
+  {
+   "group": "Analog In 1-4",
+   "side": "input",
+   "connector": "Phoenix / Euroblock",
+   "signal": "Analog Audio",
+   "count": 4,
+   "domain": "audio"
+  },
+  {
+   "group": "Speaker Outputs 1-4 (Hi-Z/Low-Z)",
+   "side": "output",
+   "connector": "Terminal-Strip",
+   "signal": "Amplified Audio",
+   "count": 4,
+   "domain": "audio"
+  },
+  {
+   "group": "BLU Link Audio In/Out",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Digital Audio",
+   "count": 2,
+   "domain": "network"
+  },
+  {
+   "group": "HiQnet Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Network",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Mains AC Power (20A)",
+   "side": "input",
+   "connector": "IEC-C20",
+   "signal": "AC Power",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "device-editor"
+ ]
+}

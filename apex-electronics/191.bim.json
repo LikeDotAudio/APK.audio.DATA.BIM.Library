@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/191",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "191",
+ "name": "Apex Electronics 191",
+ "description": "The Apex 191 is a small-diaphragm electret pencil condenser with cardioid polar pattern.\nIt is essentially the same mic as the Apex 190, but includes an internal battery compartment (for a single 1.5V AA/UM3 battery), enabling the 191 to be used where phantom power is not available.\nAn On/Off switch on the mic body saves battery life when not in use.\nThe mic’s stated sensitivity, 0.56 mV/Pa, is remarkably low. In fact it is lower than the Shure SM7B dynamic, which is somewhat famous for its low sensitivity. If the 0.56mV/Pa figure is correct, it means the Apex 190/191 are only suited to relatively loud sources.\nThese mics’ self-noise figure is probably in excess of 22dBA.\nThe 191 ships with a mic clip, foam windscreen and soft carry bag. Permalink: Apex Electronics 191 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (0.56 mV/Pa; 70 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 250 Ohms (Low) Max SPL: 135 dB Weight Length Max Diameter Interface(s) 98g (3.46oz) 182mm (7.17'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (1 x 1.5V AA) Phantom voltage: 9 - 52v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.098,
+  "depth_mm": 182,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01548/Apex-Electronics/191.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/191"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "end-address",
+    "condenser",
+    "battery-power",
+    "small-diaphragm",
+    "aa"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

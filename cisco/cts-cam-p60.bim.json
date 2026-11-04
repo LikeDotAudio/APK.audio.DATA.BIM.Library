@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/cts-cam-p60",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "CTS-CAM-P60=",
+ "name": "Cisco CTS-CAM-P60=",
+ "description": "Cisco TelePresence Precision 60 pan-tilt-zoom camera (1080p60) for conferencing endpoints. Provides HDMI video output, VISCA control, and 12V DC power input.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VISCA IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "MDIN8S",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "VISCA OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "MDIN8S",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN 12V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/telepresence-precision-60/datasheet-c78-738506.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/telepresence-precision-60/index.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/telepresence-precision-60/index.html"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

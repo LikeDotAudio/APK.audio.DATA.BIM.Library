@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb3-2",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB3-2",
+ "name": "Nemal PANEL-BB3-2",
+ "description": "1RU rack panel with 16 x XLRF (female XLR) connectors.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "XLRF",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "XLRF-1",
+    "XLRF-2",
+    "XLRF-3",
+    "XLRF-4",
+    "XLRF-5",
+    "XLRF-6",
+    "XLRF-7",
+    "XLRF-8",
+    "XLRF-9",
+    "XLRF-10",
+    "XLRF-11",
+    "XLRF-12",
+    "XLRF-13",
+    "XLRF-14",
+    "XLRF-15",
+    "XLRF-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

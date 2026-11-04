@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nti/600-000-200",
+ "manufacturer": "NTI",
+ "maker": "nti",
+ "model": "600 000 200",
+ "name": "NTI 600 000 200",
+ "description": "Handheld digital audio analyzer for professional digital audio interfaces. Measures and displays AES/EBU and S/PDIF parameters including sample rate, validity/status bits, channel data and signal integrity.",
+ "category": "Test & Measurement",
+ "class": "Instrument",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AES/EBU",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "S/PDIF COAX",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "SPDIF",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "S/PDIF OPTICAL",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "TOSLINK",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

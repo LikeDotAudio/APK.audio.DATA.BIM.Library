@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "voltserver/rx554",
+ "manufacturer": "VoltServer",
+ "maker": "voltserver",
+ "model": "RX554",
+ "name": "VoltServer RX554",
+ "description": "Up to 2000W Bridge Mode Receiver. Receives 1–4 conductor pairs from TX550 Line Cards and powers up to two connected devices (maximum 2000W aggregate).",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DE INPUT (FROM TX550 LINE CARDS)",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "PAIR-1",
+    "PAIR-2",
+    "PAIR-3",
+    "PAIR-4"
+   ]
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/cx-111",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "CX-111",
+ "name": "Audix CX-111",
+ "description": "The CX-111 was one of Audix’ first large-diaphragm condenser mics, released in 1998. It is a large diaphragm mic with a transformer-coupled output circuit, switchable pad and filter.\nIt is similar to the CX-101, which had the same capsule (according to Audix) and presumably a similar circuit, without the two switches.\nThe capsule in both mics was a single-sided K67 type with a 33mm outside diameter.\nThe CX-111, unlike the CX-101 or CX-112, had a distinctive perforated grille rather than the more traditional metal mesh. Alhough this probably affected the high-frequency response of the mic, the published frequency graphs for the CX-111 and CX-101 were identical.\nThe CX-111 circuit bears many similarities to other transformer-coupled mics of the day, including the MXL 2001 and ADK A-51.\nIt appears to use the same 2-stage transistor circuit, presumably with negative feedback to apply corrective EQ to the K67 capsule. This would give the mic a more neutral high-frequency response, unlike many of the low-cost transformerless mics that have been made since.\nCX-111 PCB photos: Nick Cara\nPermalink: Audix CX-111 The mic was released in 1998. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (16.5 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 33mm 200 Ohms (Low) Max SPL: 145 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 482g (17.00oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.482
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01626/Audix/CX-111.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/CX-111"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformer-coupled",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1998,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

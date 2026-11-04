@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fs/178074",
+ "manufacturer": "FS",
+ "maker": "fs",
+ "model": "178074",
+ "name": "FS 178074",
+ "description": "Cisco CVR-QSFP28-SFP25G compatible QSFP28 100G to SFP28 25G adapter converter module with DDMI. Enables insertion of an SFP28 25G transceiver into a QSFP28 100G host port.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QSFP28 100G PLUG",
+   "block": "Networking-Media",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP28 25G RECEPTACLE",
+   "block": "Networking-Media",
+   "side": "output",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.fs.com/products/178074.html"
+   },
+   {
+    "type": "Data Sheet (Cisco CVR-QSFP28-SFP25G)",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-740658.html"
+   }
+  ],
+  "product_page": "https://www.fs.com/products/178074.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

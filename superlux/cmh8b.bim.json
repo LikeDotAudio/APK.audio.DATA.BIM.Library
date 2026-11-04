@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/cmh8b",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "CMH8B",
+ "name": "Superlux CMH8B",
+ "description": "The CMH8B is a large-diaphragm FET condenser with a fixed Cardioid polar pattern.\nThe mic uses a single 1-inch (large diaphragm) capsule with 3 micron diaphragm material. The circuitry is a transformer-coupled FET design.\nTwo switches on the front of the mic independently enable a high-pass filter (200Hz) and a -10dB pad. These switches distinguish the CMH8B from the CMH8A, which is otherwise identical.\nA dual-layer mesh protects the capsule. The aluminum body has a “champagne silver” finish.\nThe mic ships with HM8 hardmount and A3 plastic hardcase. Permalink: Superlux CMH8B Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (20 mV/Pa; 30 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: HPF @ 200 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 142 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 550g (19.40oz) 193mm (7.60'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.55,
+  "depth_mm": 193,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01513/Superlux/CMH8B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/CMH8B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

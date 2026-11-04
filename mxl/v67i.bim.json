@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/v67i",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "V67i",
+ "name": "MXL V67i",
+ "description": "The V67i is a unique FET condenser mic, in that its dual-diaphragm capsule is tuned for two different voicings, “warm” and “bright.” The front diaphragm uses 6-micron Mylar, and the rear uses 8-micron Mylar. A switch beneath the gold headbasket allows selection of the front or rear.\nBeneath the capsule, the microphone circuitry is the same as in the V67G (also a cardioid FET condenser): it is a 2-stage FET circuit, with the first stage more or less a copy of the Neumann U87, and the second stage an emitter follower, with a low-ratio output transformer.\nThe mic’s published frequency response chart shows a significant difference in response between the two sides of the capsule. However, in our own testing we found the mic’s actual performance to differ significantly from the published graphs. (Disclaimer: our test chamber is not anechoic, but does deliver repeatable results that are useful for comparing responses from the same test session, such as pictured at right.)\nWhat we saw in our sample mic (purchased via retail channels) is that the “warm” side peaks at +5.5dB @ 12kHz, while the “bright” side peaks at +6dB @ 10kHz. The latter might be perceived as brighter because it rolls off the highs sharply above 12kHz, whereas the “warm” side has a more gradual rolloff.\nA red LED behind the grille indicates which capsule is in use. Permalink: MXL V67I Specifications Frequency Response - Cardioid (“Warm”) Click Graph to Compare! Frequency Response - Cardioid (“Bright”) Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (15 mV/Pa; 30 - 20,000 Hz) Cardioid\n                                             (15 mV/Pa; 30 - 20,000 Hz) Pad: -6dB (Via Switch) Filter: HPF @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 140 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 590g (20.81oz) 184mm (7.24'') 47mm (1.85'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.59,
+  "depth_mm": 184,
+  "width_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00417/MXL/V67I.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/V67I"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "transformer-coupled",
+    "condenser",
+    "hpf",
+    "dual-voice"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

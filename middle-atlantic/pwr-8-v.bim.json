@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pwr-8-v",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PWR-8-V",
+ "name": "Middle Atlantic PWR-8-V",
+ "description": "15A vertical 8-outlet power distribution strip with NEMA 5-15R receptacles and attached NEMA 5-15P line cord for 120VAC racks.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-15R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6",
+    "OUTLET-7",
+    "OUTLET-8"
+   ]
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.bhphotovideo.com/images/images2500x2500/Middle_Atlantic_PWR_8_V_PWR_8_V_8_Outlet_Power_358293.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.bhphotovideo.com/images/images2500x2500/Middle_Atlantic_PWR_8_V_PWR_8_V_8_Outlet_Power_358293.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Specification Sheet",
+    "url": "https://www.middleatlantic.com/media/assets/documents/specification-sheets/pwr_ss.pdf"
+   }
+  ],
+  "product_page": "https://www.fullcompass.com/prod/261815-middle-atlantic-pwr-8-v-8-outlet-15a-vertical-outlet-strip"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

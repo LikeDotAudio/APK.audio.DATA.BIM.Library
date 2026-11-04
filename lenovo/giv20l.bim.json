@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lenovo/giv20l",
+ "manufacturer": "Lenovo",
+ "maker": "lenovo",
+ "model": "GIV20L",
+ "name": "Lenovo GIV20L",
+ "description": "Tabletop microphone pod accessory for Google Meet Series One room kits by Lenovo. Daisy-chainable mic array pod that connects to Series One audio system via RJ45 cabling.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC POD IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "MIC POD OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

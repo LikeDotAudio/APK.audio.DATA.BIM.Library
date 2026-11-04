@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sns/evo16b192tb-2x10c",
+ "manufacturer": "SNS",
+ "maker": "sns",
+ "model": "EVO16B192TB-2X10C",
+ "name": "SNS EVO16B192TB-2X10C",
+ "description": "3U (16 Bay) storage server with 16 x 12TB HDDs (192TB raw capacity), on-board dual 10GBase-T Ethernet ports, spare drive included, 2-year hardware warranty, lifetime basic support.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10GBase-T",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "10G-1",
+    "10G-2"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.studionetworksolutions.com/evo/"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

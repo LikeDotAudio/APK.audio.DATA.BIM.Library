@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rca/bk-11a",
+ "manufacturer": "RCA",
+ "maker": "rca",
+ "model": "BK-11A",
+ "name": "RCA BK-11A Velocity Ribbon Microphone",
+ "description": "Introduced in the late 1950s as a compact successor to the 44-BX, the BK-11A offered identical broadcast-grade velocity performance in a smaller footprint.",
+ "category": "Microphones",
+ "class": "Bidirectional Broadcast Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.2,
+  "depth_mm": 200,
+  "width_mm": 120
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "XLR pigtail",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/RCA/BK-11A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "ribbon",
+    "vintage",
+    "figure-8",
+    "broadcast",
+    "studio",
+    "rca"
+   ],
+   "form_factor": "Yoke Mount Studio",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1958,
+   "impedance_ohm": 250,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

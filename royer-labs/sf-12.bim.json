@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "royer-labs/sf-12",
+ "manufacturer": "Royer Labs",
+ "maker": "royer-labs",
+ "model": "SF-12",
+ "name": "Royer Labs SF-12",
+ "description": "The SF-12 contains two complete ribbon capsules, each aimed ±45° from center in a Blumlein configuration. The mic includes an adapter cable that provides two standard XLRM connections.\nEach ribbon is 1.8 microns thick. Transient response is described as “superb.” The frequency response is flat from 40Hz–15,000 Hz.\nThe SF-12 was originally designed in 1987 by Bob Speiden, and owes its heritage to a stereo ribbon created by Bang & Olufsen. A press release from Royer Labs in 1999 explains the backstory:\nThe Royer Labs SF-12 is also known as: SF12, speiden SF-12. The mic was released in 1999. Specifications Frequency Response - Blumlein Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (2.5 mV/Pa; 30 - 15,000 Hz) Blumlein\n                                             (2.5 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise Length: 31.7mm Width: 1.58mm Gauge: 1.8 microns 300 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) 369g (13.02oz) 206mm (8.11'') 25mm (0.98'') 3-pin XLR male (2) Power Specifications",
+ "category": "Microphones",
+ "class": "Multi-Pattern Ribbon Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.369,
+  "depth_mm": 206,
+  "width_mm": 25
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00453/Royer-Labs/SF-12.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Royer-Labs/SF-12"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional",
+    "Blumlein"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "stereo",
+    "transformer-coupled",
+    "passive-ribbon",
+    "blumlein",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 1999,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nevaton/mc52-ms",
+ "manufacturer": "Nevaton",
+ "maker": "nevaton",
+ "model": "MC52-MS",
+ "name": "Nevaton MC52-MS",
+ "description": "The MC52 is a mid-side stereo microphone. It has extremely low-noise transformerless circuitry, and two large-diaphragm true condenser capsules.\nOne of the two capsules has a fixed Figure-8 pattern. The other has a fixed Omni pattern, although the mic can be ordered with Cardioid rather than Omni. The two capsules are mounted at a fixed 90° to each other. The Cardioid (or Omni) faces front; the fig-8 faces side-to-side.\nThe capsules are a large-diaphragm center-terminated design, with an outside diameter of 33mm. They are shockmounted within the MC52 headbasket.\nThe MC52 includes a breakout cable, allowing the signals from the two capsules to be recorded to separate tracks.\nThe mic has no internal MS decoder; the user would have to set up a mixing matrix in the DAW or console in order to convert the two mono signals to a left/right stereo mix.\nThe mic was announced at Winter NAMM, January 2013. The Nevaton MC52-MS is also known as: MC52-MS. The mic was released in 2013. Specifications Pickup Patterns Pads & Filters CHART Mid-Side Stereo\n                                             (20 mV/Pa; 20 - 25,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 33mm 50 Ohms (Low) Max SPL: 135 dB Self-noise: 4.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 237mm (9.33'') n/a 3-pin XLR male (2) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Mid-Side Stereo Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 237
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 2
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01564/Nevaton/MC52.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nevaton/MC52"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Mid-Side Stereo"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "stereo",
+    "transformerless",
+    "dual-capsule",
+    "mid-side"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "release_year": 2013,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

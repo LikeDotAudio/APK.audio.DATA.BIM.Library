@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-d1",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-D1",
+ "name": "Nemal PANEL-D1",
+ "description": "12 x 12 inch I/O panel with 6 x RJ45 and 4 x MTP-12 (MPO-12) fiber connectors.",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 304.8,
+  "height_mm": 304.8
+ },
+ "ports": [
+  {
+   "group": "RJ45",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 6,
+   "labels": [
+    "RJ45-1",
+    "RJ45-2",
+    "RJ45-3",
+    "RJ45-4",
+    "RJ45-5",
+    "RJ45-6"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "MTP-12",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "MP12S",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "MTP12-1",
+    "MTP12-2",
+    "MTP12-3",
+    "MTP12-4"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/vsheg42-120300-7",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "VSHEG42-120300-7",
+ "name": "Evertz VSHEG42-120300-7",
+ "description": "AC to 12VDC power adapter rated 12V, 3.3A, 42W. External PSU for Evertz broadcast equipment.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "12VDC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

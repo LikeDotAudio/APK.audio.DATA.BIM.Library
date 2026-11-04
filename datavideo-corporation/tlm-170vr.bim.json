@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "datavideo-corporation/tlm-170vr",
+ "manufacturer": "Datavideo Corporation",
+ "maker": "datavideo-corporation",
+ "model": "TLM-170VR",
+ "name": "Datavideo Corporation TLM-170VR",
+ "description": "17\" ScopeView production monitor with 3G-SDI and HDMI inputs. It has built-in vectorscope and waveform monitor. (7U Rack Mount with adjustable vertical tilt)",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 7,
+  "mount": "rack",
+  "height_mm": 311.15
+ },
+ "ports": [
+  {
+   "group": "3G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.datavideo.com/product/TLM-170VR"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

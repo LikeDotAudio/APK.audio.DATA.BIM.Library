@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9121",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9121",
+ "name": "Cobalt Digital 9121",
+ "description": "openGear 3G/HD/SD-SDI redundancy switch and changeover card. Provides automatic or manual 2x1 input changeover to a reclocked SDI output; DVB-ASI compatible. Controlled via DashBoard within an openGear frame.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT A",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "INPUT B",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

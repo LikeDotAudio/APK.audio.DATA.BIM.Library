@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/c-747-c-747-v11",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "C 747 (C 747 V11)",
+ "name": "AKG Acoustics C 747 (C 747 V11)",
+ "description": "The AKG C 747 is a miniature (5.4-inch) hypercardioid shotgun microphone with an electret condenser element.\nThe mic is remarkably small — just 9mm in diameter, less than half the diameter of its own XLR jack. Although it uses an interference tube and is billed in some contexts as a “shotgun” microphone, its nominal hypercardioid pattern provides only 5-10dB of rear rejection at most frequencies. Attenuation at ±90° is approximately 8dB, not significantly better than most Cardioid mics (which attenuate 6dB at 90°).\nThe mic’s self-noise rating is 21dB, with a max SPL of 133dB.\nA switch on the mic body provides a high-pass filter (-12dB/octave @ 150Hz).\nAs of 2017, the C747 has undergone some small changes and goes by the name C747 V11 .\nIt includes the H 47 isolation mount, the W 70 windscreen, the MSH 70 “Short gooseneck,” SA 47 stand adapter, SA 80 clamp, and SHZ screw link. The AKG Acoustics C 747 (C 747 V11) is also known as: C 747, C747, C747 V11, C 747 V11, C747V11. Specifications Pickup Patterns Pads & Filters CHART Hypercardioid\n                                             (8.5 mV/Pa; 30 - 18,000 Hz) Filter: HPF: -12 dB/oct @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 400 Ohms (Low) Max SPL: 133 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 25g (0.88oz) 137mm (5.39'') 9mm (0.35'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9 to 52 V phantom power tv",
+ "category": "Microphones",
+ "class": "Hypercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.025,
+  "depth_mm": 137,
+  "width_mm": 9
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00315/AKG-Acoustics/C-747.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/C-747"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "hpf",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 133.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

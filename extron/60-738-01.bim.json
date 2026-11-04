@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-738-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-738-01",
+ "name": "Extron 60-738-01",
+ "description": "Passive Audio Summing Adapter with stereo 3.5 mm mini plug input and unbalanced mono output. Sums L+R to mono for connection to unbalanced inputs (captive screw).",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "STEREO MINI PLUG INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "UNBALANCED OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/asa111"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/asa111"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

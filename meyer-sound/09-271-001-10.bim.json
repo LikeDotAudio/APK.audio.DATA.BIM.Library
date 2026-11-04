@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-271-001-10",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.271.001.10",
+ "name": "Meyer Sound 09.271.001.10",
+ "description": "Self-powered low-frequency control element (subwoofer), US standard variant (STD, 3P, NO RIG, PM38MM).",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RMS NETWORK IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RMS NETWORK OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON 20 A (in)",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC LOOP OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (out)",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://meyersound.com/product/750-lfc/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/750-lfc/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

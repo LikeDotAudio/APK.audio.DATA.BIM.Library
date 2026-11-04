@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "oktava/mk-319",
+ "manufacturer": "Oktava",
+ "maker": "oktava",
+ "model": "MK-319",
+ "name": "Oktava MK-319",
+ "description": "The MK-319 is a fixed cardioid-pattern, large-diaphragm condenser microphone. The capsule assembly is the same as the MK-219; the primary differences between the models are:\nThe diaphragm is gold sputtered teflon, mounted to a center-terminated capsule design. The rear diaphragm is not sputtered. Both sides of the capsule are covered by a resonator disk — a passive acoustic equalizer device that contours the capsule’s frequency response.\nThe mic exhibits a presence rise intended to give warmth and clarity to the human voice.\nScott Dorsey’s June, 2005 article on modding the MK-219 and MK-319, published originally in Recording Magazine, has recently been republished online. See the link in the sidebar.\nThe article describes the following modifications:\nPrior to the Recording Magazine article, the HomeRecording forum was host to an extensive exchange about modding the MK-319, with information on the HF resonance discs, damping body ring, replacing components, and so on. The Oktava MK-319 is also known as: 319, MK319. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (11 mV/Pa; 40 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF, 20-500Hz cut (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm Capsule diameter: 34.5mm 200 Ohms (Low) Max SPL: 122 dB Weight Length Max Diameter Interface(s) 490g (17.28oz) 205mm (8.07'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.49,
+  "depth_mm": 205,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00449/Oktava/MK-319.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Oktava/MK-319"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 122.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

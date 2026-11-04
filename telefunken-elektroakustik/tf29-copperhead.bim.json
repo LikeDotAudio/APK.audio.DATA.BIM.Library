@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telefunken-elektroakustik/tf29-copperhead",
+ "manufacturer": "Telefunken Elektroakustik",
+ "maker": "telefunken-elektroakustik",
+ "model": "TF29 Copperhead",
+ "name": "Telefunken Elektroakustik TF29 Copperhead",
+ "description": "Workhorse tube condenser microphone delivering warm midrange and balanced response.",
+ "category": "Microphones",
+ "class": "Large Diaphragm Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://telefunken-elektro.com/TF29-Copperhead"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2019,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

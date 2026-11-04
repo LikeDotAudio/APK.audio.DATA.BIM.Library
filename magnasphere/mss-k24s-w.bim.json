@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "magnasphere/mss-k24s-w",
+ "manufacturer": "Magnasphere",
+ "maker": "magnasphere",
+ "model": "MSS-K24S-W",
+ "name": "Magnasphere MSS-K24S-W",
+ "description": "Surface-mount Magnasphere contact sensor, closed loop, with 12-inch jacketed leads, white housing.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CLOSED LOOP",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "LEAD-1",
+    "LEAD-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

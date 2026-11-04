@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1699-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1699-12",
+ "name": "Extron 60-1699-12",
+ "description": "Four Input 4K/60 seamless switcher with DTP2 input (Extron part number 60-1699-12).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3"
+   ]
+  },
+  {
+   "group": "DTP2 IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/in1804di"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

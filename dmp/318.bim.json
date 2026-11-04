@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dmp/318",
+ "manufacturer": "DMP",
+ "maker": "dmp",
+ "model": "318",
+ "name": "DMP 318",
+ "description": "Dual battery harness for DMP panels with standard push-on battery leads. Splits a single red/black battery lead pair to connect two 12V standby batteries in parallel.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "STD BATTERY LEADS",
+   "block": "Power",
+   "side": "input",
+   "connector": "SPADE",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "STD-RED",
+    "STD-BLK"
+   ]
+  },
+  {
+   "group": "BATTERY CONNECTIONS",
+   "block": "Power",
+   "side": "output",
+   "connector": "SPADE",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "BAT-A-RED",
+    "BAT-A-BLK",
+    "BAT-B-RED",
+    "BAT-B-BLK"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

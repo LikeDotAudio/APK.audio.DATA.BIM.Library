@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/933-1551-01",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "933-1551-01",
+ "name": "Planar 933-1551-01",
+ "description": "Direct-view LED video wall cabinet chassis for the Planar TVF Series, including an integrated 1Gb Ethernet LED receiver card and dual power supplies for redundancy.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Card",
+   "card": "1Gb Receive Card",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA OUT",
+   "block": "Card",
+   "card": "1Gb Receive Card",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PSU A",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "PSU B",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

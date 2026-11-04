@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1271-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1271-12",
+ "name": "Extron 60-1271-12",
+ "description": "HDMI twisted pair transmitter for Extron DTP systems; extends HDMI with embedded audio and bidirectional RS‑232/IR control over a single CATx cable up to 230 feet (70 m) at 4K.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 5-pin",
+   "domain": "control",
+   "count": 1,
+   "labels": [
+    "TX",
+    "RX",
+    "GND",
+    "IR IN",
+    "IR OUT"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtphdmi4k230tx"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/datasheets/dtphdmi4k230tx_ds.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtphdmi4k230tx"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

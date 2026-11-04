@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at8033",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT8033",
+ "name": "Audio-Technica AT8033",
+ "description": "The AT8033 is a small-diaphragm electret condenser microphone with a cardioid polar pattern. Audio-Technica lists the intent of this mic as “general audio acquisition”, usable on sources ranging from spoken interviews to acoustic instruments and drum overheads.\nThis mic contains a switchable highpass filter with a significant 18dB per octave roll-off at 80Hz.\nIt can be powered via phantom (11-52V DC) or by utilizing a standard 1.5V AA battery in the body of the mic. The microphone’s sensitivity drops slightly when powered by an internal battery.\nThe AT8033 ships with an AT8405a clip, AT8136 windscreen, battery and soft pouch. Permalink: Audio-Technica AT8033 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (6.3 mV/Pa; 30-20,000 Hz) Filter: HPF: -18dB/Oct @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 250 Ohms (Low) Max SPL: 137 dB Weight Length Max Diameter Interface(s) 159g (5.61oz) 194mm (7.64'') 26mm (1.02'') 3-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (AA) Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.159,
+  "depth_mm": 194,
+  "width_mm": 26
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01862/Audio-Technica/AT8033.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT8033"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "end-address",
+    "condenser",
+    "battery-power"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 137.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

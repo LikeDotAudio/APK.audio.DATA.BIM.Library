@@ -1,0 +1,71 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convcmic-sh12g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVCMIC/SH12G",
+ "name": "Black Magic CONVCMIC/SH12G",
+ "description": "Compact 12G-SDI to HDMI converter with 12G-SDI input and loop out, HDMI 2.0 output, USB-C for power/configuration, supports SD/HD/2K/4K up to 2160p60 and HDR LUTs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "5V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Tech Specs (CONVCMIC/SH12G)",
+    "url": "https://www.blackmagicdesign.com/products/microconverter/techspecs/W-CONVCMIC/SH12G"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/microconverter"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1608095-REG/blackmagic_design_convc_sh12g_micro_converter_sdi_to.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

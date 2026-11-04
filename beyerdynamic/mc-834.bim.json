@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "beyerdynamic/mc-834",
+ "manufacturer": "Beyerdynamic",
+ "maker": "beyerdynamic",
+ "model": "MC 834",
+ "name": "beyerdynamic MC 834",
+ "description": "The MC 834 is a general-purpose studio condenser microphone, suitable for instrument or vocal recording.\nIt has a fixed cardioid pickup pattern.\nOnboard switches provide a 3-way pad (-10dB, -20dB, 0dB) and a 3-way high-pass filter (flat, -6dB @ 80Hz or 160Hz).\nThe mic requires phantom power, but can operate at as low as 11V (presumably with some loss of sensitivity and SPL capability).\nThe MC834 ships with an elastic suspension mount (p/n EA 37). The beyerdynamic MC 834 is also known as: MC834. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 40 - 18,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF: -6dB/octave @ 80Hz (Via Switch) Filter: HPF: -6dB/octave @ 160Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 180 Ohms (Low) Max SPL: 150 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 290g (10.23oz) 165mm (6.50'') 37mm (1.46'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.29,
+  "depth_mm": 165,
+  "width_mm": 37
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00790/beyerdynamic/MC-834.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/beyerdynamic/MC-834"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "externally-biased",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 150.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

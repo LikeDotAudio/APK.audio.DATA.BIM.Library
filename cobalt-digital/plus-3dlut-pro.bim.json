@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/plus-3dlut-pro",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "+3DLUT-PRO",
+ "name": "Cobalt Digital +3DLUT-PRO",
+ "description": "OpenGear 3D-LUT color space conversion processor for SDI video workflows, enabling SDR/HDR transforms via user-loadable 3D LUTs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

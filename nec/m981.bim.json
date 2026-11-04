@@ -1,0 +1,124 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nec/m981",
+ "manufacturer": "NEC",
+ "maker": "nec",
+ "model": "M981",
+ "name": "NEC M981",
+ "description": "98-inch 4K UHD (3840 x 2160) public display monitor, 24/7 operation, high haze anti-reflective panel, 500 cd/m², landscape/portrait capable, metal chassis.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232C",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "IR IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "3.5 mm TS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "HDMI 1",
+    "HDMI 2",
+    "HDMI 3"
+   ]
+  },
+  {
+   "group": "DisplayPort IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DisplayPort OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DVI-D",
+   "block": "Video",
+   "side": "input",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.sharpnecdisplays.us/products/details/M981"
+   }
+  ],
+  "product_page": "https://www.sharpnecdisplays.us/products/details/M981"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

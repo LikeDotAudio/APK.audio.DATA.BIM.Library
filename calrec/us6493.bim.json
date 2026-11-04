@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "calrec/us6493",
+ "manufacturer": "Calrec",
+ "maker": "calrec",
+ "model": "US6493",
+ "name": "Calrec US6493",
+ "description": "Audio-over-IP interface card for Calrec broadcast audio systems, providing network audio connectivity.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AoIP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

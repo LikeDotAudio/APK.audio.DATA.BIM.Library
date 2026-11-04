@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sm137",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SM137",
+ "name": "Shure SM137",
+ "description": "The SM137 is a Cardioid condenser microphone intended primarily for instrument miking.\nIts frequency response rolls off (approximately 2dB/octave below 300Hz), suggesting that it is less prone to proximity effect when placed closed to sources. The high frequency response shows two moderate presence peaks (+2.5dB at 4kHz and 10kHz).\nThe mic’s polar pattern is very consistently Cardioid, across the audible spectrum. Off-axis coloration is minimal.\nThe capsule uses a 2.5-micron Mylar diaphragm metallized with 24-karat Gold. (The diaphragm diameter has not been released.)\nA 3-layer metal mesh grille helps reduce plosives.\nAccording to Shure, amplifier components are high grade, and utilize gold-plated connectors both internally and externally. The output circuit is transformerless, providing an impedance of 150Ω.\nThe SM137 ships with a soft storage pouch (Shure p/n 95C2313), a foam windscreen (p/n A3WS), and a mic clip (A25D). It is compatible with two Shure “isolation mounts,” models A55M and A55HM, available separately. Permalink: Shure SM137 The mic was released in 2009. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (8.9 mV/Pa; 20 - 20,000 Hz) Pad: -15dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 2.5 microns 150 Ohms (Low) Max SPL: 159 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 195g (6.88oz) 162mm (6.38'') 24mm (0.94'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.195,
+  "depth_mm": 162,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01198/Shure/SM137.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/SM137"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 159.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

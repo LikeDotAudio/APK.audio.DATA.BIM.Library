@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "commscope/com-1875",
+ "manufacturer": "Commscope",
+ "maker": "commscope",
+ "model": "COM-1875",
+ "name": "Commscope COM-1875",
+ "description": "96-point data patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "CommScope",
+   "type": "Data",
+   "portCount": 96,
+   "portPitchMm": 17.53,
+   "labelWindowHeightMm": 7.87,
+   "stripWidthMm": 430.0,
+   "datumMm": 8.77,
+   "retaining": "slide_in",
+   "index": 1875
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/10205",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "10205",
+ "name": "Wheatstone 10205",
+ "description": "Vertical-mount WheatNet-IP talent station with lighted MIC ON/OFF switches, built-in headphone amplifier, headphone level control, and headphone source selector with OLED source display.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HEADPHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "WheatNet-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://wheatstone.com/products/wheatnet-ip/interfaces-accessories/ts-4-talent-station"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

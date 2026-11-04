@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/nk-rp1-p",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "NK-RP1/P",
+ "name": "Ross Video NK-RP1/P",
+ "description": "1RU NK Series dual-redundant +15 VDC power supply providing 100 W total output for Ross NK routing system panels.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "+15 VDC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

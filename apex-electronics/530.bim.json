@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apex-electronics/530",
+ "manufacturer": "Apex Electronics",
+ "maker": "apex-electronics",
+ "model": "530",
+ "name": "Apex Electronics 530",
+ "description": "The Apex 530 is a low-cost FET condenser microphone with a large-diaphragm capsule and a fixed Cardioid polar pattern.\nIt appears to be the single-pattern version of the Apex 520, and shares that mic’s physical design, size, and most of its specs.\nThe 530 has no external switches. Inside the body, a switch on the circuit board allows a high-pass filter to be enabled.\nAlthough the Apex website claims the 530 has “extremely low self-noise,” the published rating of 20dBA puts the mic among the highest-noise FET LDCs we have seen.\nThe mic ships with an elastic shockmount and a storage pouch. Permalink: Apex Electronics 530 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (11.8 mV/Pa; 30 - 20,000 Hz) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 135 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 476g (16.79oz) 190mm (7.48'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.476,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01136/Apex-Electronics/530.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apex-Electronics/530"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

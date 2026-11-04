@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "d-and-b-audiotechnik/z0732-901",
+ "manufacturer": "D&B Audiotechnik",
+ "maker": "d-and-b-audiotechnik",
+ "model": "Z0732.901",
+ "name": "D&B Audiotechnik Z0732.901",
+ "description": "d&b audiotechnik ALi60 installation loudspeaker (60° horizontal) in Special Color (.901). Arrayable passive loudspeaker for A-Series installations.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NL4 INPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "speakON NL4 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "NL4 LINK",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "speakON NL4 F",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

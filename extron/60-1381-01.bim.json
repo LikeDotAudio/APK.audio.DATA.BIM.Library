@@ -1,0 +1,142 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1381-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1381-01",
+ "name": "Extron 60-1381-01",
+ "description": "10x8 seamless 4K scaling presentation matrix switcher with DTP and HDMI I/O, preamp line-level outputs (no integrated power amplifier) and without integrated control processor.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DTP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 6,
+   "labels": [
+    "DTP IN 1",
+    "DTP IN 2",
+    "DTP IN 3",
+    "DTP IN 4",
+    "DTP IN 5",
+    "DTP IN 6"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI IN 1",
+    "HDMI IN 2",
+    "HDMI IN 3",
+    "HDMI IN 4"
+   ]
+  },
+  {
+   "group": "DTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "DTP OUT 1",
+    "DTP OUT 2",
+    "DTP OUT 3",
+    "DTP OUT 4"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI OUT 1",
+    "HDMI OUT 2",
+    "HDMI OUT 3",
+    "HDMI OUT 4"
+   ]
+  },
+  {
+   "group": "AUDIO OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "A OUT 1",
+    "A OUT 2",
+    "A OUT 3",
+    "A OUT 4",
+    "A OUT 5",
+    "A OUT 6",
+    "A OUT 7",
+    "A OUT 8"
+   ]
+  },
+  {
+   "group": "AC 100-240V~ 50-60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtpcp1084k"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/brochure/dtpcp84_108_4k_ds.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/userguide/dtpcp84_108_4k_ug.pdf"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtpcp1084k"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

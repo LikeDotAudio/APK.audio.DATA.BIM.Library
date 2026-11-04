@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rdl/tx-a2",
+ "manufacturer": "RDL",
+ "maker": "rdl",
+ "model": "TX-A2",
+ "name": "RDL TX-A2",
+ "description": "Dual-channel audio converter for interfacing balanced and unbalanced line-level signals via transformer isolation.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BALANCED IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  },
+  {
+   "group": "UNBALANCED OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  },
+  {
+   "group": "UNBALANCED IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  },
+  {
+   "group": "BALANCED OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

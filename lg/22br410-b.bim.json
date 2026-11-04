@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lg/22br410-b",
+ "manufacturer": "LG",
+ "maker": "lg",
+ "model": "22BR410-B",
+ "name": "LG 22BR410-B",
+ "description": "22-inch 1920x1080 (Full HD) 16:9 VA monitor with HDMI and D-SUB (VGA) inputs.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "D-SUB",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD-15 F (VGA)",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

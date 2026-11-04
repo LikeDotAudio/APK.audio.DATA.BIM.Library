@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdx-220c-sp",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDX-220C-SP",
+ "name": "Middle Atlantic PDX-220C-SP",
+ "description": "20A 2 OUT SERIES SURGE COMPACT power distribution unit with Middle Atlantic Series Protection surge technology, compact form factor with two protected outlets.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "PROTECTED OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-20R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

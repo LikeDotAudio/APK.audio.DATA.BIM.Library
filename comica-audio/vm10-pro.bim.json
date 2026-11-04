@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comica-audio/vm10-pro",
+ "manufacturer": "Comica Audio",
+ "maker": "comica-audio",
+ "model": "VM10 PRO",
+ "name": "Comica Audio VM10 PRO Universal Video Microphone",
+ "description": "The Comica VM10 PRO is a compact, full-metal universal video microphone featuring dual digital (USB-C) and analog (3.5mm) output modes. In digital mode, it supports stepless gain control with built-in preamp and real-time headphone audio monitoring. Featuring a cardioid directional pickup pattern, off-axis rejection, and a professional shock mount, it operates plug-and-play without internal batteries, making it an ideal portable solution for DSLR cameras, smartphones, tablets, and computers.",
+ "category": "Microphones",
+ "class": "Universal Digital/Analog On-Camera Cardioid Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.037,
+  "depth_mm": 92,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3.5mm TRS / TRRS Output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C Digital Output / Headphone Monitoring",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://comica-audio.com/product/VM10PRO"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "comica",
+    "shotgun",
+    "camera-mic",
+    "digital-analog-dual-mode",
+    "stepless-gain",
+    "usb-c",
+    "3.5mm-trs-trrs",
+    "full-metal"
+   ],
+   "form_factor": "On-Camera Shotgun",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2022,
+   "impedance_ohm": 2200,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

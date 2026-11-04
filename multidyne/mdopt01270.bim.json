@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multidyne/mdopt01270",
+ "manufacturer": "Multidyne",
+ "maker": "multidyne",
+ "model": "MDOPT01270",
+ "name": "Multidyne MDOPT01270",
+ "description": "SFP, 3G CWDM Dual Transmitter, Non-MSA, 1550 & 1570nm",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TX 1550 nm",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "TX 1570 nm",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

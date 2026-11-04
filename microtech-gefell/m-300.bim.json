@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/m-300",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "M 300",
+ "name": "Microtech Gefell M 300",
+ "description": "The M300 is Gefell’s small-diaphragm FET condenser, aka “pencil condenser.” It provides a fixed cardioid pattern and compact size for ease of placement. Frequency response is flat from 100Hz to 2kHz, then exhibits a gentle rise to +3dB around 10kHz. -3dB points are at 40Hz and ~18 Hz. The mic’s capsule, designated “M3,” employs a 16mm Mylar diaphragm, coated with gold. The housing is ceramic rather than the more-typical metal; the advantage, derived from the company’s work on test and measurement mics, is that ceramics have less susceptibility to change due to temperature. The mic is available in a dark bronze finish, p/n 211101, and ships in a wooden case. Mic clips and suspension mounts are available separately. Some vendors sell matched pairs of the M300; unlike many microphone vendors, whose “matching” procedure does not necessarily produce mics with consistent response and imaging, Gefell provides pairs that have been tested for both on-axis and off-axis response and phasing while controlling for variations in temperature and barometric pressure. Selected pairs then go through an audition process. Sets are shipped in a wooden case with a double-mic mount (TD 93) capable of either XY or ORTF applications, as part number 211174. The Microtech Gefell M 300 is also known as: M-300. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (12 mV/Pa; 40 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 16mm 100 Ohms (Low) Max SPL: 147 dB Weight Length Max Diameter Interface(s) 126g (4.44oz) 130mm (5.12'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.126,
+  "depth_mm": 130,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00613/Microtech-Gefell/M300.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/M300"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "pressure-gradient",
+    "end-address",
+    "condenser",
+    "m3"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 147.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

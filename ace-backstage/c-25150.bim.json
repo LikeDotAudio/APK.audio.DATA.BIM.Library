@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ace-backstage/c-25150",
+ "manufacturer": "Ace Backstage",
+ "maker": "ace-backstage",
+ "model": "C-25150",
+ "name": "Ace Backstage C-25150",
+ "description": "Panel-mount Connectrix BNC female-to-female feed-through connector, true 75Ω, thru-isolated, rated for 12G-SDI, Canare brand.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BNC FEED-THRU ISOLATED 75Ω 12G-SDI (FRONT SIDE)",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "BNC FEED-THRU ISOLATED 75Ω 12G-SDI (REAR SIDE)",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

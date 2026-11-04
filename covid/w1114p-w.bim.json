@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "covid/w1114p-w",
+ "manufacturer": "Covid",
+ "maker": "covid",
+ "model": "W1114P-W",
+ "name": "Covid W1114P-W",
+ "description": "1-Gang wall plate with HDMI female receptacle on front and HDMI female pigtail on rear, white finish.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI PIGTAIL",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/db1-010",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "DB1-010",
+ "name": "Whirlwind DB1-010",
+ "description": "DB25 male to DB25 male 8-channel analog snake cable, Tascam/Avid analog pinout, 10 ft length, constructed with Canare MR202-8AT 8-pair cable.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DB25 MALE END A (Tascam/Avid Analog Pinout)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "D25P",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  },
+  {
+   "group": "DB25 MALE END B (Tascam/Avid Analog Pinout)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "D25P",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

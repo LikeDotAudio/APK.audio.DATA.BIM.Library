@@ -1,0 +1,86 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1684-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1684-01",
+ "name": "Extron 60-1684-01",
+ "description": "Eight Input HDMI & DisplayPort 4K/60 Seamless Switcher (Extron P/N 60-1684-01).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS 1–4",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "INPUT 1",
+    "INPUT 2",
+    "INPUT 3",
+    "INPUT 4"
+   ]
+  },
+  {
+   "group": "INPUTS 5–8",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "INPUT 5",
+    "INPUT 6",
+    "INPUT 7",
+    "INPUT 8"
+   ]
+  },
+  {
+   "group": "PROGRAM OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "PREVIEW OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/iss608"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/iss608"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

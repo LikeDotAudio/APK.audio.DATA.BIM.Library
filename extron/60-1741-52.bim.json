@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1741-52",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1741-52",
+ "name": "Extron 60-1741-52",
+ "description": "Decorator-style wallplate HDMI transmitter for Extron DTP2 systems. Sends 4K/60 (4:4:4) HDMI with HDCP 2.3 and HDR over a single shielded CATx cable to DTP2-enabled receivers.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DTP2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtp2t201d"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtp2t201d"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sna-display/d2-primary-display-1-2mm-vst",
+ "manufacturer": "SNA Display",
+ "maker": "sna-display",
+ "model": "D2 - Primary Display / 1.2mm VST",
+ "name": "SNA Display D2 - Primary Display / 1.2mm VST",
+ "description": "Primary LED video display, 1.2 mm pixel pitch",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

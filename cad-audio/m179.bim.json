@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/m179",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "M179",
+ "name": "CAD Audio M179",
+ "description": "The M179 is a side-address, large-diaphragm condenser mic with continuously variable pickup pattern selection and switchable high-pass filter and -20dB pad. The M179 was designed and originally built in the US, at CAD’s facility in Ohio. Production was moved to China during the early-to-mid 2000s. Current production M179s use Chinese K67-style capsules, rather than the original E-300 capsule. This amplifier circuit was a next-generation Equitek design, in the sense that it uses op amps in place of individual transistors. The M179 version required less power than earlier designs, and as such did not need the onboard batteries to operate — and yet it still draws relatively high power, and may not operate to spec with phantom power supplies that cannot deliver a full 48V. This is not a “color” mic; it aspires to a reproducing a neutral tone. The mic’s original published frequency response show it to be flat to 10Hz. Subsequently, the company revised its measurement and testing methods. Currently the mic’s published frequency response is truncated at 40Hz. The mic ships with both a spider-style shockmount and a more-traditional clip (pictured), in a well-padded and very large hard-shell plastic carrying case. The mic plus shockmount weigh over 650g (1.4 lbs), presenting a strain for inexpensive mic stands. Permalink: CAD Audio M179 The mic was released in 2000. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional                                              (16 mV/Pa; 40 - 20,000 Hz) Cardioid                                              (16 mV/Pa; 40 - 20,000 Hz) Hypercardioid                                              (16 mV/Pa; 40 - 20,000 Hz) Bidirectional                                              (16 mV/Pa; 40 - 20,000 Hz) Pad: -20dB (Via Switch) Filter: -6dB @ 100 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 33.5mm 200 Ohms (Low) Max SPL: 143 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 506g (17.85oz) 178mm (7.01'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24, 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.506,
+  "depth_mm": 178,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00458/CAD/M179.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/M179"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "k67",
+    "transformerless",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2000,
+   "max_spl_db": 143.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

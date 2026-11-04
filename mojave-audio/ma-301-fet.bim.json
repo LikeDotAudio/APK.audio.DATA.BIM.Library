@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mojave-audio/ma-301-fet",
+ "manufacturer": "Mojave Audio",
+ "maker": "mojave-audio",
+ "model": "MA-301 FET",
+ "name": "Mojave Audio MA-301 FET",
+ "description": "The MA-301 FET is a solid-state version of the MA-300 tube mic. It could also be considered to be the multipattern version of the MA-201 FET. In keeping with the rest of the Mojave family of large-diaphragm mics, it uses a K67-style capsule and transformer-coupled output circuit.\nThe capsule is a 32mm (O.D.) model, with 26mm diaphragms made of 3-micron Mylar. The same capsule can be found in the other large-diaphragm Mojave mics.\nThe 301 includes a capacitative pad (-15dB) and a high-pass filter (-6dB/octave @ 100Hz). These features are not found on the two Cardioid LDCs from Mojave (MA-200, MA-201 FET); they were introduced on the MA-300 in late 2010. The switches for these features are located on the rear side of the MA-301 FET body, below the headbasket.\nThe pad, filter, and pattern switches add a significant amount of circuitry to the microphone, as compared to the minimalist approach of the MA201 Fet. The 301 also has a DC converter, which raises the polarization voltage to 55-60 V, and makes it somewhat easier to produce a figure-8 polar pattern with the mic’s 3-wire capsule. (See the Neumann U87 profile for more discussion of the use of K67 vs K87 capsules types in figure-8 microphones.)\nThe mic’s output transformer is from Jensen; the same model transformer is used in several of the other large-diaphragm Mojave microphones.\nA small toggle switch located on the front of the microphone body provides selection of Cardioid, Omnidirectional, or Figure-8 polar patterns.\nThe mic was introduced at Winter NAMM 2012 in Anaheim, CA, and began shipping in early 2012. The Mojave Audio MA-301 FET is also known as: MA301. The mic was released in 2012. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (9.4 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (9.4 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (9.4 mV/Pa; 20 - 20,000 Hz) Pad: -15dB (Via Switch) Filter: HPF: -6dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 550 Ohms (Low) Max SPL: 134 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 450g (15.87oz) 194mm (7.64'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 194,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01305/Mojave-Audio/MA-301.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mojave-Audio/MA-301"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "jensen",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2012,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

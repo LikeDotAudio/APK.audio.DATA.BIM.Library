@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "haivision/3004001",
+ "manufacturer": "Haivision",
+ "maker": "haivision",
+ "model": "3004001",
+ "name": "Haivision 3004001",
+ "description": "Haivision (1) 4K to (4) HD Video Expander with HDMI outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

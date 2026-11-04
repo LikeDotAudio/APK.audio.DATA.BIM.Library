@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1940-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1940-02",
+ "name": "Extron 60-1940-02",
+ "description": "Extron AAP (Architectural Adapter Plate) double-space module combining a US unswitched NEMA 5-15R AC outlet with a USB 3.2 Type A female on the front and a USB Type B female on a rear pigtail; Black finish.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "UNSWITCHED",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB B (PIGTAIL)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "LINE CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

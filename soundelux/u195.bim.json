@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "soundelux/u195",
+ "manufacturer": "Soundelux",
+ "maker": "soundelux",
+ "model": "U195",
+ "name": "Soundelux U195",
+ "description": "The Soundelux U195 is a cardioid-only FET condenser with a large-diaphragm K67-style capsule. The “Elux 195” was discontinued with the demise of the Soundelux name, but the mic’s designer, David Bock, has reintroduced an identical microphone under the name Bock 195 . The following description applies to that mic as well; click through to the Bock 195 page for additional information about the 195’s circuit and design intent. The U195 has a unique tone control switch labeled “Fat/Norm.”  The Norm position provides an extended flat response with slightly elevated high end typical of FET condensers, while Fat creates a low end boost between 10Hz and 400Hz. The U195 also provides a variable pad (0dB to -30dB) and rumble filter (-10dB at 30 Hz) — further enhancing the mic’s versatility. The microphone capsule is a K67-style design with dual 1-inch gold-sputtered diaphragm. Unlike some fixed-cardioid mics, the U195 ships with a dual-membrane capsule; the termination wire on the rear diaphragm is not connected to the circuit. In the event that the front diaphragm is damaged, the capsule can be reversed, essentially doubling the useful life of the microphone. The electronics package has no surface mount components. Instead, it incorporates Roderstein resistors, low ESR elecrolytic capacitors, polypropylene coupling capacitors and a unique FET circuit exhibiting remarkable low noise, low capacitance, and extended high frequency characteristics. Ample headroom throughout prevents the FET “fizzle” plaguing other designs, while a massive output transformer maintains coherent signal integrity across the full audio bandwidth. The Soundelux U195 is also known as: Elux195. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (14 mV/Pa; 10 - 20,000 Hz) Pad: Variable,0-30dB (Via Switch) Filter: Low end boost (Via Switch) Filter: -10dB at 30 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm 150 Ohms (Low) Max SPL: 125 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 795g (28.04oz) 195mm (7.68'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.795,
+  "depth_mm": 195,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00425/Soundelux/U195.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Soundelux/U195"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "k67",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

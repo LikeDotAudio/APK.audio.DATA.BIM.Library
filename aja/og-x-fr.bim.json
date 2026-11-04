@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-x-fr",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-X-FR",
+ "name": "AJA OG-X-FR",
+ "description": "AJA openGear 2RU frame with 20 card slots. Ships with a single power supply; supports optional redundant PSU and Dashboard/OGX control. Compatible with AJA and other openGear cards.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "universal-audio/sd-1",
+ "manufacturer": "Universal Audio",
+ "maker": "universal-audio",
+ "model": "SD-1",
+ "name": "Universal Audio SD-1 Standard Dynamic",
+ "description": "Standard dynamic studio microphone with hemispherical polar pattern and Apollo interface presets.",
+ "category": "Microphones",
+ "class": "Dynamic Broadcast Studio Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.735,
+  "depth_mm": 180,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Universal Audio/SD-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2022,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

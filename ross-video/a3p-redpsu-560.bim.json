@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/a3p-redpsu-560",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "A3P-REDPSU-560",
+ "name": "Ross Video A3P-REDPSU-560",
+ "description": "Redundant 560 W power supply for Ross Video A3P control panel (Control Panel only). Provides redundant AC input and regulated DC output to the switcher control surface.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

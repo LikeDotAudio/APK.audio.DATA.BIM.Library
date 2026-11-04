@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "golden-age-project/tc-3",
+ "manufacturer": "Golden Age Project",
+ "maker": "golden-age-project",
+ "model": "TC 3",
+ "name": "Golden Age Project TC 3",
+ "description": "The Golden Age Project TC 3 is a small-diaphragm tube condenser with interchangeable capsules. The mic uses a 20mm capsule with 3 micron diaphragm material. The three included capsules are interchangeable, and appear to be (based on visual appearance) compatible with the capsules from the Avantone Pro CV-28 and Advanced Audio CM-28. These capsules fit onto the chassis of the mic after removing the grille cap. Switches on the mic body enable a -15dB pad and 75Hz high-pass filter. The tube used in this mic is not specified. The mic ships with: According to GAP, this model could be reintroduced in the future, should customer interest warrant it. The Golden Age Project TC 3 is also known as: TC3. Specifications Compatible Capsules Golden Age Project TC3 Cardioid Cardioid capsule Sensitivity: 20 mV/Pa Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.5,
+  "depth_mm": 190
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01483/GoldenAge/TC3.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/GoldenAge/TC3"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "tube",
+    "pencil-mic",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

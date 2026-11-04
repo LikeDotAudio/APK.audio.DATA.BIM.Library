@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/s502",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "S502",
+ "name": "Superlux S502",
+ "description": "The Superlux S502 is a T-shaped stereo microphone with two small-diaphragm cardioid capsules in fixed-ORTF array.\nThe S502 copies the form of the Schoeps MSTC 64 U.\nThe two 1/2-inch true-condenser capsules output to 5-pin XLR jack. 5-pin to dual 3-pin XLR splitter is included. The output circuit appears to be transformerless.\nThe published frequency-response graph shows a flat response from 120Hz–5kHz, with a gentle +5dB presence peak centered at 10kHz.\nThe mic ships with a shockmount (p/n HM30) and a 0.6m Y-Splitter Cable (5-pin female XLRF to twin 3-pin XLRM). Permalink: Superlux S502 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (15.8 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 12.5mm 200 Ohms (Low) Weight Length Max Diameter Interface(s) n/a 172mm (6.77'') 20mm (0.79'') 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 172,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01436/Superlux/S502.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/S502"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "stereo",
+    "transformerless",
+    "condenser",
+    "ortf"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

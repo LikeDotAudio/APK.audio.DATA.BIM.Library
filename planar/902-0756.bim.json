@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/902-0756",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "902-0756",
+ "name": "Planar 902-0756",
+ "description": "Planar CLI series power supply module rated at 4.5V DC, 30A, 150W.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT 4.5V 30A",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

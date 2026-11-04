@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lauten-audio/st-221-torch",
+ "manufacturer": "Lauten Audio",
+ "maker": "lauten-audio",
+ "model": "ST-221 Torch",
+ "name": "Lauten Audio ST-221 Torch",
+ "description": "The ST-221 Torch is a pencil condenser mic with a tube impedance conversion circuit and two interchangeable capsules. Lauten positions it as a unique small-diaphragm mic, in that it retains the fast transient response common to SD mics, while producing a low-frequency response that is not common to SD mics. The amplifier circuit is built around a NOS sub-miniature tube, and uses a custom-wound output transformer. Although the Torch was initially released as a stereo kit, in 2011 Lauten began selling individual ST-221 microphones. Single mics are shipped with both Cardioid and Omni capsules, a single-channel power supply, and a Gotham cable. For more info on the stereo kit, see the link in the right sidebar. The Lauten Audio ST-221 Torch is also known as: torch, ST221, ST-221. The mic was released in 2008. Specifications Compatible Capsules Lauten Audio 221 Cardioid 15mm Cardioid capsule Sensitivity: 14 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.24,
+  "depth_mm": 179,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00748/Lauten/Torch.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lauten/Torch"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "tube",
+    "pencil-mic",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 132.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/ccs-led",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "CCS-LED",
+ "name": "Adder CCS-LED",
+ "description": "Monitor indicator LED accessory for Adder CCS/Free-Flow KVM systems. USB-powered LED module with a 3-meter captive cable that provides a visual cue of the active screen/computer.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

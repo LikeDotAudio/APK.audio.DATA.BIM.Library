@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "studio-projects/c1",
+ "manufacturer": "Studio Projects",
+ "maker": "studio-projects",
+ "model": "C1",
+ "name": "Studio Projects C1",
+ "description": "The C1 is a fixed-cardioid, large-diaphragm FET condenser mic with a transformerless (Schoeps-style) output circuit.\nThe capsule is a 34mm K67 derivative from 797 Audio. It has a 26.9mm diaphragm, likely only metallized on the front diaphragm, and is center-terminated.\nThe C1’s impedance conversion circuit, according to Brent Casey of PMI, is linear. It is a version of the Schoeps transformerless design, although modified with pad and filter options.\nThe first version of the mic, which shipped through 2006, differed from the current production version in at least the following respects:\nThe Studio Projects C1 is also known as: C-1. The mic was released in 2000. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (14 mV/Pa; 30 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF: -6dB/octave @ 75Hz (Via Switch) Filter: HPF: -6dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.9mm Capsule diameter: 34.1mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 131 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 763g (26.91oz) 226mm (8.90'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.763,
+  "depth_mm": 226,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00755/Studio-Projects/C1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Studio-Projects/C1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2000,
+   "max_spl_db": 131.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

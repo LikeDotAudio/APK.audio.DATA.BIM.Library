@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1233-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1233-02",
+ "name": "Extron 60-1233-02",
+ "description": "Single-port PoE power injector with RJ45 data input and RJ45 data+power output for powering compatible networked AV/control devices.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA & POWER OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/pi-115"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/pi-115"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

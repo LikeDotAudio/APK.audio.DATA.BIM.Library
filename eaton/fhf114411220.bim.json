@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "eaton/fhf114411220",
+ "manufacturer": "Eaton",
+ "maker": "eaton",
+ "model": "FHF114411220",
+ "name": "Eaton FHF114411220",
+ "description": "Weatherproof SIP/VoIP industrial telephone, black housing, variant with 2× LAN and without relay outputs.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN1",
+    "LAN2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

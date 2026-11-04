@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-382-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-382-11",
+ "name": "Extron 70-382-11",
+ "description": "Single-space AAP (Black) with two USB Type A female to Type B female through adapters for architectural plates.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB TYPE A",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB TYPE B",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-B-1",
+    "USB-B-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

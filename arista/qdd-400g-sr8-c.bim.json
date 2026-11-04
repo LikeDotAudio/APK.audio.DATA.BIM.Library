@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/qdd-400g-sr8-c",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "QDD-400G-SR8-C",
+ "name": "Arista QDD-400G-SR8-C",
+ "description": "400GBASE-SR8 and 8x 50G-SR / 25G-SR QSFP-DD transceiver, up to 100 m over parallel multi-mode fiber",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "400GBASE-SR8",
+   "block": "Front Panel",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "QSFP-DD",
+   "block": "Networking-Media",
+   "side": "connection",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

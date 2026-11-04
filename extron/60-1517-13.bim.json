@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1517-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1517-13",
+ "name": "Extron 60-1517-13",
+ "description": "2 input, 2 output Dante audio interface in a decorator-style wallplate (white). Provides two analog line-level inputs and two analog line-level outputs to/from a Dante network; PoE powered over Dante RJ45.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/axi22atd"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/axi22atd"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

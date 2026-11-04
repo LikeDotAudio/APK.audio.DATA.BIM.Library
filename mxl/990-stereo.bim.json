@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/990-stereo",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "990 Stereo",
+ "name": "MXL 990 Stereo",
+ "description": "The 990-Stereo is an XY-stereo microphone built into the case of the MXL 990 microphone. The preamp circuitry is the same in both mics, although the stereo version presumably has two of everything.\nThe capsules are MXL’s standard small-diaphragm design, with a 17mm diaphragm and 20mm backplate, within a 22mm housing. The membrane material is 6-micron Mylar.\nEach capsule has a dedicated Class A transformerless preamp. The mic has a 5-pin XLR jack, and is supplied with a breakout cable providing two 3-pin XLR outputs.\nNote that this mic is sometimes described as a “large diaphragm” design, but it uses a pair of medium-diaphragm capsules.\nSee also the USB version of the microphone. Permalink: MXL 990-Stereo Specifications Pickup Patterns Pads & Filters X/Y Stereo\n                                             (15 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 17.1mm Capsule diameter: 19.9mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 137 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 545g (19.22oz) 130mm (5.12'') 60mm (2.36'') 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 44-52v",
+ "category": "Microphones",
+ "class": "X/Y Stereo Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.545,
+  "depth_mm": 130,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00609/MXL/990-Stereo.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/990-Stereo"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "side-address",
+    "stereo",
+    "transformerless",
+    "condenser",
+    "xy-stereo",
+    "603s"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 137.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

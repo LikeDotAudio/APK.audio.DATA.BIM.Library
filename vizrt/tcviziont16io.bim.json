@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "vizrt/tcviziont16io",
+ "manufacturer": "VizRt",
+ "maker": "vizrt",
+ "model": "TCVIZIONT16IO",
+ "name": "VizRt TCVIZIONT16IO",
+ "description": "TriCaster Vizion Tower production switcher system with 44 inputs and 16 SDI I/O.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI I/O",
+   "block": "Video",
+   "side": "connection",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "SDI-IO-1",
+    "SDI-IO-2",
+    "SDI-IO-3",
+    "SDI-IO-4",
+    "SDI-IO-5",
+    "SDI-IO-6",
+    "SDI-IO-7",
+    "SDI-IO-8",
+    "SDI-IO-9",
+    "SDI-IO-10",
+    "SDI-IO-11",
+    "SDI-IO-12",
+    "SDI-IO-13",
+    "SDI-IO-14",
+    "SDI-IO-15",
+    "SDI-IO-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

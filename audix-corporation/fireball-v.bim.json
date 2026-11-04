@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/fireball-v",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "FireBall V",
+ "name": "Audix FireBall V",
+ "description": "FireBall V is a handheld cardioid dynamic for harmonica and beatbox use. It is a revised version of the original FireBall (which is still available); the difference is that the V incorporates a Volume knob. The Fireball V has a longer shaft, to accommodate the volume knob. The two mics’ frequency response differs somewhat; both roll off rapidly below 100Hz, but the V has a higher-frequency and higher-amplitude presence peak. In short, the V is brighter: +8dB @ 8kHz, vs. the Fireball’s peak at +6dB at 5kHz. Note that these graphs were, according to Audix, measured at a distance of 2 inches, thus accurately predicting the response in actual use. Permalink: Audix Fireball-V Specifications Pickup Patterns Pads & Filters CHART Cardioid                                              (1.5 mV/Pa; 50 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 150 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 140g (4.94oz) 99mm (3.90'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.14,
+  "depth_mm": 99,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01404/Audix/Fireball-V.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/Fireball-V"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "harmonica",
+    "vlm",
+    "volume-control"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

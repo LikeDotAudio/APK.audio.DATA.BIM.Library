@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/gxl1200",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "GXL1200",
+ "name": "CAD Audio GXL1200",
+ "description": "The CAD GXL1200 is an end-address, small-diaphragm condenser microphone that accepts interchangeable capsules.\nThe circuit is transformerless, and is modeled after the Schoeps design. The sample we’ve seen uses through-hole components. The signal wire from the capsule is insulated from the circuit board; this helps prevent noise.\nPolarization voltage in our sample was 46VDC.\nThe mic’s cardioid capsule is a true condenser model. It is detachable, although CAD has not offered any alternative patterns such as omni or hypercardioid.\nThe CAD Audio GXL1200 is also known as: GXL-1200. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (16 mV/Pa; 30 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 15mm 100 Ohms (Low) Max SPL: 135 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 120g (4.23oz) 135mm (5.31'') 23mm (0.91'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24-48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.12,
+  "depth_mm": 135,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01258/CAD/GXL1200.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/GXL1200"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "transformerless",
+    "end-address",
+    "condenser",
+    "fet"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

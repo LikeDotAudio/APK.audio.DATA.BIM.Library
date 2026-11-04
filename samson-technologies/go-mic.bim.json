@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/go-mic",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "Go Mic",
+ "name": "Samson Go Mic",
+ "description": "The Samson Go Mic is a miniature dual-pattern condenser microphone, intended for podcasting, Skype, and portable use. The microphone itself is approximately the size of a USB thumb drive, but it is permanently attached with a swivel mount to a black bracket that clips to a laptop screen.\nThe mic appears to use a pair of 10mm electret capsules. The manufacturer cites two diaphragm thicknesses: 4 microns for Cardioid, and 2 microns for Omni.\nThe onboard A/D-D/A converter operates at 16-bit, 44.1kHz.\nSelection of polar pattern happens via 3-way switch on mic body. The options are:\nThe integrated stand allows the Go Mic to sit upright on any flat surface, clipped onto a laptop screen or threaded onto traditional microphone stand (via Euro-mount). Permalink: Samson GoMic Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (4.47 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (4.47 mV/Pa; 80 - 18,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 10mm n/a Max SPL: 121 dB Weight Length Max Diameter Interface(s) 105g (3.70oz) 70mm (2.76'') 23mm (0.91'') USB (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.105,
+  "depth_mm": 70,
+  "width_mm": 23
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01536/Samson/GoMic.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/GoMic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "electret",
+    "transformerless",
+    "condenser",
+    "16-bit",
+    "44.1-khz"
+   ],
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 121.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

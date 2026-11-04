@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "seervision/dop",
+ "manufacturer": "Seervision",
+ "maker": "seervision",
+ "model": "DoP",
+ "name": "Seervision DoP",
+ "description": "Control PC running Seervision software to manage PTZ camera heads over IP.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

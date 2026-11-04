@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "riedel-communications/1430040",
+ "manufacturer": "Riedel Communications",
+ "maker": "riedel-communications",
+ "model": "1430040",
+ "name": "Riedel Communications 1430040",
+ "description": "BL-CHG-1005-R -- 5-bay tabletop or wall mount charger for BL-BPK or spare battery BL-BAT, network capable, internal universal PSU included",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BAY",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 5,
+   "labels": [
+    "BAY-1",
+    "BAY-2",
+    "BAY-3",
+    "BAY-4",
+    "BAY-5"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.riedel.net/en/products/intercom/wireless-intercom/bolero"
+   },
+   {
+    "type": "Bolero Accessories Page",
+    "url": "https://www.riedel.net/en/products/intercom/wireless-intercom/bolero/accessories"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

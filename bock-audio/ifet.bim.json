@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bock-audio/ifet",
+ "manufacturer": "Bock Audio",
+ "maker": "bock-audio",
+ "model": "iFet",
+ "name": "Bock Audio iFet",
+ "description": "The Bock Audio iFet is a reincarnation of the Soundelux iFet7, a unique dual-voiced FET condenser.\nThe mic’s “I” (or Instrument) mode was designed by David Bock as a modern interpretation of the Neumann fet47. This circuit is described as utilizing “one FET and four transistors,” and an oversized output transformer.\nThe “V” (voice) mode enables a circuit based on the KM84. This circuit provides 4dB higher sensitivity, which is appropriate given its intended use for vocal applications. (The Soundelux version of this mic described the “V” mode as a “warmer, less sterile 87fet” sound.)\nPresumably the same output transformer is used for both circuits (confirmation forthcoming).\nThe new Bock iFet is not identical to the original Soundelux model. David Bock has described the following differences:\nPermalink: Bock Audio ifet The mic was released in 2012. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; n/a) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm n/a Weight Length Max Diameter Interface(s) n/a n/a 60mm (2.36'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01474/bock-audio/ifet.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/bock-audio/ifet"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "transformer-coupled",
+    "k47",
+    "single-backplate",
+    "dual-voice"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

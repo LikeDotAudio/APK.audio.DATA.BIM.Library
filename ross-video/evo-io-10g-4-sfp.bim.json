@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/evo-io-10g-4-sfp",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "EVO-IO-10G-4-SFP",
+ "name": "Ross Video EVO-IO-10G-4-SFP",
+ "description": "Ross EVO 4x10G SFP+ Ethernet expansion module providing four 10GbE SFP+ cages for high-bandwidth IP media/network connectivity.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10G SFP+",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "SFP+ 1",
+    "SFP+ 2",
+    "SFP+ 3",
+    "SFP+ 4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

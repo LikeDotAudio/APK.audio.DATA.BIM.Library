@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultrix-fr12-ref",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRIX-FR12-REF",
+ "name": "Ross Video ULTRIX-FR12-REF",
+ "description": "Reference module for the Ross Video Ultrix FR12 frame, providing facility sync reference connections.",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "REF A IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF A LOOP",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF B IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "REF B LOOP",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

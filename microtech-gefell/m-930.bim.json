@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/m-930",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "M 930",
+ "name": "Microtech Gefell M 930 Studio Condenser Microphone",
+ "description": "Ultra-compact large diaphragm cardioid studio condenser microphone featuring legendary M7-lineage capsule and 7dBA self-noise.",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.21,
+  "depth_mm": 118,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00614/Microtech-Gefell/M-930.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/M-930"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "impedance_ohm": 100,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ese/es-943u-ntp-c-poe-cw",
+ "manufacturer": "ESE",
+ "maker": "ese",
+ "model": "ES-943U/NTP-C/PoE/CW",
+ "name": "ESE ES-943U/NTP-C/PoE/CW",
+ "description": "4-inch red LED digital wall/clock with NTP client synchronization over Ethernet and PoE power. Supplied with clamp/wall mount (CW).",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN (PoE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Category Page (Digital Clocks)",
+    "url": "https://www.ese-web.com/digital.htm"
+   },
+   {
+    "type": "NTP Client Option Overview",
+    "url": "https://www.ese-web.com/ntp.htm"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

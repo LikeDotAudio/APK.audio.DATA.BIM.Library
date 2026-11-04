@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "western-electric/639a",
+ "manufacturer": "Western-Electric",
+ "maker": "western-electric",
+ "model": "639A",
+ "name": "Western Electric 639A Birdcage",
+ "description": "The Western Electric 639A Birdcage combined a ribbon element with a dynamic element to achieve a directional cardioid pickup pattern.",
+ "category": "Microphones",
+ "class": "Cardioid Ribbon & Dynamic Hybrid Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.4,
+  "depth_mm": 190,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin WE/XLR Adapter",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Western-Electric/639A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "ribbon",
+    "cardioid",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1938,
+   "impedance_ohm": 40,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

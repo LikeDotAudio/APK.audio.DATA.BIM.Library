@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convcmic-hs03g-wpsu",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVCMIC/HS03G/WPSU",
+ "name": "Black Magic CONVCMIC/HS03G/WPSU",
+ "description": "Compact HDMI-to-SDI converter that takes an HDMI input and provides two mirrored 3G-SDI outputs up to 1080p60 with embedded audio. USB‑C power/firmware. Includes 5V PSU (WPSU variant).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/microconverters"
+   },
+   {
+    "type": "Technical Specifications",
+    "url": "https://www.blackmagicdesign.com/products/microconverters/techspecs"
+   },
+   {
+    "type": "Support Page",
+    "url": "https://www.blackmagicdesign.com/support/family/microconverters"
+   },
+   {
+    "type": "Retail Product Page (B&H)",
+    "url": "https://www.bhphotovideo.com/c/product/1629475-REG/blackmagic_design_convcmic_hs03g_wpsu_micro_converter_hdmi_to.html"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1629475-REG/blackmagic_design_convcmic_hs03g_wpsu_micro_converter_hdmi_to.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

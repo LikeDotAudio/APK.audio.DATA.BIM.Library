@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "precision-optical/pre-sfp-tme-ntgr",
+ "manufacturer": "Precision Optical",
+ "maker": "precision-optical",
+ "model": "PRE-SFP-TME-NTGR",
+ "name": "Precision Optical PRE-SFP-TME-NTGR",
+ "description": "Copper SFP transceiver module coded for Netgear (NTGR), supporting 10/100/1000M over RJ45 up to 100 meters, industrial temperature (I-Temp).",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ45 10/100/1000M",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

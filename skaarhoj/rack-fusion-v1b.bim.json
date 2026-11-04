@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "skaarhoj/rack-fusion-v1b",
+ "manufacturer": "SKAARHOJ",
+ "maker": "skaarhoj",
+ "model": "RACK-FUSION-V1B",
+ "name": "SKAARHOJ RACK-FUSION-V1B",
+ "description": "Rack-mounted PTZ camera control panel for broadcast workflows with network control.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET & PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.skaarhoj.com/products/rack-fusion-live"
+   },
+   {
+    "type": "Support (Manuals Index)",
+    "url": "https://www.skaarhoj.com/support/manuals"
+   }
+  ],
+  "product_page": "https://www.skaarhoj.com/products/rack-fusion-live"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

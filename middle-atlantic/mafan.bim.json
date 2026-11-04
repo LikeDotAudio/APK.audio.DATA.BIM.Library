@@ -1,0 +1,28 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/mafan",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "MAFAN",
+ "name": "Middle Atlantic MAFAN",
+ "description": "4.5-inch AC rack cooling fan assembly with attached power cord and plug.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 120
+ },
+ "ports": [
+  {
+   "group": "CORD 120V",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

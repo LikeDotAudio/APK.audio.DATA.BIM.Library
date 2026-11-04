@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apogee-electronics/mic-96k",
+ "manufacturer": "Apogee Electronics",
+ "maker": "apogee-electronics",
+ "model": "MiC 96k",
+ "name": "Apogee Electronics MiC 96k",
+ "description": "The Apogee MiC 96k is a second-generation digital studio microphone, designed to be used with Apple’s suite of portable electronics. It can also be used with laptop or desktop computers via USB.\nThe single difference between the original MiC, released in 2011, and the MiC 96k, released in early 2014, is the sample rate of the onboard analog/digital converter (ADC). The MiC could be used at a maximum rate of 48kHz. The new MiC 96k doubles this, to 96kHz, although this mode can only be used with software that supports the rate. The new MiC can also be used at lower rates, including 44.1kHz and 48kHz.\nBoth MiCs have an Apogee-proprietary output connector; both ship with three interface cables: Apple 30-pin, Lightning, and USB.\nThe 96k version ships with a desktop tripod stand, and a hard mount for attaching the MiC 96k to a traditional microphone stand.\nFor more information, see the MiC profile page. Permalink: Apogee Electronics MiC-96k The mic was released in 2013. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; n/a) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Weight Length Max Diameter Interface(s) n/a 116mm (4.57'') 39mm (1.54'') USB (1) Apple 30-pin (iPhone 4) (1) Apple Lightning (iPhone 5) (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 116,
+  "width_mm": 39
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple 30-pin (iPhone 4)",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Apple Lightning (iPhone 5)",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01628/Apogee/MiC-96k.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Apogee/MiC-96k"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "transformerless",
+    "condenser",
+    "24-bit",
+    "96-khz",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

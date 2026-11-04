@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "skaarhoj/eth-tally-link-v2-x6",
+ "manufacturer": "SKAARHOJ",
+ "maker": "skaarhoj",
+ "model": "ETH-TALLY-LINK-V2-X6",
+ "name": "SKAARHOJ ETH-TALLY-LINK-V2-X6",
+ "description": "8-Channel tally box system with six tally lights. Network-controlled tally interface for broadcast workflows.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "TALLY OUT",
+   "block": "Tally",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "TL-1",
+    "TL-2",
+    "TL-3",
+    "TL-4",
+    "TL-5",
+    "TL-6",
+    "TL-7",
+    "TL-8"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.skaarhoj.com/products/eth-tally-link-v2"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

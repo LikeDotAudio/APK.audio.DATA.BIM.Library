@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lewitt-audio/lct-550",
+ "manufacturer": "Lewitt Audio",
+ "maker": "lewitt-audio",
+ "model": "LCT 550",
+ "name": "Lewitt Audio LCT 550",
+ "description": "The LCT 550 is a large-diaphragm condenser billed as “the quietest microphone in the world.” With no capsule attached, the self-noise of the electronics measures 0dBA. The capsule, like any capsule, increases the noise floor due to the sound of air molecules impacting the transducer; according to Lewitt, the 550’s self-noise with capsule attached measures below 3dBA.\n(See our listing of all low-noise condensers , and the listing of the top 10 lowest-noise condensers .)\nLike the other microphones in Lewitt’s LCT series, the 550 employs an electronic pushbutton system to configure the pad (-6dB, -12dB) and high-pass filter (80Hz, 160Hz).\nThe pad is “non-capacitative;” rather than switching small-value capacitors in parallel with the capsule, as is commonly done, the LCT-550 instead lowers the polarization voltage to the capsule to effect the change in sensitivity. (The same approach is used in Neumann’s new TLM 107 .)\nLike the LCT-640, the 550 has a “clipping history” feature to warn the user when its circuit clipped due to a loud transient. It also has an automated pad feature that selects progressively higher pad values when it detects such transients, to protect the track from clipping distortion.\nThe mic’s capsule is, according to Lewitt, a “fine-tuned” version of the Cardioid capsule in the LCT-540. It is a center-terminated design, presumably based on the dual-backplate K67 capsule, with an outside diameter of 33mm.\nThe LCT-550 ships with Lewitt’s proprietary shockmount, which allows the mic to be positioned with its face flush against a sound source (such as a guitar cabinet) if desired.\nWe will update this profile over the coming days as more information becomes available; we’ll also have inside information about how Lewitt engineers achieved this microphone’s remarkable reduction in self-noise. Permalink: Lewitt Audio LCT-550 The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (35.5 mV/Pa; 20 - 20,000 Hz) Pad: -6dB (Via Switch) Pad: -12dB (Via Switch) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Filter: HPF: -6dB/octave @ 160Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Capsule diameter: 33mm n/a Max SPL: 155 dB Self-noise: 3.0 dB(A) Weight Length Max Diameter Interface(s) n/a 158mm (6.22'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 158
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01639/Lewitt/LCT-550.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lewitt/LCT-550"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "lowest-noise"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "max_spl_db": 155.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

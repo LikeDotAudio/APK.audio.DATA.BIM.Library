@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ese/es-943u-cw-ul",
+ "manufacturer": "ESE",
+ "maker": "ese",
+ "model": "ES-943U/CW/UL",
+ "name": "ESE ES-943U/CW/UL",
+ "description": "Time Code Display featuring 4.0\" Bright Red LED Displays. Ceiling/Wall Mount Bracket. \"UL\" Approved Wall Mount Power Supply.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "DC POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

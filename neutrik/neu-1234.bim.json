@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neutrik/neu-1234",
+ "manufacturer": "Neutrik",
+ "maker": "neutrik",
+ "model": "NEU-1234",
+ "name": "Neutrik NEU-1234",
+ "description": "96-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Neutrik",
+   "type": "Jack",
+   "portCount": 96,
+   "portPitchMm": 16.76,
+   "labelWindowHeightMm": 9.91,
+   "stripWidthMm": 430.0,
+   "datumMm": 8.38,
+   "retaining": "direct_adhesive",
+   "index": 1234
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

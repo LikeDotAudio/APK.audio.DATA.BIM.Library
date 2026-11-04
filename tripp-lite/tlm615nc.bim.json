@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/tlm615nc",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "TLM615NC",
+ "name": "Tripp Lite TLM615NC",
+ "description": "Metal power strip with six NEMA 5-15R outlets, 120V, 15 ft cord with NEMA 5-15P plug.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Power Cord 15 ft (NEMA 5-15P)",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-15R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (EN)",
+    "url": "https://www.tripplite.com/6-outlet-power-strip-15-ft-cord-5-15p-120v~TLM615NC"
+   }
+  ],
+  "product_page": "https://www.tripplite.com/6-outlet-power-strip-15-ft-cord-5-15p-120v~TLM615NC"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

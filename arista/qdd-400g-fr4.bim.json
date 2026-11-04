@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/qdd-400g-fr4",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "QDD-400G-FR4",
+ "name": "Arista QDD-400G-FR4",
+ "description": "400GBASE-FR4 QSFP-DD optical transceiver module for data center Ethernet; duplex single-mode fiber (SMF) LC duplex interface; 4x100G CWDM wavelengths (1271/1291/1311/1331 nm); reach up to 2 km over OS2; QSFP-DD 8-lane electrical host interface.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "400GBASE-FR4",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "QSFP-DD HOST INTERFACE",
+   "block": "Networking-Media",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Transceivers & Cables Product Page",
+    "url": "https://www.arista.com/en/products/transceivers-cables"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

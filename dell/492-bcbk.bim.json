@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dell/492-bcbk",
+ "manufacturer": "Dell",
+ "maker": "dell",
+ "model": "492-BCBK",
+ "name": "Dell 492-BCBK",
+ "description": "Dell 90W USB-C (Type-C) AC power adapter kit for compatible laptops and workstations.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Power",
+   "side": "output",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.dell.com/en-us/shop/dell-usb-c-90w-ac-adapter-kit/apd/492-bcbk/pc-accessories"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

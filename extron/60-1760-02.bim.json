@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1760-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1760-02",
+ "name": "Extron 60-1760-02",
+ "description": "Extron XPA Ultra series four-channel power amplifier delivering 100 W per channel at 70 V.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/xpau1004-70v"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

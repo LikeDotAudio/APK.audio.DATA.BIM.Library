@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evs-broadcast-equipment/lsm-via-pack",
+ "manufacturer": "EVS Broadcast Equipment",
+ "maker": "evs-broadcast-equipment",
+ "model": "LSM-VIA-PACK",
+ "name": "EVS Broadcast Equipment LSM-VIA-PACK",
+ "description": "LSM-VIA Controller and User Interface for EVS VIA live production replay. Operator control surface with jog/shuttle, T-bar, and soft keys, paired with the VIA user interface.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

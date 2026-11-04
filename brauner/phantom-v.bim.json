@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brauner/phantom-v",
+ "manufacturer": "Brauner",
+ "maker": "brauner",
+ "model": "Phantom V",
+ "name": "Brauner Phantom V",
+ "description": "The Phantom V is a large-diaphragm, multipattern FET condenser microphone. It was introduced in 2004 as the multipattern successor to Brauner’s first FET mic, the fixed-cardioid Phantom C, and utilized the company’s acclaimed VM1 capsule and some of the circuitry developed for the VMA. Some vendors erroneously cite the Phantom V as having been nominated for a TEC Award in 2003. In fact, it was the single-pattern Phantom C, not the V, that was nominated for an award, in TEC’s “Microphone Technology/Studio” category. The mic has two switches on its body. One enables a -10dB pad. The other switches among the three available pickup patterns: cardioid, omni, figure-of-8. The mic ships with a unique shockmount, formed by two ‘C’-shaped rings, the inner suspended within the outer by elastic bands, and a padded aluminum flight case. Permalink: Brauner Phantom-V The mic was released in 2004. Specifications Pickup Patterns Pads & Filters Omnidirectional                                              (28 mV/Pa; 20 - 22,000 Hz) Cardioid                                              (28 mV/Pa; 20 - 22,000 Hz) Bidirectional                                              (28 mV/Pa; 20 - 22,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 6 microns n/a Max SPL: 142 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 617g (21.76oz) 162mm (6.38'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.617,
+  "depth_mm": 162,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00766/Brauner/Phantom-V.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Brauner/Phantom-V"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2004,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/se7",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "sE7",
+ "name": "sE Electronics sE7",
+ "description": "High-quality small diaphragm condenser microphone for acoustic instruments and drum overheads.",
+ "category": "Microphones",
+ "class": "Small Diaphragm Back-Electret Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://seelectronics.com/sE7"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2018,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

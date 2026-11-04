@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "marshall-electronics/cv374",
+ "manufacturer": "Marshall Electronics",
+ "maker": "marshall-electronics",
+ "model": "CV374",
+ "name": "Marshall Electronics CV374",
+ "description": "Compact 4K (UHD60) camera with NDI HX3, SRT streaming and HDMI output.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

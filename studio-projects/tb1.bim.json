@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "studio-projects/tb1",
+ "manufacturer": "Studio Projects",
+ "maker": "studio-projects",
+ "model": "TB1",
+ "name": "Studio Projects TB1",
+ "description": "The TB1 is an inexpensive fixed-cardioid tube microphone manufactured by 797 Audio in China, to Studio Projects’ specifications. The capsule, as in the B1 FET, is a 34mm design with a single ~25mm, 3-micron diaphragm. The tube amplifier circuit is relatively simple, lacking a pad, high-pass filter or pattern selection control. The tube is a 6072 dual-triode. A transformer is used for impedance conversion. The TB1 includes an elastic shockmount, a dedicated power supply (110/220V), and a 7-pin power cable. It ships in an aluminum flight case. Like most of Studio Projects’ mics, the TB1 was redesigned in 2006; the published specs show a 2dB improvement in sensitivity. The Studio Projects TB1 is also known as: TB-1. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (27 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 34mm Diaphragm gauge: 3 microns 250 Ohms (Low) Max SPL: 128 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00758/Studio-Projects/TB1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Studio-Projects/TB1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "transformer-coupled",
+    "6072",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 128.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/ac-c4t",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "AC-C4T",
+ "name": "QSC AC-C4T",
+ "description": "4.5\" Full-range ceiling speaker, 70/100V transformer with 8 ohm bypass, 140-deg conical coverage, includes C-ring and rails.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "IN +",
+    "IN -"
+   ]
+  },
+  {
+   "group": "LOOP THRU",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "LOOP +",
+    "LOOP -"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

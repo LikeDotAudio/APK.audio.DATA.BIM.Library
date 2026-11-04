@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "precision-optical/pre-sfp10g-10-ntgr",
+ "manufacturer": "Precision Optical",
+ "maker": "precision-optical",
+ "model": "PRE-SFP10G-10-NTGR",
+ "name": "Precision Optical PRE-SFP10G-10-NTGR",
+ "description": "SFP+ 10GBASE-LR optical transceiver, 1310 nm, single-mode fiber, 10 km reach, LC duplex, DDM, commercial temp; vendor-coded for NETGEAR (NTGR).",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LC",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP+",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

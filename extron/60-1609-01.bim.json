@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1609-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1609-01",
+ "name": "Extron 60-1609-01",
+ "description": "Six output 4K/60 HDMI distribution amplifier (1x6). Supports 18 Gbps, 4:4:4 chroma, HDCP 2.2, and Extron EDID Minder/Key Minder.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "group": "12V DC 1.0A MAX",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (DA HD 4K Plus Series)",
+    "url": "https://www.extron.com/download/files/userman/da_hd_4k_plus_ug.pdf"
+   },
+   {
+    "type": "Datasheet (DA HD 4K Plus Series)",
+    "url": "https://www.extron.com/download/files/brochure/da_hd_4k_plus_ds.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/da6hd4kplus"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/da6hd4kplus"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

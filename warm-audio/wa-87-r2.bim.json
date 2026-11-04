@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "warm-audio/wa-87-r2",
+ "manufacturer": "Warm Audio",
+ "maker": "warm-audio",
+ "model": "WA-87 R2",
+ "name": "Warm Audio WA-87 R2",
+ "description": "Updated vintage 87-style FET condenser microphone with custom WA-87-B-50V capsule and CineMag transformer.",
+ "category": "Microphones",
+ "class": "Large Diaphragm FET Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.6,
+  "depth_mm": 200,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Warm Audio/WA-87 R2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Multipattern"
+   ],
+   "tags": [
+    "condenser",
+    "multipattern",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 150,
+   "max_spl_db": 125,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

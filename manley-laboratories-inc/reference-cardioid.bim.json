@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "manley-laboratories-inc/reference-cardioid",
+ "manufacturer": "Manley Laboratories, Inc",
+ "maker": "manley-laboratories-inc",
+ "model": "Reference Cardioid",
+ "name": "Manley Laboratories, Inc Reference Cardioid",
+ "description": "The Manley Reference Cardioid is a premium tube condenser microphone, built by Manley Labs in Chino, CA. It uses a tube-and-transformer topology and a large-diaphragm capsule.\nThe capsule is a 34mm K67 style: dual-backplate, center-terminated, with the K67’s characteristic backplate drilling pattern visible around the edges of the metallized area of the front diaphragm.\nOnly the front membrane is metallized; the rear half of the capsule has a clear membrane, as do most single-pattern K67 capsules; this is required for Cardioid pattern control.\nThe capsule in the Reference Cardioid differs from the one in the Reference Gold; this is one of the primary component differences between the two mics. The Gold uses a CK12-style, dual-diaphragm capsule manufactured for Manley by Josephson Engineering .\nThe Reference Cardioid capsule is manufactured by Feilo , then subjected to selection and testing in the US.\nThe tube, as of 2011, is a low-noise 12AT7. In its history, the Reference Cardioid (and Reference Gold) have been built with other tubes, depending on availability:\nThe microphone’s output transformer was designed and is built in-house by Manley Labs staff.\nThe mic has a fixed Cardioid pickup pattern. The only onboard control is a -10dB pad, which is controlled via a tiny switch at the base of the microphone body.\nManley Labs’ test procedure includes comparison of every new mic against the original “reference” microphone to ensure consistency of performance.\nThe Reference Cardioid ships in a padded metal suitcase with its power supply and cables, a very slick compact swivel adapter, a leather dust cover for the top half of the microphone, and the mic’s integral shockmount (with spare elastics).\n(Additional specs on this mic are forthcoming.) Permalink: Manley Laboratories, Inc Reference-Cardioid The mic was released in 1991. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (17 mV/Pa; 20 - 30,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 34mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 150 dB Weight Length Max Diameter Interface(s) 1020g (35.98oz) 246mm (9.69'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.02,
+  "depth_mm": 246,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01175/Manley/Reference-Cardioid.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Manley/Reference-Cardioid"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "k67",
+    "12ax7",
+    "center-terminated",
+    "condenser",
+    "6072a",
+    "12at7",
+    "dual-backplate",
+    "single-layer"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1991,
+   "max_spl_db": 150.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

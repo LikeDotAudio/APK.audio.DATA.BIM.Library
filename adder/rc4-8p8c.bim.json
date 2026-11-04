@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/rc4-8p8c",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "RC4-8P8C",
+ "name": "Adder RC4-8P8C",
+ "description": "4-button remote control switch for Adder AV4PRO and CCS4-USB; connects via 8P8C (RJ45) to the host KVM to remotely select channels.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RC4 REMOTE LINK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (KVM Switches Online)",
+    "url": "https://www.kvm-switches-online.com/rc4-8p8c.html"
+   },
+   {
+    "type": "Product Page (B&H)",
+    "url": "https://www.bhphotovideo.com/c/product/1105773-REG/adder_rc4_8p8c_4_port_remote_control.html"
+   },
+   {
+    "type": "Host Device Overview (AV4PRO-DVI)",
+    "url": "https://www.kvm-switches-online.com/av4pro-dvi.html"
+   },
+   {
+    "type": "Host Device Overview (CCS4-USB)",
+    "url": "https://www.kvm-switches-online.com/ccs4-usb.html"
+   }
+  ],
+  "product_page": "https://www.kvm-switches-online.com/rc4-8p8c.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

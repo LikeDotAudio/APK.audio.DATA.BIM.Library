@@ -1,0 +1,144 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/33220a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "33220A",
+ "name": "Agilent 33220A",
+ "description": "Function / arbitrary waveform generator, 20 MHz",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "depth_mm": 303,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "OUTPUT",
+   "terminal": "OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "the generated waveform, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "SYNC",
+   "terminal": "SYNC",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "TTL sync pulse at the waveform rate",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger / burst gate",
+   "count": 1
+  },
+  {
+   "group": "EXT MOD IN",
+   "terminal": "EXT MOD IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external modulation",
+   "count": 1
+  },
+  {
+   "group": "10 MHz IN",
+   "terminal": "10 MHz IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "external timebase reference",
+   "count": 1
+  },
+  {
+   "group": "10 MHz OUT",
+   "terminal": "10 MHz OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "internal timebase, out to whatever follows it",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "SCPI over LAN",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "USBTMC",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC C13",
+   "signal": "what the instrument draws from the wall",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/20240616/agilent-keysight-32220-function-generator/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2024/06/image-9.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://drive.google.com/open?id=1gVR7X0tkRB6mx6op3zvSaPoJCOIr8gqn"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKb1E1WTZLbEM4VkE"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "Keysight"
+ ],
+ "sources": [
+  "os-bim"
+ ],
+ "note": "33220A user's guide, front and rear panel — declared, not measured"
+}

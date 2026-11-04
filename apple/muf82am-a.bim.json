@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/muf82am-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MUF82AM/A",
+ "name": "Apple MUF82AM/A",
+ "description": "Apple USB-C adapter with HDMI output, USB-A port, and USB-C pass-through charging. Connects a USB-C host (Mac, iPad, etc.) to an HDMI display while providing a USB-A peripheral port and USB-C power/input.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.apple.com/shop/product/MUF82AM/A/usb-c-digital-av-multiport-adapter"
+   },
+   {
+    "type": "Support/Tech Specs",
+    "url": "https://support.apple.com/en-us/HT207806"
+   }
+  ],
+  "product_page": "https://www.apple.com/shop/product/MUF82AM/A/usb-c-digital-av-multiport-adapter"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

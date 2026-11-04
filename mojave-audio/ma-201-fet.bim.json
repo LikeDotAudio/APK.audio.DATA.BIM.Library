@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mojave-audio/ma-201-fet",
+ "manufacturer": "Mojave Audio",
+ "maker": "mojave-audio",
+ "model": "MA-201 FET",
+ "name": "Mojave Audio MA-201 FET",
+ "description": "The MA-201 FET is David Royer’s first FET mic under the Mojave Audio name. It features a fixed-cardioid, 3-micron large diaphragm capsule, a Jensen output transformer, and “ultra clean” circuitry in between. It is billed as a solid-state version of the MA-200.\nThe PCB has very few components on it. There is no DC converter; the capsule is polarized at about 45V. There is no pad nor filter.\nIt ships with a suspension shockmount in an aluminum flight case, and carries a 2-year warranty.\nThe Mojave Audio MA-201 FET is also known as: MA201. The mic was released in 2008. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (11 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 3 microns 550 Ohms (Low) Max SPL: 125 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 454g (16.01oz) 194mm (7.64'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.454,
+  "depth_mm": 194,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00570/Mojave-Audio/MA-201.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mojave-Audio/MA-201"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformer-coupled",
+    "condenser",
+    "externally-polarized",
+    "jensen"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

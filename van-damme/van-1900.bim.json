@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "van-damme/van-1900",
+ "manufacturer": "Van Damme",
+ "maker": "van-damme",
+ "model": "VAN-1900",
+ "name": "Van Damme VAN-1900",
+ "description": "48-point data patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Van Damme",
+   "type": "Data",
+   "portCount": 48,
+   "portPitchMm": 18.29,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 9.14,
+   "retaining": "slide_in",
+   "index": 1900
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

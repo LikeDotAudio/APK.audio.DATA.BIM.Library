@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "televic/71-98-0082",
+ "manufacturer": "Televic",
+ "maker": "televic",
+ "model": "71.98.0082",
+ "name": "Televic 71.98.0082",
+ "description": "Wireless tabletop conference unit from the Confidea FLEX G4 series.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HEADPHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "HEADPHONE-1",
+    "HEADPHONE-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "MIC",
+   "block": "Preamp/Line",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

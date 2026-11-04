@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/aja-pwr-12-60w",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "AJA-PWR-12-60W",
+ "name": "AJA AJA-PWR-12-60W",
+ "description": "Spare HELO Plus Power Supply",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 12,
+  "current_a": 5
+ },
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC 12V OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

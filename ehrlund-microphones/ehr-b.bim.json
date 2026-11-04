@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ehrlund-microphones/ehr-b",
+ "manufacturer": "Ehrlund Microphones",
+ "maker": "ehrlund-microphones",
+ "model": "EHR-B",
+ "name": "Ehrlund Microphones EHR-B",
+ "description": "The EHR-B is the “broadcast” version of Göran Ehrlund’s EHR-M condenser mic. Both are premium, fixed-Cardioid, transformerless condenser microphones with the company’s unique (and patented) triangular capsule design.\nThe only difference between the two mics is the inclusion of a fixed high-pass filter (at 80Hz) on the B version, which is built specifically for broadcast use.\nThe mic’s triangular capsule is said to be less subject to resonance than a circular diaphragm would be. Read more in the patent, linked from the sidebar, or in the EHR-M profile . Permalink: Ehrlund Microphones EHR-B Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (23 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 135 dB Self-noise: 7.0 dB(A) Weight Length Max Diameter Interface(s) 380g (13.40oz) 155mm (6.10'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.38,
+  "depth_mm": 155,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01338/Ehrlund/EHR-B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Ehrlund/EHR-B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "condenser",
+    "aluminum-diaphragm",
+    "triangular-diaphragm"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

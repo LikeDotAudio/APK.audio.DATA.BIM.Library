@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amx/ps-poe-af-tc",
+ "manufacturer": "AMX",
+ "maker": "amx",
+ "model": "PS-POE-AF-TC",
+ "name": "AMX PS-POE-AF-TC",
+ "description": "Single-port 802.3af PoE injector for AMX touch panels and controllers. Provides power over Ethernet on the PoE port while passing data between LAN and device.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PoE",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

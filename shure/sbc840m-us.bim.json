@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sbc840m-us",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SBC840M-US",
+ "name": "Shure SBC840M-US",
+ "description": "8-bay, networked, battery-only tray charger for Shure SB910M rechargeable batteries.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

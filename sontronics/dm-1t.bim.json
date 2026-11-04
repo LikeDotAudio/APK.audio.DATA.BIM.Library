@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sontronics/dm-1t",
+ "manufacturer": "Sontronics",
+ "maker": "sontronics",
+ "model": "DM-1T",
+ "name": "Sontronics DM-1T",
+ "description": "The DM-1T is a small pencil condenser designed specifically for use miking toms. It is a part of Sontronics application-specific microphone series, which also includes the DM-1S snare mic and the DM-1B kick-drum mic.\nThe DM-1T and DM-1S are physically identical, but are voiced slightly differently to best suit the disparate needs of snare and tom miking. (Additional details on these differences are forthcoming.)\nThe DM-1S and DM-1T are both end-address, with a 24mm true condenser capsule. Both produce a Cardioid pickup pattern.\nThese mics include a rim clamp for drum mounting, and an aluminum flight case for storage and transport.\nPermalink: Sontronics DM-1T The mic was released in 2011. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (n/a mV/Pa; 30 - 20,000 Hz) Pad: -15dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 24mm n/a Max SPL: 135 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) n/a 100mm (3.94'') 35mm (1.38'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 100,
+  "width_mm": 35
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01130/Sontronics/DM-1T.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sontronics/DM-1T"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/scx-25",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "SCX-25",
+ "name": "Audix SCX-25",
+ "description": "The SCX-25 is a fixed-cardioid, large-diaphragm FET condenser mic in an unusually compact lollipop style. The amplifier circuit is transformerless, and utilizes surface-mount components (SMCs). The mic capsule is a center-terminated, large-diaphragm (25mm) design, and is shockmounted in the form-fitting headbasket; it is suspended by four short elastic cords. The diaphragm is made of gold-sputtered 5-micron Mylar. The microphone body, made of brass, measures 21mm in diameter; any clip or shockmount that fits a 21mm body will fit the SCX-25. The lollipop head measures 51mm in diameter, and is 23mm thick. The headbasket is constructed of a single, but tightly woven layer of metal mesh. Reviewers report that the mic exhibits little proximity effect, but that a pop screen is a requirement for use on vocals. The mic’s pattern control was not widely praised — references to the mic picking up room sound generally refer to what SoundOnSound characterized as “poor cardioid shape across the entire range.” The mic shipped with a nylon mic clip (p/n MC1), a Cordura pouch (p/n P1), and a foam-lined wooden storage case (p/n CC5). (It is not known whether the currently-shipping version, the SCX-25A, is still built in the US.) The ‘A’ revision (see sidebar link) appeared first in the company’s 2005 retail catalog. The Audix SCX-25 is also known as: SCX25. The mic was released in 2001. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid                                              (27 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 5 microns 200 Ohms (Low) Max SPL: 135 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 221g (7.80oz) 148mm (5.83'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.221,
+  "depth_mm": 148,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00742/Audix/SCX-25.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/SCX-25"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "lollipop",
+    "center-terminated",
+    "condenser",
+    "externally-polarized",
+    "surface-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2001,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

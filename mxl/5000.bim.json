@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/5000",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "5000",
+ "name": "MXL 5000",
+ "description": "The MXL 5000 is a large-diaphragm condenser microphone with switchable pad and filter. The capsule is MXL’s standard 32mm K67 type, found in dozens of other models. The circuit borrows its DC converter, used to generate the polarization voltage, from the earliest transformerless MXL mics, such as the V57.\nIn the sample we tested, the DC circuit polarized the capsule’s backplate to 66VDC.\nAn inspection of the audio circuit reveals some high-quality parts, such as Nichicon capacitors. Permalink: MXL 5000 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 420g (14.82oz) 216mm (8.50'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.42,
+  "depth_mm": 216,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01732/MXL/5000.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/5000"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "condenser"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

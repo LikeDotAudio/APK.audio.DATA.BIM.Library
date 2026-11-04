@@ -1,0 +1,90 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mx2h3z22222",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MX2H3Z22222",
+ "name": "Apple MX2H3Z22222",
+ "description": "14-inch MacBook Pro (Space Black) with Nano-Texture Display, Apple M4 Pro 12-core CPU, 16-core GPU, 16-core Neural Engine, 24GB unified memory, 1TB SSD. Includes 96W USB‑C Power Adapter.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 312.6,
+  "height_mm": 15.5,
+  "depth_mm": 221.2,
+  "weight_kg": 1.61
+ },
+ "ports": [
+  {
+   "group": "THUNDERBOLT 4 (USB‑C)",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 3,
+   "labels": [
+    "TB4-L-1",
+    "TB4-L-2",
+    "TB4-R-1"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "SDXC",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HEADPHONE",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "MAGSAFE 3",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://support.apple.com/guide/macbook-pro/welcome/mac"
+   },
+   {
+    "type": "Tech Specs (14-inch MacBook Pro)",
+    "url": "https://www.apple.com/macbook-pro-14-and-16/specs/"
+   },
+   {
+    "type": "MacBook Pro Support",
+    "url": "https://support.apple.com/mac/macbook-pro"
+   },
+   {
+    "type": "96W USB‑C Power Adapter",
+    "url": "https://www.apple.com/shop/product/MJ996AM/A/96w-usb-c-power-adapter"
+   }
+  ],
+  "product_page": "https://www.apple.com/macbook-pro-14-and-16/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

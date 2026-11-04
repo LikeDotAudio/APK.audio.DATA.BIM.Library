@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "beyerdynamic/mce-82",
+ "manufacturer": "Beyerdynamic",
+ "maker": "beyerdynamic",
+ "model": "MCE 82",
+ "name": "beyerdynamic MCE 82",
+ "description": "The MCE82 is a stereo FET condenser microphone intended primarily for field work rather than studio applications.\nIt has two miniature electret condenser capsules, shockmounted at 90° (or ±45° from the microphone axis).\nThe mic’s frequency response is essentially flat from 100Hz to 6kHz, with a slight presence rise at 3kHz (+1dB), another broad peak (+2dB) around 8kHz. The -3dB point is beyond 20kHz.\nThe low end rolls off naturally below 100Hz, with the -3dB point around 60Hz. With the high-pass filter engaged, the LF rolloff is more aggressive, beginning at 150Hz and hitting -3dB at 100Hz.\nThe mic has two powering options:\nThe mic is supplied with a 2.5m Y-cable, splitting the mic’s XLR5M into two XLR3M plugs (p/n MVK 82-N(CM)), a 9V battery, and a mic clip (p/n MKV 11).\nThe beyerdynamic MCE 82 is also known as: MCE82. Specifications Frequency Response - X/Y Stereo Click Graph to Compare! Pickup Patterns Pads & Filters X/Y Stereo\n                                             (7.9 mV/Pa; 50 - 20,000 Hz) Filter: HPF @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 128 dB Weight Length Max Diameter Interface(s) 205g (7.23oz) 220mm (8.66'') 27mm (1.06'') 5-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (AA/1.5V) Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "X/Y Stereo Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.205,
+  "depth_mm": 220,
+  "width_mm": 27
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00809/beyerdynamic/MCE-82.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/beyerdynamic/MCE-82"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "electret",
+    "stereo",
+    "back-electret",
+    "condenser",
+    "dual-capsule",
+    "xy-stereo",
+    "battery-power",
+    "aa"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 128.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

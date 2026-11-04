@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ashton-bentley/900-00586",
+ "manufacturer": "Ashton Bentley",
+ "maker": "ashton-bentley",
+ "model": "900-00586",
+ "name": "Ashton Bentley 900-00586",
+ "description": "Power supply unit providing USB-C charging for Ashton Bentley VTX Extender Kit.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "USB-C CHARGING",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

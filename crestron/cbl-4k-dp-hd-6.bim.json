@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/cbl-4k-dp-hd-6",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "CBL-4K-DP-HD-6",
+ "name": "Crestron CBL-4K-DP-HD-6",
+ "description": "Active converter cable, DisplayPort to HDMI, 18 Gbps, 6 ft (1.8 m). One-piece cable with DP male to HDMI male for unidirectional DP→HDMI connection supporting up to 4K60.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

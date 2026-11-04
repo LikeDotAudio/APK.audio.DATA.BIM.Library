@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/mt-71-s",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "MT 71 S",
+ "name": "Microtech Gefell MT 71 S",
+ "description": "The MT 71 S is a transformerless, fixed-cardioid FET condenser utilizing Gefell’s famous M7 capsule. It is the single-pattern version of the UMT 70S.\nSwitches on the mic body enable a -10dB pad and a high-pass filter (at 90Hz).\nDespite its resemblance to dynamic handheld microphones, the MT 71 S is a side-address microphone.\nThe mic is available in two colors:\nBoth are shipped in a wooden case. As with the multipattern UMT70S, all accessories are optional: foam windscreen, pop filter, mic clip (p/n MH 75), stand clamp (MKV 9), suspension mount (EA 21), etc.\nThe frequency-response graphs published by Gefell for the UMT 70 S and MT 71 S are identical to those of the M92.1S, UM92.1S, and UM 75, despite the wild variation in topologies, circuitry, and headbasket design among those microphones. We therefore do not expect that those graphs accurately describe the actual response of any of these microphones.\nIn contrast, the graph linked below is the response of an individual MT 71 S, and is likely typical for current production microphones. The Microtech Gefell MT 71 S is also known as: MT71S, MT-71, MT-71S. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (12.9 mV/Pa; 40 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -10dB @ 90Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 144 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 290g (10.23oz) 217mm (8.54'') 42mm (1.65'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.29,
+  "depth_mm": 217,
+  "width_mm": 42
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00612/Microtech-Gefell/MT-71-S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/MT-71-S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "transformerless",
+    "hpf",
+    "m7",
+    "pvc"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 144.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

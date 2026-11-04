@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "c2g/54431",
+ "manufacturer": "C2G",
+ "maker": "c2g",
+ "model": "54431",
+ "name": "C2G 54431",
+ "description": "Passive DP++ to HDMI adapter with 8-inch pigtail. Connects a dual-mode DisplayPort source to an HDMI display, supporting up to 4K at 30Hz video and audio pass-through. No external power required.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

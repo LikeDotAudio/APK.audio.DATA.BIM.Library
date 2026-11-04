@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "joemeek/jm37",
+ "manufacturer": "Joemeek",
+ "maker": "joemeek",
+ "model": "JM37",
+ "name": "Joemeek JM37",
+ "description": "The Joe Meek JM37 is a large diaphragm, side-address, FET condenser with a fixed Cardioid polar pattern.\nThe capsule is described a “concentric electrode” design, which likely means “center terminated.” We assume this is a K67 clone from China. The diaphragm is specified as Gold-sputtered Mylar, 26mm in diameter.\nThe output circuit is transformerless. The mic body is machined brass.\nThe mic’s self-noise rating of 19dBA is high for modern FET microphones; this mic is likely unsatisfactory for recording spoken word, voiceover, or quiet acoustic instruments.\nA dual pattern JM37-DP is also available. Permalink: Joemeek JM37 The mic was released in 2005. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (16 mV/Pa; 25 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.29mm 200 Ohms (Low) Max SPL: 128 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 460g (16.23oz) 137mm (5.39'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.46,
+  "depth_mm": 137,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01243/Joemeek/JM37.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Joemeek/JM37"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 128.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fookus-pookus/pb130-2",
+ "manufacturer": "Fookus Pookus",
+ "maker": "fookus-pookus",
+ "model": "PB130-2",
+ "name": "Fookus Pookus PB130-2",
+ "description": "Camera cable for Powerback 12V with XLR4 camera power (male), D-Tap female, and BNC male coax.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "XLR4 12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "XLR-4 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "D-TAP FEMALE",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

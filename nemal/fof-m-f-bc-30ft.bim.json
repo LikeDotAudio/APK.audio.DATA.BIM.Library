@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/fof-m-f-bc-30ft",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "FOF-M-F-BC-30FT",
+ "name": "Nemal FOF-M-F-BC-30FT",
+ "description": "SMPTE hybrid fiber camera cable assembly using Canare FOCC24 FLEX with LEMO 3K.93C FUW (female) to PUW (male) connectors, with protective boots and caps, 30 ft length.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PUW",
+   "block": "Video",
+   "side": "input",
+   "connector": "HFOP",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "FUW",
+   "block": "Video",
+   "side": "output",
+   "connector": "HFOS",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

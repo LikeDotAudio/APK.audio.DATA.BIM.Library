@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9910da-wc",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9910DA-WC",
+ "name": "Cobalt Digital 9910DA-WC",
+ "description": "openGear audio Word Clock distribution amplifier card by Cobalt Digital for AES11/word clock distribution.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WORD CLOCK IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "WORD CLOCK OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 9,
+   "labels": [
+    "WC-OUT-1",
+    "WC-OUT-2",
+    "WC-OUT-3",
+    "WC-OUT-4",
+    "WC-OUT-5",
+    "WC-OUT-6",
+    "WC-OUT-7",
+    "WC-OUT-8",
+    "WC-OUT-9"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

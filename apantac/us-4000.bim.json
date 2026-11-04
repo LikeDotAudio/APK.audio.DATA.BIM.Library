@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apantac/us-4000",
+ "manufacturer": "Apantac",
+ "maker": "apantac",
+ "model": "US-4000",
+ "name": "Apantac US-4000",
+ "description": "Universal Scaler with Genlock.  Converts HDMI or SDI to HDMI and SDI with embedded audio. Supports any HDMI (up to 1920x1200) and SDI (up to 1080p) input resolution.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "GENLOCK IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

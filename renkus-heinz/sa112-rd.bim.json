@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "renkus-heinz/sa112-rd",
+ "manufacturer": "Renkus-Heinz",
+ "maker": "renkus-heinz",
+ "model": "SA112-RD",
+ "name": "Renkus-Heinz SA112-RD",
+ "description": "Single 12\" direct radiating self-powered subwoofer with SA2000-RD amplifier, RHAON II control, and Dante redundant network audio.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

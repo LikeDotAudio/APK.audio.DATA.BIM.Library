@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "avfi/cub22",
+ "manufacturer": "AVFI",
+ "maker": "avfi",
+ "model": "CUB22",
+ "name": "AVFI CUB22",
+ "description": "Flush power and USB panel with 2 tamper-resistant 110V AC outlets and 2 USB ports for AVFI furniture.",
+ "category": "Infrastructure",
+ "class": "Furniture",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC 110V TAMPER RESISTANT",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

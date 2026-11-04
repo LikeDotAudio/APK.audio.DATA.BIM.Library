@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/gator-toolbox-2-r4",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "GATOR-TOOLBOX-2-R4",
+ "name": "Ross Video GATOR-TOOLBOX-2-R4",
+ "description": "GATOR Toolbox - 1 Channel - SDI 4in/4out w/Rear Module",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

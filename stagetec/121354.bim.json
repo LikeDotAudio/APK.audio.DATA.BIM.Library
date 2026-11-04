@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stagetec/121354",
+ "manufacturer": "Stagetec",
+ "maker": "stagetec",
+ "model": "121354",
+ "name": "Stagetec 121354",
+ "description": "RFAN05-GPO - Low-noise temperature controlled fan with monitoring and alarm signal output",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ALARM",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "MONITORING",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

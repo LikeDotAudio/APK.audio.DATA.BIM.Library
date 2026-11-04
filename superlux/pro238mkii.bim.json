@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/pro238mkii",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "PRO238MKII",
+ "name": "Superlux PRO238MKII",
+ "description": "The PRO238 Mk II is a handheld vocal condenser with a large-diaphragm capsule and a fixed Cardioid pattern.\nThe capsule is described as having a 1-inch diaphragm made of 3-micron Mylar.\nRemoving the capsule basket reveals the switchable 100Hz high-pass filter.\nThe mic’s frequency response is nominally flat with multiple presence peaks at 2.5kHz, 7kHz and 10kHz.\nThe MKII improves upon the original in frequency response handling noise isolation. The Superlux PRO238MKII is also known as: PRO238. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) Filter: HPF @ 100 Hz 12dB/Oct (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 24mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 136 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 350g (12.35oz) 183mm (7.20'') 49mm (1.93'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9 - 52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.35,
+  "depth_mm": 183,
+  "width_mm": 49
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01488/Superlux/PRO238.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/PRO238"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "large-diaphragm",
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 136.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

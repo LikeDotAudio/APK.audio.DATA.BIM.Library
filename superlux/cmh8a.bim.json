@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/cmh8a",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "CMH8A",
+ "name": "Superlux CMH8A",
+ "description": "The Superlux CMH8A is a fixed-cardioid large diaphragm condenser. The ‘A’ is the most basic of the CMH8 series, with no externally switchable filter or pad features.\nThe circuit board has a slide switch to enable a high-pass filter, but because the microphone requires a special tool to remove the body, this switch is unlikely to be of any use in a session.\nThe mic uses a single, one-inch, 3 micron evaporated-gold diaphragm; it is connected to the JFET through a 470pF ceramic coupling capacitor. The JFET (in our sample microphone, at least) is a K105 (2SK105). The mic’s output circuit uses a PCB-mounted transformer.\nOur sweep test of the circuit shows a linear response over most of the audible spectrum, with a rise in subsonic response in the 10Hz–20Hz octave, with a corresponding rise in harmonic distortion.\nA dual-layer mesh protects the capsule. The aluminum body has a “champagne silver” finish.\nThe mic ships with HM8 hardmount and A3 hardcase.\nWe’ve seen photos of the t.bone SC-550 that show an identical circuit board, suggesting that the SC-550 was a rebadged CM-8HA. The Superlux CMH8A is also known as: CM-H8A. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (20 mV/Pa; 30 - 20,000 Hz) Filter: HPF @ 200Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25.4mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 132 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 550g (19.40oz) 209mm (8.23'') 54mm (2.13'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.55,
+  "depth_mm": 209,
+  "width_mm": 54
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01455/Superlux/CMH8A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/CMH8A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

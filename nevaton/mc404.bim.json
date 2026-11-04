@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nevaton/mc404",
+ "manufacturer": "Nevaton",
+ "maker": "nevaton",
+ "model": "MC404",
+ "name": "Nevaton MC404",
+ "description": "The MC404 is a unique “180°” stereo FET condenser microphone. The two diaphragms of its capsule are connected to two separate output amplifiers.\nThe capsule measures 28mm in diameter. Each of the 3-micron Mylar diaphragms is wired to a dedicated amplifier circuit; the 5-pin XLR jack provides access to either capsule’s signal. The “front” capsule is marked by an LED, although according to ProAudioReview the two outputs on the breakout cable are not marked, making front/rear labels somewhat arbitrary.\nNevaton bills the MC404 as a stereo mic, although the fixed 180° (back-to-back) arrangement of the two capsules would seem to always put the sound source off-axis, with both capsules recording ambient, reflected sound.\nThe mic’s “mono mode” allows infinite polar-pattern selection via outboard controls during mixdown. A console or DAW can combine the two cardioid signals to produce any desired pattern. For example:\nFind more information and examples on the multitrack microphones page.\nLike most of Nevaton’s microphones, the MC404 has a brass body finished in a textured gray epoxy.\nAlso similar to most of Nevaton’s mics, the MC404’s amplifier circuits are class-A transformerless designs. The MC404 has two — one for each capsule. The mic’s self-noise rating is an impressively low 12dBA (despite being cited as 17dBA in some literature).\nThe Mylar used in Nevaton’s diaphragms is from the same source that LOMO used for their microphones during the Soviet era. The material has been stored for over 10 years; it is then stretched to tension on a hoop, and left to age for another year prior to sputtering and installation within a mic capsule. The result is a very stable diaphragm with predictable performance and a long life expectancy.\nThe MC404 ships in a padded hardwood box with a hardcopy frequency plot, an XLR Y-cable (XLR5F to two XLR3M), and an “isolation clip.”\nThe Nevaton MC404 is also known as: MK404. Specifications Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 28mm Diaphragm gauge: 3 microns 50 Ohms (Low) Max SPL: 134 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 320g (11.29oz) 225mm (8.86'') 30mm (1.18'') 5-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.32,
+  "depth_mm": 225,
+  "width_mm": 30
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00829/Nevaton/MC404.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nevaton/MC404"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "stereo",
+    "multipattern",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "multitrack"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

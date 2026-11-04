@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neat/neatboard-se",
+ "manufacturer": "Neat",
+ "maker": "neat",
+ "model": "NEATBOARD-SE",
+ "name": "Neat NEATBOARD-SE",
+ "description": "Neat Board with Stand: all-in-one video conferencing system for Zoom and Microsoft Teams, integrates touch display, camera, microphones, speakers, and compute.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Setup Guide",
+    "url": "https://support.neat.no/docs/neat-board/"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://neat.no/products/neat-board-se/"
+   }
+  ],
+  "product_page": "https://neat.no/products/neat-board-se/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

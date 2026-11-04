@@ -1,0 +1,106 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/alif3000r-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "ALIF3000R-US",
+ "name": "Adder ALIF3000R-US",
+ "description": "Dual-head, USB 2.0 IP KVM receiver for the AdderLink INFINITY platform; provides high-performance video, USB HID/peripheral connectivity, audio and serial over standard 1GbE networks.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 2.0",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-FRONT-1",
+    "USB-FRONT-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "NETWORK A",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "NETWORK B",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "DP-1",
+    "DP-2"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "STATUS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/adderlink-infinity-3000"
+   }
+  ],
+  "product_page": "https://www.adder.com/en/products/adderlink-infinity-3000"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

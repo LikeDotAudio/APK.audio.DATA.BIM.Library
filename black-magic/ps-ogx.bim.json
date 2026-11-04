@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/ps-ogx",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "PS-OGX",
+ "name": "Black Magic PS-OGX",
+ "description": "Redundant hot-swappable AC power supply module for openGear OGX frames.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

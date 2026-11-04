@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "avigilon/app-2100-80-bt",
+ "manufacturer": "Avigilon",
+ "maker": "avigilon",
+ "model": "APP-2100-80-BT",
+ "name": "Avigilon APP-2100-80-BT",
+ "description": "Avigilon Alta A2100 video storage appliance with 80TB net storage, two 10Gb Base-T network ports, supports up to 100 cameras; includes 5-year warranty and power cables.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10Gb BASE-T",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

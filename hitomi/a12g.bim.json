@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hitomi/a12g",
+ "manufacturer": "Hitomi",
+ "maker": "hitomi",
+ "model": "A12G",
+ "name": "Hitomi A12G",
+ "description": "MatchBox Analyser for 12G includes rear that has 8 x BNC connections. The new rear allows for any combibation or 12G and 4 x 3G inputs and outputs. GUI setup for all I/O options.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI I/O",
+   "block": "Video",
+   "side": "connection",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4",
+    "SDI-5",
+    "SDI-6",
+    "SDI-7",
+    "SDI-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

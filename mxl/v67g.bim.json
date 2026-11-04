@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/v67g",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "V67G",
+ "name": "MXL V67G",
+ "description": "The V67/V67G is a large-diaphragm cardioid FET condenser with a transformer-coupled output.\nAccording to MXL, the mic was originally called the V67, then changed to “V67G” to differentiate it from the other microphones that were added to the V67 series.\nThe mic’s capsule has a 25mm diaphragm made of 6-micron Mylar; it appears to be identical to the 32mm K67-style capsule used in most of MXL’s large-diaphragm condensers.\nThis capsule’s natural high-frequency peak is attenuated by a built-in (non-switched) equalization circuit., which is a derivative of a similar circuit in the Neumann U87. The circuit sends negative feedback to the capsule, causing high-frequency attenuation. However, our own test results show that this circuit is attenuating the capsule’s output by only ~1dB in the upper midrange (above 4kHz) and only ~2dB above 12kHz. See sidebar link.\nThe output circuit, unlike the U87, is an “emitter follower” design. It uses a second stage transistor and a low-turns-ratio output transformer (~2:1). This circuit is similar to that of the AKG C414 EB.\nIn the sample we tested, the V67G’s capsule (backplate) is polarized to +35VDC.\nThe headbasket grille is a 2-layer metal mesh with a gold finish.\nThe capsule and amplifier circuitry of the V67G are identical to those of the MXL 2001.\nThe amplifier and output circuitry of the V67G is identical to the V67I ; the difference between the two mics is in the capsule. Both mics are fixed-Cardioid, but the V67I uses a dual-sided capsule with an alternate tuning on the rear side, and a two-way “warm/bright” EQ switch.\nPermalink: MXL V67G Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (15 mV/Pa; 30 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) 590g (20.81oz) 184mm (7.24'') 47mm (1.85'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.59,
+  "depth_mm": 184,
+  "width_mm": 47
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00416/MXL/V67G.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/V67G"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

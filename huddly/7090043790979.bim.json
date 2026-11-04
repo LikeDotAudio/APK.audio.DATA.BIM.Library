@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "huddly/7090043790979",
+ "manufacturer": "Huddly",
+ "maker": "huddly",
+ "model": "7090043790979",
+ "name": "Huddly 7090043790979",
+ "description": "USB adapter accessory enabling USB connectivity for Huddly L1 and S1 conferencing cameras.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

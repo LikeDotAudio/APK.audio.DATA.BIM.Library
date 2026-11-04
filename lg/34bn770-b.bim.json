@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lg/34bn770-b",
+ "manufacturer": "LG",
+ "maker": "lg",
+ "model": "34BN770-B",
+ "name": "LG 34BN770-B",
+ "description": "34-inch UltraWide 21:9 IPS monitor, 3440×1440 resolution, with HDMI and DisplayPort inputs.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

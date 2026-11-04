@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wave-central/cx-axtx12g",
+ "manufacturer": "Wave Central",
+ "maker": "wave-central",
+ "model": "CX-AXTX12G",
+ "name": "Wave Central CX-AXTX12G",
+ "description": "5.5–6.0 GHz 12G single-input HEVC transmitter (Specify Plate). Designed for wireless camera transmission with 12G-SDI video input.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

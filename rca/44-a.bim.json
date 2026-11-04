@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rca/44-a",
+ "manufacturer": "RCA",
+ "maker": "rca",
+ "model": "44-A",
+ "name": "RCA 44-A Velocity Ribbon Microphone",
+ "description": "Introduced in 1932 as the successor to the PB-31, the RCA 44-A established RCA as the dominant ribbon mic manufacturer for golden age radio broadcast and film scores.",
+ "category": "Microphones",
+ "class": "Bidirectional Velocity Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 4.0,
+  "depth_mm": 310,
+  "width_mm": 120
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "RCA terminal block / XLR adapter",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/RCA/44-A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "ribbon",
+    "vintage",
+    "figure-8",
+    "broadcast",
+    "studio",
+    "rca"
+   ],
+   "form_factor": "Yoke Mount Studio",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1932,
+   "impedance_ohm": 250,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

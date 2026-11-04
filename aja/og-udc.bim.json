@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/og-udc",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "OG-UDC",
+ "name": "AJA OG-UDC",
+ "description": "AJA openGear 3G-SDI up/down/cross converter card with 2-channel unbalanced analog audio output and DashBoard support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "3G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "3G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUT-L",
+    "OUT-R"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/og-udc"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/og-udc"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "auton/mfc-gen3",
+ "manufacturer": "Auton",
+ "maker": "auton",
+ "model": "MFC-Gen3",
+ "name": "Auton MFC-Gen3",
+ "description": "Gen.3 Control Box — Dry Contact; Optional IR, RF or RS232 control for Auton motorized systems.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "IR",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "RF",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "DRY CONTACT",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

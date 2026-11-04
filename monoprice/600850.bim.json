@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "monoprice/600850",
+ "manufacturer": "Monoprice",
+ "maker": "monoprice",
+ "model": "600850",
+ "name": "Monoprice 600850",
+ "description": "The Monoprice 600850 is a 3-pattern condenser mic with a large-diaphragm capsule and transformer-coupled circuit.\nA switch on the front of the mic enables pattern selection: Cardioid, Omni, Fig-8. Two more switches on the rear of the mic independently enable a pad (-10dB) and high-pass filter.\nThe circuit is constructed of through-hole components. In our testing, the circuit is linear with respect to frequency — that is, it does not provide any corrective EQ for the capsule.\nThe front diaphragm in our sample mic was polarized with a constant 122VDC, with the backplate held at 62VDC across all patterns. The rear diaphragm switches from 0V (Fig8) to 60 (Cardioid) to 122 (Omni).\nThe capsule is a 32mm K67 type. It is suspended in the lollipop grille by a rubberized plastic harness.\nThe rear side of the grille can be removed by rotating it slightly, then lifting it away from the frame. Once the rear grille is removed, the screws holding the front grille to the frame are exposed. Permalink: Monoprice 600850 Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (28 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: 06dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 1000g (35.27oz) 241mm (9.49'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.0,
+  "depth_mm": 241
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01720/Monoprice/600850.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Monoprice/600850"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

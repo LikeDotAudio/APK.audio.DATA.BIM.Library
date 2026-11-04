@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/ft2a-cblr-1t-hd",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "FT2A-CBLR-1T-HD",
+ "name": "Crestron FT2A-CBLR-1T-HD",
+ "description": "One-Touch Cable Retractor for FT2 ELEC Series, HDMI to HDMI, 10.2 Gbps. Accessory module providing a retractable HDMI patch lead for Crestron FT2 FlipTop assemblies.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI to HDMI Retractable Cable",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-USER-END",
+    "HDMI-PIGTAIL-END"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "equation-audio/ds-v11",
+ "manufacturer": "Equation Audio",
+ "maker": "equation-audio",
+ "model": "DS-V11",
+ "name": "Equation Audio DS-V11",
+ "description": "The DS-V11 is a handheld stage dynamic microphone with a Cardioid pickup pattern.\nIt uses a moving-coil element made with Neodymium magnets for increased sensitivity. The mic is rated at 2.82 mV/Pa, which is higher than comparable models from Shure.\nThe capsule is shockmounted within the mic’s headbasket, to reduce handling noise. Its response is improved by the use of a resonant “polymer tuning chamber.”\nThe mic uses a steel-mesh grille and a contoured handle. It ships with a mic clip and a zippered storage pouch. Permalink: Equation Audio DS-V11 Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (2.82 mV/Pa; 40 - 15,000 Hz) Coil Diameter Impedance SPL/Noise n/a 600 Ohms (Low) Max SPL: 140 dB Weight Length Max Diameter Interface(s) 310g (10.93oz) 182mm (7.17'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.31,
+  "depth_mm": 182
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01105/Equation/DS-V11.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Equation/DS-V11"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "neodymium"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

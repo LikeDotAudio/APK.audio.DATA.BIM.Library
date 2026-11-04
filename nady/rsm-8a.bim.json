@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/rsm-8a",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "RSM-8A",
+ "name": "Nady RSM-8A",
+ "description": "The RSM-8A is a large-geometry Chinese-made ribbon mic in the style of Nady’s RSM-2 , but with a phantom-powered preamp circuit built into the mic body — as well as a switched -10dB pad (on a ribbon!) and HPF.\nTHe 50mm long ribbon qualifies this mic as a long ribbon, short path ribbon architecture. The Nady RSM-8A is also known as: RSM8, RSM-8, RSM8A. The mic was released in 2008. Specifications Pickup Patterns Pads & Filters Bidirectional Pad: -10dB (Via Switch) Filter: HPF: -12dB/oct @ 100Hz (Via Switch) Ribbon Construction Impedance SPL/Noise 50mm long, 2-micron aluminum ribbon 200 Ohms (Low) Max SPL: 140 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 816g (28.78oz) 185mm (7.28'') 69mm (2.72'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.816,
+  "depth_mm": 185,
+  "width_mm": 69
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00557/Nady/RSM-8A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/RSM-8A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "transformer-coupled",
+    "neodymium",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2008,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

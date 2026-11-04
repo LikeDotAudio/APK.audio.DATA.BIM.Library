@@ -1,0 +1,73 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/vx2",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "VX2",
+ "name": "CAD Audio VX2",
+ "description": "The VX2 was a dual-tube, multipattern large-diaphragm microphone manufactured in the US by CAD. Two headbasket/capsule assemblies were included, offering two designs and sonic colors within one mic.\nPerhaps most unusually, CAD made available a digital output option, which installed within the included power supply. The ADC was capable of 24-bit, 96kHz operation and included its own VU meter for monitoring levels. Both XLR and RCA output jacks were provided for digital output.\nThe primary capsule measures 1.25'' (~32mm) inside diameter, 1.5'' outside diameter. Called the Optema, this large-diaphragm capsule had dual diaphragms and was capable of multipattern operation. The diaphragms themselves were made of 3-micron Mylar and were center-terminated.\nIn the VX2, each side of the capsule had its own independent tube circuit and output transformer. The 12AX7 tube amplifying the capsule outputs is a dual-triode; each half was wired to one of the two diaphragms.\nThe 12AU7 tube drives the output transformers. Presumably it, too, was wired as two separate output circuits.\nThe second capsule measures 1.1'' in diameter and is characterized as having a brighter sound.\nThe front and back diaphragms of both capsules were powered at all times; pattern selection was performed within the circuitry in the power supply. (For example, combining both capsules’ signals in phase would yield an omni response, while inverting one or the other (typically the rear) would yield a bidirectional response.\nFeatures summary:\nThe mic shipped in a padded metal suitcase with PSU, power cable, shockmount, and both headbasket/capsule assemblies.\nThe VX2 was discontinued around 2006.\nPermalink: CAD Audio VX2 The mic was released in 1998. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) Cardioid\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) Bidirectional\n                                             (17.8 mV/Pa; 10 - 20,000 Hz) Pad: -8dB (Via Switch) Pad: -16dB (Via Switch) Filter: HPF @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 32mm 200 Ohms (Low) Max SPL: 152 dB Weight Length Max Diameter Interface(s) 850g (29.98oz) 234mm (9.21'') 73mm (2.87'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.85,
+  "depth_mm": 234,
+  "width_mm": 73
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00667/CAD/VX2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/VX2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "multipattern",
+    "detachable-capsule",
+    "transformer-coupled",
+    "12ax7",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "24-bit",
+    "96-khz",
+    "optema",
+    "dual-tube",
+    "12au7",
+    "dual-transformer",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1998,
+   "max_spl_db": 152.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

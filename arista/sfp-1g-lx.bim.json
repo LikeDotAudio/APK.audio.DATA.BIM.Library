@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/sfp-1g-lx",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "SFP-1G-LX",
+ "name": "Arista SFP-1G-LX",
+ "description": "1000BASE-LX 1G SFP optical transceiver, 1310 nm long wavelength, up to 10 km over single-mode fiber (SMF), LC duplex interface.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RX",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "TX",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Arista Transceiver Guide",
+    "url": "https://www.arista.com/assets/data/pdf/Transceivers/Arista_TransceiverGuide.pdf"
+   },
+   {
+    "type": "Transceiver Compatibility Matrix",
+    "url": "https://www.arista.com/en/support/product-documentation/transceiver-compatibility-matrix"
+   },
+   {
+    "type": "Transceivers & Cables Product Page",
+    "url": "https://www.arista.com/en/products/transceivers-cables"
+   }
+  ],
+  "product_page": "https://www.arista.com/en/products/transceivers-cables"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

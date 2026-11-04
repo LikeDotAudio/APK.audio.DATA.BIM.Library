@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leader/lt4670-ser01",
+ "manufacturer": "Leader",
+ "maker": "leader",
+ "model": "LT4670-SER01",
+ "name": "Leader LT4670-SER01",
+ "description": "GPS & Time Code Option for LT4610 sync generator. Adds GPS antenna input and LTC timecode I/O functionality to the LT4610.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GPS ANT",
+   "block": "Antenna",
+   "side": "input",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "LTC IN",
+   "block": "Sync",
+   "side": "input",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "LTC OUT",
+   "block": "Sync",
+   "side": "output",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

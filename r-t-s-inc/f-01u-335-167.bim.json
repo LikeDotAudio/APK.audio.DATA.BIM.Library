@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "r-t-s-inc/f-01u-335-167",
+ "manufacturer": "R.T.S. INC.",
+ "maker": "r-t-s-inc",
+ "model": "F.01U.335.167",
+ "name": "R.T.S. INC. F.01U.335.167",
+ "description": "12V DC to PoE adapter kit for powering RTS AP-1800 access points.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PoE OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC IN 12V",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

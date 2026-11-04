@@ -1,0 +1,104 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ulxd4d",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "ULXD4D",
+ "name": "ULXD4D Dual Wireless Rx",
+ "description": "Dual Digital wireless receiver",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "RF Antenna A In (50Ω BNC)",
+   "terminal": "ANT_A_RF",
+   "side": "input",
+   "connector": "BNC",
+   "signal": "RF Coax",
+   "count": 1,
+   "domain": "rf"
+  },
+  {
+   "group": "RF Antenna B In (50Ω BNC)",
+   "terminal": "ANT_B_RF",
+   "side": "input",
+   "connector": "BNC",
+   "signal": "RF Coax",
+   "count": 1,
+   "domain": "rf"
+  },
+  {
+   "group": "Ch 1 Bal Audio Out (XLR)",
+   "terminal": "AUDIO_CH1_XLR",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Ch 2 Bal Audio Out (XLR)",
+   "terminal": "AUDIO_CH2_XLR",
+   "side": "output",
+   "connector": "XLR-M",
+   "signal": "Analog Audio",
+   "count": 1,
+   "domain": "audio"
+  },
+  {
+   "group": "Dante Primary Network",
+   "terminal": "DANTE_PRI",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Dante / AES67",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "Dante Secondary Network",
+   "terminal": "DANTE_SEC",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "Dante / AES67",
+   "count": 1,
+   "domain": "network"
+  },
+  {
+   "group": "RF Cascade A Thru (BNC)",
+   "terminal": "CASCADE_A",
+   "side": "output",
+   "connector": "BNC",
+   "signal": "RF Coax",
+   "count": 1,
+   "domain": "rf"
+  },
+  {
+   "group": "RF Cascade B Thru (BNC)",
+   "terminal": "CASCADE_B",
+   "side": "output",
+   "connector": "BNC",
+   "signal": "RF Coax",
+   "count": 1,
+   "domain": "rf"
+  },
+  {
+   "group": "AC Mains 100-240V IEC",
+   "terminal": "AC_POWER",
+   "side": "input",
+   "connector": "IEC",
+   "signal": "AC Mains 120/240V",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "blockbuddy",
+  "symbols-stub"
+ ]
+}

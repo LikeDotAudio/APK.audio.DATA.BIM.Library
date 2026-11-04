@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultrix-mod-sdi",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRIX-MOD-SDI",
+ "name": "Ross Video ULTRIX-MOD-SDI",
+ "description": "HDBNC/SDI I/O sub-module for the Ross Ultrix ULTRIX-MODX-IO host module, providing compact HD-BNC SDI connectors for router I/O within Ultrix frames.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI I/O",
+   "block": "Video",
+   "side": "connection",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 16,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4",
+    "SDI-5",
+    "SDI-6",
+    "SDI-7",
+    "SDI-8",
+    "SDI-9",
+    "SDI-10",
+    "SDI-11",
+    "SDI-12",
+    "SDI-13",
+    "SDI-14",
+    "SDI-15",
+    "SDI-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

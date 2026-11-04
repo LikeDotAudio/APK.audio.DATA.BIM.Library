@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directv/76cm-off-air-satellite-antenna",
+ "manufacturer": "DirecTV",
+ "maker": "directv",
+ "model": "76cm Off-Air Satellite Antenna",
+ "name": "DirecTV 76cm Off-Air Satellite Antenna",
+ "description": "76 cm DirecTV satellite dish antenna assembly intended for off-air/satellite reception. Passive receive antenna hardware with LNBF output to receiver.",
+ "category": "Audio",
+ "class": "Wireless",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LNB",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "F-type",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

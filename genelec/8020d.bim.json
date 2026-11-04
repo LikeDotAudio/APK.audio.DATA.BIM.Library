@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8020d",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8020D",
+ "name": "Genelec 8020D",
+ "description": "Active two-way nearfield studio monitor loudspeaker with balanced analog XLR input and IEC mains. Features rear DIP EQ (Bass Tilt, Desktop, Treble Tilt) and Intelligent Signal Sensing (ISS) auto-standby.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.genelec.com/8020d"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

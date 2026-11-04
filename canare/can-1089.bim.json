@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canare/can-1089",
+ "manufacturer": "Canare",
+ "maker": "canare",
+ "model": "CAN-1089",
+ "name": "Canare CAN-1089",
+ "description": "32-point jack patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Jack field",
+   "side": "connection",
+   "connector": "Jack",
+   "domain": "audio",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canare",
+   "type": "Jack",
+   "portCount": 32,
+   "portPitchMm": 14.48,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.24,
+   "retaining": "direct_adhesive",
+   "index": 1089
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "atto-technology/nt12-rj45",
+ "manufacturer": "Atto Technology",
+ "maker": "atto-technology",
+ "model": "NT12 RJ45",
+ "name": "Atto Technology NT12 RJ45",
+ "description": "Dual-port 10GBASE-T PCIe 2.0 network adapter with two RJ45 ports.",
+ "category": "Computing",
+ "class": "Peripheral",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10GBASE-T RJ45",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PORT-1",
+    "PORT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

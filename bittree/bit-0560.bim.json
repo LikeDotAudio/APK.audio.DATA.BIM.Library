@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bittree/bit-0560",
+ "manufacturer": "Bittree",
+ "maker": "bittree",
+ "model": "BIT-0560",
+ "name": "Bittree BIT-0560",
+ "description": "48-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 48
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Bittree",
+   "type": "Data",
+   "portCount": 48,
+   "portPitchMm": 8.64,
+   "labelWindowHeightMm": 9.14,
+   "stripWidthMm": 430.0,
+   "datumMm": 11.96,
+   "retaining": "slide_in",
+   "index": 560
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

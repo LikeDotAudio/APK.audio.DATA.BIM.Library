@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-306-001-03",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.306.001.03",
+ "name": "Meyer Sound 09.306.001.03",
+ "description": "Self-powered compact point-source loudspeaker in the ULTRA-X20 family with 80° x 50° coverage. Variant: US standard input panel with 3-pin XLR audio and powerCON 20 AC with loop output.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON 20 A (in)",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC LOOP OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (out)",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

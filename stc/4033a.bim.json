@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stc/4033a",
+ "manufacturer": "STC",
+ "maker": "stc",
+ "model": "4033A",
+ "name": "STC 4033A Cardioid Microphone",
+ "description": "The STC 4033A combined a velocity ribbon element with a dynamic pressure element to form an early unidirectional cardioid microphone for British television and film broadcasting.",
+ "category": "Microphones",
+ "class": "Ribbon & Dynamic Hybrid Cardioid Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.95,
+  "depth_mm": 170,
+  "width_mm": 80
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "STC 3-pin bayonet / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/STC/4033A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "ribbon",
+    "cardioid",
+    "bbc",
+    "vintage",
+    "british",
+    "stc"
+   ],
+   "form_factor": "Broadcast Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1948,
+   "impedance_ohm": 50,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

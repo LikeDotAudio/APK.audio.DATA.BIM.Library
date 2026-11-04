@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/detour",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "DETOUR",
+ "name": "Ross Video DETOUR",
+ "description": "Standalone, high speed relay bypass with integrated 1x4 SDI distribution amplifier.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DA OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "DA-OUT-1",
+    "DA-OUT-2",
+    "DA-OUT-3",
+    "DA-OUT-4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

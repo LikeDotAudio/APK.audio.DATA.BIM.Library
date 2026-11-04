@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/xye-r-ip",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "XYE-R-IP",
+ "name": "Wheatstone XYE-R-IP",
+ "description": "Rackmount X-Y Controller for WheatNet-IP routing/control in broadcast environments.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

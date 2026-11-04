@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pwr-9-rp",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PWR-9-RP",
+ "name": "Middle Atlantic PWR-9-RP",
+ "description": "15A rackmount power distribution unit with nine rear NEMA 5-15R outlets and attached NEMA 5-15P input cord.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 9,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/sfp-fiber-12g-37",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "SFP-FIBER-12G-37",
+ "name": "Ross Video SFP-FIBER-12G-37",
+ "description": "12G-SDI CWDM SFP transceiver module with 1370 nm transmit wavelength and standard-sensitivity optical receiver.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TX/RX OPTICAL",
+   "block": "Video",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX-1370",
+    "RX-STD"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

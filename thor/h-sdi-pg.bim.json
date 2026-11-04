@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "thor/h-sdi-pg",
+ "manufacturer": "Thor",
+ "maker": "thor",
+ "model": "H-SDI-PG",
+ "name": "Thor H-SDI-PG",
+ "description": "Portable SD/HD/3G-SDI  Pattern Generator",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SD/HD/3G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mediavue/acc-011-01",
+ "manufacturer": "MediaVue",
+ "maker": "mediavue",
+ "model": "ACC-011-01",
+ "name": "MediaVue ACC-011-01",
+ "description": "DisplayPort male to HDMI female active adapter",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

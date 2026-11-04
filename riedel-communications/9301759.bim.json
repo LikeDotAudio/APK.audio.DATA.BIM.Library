@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "riedel-communications/9301759",
+ "manufacturer": "Riedel Communications",
+ "maker": "riedel-communications",
+ "model": "9301759",
+ "name": "Riedel Communications 9301759",
+ "description": "NSA-003A -- Network Streaming Adapter Series Two-Wire Audio Interface",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "TWO-WIRE",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "TW-A",
+    "TW-B"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

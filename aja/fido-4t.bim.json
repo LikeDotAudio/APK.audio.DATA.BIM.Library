@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-4t",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FiDO-4T",
+ "name": "AJA FiDO-4T",
+ "description": "Quad-channel 3G-SDI to optical fiber converter with LC fiber connectors; four independent 3G-SDI inputs to four optical outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "OPTICAL OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "5–20 VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

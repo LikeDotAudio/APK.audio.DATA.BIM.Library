@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sm89",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SM89",
+ "name": "Shure SM89",
+ "description": "The Model SM89 is a highly directional “shotgun” condenser  microphone designed for broadcast and video work.\nOn axis, the SM89 produces a presence peak for speech intelligibility. The mic’s frequency response below 3000Hz is nearly identical up to 30° off axis; Shure explains the benefit of this feature:\nThe mic’s amplifier circuit contains a hardwired high-pass filter (-15dB @ 60Hz) to reduce rumble; the filter’s effective frequency can be changed to 160Hz via a recessed switch on the mic body.\nIt ships with a carrying case and foam windscreen. A shockmount (Shure p/n A89SM) is available separately, as is a a mic clip (p/n A57F) for mounting on a conventional mic stand. Permalink: Shure SM89 Specifications Frequency Response - Shotgun Click Graph to Compare! Pickup Patterns Pads & Filters Shotgun\n                                             (22.2 mV/Pa; 60 to 20,000 Hz) Filter: HPF: -15dB/octave @ 60Hz (Via Switch) Filter: HPF: -15dB/octave @ 160Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 100 Ohms (Low) Max SPL: 127 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 195g (6.88oz) 524mm (20.63'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11-52v",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.195,
+  "depth_mm": 524
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00245/Shure/SM89.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/SM89"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "condenser",
+    "hpf",
+    "shotgun",
+    "wireless-capsule"
+   ],
+   "form_factor": "shotgun",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 127.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

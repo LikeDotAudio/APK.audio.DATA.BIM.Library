@@ -1,0 +1,108 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sound-control-technologies/rcu2e-b00",
+ "manufacturer": "Sound Control Technologies",
+ "maker": "sound-control-technologies",
+ "model": "RCU2E-B00",
+ "name": "Sound Control Technologies RCU2E-B00",
+ "description": "USB 2.0/UVC camera extension kit with Ethernet control loop, 5/12V/POC++ camera power, and bi-directional analog audio over a single CAT link.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 2.0 TO PC",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB 2.0 TO CAMERA",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETH-ROOM",
+    "ETH-CAMERA"
+   ]
+  },
+  {
+   "group": "LINK",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LINK-ROOM",
+    "LINK-CAMERA"
+   ]
+  },
+  {
+   "group": "AUDIO IN (ROOM)",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT (ROOM)",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN (CAMERA)",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT (CAMERA)",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC IN (ROOM)",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "CAMERA POWER 5/12V (CAMERA)",
+   "block": "Power",
+   "side": "output",
+   "connector": "Phoenix 4-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ipcampower/ipcp-16p10ginjector-bt2",
+ "manufacturer": "IPCamPower",
+ "maker": "ipcampower",
+ "model": "IPCP-16P10GINJECTOR-BT2",
+ "name": "IPCamPower IPCP-16P10GINJECTOR-BT2",
+ "description": "16-port 802.3bt PoE++ power injector with a 450W total PoE budget and 10G data pass-through. Provides power injection to paired RJ45 outputs while preserving Ethernet connectivity.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 16,
+   "labels": [
+    "DATA-IN-1",
+    "DATA-IN-2",
+    "DATA-IN-3",
+    "DATA-IN-4",
+    "DATA-IN-5",
+    "DATA-IN-6",
+    "DATA-IN-7",
+    "DATA-IN-8",
+    "DATA-IN-9",
+    "DATA-IN-10",
+    "DATA-IN-11",
+    "DATA-IN-12",
+    "DATA-IN-13",
+    "DATA-IN-14",
+    "DATA-IN-15",
+    "DATA-IN-16"
+   ]
+  },
+  {
+   "group": "DATA+PoE OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 16,
+   "labels": [
+    "POE-OUT-1",
+    "POE-OUT-2",
+    "POE-OUT-3",
+    "POE-OUT-4",
+    "POE-OUT-5",
+    "POE-OUT-6",
+    "POE-OUT-7",
+    "POE-OUT-8",
+    "POE-OUT-9",
+    "POE-OUT-10",
+    "POE-OUT-11",
+    "POE-OUT-12",
+    "POE-OUT-13",
+    "POE-OUT-14",
+    "POE-OUT-15",
+    "POE-OUT-16"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

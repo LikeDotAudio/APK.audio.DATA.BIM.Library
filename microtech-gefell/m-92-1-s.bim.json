@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/m-92-1-s",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "M 92.1 S",
+ "name": "Microtech Gefell M 92.1 S",
+ "description": "The M92.1S is a large-diaphragm, fixed-cardioid tube mic built around the EF 86 pentode (in triode configuration). This is a single-pattern version of the UM 92.1 S.\nLike its multipattern sibling, the M 92.1 S employs Gefell’s PVC-membrane M7 capsule. However, because this mic is a single-pattern mic, the rear membrane of the M7 capsule is not connected to the amplifier circuit.\nUS customers should be aware that all “.1” Gefell mics include RF/EM protection circuits required for CE compliance. Although US restrictions on electromagnetic radiation are less strict, Gefell does not currently provide US-only circuits.\nAccording to Oliver Archut of TAB-Funkenwerk, these EMI protection circuits “choke” the sound and introduce phase shift. He has provided instructions for removing the EM/RF circuitry of the UM92.1S — which are presumably also applicable to the M92.1S. See also this clarification .\nWe’ve archived Mr. Archut’s schematic here:\nDisclaimer: proceed at your own risk! We take no responsible for fried microphones or fingertips.\nThe M92.1S ships in a metal suitcase and includes a dedicated power supply (p/n N 920.1), power cable (p/n C 92.1), and an elastic suspension mount (p/n EA 92).\nThe mic has been made available in three finishes:\nAs of 2010, the 24K anniversary edition is no longer made.\nNote that the frequency-response graphs on the MTG website for the M 92.1 S and UM 92.1S are identical to those of the UM75, UMT70S, and MT71S, despite the wild variation in topologies, circuitry, and headbasket design among those microphones. The graph linked to below is a sample from an individual M 92.1 S and is therefore much more predictive of this mic’s performance. The Microtech Gefell M 92.1 S is also known as: M92.1S. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (19 mV/Pa; 40 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 118 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 430g (15.17oz) 197mm (7.76'') 42mm (1.65'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.43,
+  "depth_mm": 197,
+  "width_mm": 42
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00600/Microtech-Gefell/M-92.1-S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/M-92.1-S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "ef86",
+    "condenser",
+    "m7",
+    "pvc"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 118.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

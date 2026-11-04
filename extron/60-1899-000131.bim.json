@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1899-000131",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1899-000131",
+ "name": "Extron 60-1899-000131",
+ "description": "Extron Quantum Ultra II 3U videowall processor chassis (Quantum Ultra II 305) populated with: 2 × Quantum Ultra Blank Plate, 1 × OUT4HDMI 4K PLUS output card, 2 × Quantum IN4FOX3 L MM input cards.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI OUTPUTS",
+   "block": "Card",
+   "card": "OUT4HDMI 4K PLUS",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "FOX3 INPUTS",
+   "block": "Card",
+   "card": "Quantum IN4FOX3 L MM",
+   "side": "input",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "FOX3 INPUTS",
+   "block": "Card",
+   "card": "Quantum IN4FOX3 L MM",
+   "side": "input",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

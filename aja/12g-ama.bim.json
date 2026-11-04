@@ -1,0 +1,94 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/12g-ama",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "12G-AMA",
+ "name": "AJA 12G-AMA",
+ "description": "4-Channel 12G-SDI balanced analog audio Embedder/Disembedder with optional fiber I/O, 8 XLR connectors via breakout (4 in, 4 out), and USB Mini-Config support.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB Mini-Config",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "12G-SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "FIBER IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "FIBER OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "BALANCED ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AN-IN-1",
+    "AN-IN-2",
+    "AN-IN-3",
+    "AN-IN-4"
+   ]
+  },
+  {
+   "group": "BALANCED ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AN-OUT-1",
+    "AN-OUT-2",
+    "AN-OUT-3",
+    "AN-OUT-4"
+   ]
+  },
+  {
+   "group": "5–20 VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

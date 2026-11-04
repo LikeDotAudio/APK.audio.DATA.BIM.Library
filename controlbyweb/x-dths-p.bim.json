@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "controlbyweb/x-dths-p",
+ "manufacturer": "Controlbyweb",
+ "maker": "controlbyweb",
+ "model": "X-DTHS-P",
+ "name": "Controlbyweb X-DTHS-P",
+ "description": "Digital temperature and humidity sensor in plastic enclosure for ControlByWeb controllers; connects via RJ45 to the digital sensor bus.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SENSOR RJ45",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

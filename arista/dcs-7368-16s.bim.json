@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7368-16s",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7368-16S",
+ "name": "Arista DCS-7368-16S",
+ "description": "Arista 7368X-16S hot-swappable I/O module providing 16 SFP28 cages for 25GbE, compatible with Arista 7358X, 7368X and 7289R series. Spare/field-replaceable module.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP28 25GbE",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 16,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

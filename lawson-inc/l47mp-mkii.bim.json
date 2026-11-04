@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawson-inc/l47mp-mkii",
+ "manufacturer": "Lawson Inc",
+ "maker": "lawson-inc",
+ "model": "L47MP MKII",
+ "name": "Lawson Inc L47MP MKII",
+ "description": "The L47 is a recreation and reinterpretation of the Neumann U47. It is a continuously-variable multipattern tube condenser microphone with several interesting characteristics.\nThe pattern-selection switch on the power supply allows selection of an infinite number of pickup patterns, as well as a Cardioid-only mode that increases the mic’s sensitivity by 3dB and lowers the noise floor by 3dB. In “multipattern” mode, which is indicated by a blue LED within the mic’s headbasket, the polar pattern is sweepable from Omni to Figure-8.\nThe capsule in the L47fet was designed by Gene Lawson, and is based on the M7 capsule originally used in the U47/U48 microphones. Note that the M7 used a relatively thick PVC diaphragm, whereas Lawson’s capsule uses a very thin (3-micron) diaphragm mostly likely made of Mylar.\nThe amp circuit’s 6N1P tube is socketed in a high-end socket employing “heavily gold-plated beryllium copper contacts;” it promises low-noise operation and long tube life.\nThe output circuit uses a Lundahl transformer. The Lawson Inc L47MP MKII is also known as: L47MP. The mic was released in 1997. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (11.4 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (18.2 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (11.4 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Diaphragm gauge: 3 microns n/a Max SPL: 138 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) n/a 248mm (9.76'') 60mm (2.36'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 248,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00579/Lawson/L47.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lawson/L47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "lundahl",
+    "6n1p",
+    "m7"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1997,
+   "max_spl_db": 138.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

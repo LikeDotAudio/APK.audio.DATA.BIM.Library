@@ -1,0 +1,211 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swatemtvstc-k4k8",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWATEMTVSTC/K4K8",
+ "name": "Black Magic SWATEMTVSTC/K4K8",
+ "description": "8-input 12G‑SDI live production switcher with integrated control panel, multiview, streaming, USB‑C disk recording, Fairlight audio mixer, analog XLR audio I/O, and MADI I/O.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C DISK 1",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C DISK 2",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "1/4\" TRS M",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "10G ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "ETH-1",
+    "ETH-2",
+    "ETH-3",
+    "ETH-4"
+   ]
+  },
+  {
+   "group": "RS-422",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 10,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10"
+   ]
+  },
+  {
+   "group": "MULTIVIEW",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "MV-1",
+    "MV-2"
+   ]
+  },
+  {
+   "group": "MADI IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "MADI-OUT-1",
+    "MADI-OUT-2"
+   ]
+  },
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "MIC-LINE-1",
+    "MIC-LINE-2",
+    "MIC-LINE-3",
+    "MIC-LINE-4"
+   ]
+  },
+  {
+   "group": "BALANCED AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "BAL-OUT-L",
+    "BAL-OUT-R"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "TIME CODE OUT",
+   "block": "Sync",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operation Manual (HD8/4K8)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEMTelevisionStudioHD8Manual.pdf"
+   },
+   {
+    "type": "Support/Downloads",
+    "url": "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.blackmagicdesign.com/products/atemtelevisionstudio4k8/techspecs"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/atemtelevisionstudio4k8"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

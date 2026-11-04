@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/pwr-cc1-250wac",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "PWR-CC1-250WAC",
+ "name": "Cisco PWR-CC1-250WAC",
+ "description": "Cisco C8300 1RU 250W AC field-replaceable power supply for Cisco Catalyst 8300 Series Edge Platforms.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Hardware Installation Guide",
+    "url": "https://www.cisco.com/c/en/us/td/docs/routers/branch/catalyst_8300/hig/b_c8300_hig.html"
+   },
+   {
+    "type": "Catalyst 8300 Series Data Sheet",
+    "url": "https://www.cisco.com/c/en/us/products/routers/catalyst-8300-series-edge-platforms/datasheet-c78-742795.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/td/docs/routers/branch/catalyst_8300/hig/b_c8300_hig.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

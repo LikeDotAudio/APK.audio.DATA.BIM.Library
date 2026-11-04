@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microphone-parts/s-25",
+ "manufacturer": "Microphone Parts",
+ "maker": "microphone-parts",
+ "model": "S-25",
+ "name": "Microphone Parts S-25",
+ "description": "The S-25 is a medium-diaphragm cardioid electret condenser microphone, sold by Microphone-Parts.com both as a finished microphone and as a DIY kit. Billed as a workhorse microphone, it is suitable for most any studio duty from vocals to drum overheads.\nInternally, the S-25 has a Transound TSB-2555 electret capsule that is coupled to MicParts’ “ETL1” circuit. The ETL1 is based on the Schoeps CMC5 circuit, but contains MicParts’ proprietary circuit enhancements. High-quality parts are used throughout:\nThe S-25 kit has a heavy-duty “donor body” silkscreened with the Microphone Parts logo. The headbasket has a dual-layer mesh screen for a degree of pop filtering. Inside, the TSB-2555 sits on a custom U87-esque pedestal that is designed to keep the capsule as far above the mic body as possible, thereby reducing interior reflections.\nThere is one internal switch - accessible by removing the body sleeve - that can pad the the output down by 10db.\nThe kit is sold as an entry-level DIY kit for first-time mic builders, and can be assembled in about two hours. It comes with detailed instructions, a zippered mic bag, and swivel mount. Permalink: Microphone Parts S-25 Specifications Pickup Patterns Pads & Filters Pad: -10db (Via Switch) Capsule Dimensions Impedance SPL/Noise Pad: -10db (Via Switch) n/a Weight Length Max Diameter Interface(s) n/a 150mm (5.91'') 140mm (5.51'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 150,
+  "width_mm": 140
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01755/Microphone-Parts/S-25.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microphone-Parts/S-25"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "tsb-2555",
+    "diy"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

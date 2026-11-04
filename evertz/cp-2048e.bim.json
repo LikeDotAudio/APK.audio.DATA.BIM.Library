@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/cp-2048e",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "CP-2048E",
+ "name": "Evertz CP-2048E",
+ "description": "Intelligent Control Panel, 2RU with 48 BPS-style buttons arranged in 3 rows of 16. Each key features an LCD in the key cap for instant updating of source or ident labels. Panel can be fully configured for XY, BPS, Multimo and other router control functions.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET A",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ETHERNET B",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-232C",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

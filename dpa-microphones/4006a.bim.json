@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dpa-microphones/4006a",
+ "manufacturer": "DPA Microphones",
+ "maker": "dpa-microphones",
+ "model": "4006A",
+ "name": "DPA 4006A",
+ "description": "“4006A” is DPA’s name for a prepackaged modular omnidirectional reference microphone, consisting of two components:\nIt is essentially a 3rd-generation version of the B&K 4006, which was a phantom-powered omni with a transformer-coupled output. The DPA 4006 (no suffix) was identical to the B&K 4006. The DPA 4006 TL is the 2nd generation design, and replaces the transformer with electronically balanced output circuitry. The 4006A is a minor revision to the TL; the ‘A’ revision introduces modularity (meaning, the capsule can be removed), to better compete with the Schoeps “Collette” series microphones. The ‘A’ revision also introduces some minor specification improvements, especially regarding the mic’s dynamic range.\nThe head amp is compatible with any of the capsules from DPA’s “reference series.” Likewise, the 4006 capsule head can be used on any of the other head amps in this product line.\nThe frequency and polar response of the 4006 can be modified by fitting any of the following “grids” onto the end of the capsule:\nThe mic’s high sensitivity (40mV/Pa) and low self-noise (15dBA) make it ideally suited to close miking of quiet acoustic instruments, as well as for ambient miking of performances.\nThe 4006A ships with the three grids pictured above. The UA0777 nosecone is available separately, as are the “APEs” (acoustic passive equalizer balls measuring 30mm, 40mm, or 50mm in diameter). The DPA 4006A is also known as: 4006. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (40 mV/Pa; 10 - 20,000 Hz) Pad: -20dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 139 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 163g (5.75oz) 170mm (6.69'') 19mm (0.75'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.163,
+  "depth_mm": 170,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01505/DPA/4006A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/DPA/4006A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "transformerless",
+    "detachable-capsule",
+    "end-address"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 139.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

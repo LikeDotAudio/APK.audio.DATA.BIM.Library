@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tp-link/tl-poe160s",
+ "manufacturer": "TP-Link",
+ "maker": "tp-link",
+ "model": "TL-POE160S",
+ "name": "TP-Link TL-POE160S",
+ "description": "Gigabit PoE+ Injector (IEEE 802.3at/af) providing data and power over a single Ethernet cable.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POE",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

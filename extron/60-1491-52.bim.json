@@ -1,0 +1,83 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1491-52",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1491-52",
+ "name": "Extron 60-1491-52",
+ "description": "Long-distance HDMI twisted pair transmitter with input loop-through; extends 4K/30 (4:4:4) up to 330 ft (100 m) over a single shielded CATx cable. Provides HDMI input, HDMI loop-through output, DTP OUT on RJ45, bidirectional RS-232/IR pass-through over DTP, and front-panel USB CONFIG.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://media.extron.com/public/download/files/userman/dtpthd24k330_ug.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.extron.com/public/download/files/brochure/dtpthd24k330_ds.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtpthd24k330"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtpthd24k330"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

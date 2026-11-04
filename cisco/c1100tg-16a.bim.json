@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/c1100tg-16a",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "C1100TG-16A",
+ "name": "Cisco C1100TG-16A",
+ "description": "16-port asynchronous serial module for the Cisco 1100 Terminal Gateway, providing 16 RS-232 async ports for terminal/modem connectivity.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ASYNC PORTS",
+   "block": "Networking-Control",
+   "side": "output",
+   "domain": "network",
+   "count": 16,
+   "labels": [
+    "ASYNC-1",
+    "ASYNC-2",
+    "ASYNC-3",
+    "ASYNC-4",
+    "ASYNC-5",
+    "ASYNC-6",
+    "ASYNC-7",
+    "ASYNC-8",
+    "ASYNC-9",
+    "ASYNC-10",
+    "ASYNC-11",
+    "ASYNC-12",
+    "ASYNC-13",
+    "ASYNC-14",
+    "ASYNC-15",
+    "ASYNC-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lauten-audio/torch-stereo",
+ "manufacturer": "Lauten Audio",
+ "maker": "lauten-audio",
+ "model": "Torch Stereo",
+ "name": "Lauten Audio Torch Stereo",
+ "description": "The Lauten ST-221 Torch was initially released as a stereo kit only, in 2008. The kit includes a padded bamboo case for the mics, two Cardioid capsules, two Omni capsules, two elastic shockmounts, two plastic mic clips, two foam windscreens, an adjustable stereo bar, two power supplies, and two Gotham audio cables.\nThe head amps and capsules are color-coded to ensure a good match. For example, the Cardioid capsule head marked with a red Cardioid logo should be used with the head amp marked in red. The other mic and its capsules are marked in black. This ensures that when the two mics are used for critical stereo recording, they are as well-matched in frequency response and sensitivity as possible — ±1dB on average across the frequency spectrum.\nIn 2011, Lauten began selling individual ST-221 Torch microphones; see the profile page linked below for more information. Permalink: Lauten Audio Torch-Stereo Included Accessories Stereo Bar: Yes Drum Rim Clamps: None Case Style: Aluminum Flight Case Included Microphones Lauten ST-221 Torch Detachable-Capsule Pencil Tube Condenser Microphone Quantity in set: 2 Includes hard mounts: Yes Includes shockmounts: Yes Includes foam windscreens: Yes",
+ "category": "Microphones",
+ "class": "Stereo Mic Set with Stereo Bar",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.24,
+  "depth_mm": 179,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://cdn.recordinghacks.com/images/sets/00059/00059_172.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Lauten/Torch-Stereo"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "tube",
+    "pencil-mic",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 132.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

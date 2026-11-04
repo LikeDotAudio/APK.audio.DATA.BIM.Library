@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "t-bone/sc-1100",
+ "manufacturer": "t.bone",
+ "maker": "t-bone",
+ "model": "SC 1100",
+ "name": "t.bone SC 1100",
+ "description": "The SC 1100 is a three-pattern FET condenser with switchable high-pass filter. The capsule is a center-terminated K67 type, advertised as 35mm (O.D.).\nThe mic uses two circuit boards with discrete components.\nThe capsule is a K67 type, variously described as “1.07''” and “35mm.” Permalink: t.bone SC-1100 Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (33.2 mV/Pa; 20 - 20,000 Hz) Cardioid\n                                             (39.4 mV/Pa; 20 - 20,000 Hz) Bidirectional\n                                             (41.6 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 35mm 200 Ohms (Low) Max SPL: 121 dB Weight Length Max Diameter Interface(s) 733g (25.86oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.733
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01675/t.bone/SC-1100.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/t.bone/SC-1100"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "k67",
+    "transformer-coupled",
+    "condenser",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 121.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

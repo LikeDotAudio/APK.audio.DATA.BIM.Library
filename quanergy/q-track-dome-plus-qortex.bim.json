@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "quanergy/q-track-dome-plus-qortex",
+ "manufacturer": "Quanergy",
+ "maker": "quanergy",
+ "model": "Q-TRACK-DOME+QORTEX",
+ "name": "Quanergy Q-TRACK-DOME+QORTEX",
+ "description": "Quanergy Q-Track Dome solution bundle with QORTEX perception software for people tracking and occupancy analytics using 3D LiDAR. This SKU denotes a software-enabled tracking solution rather than a single standardized hardware model.",
+ "category": "Computing",
+ "class": "Software",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (Q-Track)",
+    "url": "https://quanergy.com/solutions/qtrack/"
+   },
+   {
+    "type": "Product Page (QORTEX Perception Software)",
+    "url": "https://quanergy.com/products/qortex/"
+   }
+  ],
+  "product_page": "https://quanergy.com/solutions/qtrack/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

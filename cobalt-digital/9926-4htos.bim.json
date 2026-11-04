@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cobalt-digital/9926-4htos",
+ "manufacturer": "Cobalt Digital",
+ "maker": "cobalt-digital",
+ "model": "9926-4HtoS",
+ "name": "Cobalt Digital 9926-4HtoS",
+ "description": "Quad Channel HDMI to SDI Converter openGear Card",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2",
+    "HDMI-3",
+    "HDMI-4"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-297-001-04p",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.297.001.04P",
+ "name": "Meyer Sound 09.297.001.04P",
+ "description": "Self-powered compact point-source loudspeaker. US version with weather protection (W/P) and 3-pin XLR audio connectors, special color.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC LOOP OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page / Downloads",
+    "url": "https://meyersound.com/product/ultra-x20/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/ultra-x20/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

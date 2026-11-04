@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/g-track",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "G-Track",
+ "name": "Samson G-Track",
+ "description": "The Samson G-Track is billed as the world’s first combination USB microphone and digital audio interface. The Mic uses a 19mm electret condenser capsule with a supercardioid polar pattern. The published polar graph is for a single frequency, presumably 1kHz although not labelled, with textbook null points of ~22dB at ~±140°. In use, it should be positioned such that sound sources that should not be recorded are in those null points (rather than directly behind the microphone, where the cancellation is only -8dB). The G-Track also provides a stereo instrument input, with corresponding Analog-Digital converter. This allows the following recording scenarios: The front of the microphone provides three rotary controls: A peak LED on the microphone indicates input clipping. Presumably, this is active for both inputs simultaneously, requiring sources to be played solo during gain staging. Two slider switches provide additional configuration: Monitor selection: the headphone jack can play back the audio from the host computer (e.g. bed tracks, for a multitrack recording), dual mono (mic and line input, zero latency, hard-panned R and L), stereo (zero-latency line input monitoring). Input selection: stereo line inputs, or microphone plus instrument. Emusician - 2010 The surprising heft of the G-Track, along with its ample included accessories, makes the unit feel like a professional product. It’s a good choice for the new computer-based recordist who is adding narration to video tracks or creating Podcasts, and it’s a logical tool for remote voice recording with a laptop. At high gain settings, there is some noise, including what sounds like computer-induced “whine”, and the top end isn’t very “airy”, so it’s certainly not a studio-quality device, but as long as you give it healthy levels, the G-Track will be fine for recording in your office, in your home, or on the road. It’s perfect for the singer-songwriter, podcaster, or traveling musician. The usb interface is class compliant (no drivers) and operates at 16-bit, 48kHz. The Samson G-Track is also known as: GM1U. Specifications Pickup Patterns Pads & Filters CHART Supercardioid                                              (10 mV/Pa; 20 - 16,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 19mm Diaphragm gauge: 3 microns n/a Max SPL: 132 dB Weight Length Max Diameter Interface(s) 626g (22.08oz) 160mm (6.30'') 73mm (2.87'') USB (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.626,
+  "depth_mm": 160,
+  "width_mm": 73
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01537/Samson/G-Track.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/G-Track"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "usb",
+    "side-address",
+    "electret",
+    "condenser",
+    "16-bit",
+    "48-khz"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

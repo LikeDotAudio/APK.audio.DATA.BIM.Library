@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/vp88",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "VP88",
+ "name": "Shure VP88",
+ "description": "The Shure Model VP88 is a single-point, stereo condenser microphone. It combines two condenser cartridges in a single housing to create a stereo audio image of the sound source.\nThe VP88 uses a mid-side (M-S) stereo configuration. One microphone cartridge (Mid) faces forward to capture on-axis sound using a cardioid pickup pattern. The other microphone cartridge (Side) is bidirectional, capturing sound from either side.\nThe VP88 contains an internal M-S matrix with three settings for different degrees of stereo image separation. The internal matrix can be bypassed if an external matrix is used or if stereo imaging is done in post-production. Switches on the top of the microphone control output mode, stereo imaging, low-frequency rolloff settings, and battery on/off.\nThe VP88 can operate on phantom power or an internal 6V battery. The VP88 is supplied with a multi-connector “Y-splitter” cable, foam windscreen, swivel stand adapter, 6-volt battery, and zippered carrying/storage bag. Optional accessories include an isolation mount, a 7.6 m (25 ft) microphone extension cable, a phantom power supply, and a 4.3 m (14 ft) microphone stand.\nThe optional A88SM Shock Mount provides optimum isolation from stand-transmitted shock and vibration.\nThe microphone has a 5-pin XLRM and is supplied with a Y cable that provides two standard 3-pin XLRM connectors, which pass either M and S signals (in MS mode) or L and R signals (in any of the three stereo modes).\nReviewers tend to comment on the mic’s somewhat extreme low-end rolloff, which begins around 200 Hz even without the HPF engaged, and on the mic’s self-noise, which makes the mic less suitable for quiet sources.\nThe Shure VP88 is also known as: VP-88. Specifications Frequency Response - Mid-Side Stereo Click Graph to Compare! Pickup Patterns Pads & Filters Mid-Side Stereo\n                                             (0.5 mV/Pa; 40 - 20,000 Hz) Filter: HPF: -12dB@80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 100 Ohms (Low) Max SPL: 129 dB Self-noise: 24.0 dB(A) Weight Length Max Diameter Interface(s) 417g (14.71oz) 290mm (11.42'') 40mm (1.57'') 5-pin XLR male (1) Power Specifications Requires phantom power Has battery compartment (6V) Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Mid-Side Stereo Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.417,
+  "depth_mm": 290,
+  "width_mm": 40
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00249/Shure/VP88.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/VP88"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Mid-Side Stereo"
+   ],
+   "tags": [
+    "electret",
+    "stereo",
+    "condenser",
+    "dual-capsule",
+    "mid-side",
+    "xy-stereo",
+    "hpf",
+    "battery-power",
+    "wireless-capsule"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 129.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

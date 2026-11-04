@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "interspace-industries/cdd5i",
+ "manufacturer": "Interspace Industries",
+ "maker": "interspace-industries",
+ "model": "CDD5I",
+ "name": "Interspace Industries CDD5I",
+ "description": "CountDown Maxi Display with 5-inch digits for CD Touch and FiliBuster timing systems. Remote numeric display module for stage/presentation timing.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "COMMS IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "COMMS OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

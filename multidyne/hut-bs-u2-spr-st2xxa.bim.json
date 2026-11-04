@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "multidyne/hut-bs-u2-spr-st2xxa",
+ "manufacturer": "Multidyne",
+ "maker": "multidyne",
+ "model": "HUT-BS-U2-SPR-ST2XXA",
+ "name": "Multidyne HUT-BS-U2-SPR-ST2XXA",
+ "description": "HUT - CCU Side, Portable, Hybrid cable SMPTE-304M socket connector, 2 singlemode fibers (ST connectors). For Sony HDC series, Panasonic, Ikegami, and Hitachi cameras only.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SMPTE-304M HYBRID CABLE",
+   "block": "Video",
+   "side": "output",
+   "connector": "SMPTEP/S",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "ST FIBER (SINGLEMODE)",
+   "block": "Video",
+   "side": "output",
+   "connector": "STS-S",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ST-1",
+    "ST-2"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

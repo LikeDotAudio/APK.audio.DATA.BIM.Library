@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawo/981-60-81",
+ "manufacturer": "Lawo",
+ "maker": "lawo",
+ "model": "981/60-81",
+ "name": "Lawo 981/60-81",
+ "description": "SFP Module (MADI) optical transceiver, 1310 nm singlemode, LC dual fibre (duplex). Used for MADI over fiber on compatible Lawo devices.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI OPTICAL 1310nm SM LC",
+   "block": "Madi",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "RX",
+    "TX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

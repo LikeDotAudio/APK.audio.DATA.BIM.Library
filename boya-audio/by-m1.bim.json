@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "boya-audio/by-m1",
+ "manufacturer": "Boya Audio",
+ "maker": "boya-audio",
+ "model": "BY-M1",
+ "name": "Boya Audio BY-M1",
+ "description": "Popular universal omnidirectional lavalier microphone for smartphones and cameras.",
+ "category": "Microphones",
+ "class": "Omnidirectional Lavalier Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://boya-mic.com/BY-M1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "condenser",
+    "omnidirectional"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2015,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

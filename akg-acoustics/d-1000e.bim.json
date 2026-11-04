@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/d-1000e",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "D 1000E",
+ "name": "AKG Acoustics D 1000E",
+ "description": "The D1000E is a dynamic microphone with a fixed Cardioid polar pattern and a three-position voicing switch that provides two alternate voices for the microphone.\nThe three voices are created with an internal RC network. The modes are labeled B, M, and S; their behavior is as follows:\nAll modes provide a broad 2dB presence boost from 3–6kHz, which rolls off fairly sharply above 11kHz.\nThe mic’s body is nickel-plated brass. The unusual grille material is sintered bronze.\nThe D 1000E originally shipped with the SA-12 hardmount, and a foam-lined vinyl case.\nNumerous versions of the mic were sold, dating as far back as 1967. According to AKG:\nPermalink: AKG Acoustics D-1000E Specifications Frequency Response - Cardioid (B mode) Click Graph to Compare! Frequency Response - Cardioid (M mode) Click Graph to Compare! Frequency Response - Cardioid (S mode) Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (2.3 mV/Pa; 40 - 17,000 Hz) Cardioid\n                                             (2.3 mV/Pa; 40 - 17,000 Hz) Cardioid\n                                             (2.3 mV/Pa; 40 - 17,000 Hz) Filter: M mode: -4dB mids/lows (Via Switch) Filter: S mode: -10dB mids/lows (Via Switch) Coil Diameter Impedance SPL/Noise n/a 200 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) 240g (8.47oz) 156mm (6.14'') 37mm (1.46'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.24,
+  "depth_mm": 156,
+  "width_mm": 37
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01606/AKG-Acoustics/D-1000E.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/D-1000E"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "hpf"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

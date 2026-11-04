@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "absen/f8000-0-43",
+ "manufacturer": "Absen",
+ "maker": "absen",
+ "model": "F8000-0-43",
+ "name": "Absen F8000-0-43",
+ "description": "Input module for Absen H Series processors providing one HDMI 2.0 and one DisplayPort 1.2 input.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI 2.0",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DP 1.2",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

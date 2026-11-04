@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "netapp/x6604a",
+ "manufacturer": "NetApp",
+ "maker": "netapp",
+ "model": "X6604A",
+ "name": "NetApp X6604A",
+ "description": "SFP+ optical transceiver for NetApp UTA/UTA2 ports; 10GbE long reach (10GBASE-LR, 1310 nm singlemode, up to 10 km); LC duplex optical interface.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP+ OPTICAL 10GBE LONGREACH (10GBASE-LR)",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LC-A",
+    "LC-B"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

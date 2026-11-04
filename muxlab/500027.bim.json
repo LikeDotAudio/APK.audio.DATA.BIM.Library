@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "muxlab/500027",
+ "manufacturer": "MuxLab",
+ "maker": "muxlab",
+ "model": "500027",
+ "name": "MuxLab 500027",
+ "description": "Passive stereo analog audio balun for extending Left/Right unbalanced audio over UTP. One end terminates in two RCA male leads; the other end provides an RJ45 jack for Cat5/5e/6 cabling.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RCA (L/R)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "RJ45",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

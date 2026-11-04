@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leader/lc2185",
+ "manufacturer": "Leader",
+ "maker": "leader",
+ "model": "LC2185",
+ "name": "Leader LC2185",
+ "description": "LTC cable accessory for Leader LT4610 sync generator; connects to LT4448.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LTC END A (LT4610)",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LTC END B (LT4448)",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

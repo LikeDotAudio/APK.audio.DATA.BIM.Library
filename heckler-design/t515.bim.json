@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "heckler-design/t515",
+ "manufacturer": "Heckler Design",
+ "maker": "heckler-design",
+ "model": "T515",
+ "name": "Heckler Design T515",
+ "description": "PoE+ to USB-C power and Ethernet adapter designed to integrate with Heckler MX Wall Mounts, providing hardwired network connectivity and power delivery to USB-C tablets.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PoE+",
+   "block": "Networking (Control, Management, Media)",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://hecklerdesign.com/products/ethernet-and-poe-usb-c-adapter-for-mx-wall-mount"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

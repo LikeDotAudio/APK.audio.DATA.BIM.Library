@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/u32j590uqn",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "U32J590UQN",
+ "name": "Samsung U32J590UQN",
+ "description": "32-inch UHD 4K (3840×2160) VA panel monitor supporting 1.07 billion colors with DisplayPort and dual HDMI inputs; tilt stand.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  },
+  {
+   "group": "DISPLAYPORT IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Owner’s Manual/Support Page",
+    "url": "https://www.samsung.com/us/support/owners/product/32-uhd-monitor-j590-series/"
+   }
+  ],
+  "product_page": "https://www.samsung.com/us/computing/monitors/uhd-and-wqhd/32-inch-uhd-monitor-lu32j590uqnxza/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

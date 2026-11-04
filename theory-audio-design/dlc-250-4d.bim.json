@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "theory-audio-design/dlc-250-4d",
+ "manufacturer": "Theory Audio Design",
+ "maker": "theory-audio-design",
+ "model": "DLC-250.4d",
+ "name": "Theory Audio Design DLC-250.4d",
+ "description": "DLC-250.4d 4-Channel Network Amplified Loudspeaker Controller with Dante/AES67 Network Audio. Rack mount kit included.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE / AES67",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "SPEAKER OUTPUTS",
+   "block": "Speaker Post",
+   "side": "output",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

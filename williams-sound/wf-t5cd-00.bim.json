@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "williams-sound/wf-t5cd-00",
+ "manufacturer": "Williams Sound",
+ "maker": "williams-sound",
+ "model": "WF T5CD-00",
+ "name": "Williams Sound WF T5CD-00",
+ "description": "WaveCAST single-channel audio streaming over Wi‑Fi transmitter with pro audio DSP architecture, Dante audio input option, and support for unicast or multicast audio delivery.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

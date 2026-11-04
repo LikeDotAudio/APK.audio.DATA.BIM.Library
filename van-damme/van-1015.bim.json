@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "van-damme/van-1015",
+ "manufacturer": "Van Damme",
+ "maker": "van-damme",
+ "model": "VAN-1015",
+ "name": "Van Damme VAN-1015",
+ "description": "32-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Van Damme",
+   "type": "Data",
+   "portCount": 32,
+   "portPitchMm": 9.65,
+   "labelWindowHeightMm": 6.86,
+   "stripWidthMm": 430.0,
+   "datumMm": 65.42,
+   "retaining": "slide_in",
+   "index": 1015
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

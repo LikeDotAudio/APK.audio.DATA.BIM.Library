@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/scm-960",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "SCM-960",
+ "name": "Nady SCM-960",
+ "description": "The Nady SCM-960 is an inexpensive large-diaphragm FET condenser. Onboard switches provide access to a 3-way pad (0dB, -10dB, -20dB) and a two-way pattern-selector (omni, cardioid).\nThe mic’s circuit is transformerless, but is not obviously the common Chinese version of the Schoeps design.\nPCB photo by Jonathan Rooke The Nady SCM-960 is also known as: SCM960. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (16 mV/Pa; 25 - 20,000 Hz) Cardioid\n                                             (16 mV/Pa; 25 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Pad: flat (0dB) (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 200 Ohms (Low) Max SPL: 125 dB Weight Length Max Diameter Interface(s) 311g (10.97oz) 133mm (5.24'') 51mm (2.01'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.311,
+  "depth_mm": 133,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00646/Nady/SCM-960.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/SCM-960"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "multipattern",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 125.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

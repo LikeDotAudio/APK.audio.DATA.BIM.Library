@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-accessories-inc/aud-0833",
+ "manufacturer": "Audio Accessories",
+ "maker": "audio-accessories-inc",
+ "model": "AUD-0833",
+ "name": "Audio Accessories AUD-0833",
+ "description": "12-point termination panel patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Audio Accessories",
+   "type": "Termination Panel",
+   "portCount": 12,
+   "portPitchMm": 14.99,
+   "labelWindowHeightMm": 10.16,
+   "stripWidthMm": 430.0,
+   "datumMm": 132.56,
+   "retaining": "snap_in",
+   "index": 833
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

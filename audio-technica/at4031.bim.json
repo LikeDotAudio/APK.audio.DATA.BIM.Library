@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at4031",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT4031",
+ "name": "Audio-Technica AT4031",
+ "description": "The AT4031 was an electret pencil condenser microphone with a fixed Cardioid pickup pattern. The mic was discontinued by Audio-Technica, and replaced in the product lineup by the AT4041.\nHow do the AT4041 and AT4031 differ?\nBoth the AT4031 and AT4041 are fixed-cardioid electret condensers, with a signal-to-noise ratio of 70dB — meaning, a self-noise measure of 24dBA (assuming the SNR is A-weighted).\nA recessed switch on the mic body provides a high-pass filter, which engages a 12dB/octave cut below 80Hz.\nThe mic’s body is made from turned brass, finished in black chrome.\nGiven its relatively low sensitivity, the AT4031 is likely better suited to close-miked loud sources such as snare drums. Conversely, the AT4031 would unlikely be satisfying on quiet acoustic instruments or distant ensembles, due to its self-noise and sensitivity.\nNote: the photo on this profile is of the AT4041, which is similar but not identical. We have not found any usable photos of the AT4031 (but would welcome a contribution from the community).\nThe AT4031 shipped with a foam windscreen, a mic clip, and a padded carrying case. The Audio-Technica AT4031 is also known as: 4031. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (5 mV/Pa; 30 - 20,000 Hz) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a Diaphragm gauge: 4 microns 200 Ohms (Low) Max SPL: 145 dB Self-noise: 24.0 dB(A) Weight Length Max Diameter Interface(s) 140g (4.94oz) 160mm (6.30'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9-52v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.14,
+  "depth_mm": 160,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00986/Audio-Technica/AT4031.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT4031"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "end-address",
+    "40-series"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

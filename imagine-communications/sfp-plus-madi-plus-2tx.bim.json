@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "imagine-communications/sfp-plus-madi-plus-2tx",
+ "manufacturer": "Imagine Communications",
+ "maker": "imagine-communications",
+ "model": "SFP+MADI+2TX",
+ "name": "Imagine Communications SFP+MADI+2TX",
+ "description": "SFP Series dual channel MADI transmitter with HD-BNC connectors, Non-MSA form factor.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI TX",
+   "block": "Madi",
+   "side": "input",
+   "connector": "HD-BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "TX-1",
+    "TX-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

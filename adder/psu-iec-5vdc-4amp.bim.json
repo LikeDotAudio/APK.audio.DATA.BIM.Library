@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/psu-iec-5vdc-4amp",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "PSU-IEC-5VDC-4AMP",
+ "name": "Adder PSU-IEC-5VDC-4AMP",
+ "description": "External AC/DC power supply with IEC mains input (100–240V) and regulated 5V DC 4A output for Adder KVM products.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IEC INPUT 100–240V ~ 50/60Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "5VDC OUTPUT 4A",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin M",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

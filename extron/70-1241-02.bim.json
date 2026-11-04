@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1241-02",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1241-02",
+ "name": "Extron 70-1241-02",
+ "description": "Single-space black Extron Architectural Adapter Plate (AAP) with USB-C pass-through: front USB-C female and rear USB-C male on integrated pigtail. Passive feed-through for USB-C signal connectivity.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C PIGTAIL",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/category/aap-plates"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

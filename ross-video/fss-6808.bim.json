@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/fss-6808",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "FSS-6808",
+ "name": "Ross Video FSS-6808",
+ "description": "Fiber Single Splitter, 1x8 passive optical splitter card.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "FIBER IN",
+   "block": "Video",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "FIBER OUT",
+   "block": "Video",
+   "side": "output",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

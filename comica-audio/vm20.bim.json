@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comica-audio/vm20",
+ "manufacturer": "Comica Audio",
+ "maker": "comica-audio",
+ "model": "VM20",
+ "name": "Comica Audio VM20 Shotgun Microphone",
+ "description": "The Comica VM20 is a professional super-cardioid shotgun microphone equipped with an OLED screen for real-time battery display and power monitoring. It features 75Hz and 150Hz two-stage low-cut filter modes, a 10-level stepless gain control knob (sensitivity range -43dB to -23dB), an internal 300mAh rechargeable lithium battery providing up to 60 hours of continuous operation, and USB-C pass-through charging. Built from full metal material, it includes a Rycote shock mount, windscreen, wind muff, and 3.5mm TRS/TRRS output cables for wide compatibility with DSLR cameras, camcorders, smartphones, tablets, and laptops.",
+ "category": "Microphones",
+ "class": "Super-Cardioid Camera Shotgun Microphone with OLED Screen",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.084,
+  "depth_mm": 180,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3.5mm TRS / TRRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "USB-C Charging Port",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://comica-audio.com/product/VM20"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "comica",
+    "shotgun",
+    "camera-mic",
+    "supercardioid",
+    "oled-display",
+    "stepless-gain",
+    "low-cut-filter"
+   ],
+   "form_factor": "On-Camera Shotgun",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2021,
+   "impedance_ohm": 600,
+   "max_spl_db": 120,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

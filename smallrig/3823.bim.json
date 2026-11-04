@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "smallrig/3823",
+ "manufacturer": "SmallRig",
+ "maker": "smallrig",
+ "model": "3823",
+ "name": "SmallRig 3823",
+ "description": "Kit with two NP-F970 rechargeable Li-ion batteries and a dual-channel charger featuring USB-C power input; used to power cameras, lights, and accessories with NP-F mounts.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CH1 NP-F SLOT",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CH2 NP-F SLOT",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "TYPE-C INPUT 5V",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.smallrig.com/smallrig-np-f970-batteries-and-charger-kit-3823.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/cmh8g",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "CMH8G",
+ "name": "Superlux CMH8G",
+ "description": "The CMH8G is a 9-pattern large-diaphragm vacuum tube condenser.\nThe capsule is a K67 derivative, likely with a 32mm outside diameter. The diaphragms are made of 3-micron Mylar.\nThe mic has a transformer-coupled output. The tube model is not specified.\nThe mic’s self-noise is excellent for a large-diaphragm tube mic, at 14dBA in Cardioid (18dBA Omni/Figure 8).\nThe CMH8G ships with its power supply, cables, shockmount, hard mount, and foam windscreen in a padded flightcase. The Superlux CMH8G is also known as: CM-H8G. The mic was released in 2004. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (25 mV/Pa; 30 - 20,000 Hz) CHART Cardioid\n                                             (40 mV/Pa; 30 - 20,000 Hz) CHART Bidirectional\n                                             (25 mV/Pa; 30 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 146 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 550g (19.40oz) 200mm (7.87'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.55,
+  "depth_mm": 200,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01521/Superlux/CMH8G.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/CMH8G"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2004,
+   "max_spl_db": 146.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

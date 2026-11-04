@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panasonic/ak-msu1000gj",
+ "manufacturer": "Panasonic",
+ "maker": "panasonic",
+ "model": "AK-MSU1000GJ",
+ "name": "Panasonic AK-MSU1000GJ",
+ "description": "Master Setup Unit for Panasonic studio camera systems (AK-HC5000/AK-UC3000), providing centralized camera and CCU configuration and control.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

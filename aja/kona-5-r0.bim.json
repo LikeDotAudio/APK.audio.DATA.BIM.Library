@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/kona-5-r0",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "KONA-5-R0",
+ "name": "AJA KONA-5-R0",
+ "description": "12G-SDI I/O, 10-bit PCIe card with HDMI 2.0 output with HFR support; requires ATX power.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G-SDI",
+   "block": "Video",
+   "side": "connection",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "SDI-1",
+    "SDI-2",
+    "SDI-3",
+    "SDI-4"
+   ]
+  },
+  {
+   "group": "HDMI 2.0",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "ATX POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

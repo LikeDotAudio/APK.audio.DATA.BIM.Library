@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "showmecables/2906",
+ "manufacturer": "ShowMeCables",
+ "maker": "showmecables",
+ "model": "2906",
+ "name": "ShowMeCables 2906",
+ "description": "Passive video adapter converting DVI-I female to HD15 VGA male for analog video interoperability.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DVI-I FEMALE",
+   "block": "Video",
+   "side": "output",
+   "connector": "DVI-I",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HD15 VGA MALE",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD15P",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

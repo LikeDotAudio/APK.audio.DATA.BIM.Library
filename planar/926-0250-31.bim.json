@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/926-0250-31",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "926-0250-31",
+ "name": "Planar 926-0250-31",
+ "description": "Planar TVF Series 1.5mm fine-pitch indoor LED video wall cabinet/module; front-service design with cabinet-to-cabinet interconnects for data and power.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA OUT",
+   "block": "Networking (Control, Management, Media)",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

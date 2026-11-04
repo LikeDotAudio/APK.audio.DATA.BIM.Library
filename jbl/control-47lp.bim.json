@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jbl/control-47lp",
+ "manufacturer": "JBL",
+ "maker": "jbl",
+ "model": "CONTROL 47LP",
+ "name": "JBL CONTROL 47LP",
+ "description": "Low-profile ceiling loudspeaker featuring JBL Radiation Boundary Integrator (RBI) technology.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "+",
+    "-"
+   ]
+  },
+  {
+   "group": "LOOP-THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "THRU+",
+    "THRU-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

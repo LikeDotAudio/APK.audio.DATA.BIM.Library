@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "soundtube/cm1001d-t-bk",
+ "manufacturer": "SoundTube",
+ "maker": "soundtube",
+ "model": "CM1001D-T-BK",
+ "name": "SoundTube CM1001D-T-BK",
+ "description": "In-ceiling 10-inch subwoofer from SoundTube CM series with 70V/100V transformer (T) and black finish (BK).",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 4-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 4-pin",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

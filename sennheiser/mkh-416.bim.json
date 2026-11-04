@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mkh-416",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKH 416",
+ "name": "Sennheiser MKH 416",
+ "description": "Industry-standard RF condenser shotgun microphone for film, TV, and broadcast voiceover.",
+ "category": "Microphones",
+ "class": "Short Shotgun Interference Tube Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://sennheiser.com/MKH-416"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid/Lobar"
+   ],
+   "tags": [
+    "condenser",
+    "supercardioid/lobar"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1975,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

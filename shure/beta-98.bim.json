@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/beta-98",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "Beta-98",
+ "name": "Shure Beta-98",
+ "description": "The Beta 98 is a high performance mini-condenser microphone designed for drums, cymbals, and percussion. According to Shure, it is the replacement for the SM98 microphone, which employed a capsule that was “difficult to manufacture.” * The mic has a unique two-piece design, in which the inline preamp (Shure p/n RPM626) is housed separately from the capsule housing. As the successor to the SM98A, the Beta 98 features several improvements. Dynamic range is 4 dB greater, as is headroom, while maximum SPL is 5 dB higher (now 160 dB!). Physically, the mic utilizes a thicker detachable cable. Three mounting options are available: The A98D gooseneck drum mount has been redesigned for quicker, more secure rim-mounting without the need for a drum key. The Beta 98 ships with an inline preamp (RPM626) and the necessary cable to connect the capsule to the preamp, a soft case (26B21), and either a swivel mount (for Beta 98/S) or gooseneck rim mount (for Beta 98D/S). The Shure Beta-98 is also known as: Beta-98D-S, Beta 98D-S, Beta98DS, Beta98S, Beta 98S. Specifications Compatible Capsules Shure RPM108 Cardioid capsule Sensitivity: 1 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.012,
+  "depth_mm": 36,
+  "width_mm": 12
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00214/Shure/Beta-98.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/Beta-98"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid",
+    "Supercardioid"
+   ],
+   "tags": [
+    "electret",
+    "detachable-capsule",
+    "end-address",
+    "condenser",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 160.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "universal-audio/sphere-dlx",
+ "manufacturer": "Universal Audio",
+ "maker": "universal-audio",
+ "model": "Sphere DLX",
+ "name": "Universal Audio Sphere DLX",
+ "description": "Dual-capsule modeling condenser microphone allowing post-recording change of microphone type, polar pattern, and acoustic characteristics.",
+ "category": "Microphones",
+ "class": "Precision Modeling Microphone System",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.77,
+  "depth_mm": 225,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Universal Audio/Sphere DLX"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Multipattern"
+   ],
+   "tags": [
+    "condenser",
+    "multipattern",
+    "studio",
+    "pro-audio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2022,
+   "impedance_ohm": 200,
+   "max_spl_db": 140,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

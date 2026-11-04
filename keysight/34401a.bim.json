@@ -1,0 +1,173 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/34401a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "34401A",
+ "name": "Agilent 34401A",
+ "description": "6½-digit digital multimeter",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "depth_mm": 348,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "FRONT HI",
+   "terminal": "FRONT HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "volts / ohms high",
+   "count": 1
+  },
+  {
+   "group": "FRONT LO",
+   "terminal": "FRONT LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "volts / ohms low",
+   "count": 1
+  },
+  {
+   "group": "FRONT SENSE HI",
+   "terminal": "FRONT SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire ohms sense high",
+   "count": 1
+  },
+  {
+   "group": "FRONT SENSE LO",
+   "terminal": "FRONT SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire ohms sense low",
+   "count": 1
+  },
+  {
+   "group": "FRONT I",
+   "terminal": "FRONT I",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "current input, fused",
+   "count": 1
+  },
+  {
+   "group": "REAR HI",
+   "terminal": "REAR HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "the same measurement, taken at the back — the front/rear switch chooses",
+   "count": 1
+  },
+  {
+   "group": "REAR LO",
+   "terminal": "REAR LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "rear low",
+   "count": 1
+  },
+  {
+   "group": "REAR SENSE HI",
+   "terminal": "REAR SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "rear 4-wire sense high",
+   "count": 1
+  },
+  {
+   "group": "REAR SENSE LO",
+   "terminal": "REAR SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "rear 4-wire sense low",
+   "count": 1
+  },
+  {
+   "group": "REAR I",
+   "terminal": "REAR I",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "rear current input",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "serial SCPI",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC C13",
+   "signal": "what the instrument draws from the wall",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/20240616/hp-agilent-34401a/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2024/06/image-7.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKUnVjdktfdFUtalU"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://drive.google.com/open?id=0B0yR0b5T78SKQk5qTnRKclpyNk0"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "os-bim",
+  "blockbuddy"
+ ],
+ "note": "34401A user's guide, front and rear terminals — declared, not measured"
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/3005837",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "3005837",
+ "name": "Sony 3005837",
+ "description": "Charging dock accessory for PS5 DualSense wireless controllers; charges two controllers simultaneously via click-in dock; external AC adapter included.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONTROLLER DOCKS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "DOCK-1",
+    "DOCK-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.playstation.com/en-us/accessories/dualsense-charging-station/"
+   }
+  ],
+  "product_page": "https://www.playstation.com/en-us/accessories/dualsense-charging-station/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

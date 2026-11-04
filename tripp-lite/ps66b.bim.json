@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tripp-lite/ps66b",
+ "manufacturer": "Tripp Lite",
+ "maker": "tripp-lite",
+ "model": "PS66B",
+ "name": "Tripp Lite PS66B",
+ "description": "6-outlet power strip with 6 ft cord, NEMA 5-15P input plug and six NEMA 5-15R receptacles, black housing.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-15R OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://tripplite.eaton.com/6-outlet-power-strip-nema-5-15r-6-ft-cord-5-15p-black-housing~PS66B"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wave-central/bidiserretcable",
+ "manufacturer": "Wave Central",
+ "maker": "wave-central",
+ "model": "BIDISERRETCABLE",
+ "name": "Wave Central BIDISERRETCABLE",
+ "description": "Serial return data cable for Bi-Directional camera control functionality.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SERIAL RETURN DATA END A",
+   "block": "Cable",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "SERIAL RETURN DATA END B",
+   "block": "Cable",
+   "side": "input",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkminirec4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKMINIREC4K",
+ "name": "Black Magic BDLKMINIREC4K",
+ "description": "PCIe capture card with 6G‑SDI and HDMI 2.0 inputs for video and embedded audio, supporting formats up to 2160p30 for ingest into a host computer via Blackmagic Desktop Video.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Desktop Video Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicDesktopVideoManual.pdf"
+   },
+   {
+    "type": "Tech Specs (DeckLink Series)",
+    "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1322515-REG/blackmagic_design_bdlkminirec4k_decklink_mini_recorder_4k.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/xpn-hw-core-v3",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "XPN-HW-CORE-V3",
+ "name": "Ross Video XPN-HW-CORE-V3",
+ "description": "XPression 1 RU Workflow Tools Core Hardware Version 3",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-m-sq-dante64-a",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-M-SQ-DANTE64-A",
+ "name": "Allen & Heath USA AH-M-SQ-DANTE64-A",
+ "description": "64x64 Dante option card for Allen & Heath SQ Series mixers and AHM-64, switchable 96kHz / 48kHz operation. Provides Primary and Secondary Dante network ports for redundant Dante audio networking.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DANTE SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

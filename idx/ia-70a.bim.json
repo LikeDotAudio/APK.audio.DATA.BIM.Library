@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "idx/ia-70a",
+ "manufacturer": "IDX",
+ "maker": "idx",
+ "model": "IA-70a",
+ "name": "IDX IA-70a",
+ "description": "70W AC adapter desktop power supply with dual 4-pin XLR DC outputs (14.5V), universal 100–240VAC input.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "XLR-4 F",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "DC-1",
+    "DC-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (IDX)",
+    "url": "https://idxtek.com/products/ia-70a"
+   },
+   {
+    "type": "Product Page (B&H)",
+    "url": "https://www.bhphotovideo.com/c/product/1171118-REG/idx_ia_70a_ac_power_adaptor.html"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1171118-REG/idx_ia_70a_ac_power_adaptor.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

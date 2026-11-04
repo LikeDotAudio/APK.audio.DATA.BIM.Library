@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "monoprice/40002",
+ "manufacturer": "Monoprice",
+ "maker": "monoprice",
+ "model": "40002",
+ "name": "Monoprice 40002",
+ "description": "Rackmount 1U power distribution unit with 14 NEMA outlets, integrated 6 ft input power cord, and 1050-joule surge protection.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 14,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.monoprice.com/product?p_id=40002"
+   }
+  ],
+  "product_page": "https://www.monoprice.com/product?p_id=40002"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

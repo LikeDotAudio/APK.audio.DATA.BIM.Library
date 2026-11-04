@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "quicklink-video-distribution/studioedge-1",
+ "manufacturer": "Quicklink Video Distribution",
+ "maker": "quicklink-video-distribution",
+ "model": "StudioEdge-1",
+ "name": "Quicklink Video Distribution StudioEdge-1",
+ "description": "Quicklink Video Distribution unit for video conferencing calls in productions, featuring 4 x SDI inputs and 4 x SDI outputs.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

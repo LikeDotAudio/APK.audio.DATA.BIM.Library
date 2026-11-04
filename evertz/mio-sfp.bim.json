@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/mio-sfp",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "MIO-SFP",
+ "name": "Evertz MIO-SFP",
+ "description": "Single-slot MIO module to add additional SFP slots for optical/copper transceivers within compatible Evertz MIO host platforms.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP-1",
+    "SFP-2"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://evertz.com/products/MIO-SFP"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/qio-l4o",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "QIO-L4o",
+ "name": "QSC QIO-L4o",
+ "description": "Q-SYS peripheral providing 4 line-level analog outputs. Up to 4 devices can be daisy-chained. 1U, quarter-rack width. Powered via Ethernet (PoE) or +24 VDC. Surface-mountable; rack kit sold separately.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN-1",
+    "LAN-2"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "+24 VDC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.qsys.com/products-solutions/q-sys-products/peripherals/qio-series/qio-l4o/"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convntrm-ca-sdiau",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVNTRM/CA/SDIAU",
+ "name": "Black Magic CONVNTRM/CA/SDIAU",
+ "description": "12G-SDI to audio de-embedder that extracts embedded SDI audio and outputs balanced analog (XLR), HiFi analog (RCA), and SPDIF digital audio. Includes 12G‑SDI input with loop‑through output, Ethernet for remote management, and USB for configuration/updates.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "BALANCED ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "BAL-OUT-L",
+    "BAL-OUT-R"
+   ]
+  },
+  {
+   "group": "HIFI ANALOG AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "HIFI-L",
+    "HIFI-R"
+   ]
+  },
+  {
+   "group": "SPDIF DIGITAL AUDIO OUT",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "SPDIF",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC 100-240V~",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual (EN)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/TeranexMiniManual.pdf"
+   },
+   {
+    "type": "Support/Product Page",
+    "url": "https://www.blackmagicdesign.com/products/teranexmini"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/teranexmini"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

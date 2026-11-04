@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "google/ga05662-us",
+ "manufacturer": "Google",
+ "maker": "google",
+ "model": "GA05662-US",
+ "name": "Google GA05662-US",
+ "description": "Chromecast with Google TV (4K) streaming media dongle featuring HDMI output and USB-C power; Wi‑Fi and Bluetooth are internal. Color: Porcelain.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB-C POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Setup Guide",
+    "url": "https://support.google.com/chromecast/answer/10083339"
+   },
+   {
+    "type": "Safety & Warranty",
+    "url": "https://support.google.com/chromecast/answer/10083379"
+   },
+   {
+    "type": "Product Page (US)",
+    "url": "https://store.google.com/us/product/chromecast_google_tv"
+   }
+  ],
+  "product_page": "https://store.google.com/us/product/chromecast_google_tv"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

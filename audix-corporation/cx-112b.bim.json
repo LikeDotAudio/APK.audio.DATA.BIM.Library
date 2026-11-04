@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/cx-112b",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "CX-112B",
+ "name": "Audix CX-112B",
+ "description": "The Audix CX-112B is a side-address, large-diaphragm, transformerless condenser with a fixed Cardioid polar pattern.\nIts 35mm capsule has a diaphragm diameter of 27.5mm, and is center-terminated. Two switches on the mic body enable a low-frequency roll-off and -10dB pad.\nThe “B” improves upon the CX-112 with better specifications and lighter weight; the original had lower sensitivity (14mV/Pa vs. 18mV/Pa) and higher self-noise (18dBA vs. 15dBA). The two mics have different sonic profiles as well: the original had a relatively flat frequency response, with gentle +3dB lifts in the low and mid-high frequencies, whereas the B version has a pronounced +6dB peak at 8kHz.\nWe have also noted that the original CX-112 had an edge-terminated capsule, while the B revision has a center-terminated capsule.\nTwo switches on the CX-112B body (below the grille) enable a -10dB pad and high-pass filter.\nThe mic’s circuitry contains a DC-DC converter, enabling the capsule to be polarized at ~60V from a 48V phantom power supply.\nThe CX-112B ships with:\nThe Audix CX-112B is also known as: CX112B. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (18 mV/Pa; 20 - 20,000 Hz) Pad: -10dB Pad (Via Switch) Filter: low rolloff @ 300 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27.5mm Capsule diameter: 35mm 120 Ohms (Low) Max SPL: 148 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 340g (11.99oz) 165mm (6.50'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.34,
+  "depth_mm": 165,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01415/Audix/CX-112B.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/CX-112B"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "transformerless",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

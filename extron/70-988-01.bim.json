@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-988-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-988-01",
+ "name": "Extron 70-988-01",
+ "description": "eBUS 12 VDC power supply and distribution hub for Extron eBUS control devices. Part number 70-988-01.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "eBUS",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "eBUS-1",
+    "eBUS-2",
+    "eBUS-3",
+    "eBUS-4"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

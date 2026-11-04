@@ -1,0 +1,103 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samsung/qm65b",
+ "manufacturer": "Samsung",
+ "maker": "samsung",
+ "model": "QM65B",
+ "name": "Samsung QM65B",
+ "description": "Samsung QMB Series 65-inch 4K UHD commercial signage display with built-in Tizen SoC, multiple HDMI, DisplayPort in/out, LAN, RS232C control, and audio out.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS232C IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "RS232C OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "IR OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "3.5 mm TS",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 3,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2",
+    "HDMI-3"
+   ]
+  },
+  {
+   "group": "DISPLAYPORT IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

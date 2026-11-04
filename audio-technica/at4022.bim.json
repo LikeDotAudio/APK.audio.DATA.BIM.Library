@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at4022",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT4022",
+ "name": "Audio-Technica AT4022",
+ "description": "The AT4022 is an omnidirectional electret FET condenser with a small-diaphragm capsule designed for flat, extended frequency response. It is very similar to the Cardioid AT4021, differing primarily in polar pattern.\nThe mic’s published frequency-response graph shows an essentially flat response from 20Hz - 1500Hz. Above 1500Hz, the mic exhibits a few HF peaks, most notably at 8.5kHz (+4dB).\nSwitches on the mic body enable a -10dB pad and a -12dB/octave high-pass filter (at 80Hz).\nAs with the AT4021, the AT4022 uses a small-diaphragm electret capsule whose 2-micron membrane measures 16.3mm in diameter.\nThe mic ships with a clip (A-T p/n AT8405a), a foam windscreen, and a carrying case. Permalink: Audio-Technica AT4022 Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (19.9 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 80 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 16.3mm Diaphragm gauge: 2 microns 250 Ohms (Low) Max SPL: 156 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 124g (4.37oz) 144mm (5.67'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.124,
+  "depth_mm": 144,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01034/Audio-Technica/AT4022.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT4022"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "end-address",
+    "hpf",
+    "40-series"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 156.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

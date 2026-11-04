@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-ees-2",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-EES-2",
+ "name": "Nemal PANEL-EES-2",
+ "description": "Rack I/O panel populated with 6 BNC connectors and 10 blank/unpopulated positions.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3",
+    "BNC-4",
+    "BNC-5",
+    "BNC-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

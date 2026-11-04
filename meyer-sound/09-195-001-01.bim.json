@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-195-001-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.195.001.01",
+ "name": "Meyer Sound 09.195.001.01",
+ "description": "Self‑powered cinema loudspeaker (UL) with universal 100–240VAC powerCON connectors, US cord, balanced 3‑pin XLR input with loop output.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON 20 A (in)",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC THRU",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (out)",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Specification Sheet (Product Page)",
+    "url": "https://meyersound.com/product/acheron-studio/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/acheron-studio/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

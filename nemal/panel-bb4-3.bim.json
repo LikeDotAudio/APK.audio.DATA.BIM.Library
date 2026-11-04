@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb4-3",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB4-3",
+ "name": "Nemal PANEL-BB4-3",
+ "description": "1RU rack I/O panel with 16 XLR male (3-pin) connectors",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "XLRM",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "XLRM-1",
+    "XLRM-2",
+    "XLRM-3",
+    "XLRM-4",
+    "XLRM-5",
+    "XLRM-6",
+    "XLRM-7",
+    "XLRM-8",
+    "XLRM-9",
+    "XLRM-10",
+    "XLRM-11",
+    "XLRM-12",
+    "XLRM-13",
+    "XLRM-14",
+    "XLRM-15",
+    "XLRM-16"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

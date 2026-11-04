@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-item-3",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-ITEM-3",
+ "name": "Clark Wire & Cable X-ITEM-3",
+ "description": "1RU rack panel with 2 BNC jacks.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "BNC-1",
+    "BNC-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "listen-technologies/auri-rx1",
+ "manufacturer": "Listen Technologies",
+ "maker": "listen-technologies",
+ "model": "AURI-RX1",
+ "name": "Listen Technologies AURI-RX1",
+ "description": "Auracast Bluetooth LE Audio assistive listening receiver with 3.5 mm headphone output and USB-C charging.",
+ "category": "Audio",
+ "class": "Communications",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HEADPHONE",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

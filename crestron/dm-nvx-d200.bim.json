@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/dm-nvx-d200",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "DM-NVX-D200",
+ "name": "Crestron DM-NVX-D200",
+ "description": "DM NVX 4K60 4:2:0 Network AV Decoder with Scaler",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN PoE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.crestron.com/Products/Video/Streaming-Over-IP/DM-NVX-AV-over-IP/DM-NVX-D200"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

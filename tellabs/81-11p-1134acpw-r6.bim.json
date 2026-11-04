@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tellabs/81-11p-1134acpw-r6",
+ "manufacturer": "Tellabs",
+ "maker": "tellabs",
+ "model": "81.11P-1134ACPW-R6",
+ "name": "Tellabs 81.11P-1134ACPW-R6",
+ "description": "AC-DC power supply module for Tellabs OLT hardware. Output 48–53.5 VDC, 800 W.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT 48–53.5V",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

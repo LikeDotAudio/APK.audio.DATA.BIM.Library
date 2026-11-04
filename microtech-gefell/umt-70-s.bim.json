@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/umt-70-s",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "UMT 70 S",
+ "name": "Microtech Gefell UMT 70 S",
+ "description": "The UMT70S is a multipattern FET condenser with Gefell’s famous pvc-membrane M7 capsule. It is a direct descendant of the famous UM70 (also an M7 mic ). The single-backplate, dual-diaphragm capsule design provides three switchable polar patterns (cardioid, omni, figure-8) controlled via a switch on the microphone body.\nDespite its resemblance to handheld dynamic microphones, the UMT 70 S (and its fixed-cardioid sibling, the MT71S) are side-address designs.\nAdditional switches provide a -10dB pad and a high-pass filter.\nUnlike the mic’s ancestor, the UM70, the UMT70S has a transformerless output stage. Gefell’s product description claims the new circuit improves transient response and RFI rejection, lowers the noise floor, and improves headroom over transformer-coupled designs such as found in the UM 70.\nThe mic is available in two colors:\nBoth are shipped in a wooden case. All accessories are optional: foam windscreen, pop filter, mic clip (p/n MH 75), stand clamp (MKV 9), suspension mount (EA 21), etc.\nThe published frequency-response graphs for the UMT70S on the MTG website are identical to those of the M92.1S, UM92.1S, UM75, and MT71S, despite the wild variation in topologies, circuitry, and headbasket design among those microphones. In contrast, the graphs linked below are scans of the response graphs of an actual UMT 70 S, provided by MTG as representative of production microphones.\nThe Microtech Gefell UMT 70 S is also known as: UMT-70S, UMT-70, UMT70S, UMT70S FET. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (7 mV/Pa; 40 - 18,000 Hz) Cardioid\n                                             (13 mV/Pa; 40 - 18,000 Hz) Bidirectional\n                                             (8 mV/Pa; 40 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 90 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 149 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 290g (10.23oz) 217mm (8.54'') 42mm (1.65'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.29,
+  "depth_mm": 217,
+  "width_mm": 42
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00605/Microtech-Gefell/UMT-70-S.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/UMT-70-S"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "hpf",
+    "m7",
+    "single-backplate",
+    "pvc",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 149.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

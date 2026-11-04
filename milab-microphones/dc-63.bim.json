@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "milab-microphones/dc-63",
+ "manufacturer": "Milab Microphones",
+ "maker": "milab-microphones",
+ "model": "DC-63",
+ "name": "Milab Microphones DC-63",
+ "description": "Milab DC-63 is a multipattern condenser mic with Milab’s characteristic rectangular capsule.\nThe mic’s polar pattern and other settings are selected by a combination of two ring switches and a potentiometer on the microphone body. This provides 44 combinations of pattern, 12dB pad and high pass filtering.\nThe DC-63 uses a rectangular dual membrane condenser capsule and dual FET preamplifier. The capsule is shockmounted with silicon rubber to reduce mechanical noise. The Milab Microphones DC-63 is also known as: DC63. The mic was released in 1982. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (5 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (8 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (5 mV/Pa; 20 - 20,000 Hz) Pad: 12dB (Via Switch) Filter: HPF -12dB/Octave (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 146 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 325g (11.46oz) 158mm (6.22'') 31mm (1.22'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 24 - 54v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.325,
+  "depth_mm": 158,
+  "width_mm": 31
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01289/Milab/DC-63.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Milab/DC-63"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "continuously variable pattern selection"
+   ],
+   "tags": [
+    "side-address",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "rectangular-diaphragm",
+    "continuously-variable",
+    "fet"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1982,
+   "max_spl_db": 146.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

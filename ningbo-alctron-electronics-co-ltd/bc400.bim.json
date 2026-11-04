@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ningbo-alctron-electronics-co-ltd/bc400",
+ "manufacturer": "Ningbo Alctron Electronics Co., Ltd.",
+ "maker": "ningbo-alctron-electronics-co-ltd",
+ "model": "BC400",
+ "name": "Ningbo Alctron Electronics Co., Ltd. BC400",
+ "description": "The BC400 is a tripolar large-diaphragm condenser that appears to be visually modeled after the CAD Audio e300v2 .\nThe sensitivity and self-noise specifications for the two microphones are nearly identical. Both have switches for pad, filter, and pattern in a row below the grille. (The e300v2 adds a power switch for use with its internal batteries.)\nThe BC400 circuitry is no doubt different from the CAD, as the CAD uses an equitek circuit with onboard 9V batteries.\nSwitchable options on the BC400 include:\nThe mic includes a shockmount that wraps around the body from behind. This design is beneficial when close-miking instruments, as there is no shockmount chassis in front of the microphone. Permalink: Ningbo Alctron Electronics Co., Ltd. BC400 Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (19.9 mV/Pa; 20 - 20,000 Hz) CHART Cardioid\n                                             (19.9 mV/Pa; 20 - 20,000 Hz) CHART Bidirectional\n                                             (19.9 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -15dB (Via Switch) Filter: HPF: -6dB/octave @ 75Hz (Via Switch) Filter: HPF: -6dB/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 35mm n/a Max SPL: 148 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) n/a 196mm (7.72'') 74mm (2.91'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 196,
+  "width_mm": 74
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01379/Alctron/BC400.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Alctron/BC400"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformerless",
+    "condenser",
+    "hpf",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 148.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

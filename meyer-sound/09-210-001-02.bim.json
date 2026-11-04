@@ -1,0 +1,84 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-210-001-02",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.210.001.02",
+ "name": "Meyer Sound 09.210.001.02",
+ "description": "Meyer Sound CAL 64 steerable column loudspeaker, UL-listed, 100–240VAC universal power via powerCON 20, Phoenix 6-pin balanced audio input with loop-out, RMS remote monitoring, weather-protected configuration with US cord.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RMS IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RMS OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 3,
+   "labels": [
+    "IN +",
+    "IN -",
+    "IN SHIELD"
+   ]
+  },
+  {
+   "group": "AUDIO LOOP OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 3,
+   "labels": [
+    "LOOP +",
+    "LOOP -",
+    "LOOP SHIELD"
+   ]
+  },
+  {
+   "group": "AC INPUT 100–240V~ 50–60Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "powerCON 20 A (in)",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC LOOP OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "powerCON 20 A (out)",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://meyersound.com/product/cal/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/cal/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

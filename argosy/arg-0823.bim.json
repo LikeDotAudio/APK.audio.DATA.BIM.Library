@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "argosy/arg-0823",
+ "manufacturer": "Argosy",
+ "maker": "argosy",
+ "model": "ARG-0823",
+ "name": "Argosy ARG-0823",
+ "description": "32-point termination panel patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Termination Panel field",
+   "side": "connection",
+   "connector": "Termination Panel",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Argosy",
+   "type": "Termination Panel",
+   "portCount": 32,
+   "portPitchMm": 7.87,
+   "labelWindowHeightMm": 7.37,
+   "stripWidthMm": 430.0,
+   "datumMm": 93.02,
+   "retaining": "slide_in",
+   "index": 823
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

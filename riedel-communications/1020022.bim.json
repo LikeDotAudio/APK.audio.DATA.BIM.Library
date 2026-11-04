@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "riedel-communications/1020022",
+ "manufacturer": "Riedel Communications",
+ "maker": "riedel-communications",
+ "model": "1020022",
+ "name": "Riedel Communications 1020022",
+ "description": "Artist AES67-108 G2 Client Rear Card providing redundant AES67 audio-over-IP connectivity for Riedel Artist intercom frames.",
+ "category": "Audio",
+ "class": "Communications",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PRIMARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SECONDARY",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

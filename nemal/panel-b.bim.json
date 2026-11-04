@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-b",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-B",
+ "name": "Nemal PANEL-B",
+ "description": "6 x 8 inch I/O panel with 2x MTP-12 (12-fiber MPO) connectors for optical fiber patching/termination.",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 203.2,
+  "height_mm": 152.4
+ },
+ "ports": [
+  {
+   "group": "MTP-12",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "MP12S",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "MTP-1",
+    "MTP-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

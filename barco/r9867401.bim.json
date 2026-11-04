@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "barco/r9867401",
+ "manufacturer": "Barco",
+ "maker": "barco",
+ "model": "R9867401",
+ "name": "Barco R9867401",
+ "description": "Barco DC-DC converter module with 48 V DC input and 24 V/12 V DC outputs.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "48V DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "24V DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "12V DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

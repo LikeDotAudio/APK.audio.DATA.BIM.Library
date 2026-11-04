@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "skaarhoj/ptz-extreme-v2b",
+ "manufacturer": "SKAARHOJ",
+ "maker": "skaarhoj",
+ "model": "PTZ-EXTREME-V2B",
+ "name": "SKAARHOJ PTZ-EXTREME-V2B",
+ "description": "Skaarhoj PTZ Extreme camera controller with Blue Pill Inside for IP-based multi-brand PTZ camera control. Features a professional joystick, knobs, OLED displays, and backlit buttons for advanced broadcast camera operations.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET (PoE)",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DC POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

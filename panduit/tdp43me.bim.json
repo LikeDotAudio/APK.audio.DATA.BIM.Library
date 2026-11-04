@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panduit/tdp43me",
+ "manufacturer": "Panduit",
+ "maker": "panduit",
+ "model": "TDP43ME",
+ "name": "Panduit TDP43ME",
+ "description": "Panduit TDP Series 300 dpi desktop thermal transfer label printer; compatible with Panduit EAS software.",
+ "category": "Computing",
+ "class": "Software",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-232C",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

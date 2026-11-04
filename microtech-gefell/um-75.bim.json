@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/um-75",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "UM 75",
+ "name": "Microtech Gefell UM 75",
+ "description": "The UM 75 was a recreation of Gefell’s famous UM57 microphone. It was released in 2003, to commemorate the company’s 75-year anniversary. Note the sly model-name change, from UM 57 to UM 75. The mic was sold as a limited edition; only 75 were made.\nThe mic is a three-pattern tube condenser; a switch on the power supply allows selection of Cardioid, Omnidirectional, or Figure-of-8 pickup patterns.\nThe capsule is a dual-diaphragm M7, presumably with Gefell’s signature PVC membrane (confirmation forthcoming).\nThe amplifier circuit topology is tube-and-transformer; the tube is a vintage EF86 pentode running at 5.8V.\nDespite being billed as a recreation of the UM57, several differences can be found between the two microphones:\nGiven that the UM 75 used the same EF86 tube, M7 capsule, and CE-approved amplifier circuit as the UM 92.1, it is arguable that the UM 75 is less a recreation of the UM57 than it is an update of the UM 92.1S, with a new transformer.\nThe transformer in question is AMI/Tab-Funkenwerk’s UM351. It was designed as a modern reproduction of the vintage designs produced by the Gefell factory. During the war years, inconsistent and unreliable material supply led the Gefell engineers to produce many different variations on the transformer, with different lamination types and compositions, different winding ratios, and ultimately, differing sound quality. The UM351 design was finalized after extensive listening tests.\nThe published frequency-response graphs for the UM 75 are identical to those of the M92.1S, UM92.1S, UMT70S, and MT71S, despite the wild variation in topologies, circuitry, and headbasket design among those microphones. We therefore do not expect that graphs accurately describe the actual response of any of these microphones.\nThe UM 75 shipped with its power supply (p/n UN 920.1), power cable (C 92.1), elastic shockmount (p/n EA 92), and a foam windscreen, all packaged into an aluminum flightcase. The mic had a 10-year warranty. The Microtech Gefell UM 75 is also known as: UM75. The mic was released in 2003. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (15 mV/Pa; 40 - 18,000 Hz) Cardioid\n                                             (15 mV/Pa; 40 - 18,000 Hz) Bidirectional\n                                             (15 mV/Pa; 40 - 18,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 120 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 430g (15.17oz) 197mm (7.76'') 42mm (1.65'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.43,
+  "depth_mm": 197,
+  "width_mm": 42
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01002/Microtech-Gefell/UM-75.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/UM-75"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "center-terminated",
+    "ef86",
+    "condenser",
+    "m7",
+    "tripolar",
+    "um351"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 120.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "peavey/dm2",
+ "manufacturer": "Peavey",
+ "maker": "peavey",
+ "model": "DM2",
+ "name": "Peavey DM2",
+ "description": "Modern dynamic super-cardioid microphone suited for both vocals and instrument miking.",
+ "category": "Microphones",
+ "class": "Super-Cardioid Dynamic Instrument/Vocal Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.31,
+  "depth_mm": 170,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://peavey.com/microphones/DM2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "peavey",
+    "dynamic",
+    "supercardioid",
+    "live",
+    "studio"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2018,
+   "impedance_ohm": 300,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

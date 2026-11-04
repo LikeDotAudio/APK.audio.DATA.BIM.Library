@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "professional-wireless/s5321",
+ "manufacturer": "Professional Wireless",
+ "maker": "professional-wireless",
+ "model": "S5321",
+ "name": "Professional Wireless S5321",
+ "description": "UHF Wideband Filter (470–616 MHz) for wireless microphone RF systems; passive inline filter providing out-of-band attenuation within the TV UHF spectrum.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Antenna",
+   "side": "input",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "block": "Antenna",
+   "side": "output",
+   "connector": "BNC (50 Ω)",
+   "domain": "rf",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

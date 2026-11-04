@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/c-37a",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "C-37A",
+ "name": "Sony C-37A",
+ "description": "The C-37A is a tube condenser microphone with an innovative mechanical control behind the capsule for polar pattern adjustment, and multiple EQ settings on the power supply.\nThe microphone was reportedly inspired by Neumann’s studio microphones of the era.\nThe impedance circuit inside the microphone is deceptively simple: a 6AU6 pentode vacuum tube (wired as a triode) and a few resistors. The mic’s output coupling capacitor and audio transformer are located in the external power supply.\nDuring the mic’s lifetime, Sony redesigned the power supply multiple times: from the CP-2, to the CP-3, to the CP-3B.\nWe have not attempted to catalog all the differences between these generations, but we have seen that the CP-2 offered only 3 HPF modes (M1, M2, V), while later versions offered four (M, M1, V1, V2). Also, Sony documentation suggests that the CP-3B introduced a printed circuit board to the manufacturing process, implying that earlier revisions used point-to-point wiring.\nThe early CP-2 power supply offered a 3-position rotary switch to select the low-frequency rolloff point (aka “high pass filter”):\nThe CP-3B version of the external power supply offered a 4-position HPF switch:\nThe HPF effects were created by switching among various sizes of output capacitors feeding the audio signal into the transformer primaries.\nA second switch on the power supply allowed the mic’s high-frequency response to be attenuated. When enabled, the high-cut reduced 10kHz response by 5dB, and reduced 20kHz response by 7.5dB. A lamp on the power supply lights up to indicate that the high-frequency rolloff is active.\nThe CP-2 power supply had an output impedance of 200Ω. The CP-3B could be switched between 50Ω and 250Ω impedance.\nThe older CP-2 could be powered by 100VAC or 117VAC; the newer CP-3B could be switched among 100VAC, 117VAC, or 220VAC.\nThe microphone’s “C-3” capsule represents a milestone for Sony, in that it was their first capsule to use Dupont Mylar film. It is a single-diaphragm design, with an tuned, adjustable acoustic chamber behind the diaphragm. The ports on the chamber can be adjusted by the user, to switch between Unidirectional and Omnidirectional polar patterns.\nThe C37A was developed by Sony engineers in the early 1950s; early prototypes were used for symphonic recordings in 1954, and worked so well that the product was put into commercial production in Japan in 1955. The US release was in 1958, at an audio expo in Los Angeles. Permalink: Sony C-37A The mic was released in 1955. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (2 mV/Pa; 30 - 16,000) Cardioid\n                                             (2.2 mV/Pa; 30 - 16,000) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 37mm Diaphragm gauge: 6 microns 200 Ohms (Low) Weight Length Max Diameter Interface(s) 560g (19.75oz) 192mm (7.56'') n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.56,
+  "depth_mm": 192
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01709/Sony/C-37A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sony/C-37A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "multipattern",
+    "transformer-coupled",
+    "condenser",
+    "yoke-mount",
+    "cathode-follower",
+    "6au6"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 1955,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

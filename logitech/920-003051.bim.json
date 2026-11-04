@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "logitech/920-003051",
+ "manufacturer": "Logitech",
+ "maker": "logitech",
+ "model": "920-003051",
+ "name": "Logitech 920-003051",
+ "description": "Logitech K270 2.4GHz wireless keyboard (P/N 920-003051) with Unifying USB receiver; full-size layout, numeric keypad; powered by 2× AA batteries.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Logitech Unifying Receiver",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "BATTERY 2×AA",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/ft2a-cbl-pt-usb",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "FT2A-CBL-PT-USB",
+ "name": "Crestron FT2A-CBL-PT-USB",
+ "description": "Pass-through cable for Crestron FT2 Series fliptop units: USB-A to USB-A, USB 3.0, 8 ft (2.4 m). Designed to route a user’s USB device to an under-table USB connection point via FT2 cable pass-through mechanics.",
+ "category": "Infrastructure",
+ "class": "Furniture",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-A (USB 3.0)",
+   "block": "Cable",
+   "side": "input",
+   "connector": "USB 3 A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB-A (USB 3.0)",
+   "block": "Cable",
+   "side": "input",
+   "connector": "USB 3 A",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

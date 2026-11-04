@@ -1,0 +1,185 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1615-92a",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1615-92A",
+ "name": "Extron 60-1615-92A",
+ "description": "8-input 4K/60 (4:4:4) scaling presentation switcher with seamless switching (Q), integrated IPCP control processor, and stereo power amplifier (SA). Includes LinkLicense User Interface Upgrade.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "IR/S",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "HDMI INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6"
+   ]
+  },
+  {
+   "group": "DTP2 IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "DTP2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "MIC/LINE INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "MIC/LINE-1",
+    "MIC/LINE-2"
+   ]
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "RELAY",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "RELAY-1",
+    "RELAY-2",
+    "RELAY-3",
+    "RELAY-4"
+   ]
+  },
+  {
+   "group": "DIGITAL I/O",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "IO-1",
+    "IO-2",
+    "IO-3",
+    "IO-4"
+   ]
+  },
+  {
+   "group": "AMPLIFIER OUTPUT",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "L+",
+    "L-",
+    "R+",
+    "R-"
+   ]
+  },
+  {
+   "group": "100-240V~ 50-60 Hz",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/in1808"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/in1808"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1076-23",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1076-23",
+ "name": "Extron 60-1076-23",
+ "description": "Extron DTP receiver for DisplayPort with EDID Minder, extends video/audio and control up to 230 feet (70 m) over a single shielded twisted pair cable; DisplayPort output with analog audio de-embed and RS-232/IR pass-through.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DTP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "12V",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtprdp4k230"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtprdp4k230"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

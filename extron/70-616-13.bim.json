@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-616-13",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-616-13",
+ "name": "Extron 70-616-13",
+ "description": "Single-space Extron AAP module with one HDMI female on the front and one HDMI female on a 10 inch pigtail at the rear; passive HDMI passthrough.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

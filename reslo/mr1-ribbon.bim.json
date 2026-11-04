@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/mr1-ribbon",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "MR1 Ribbon",
+ "name": "Reslo MR1 Ribbon",
+ "description": "1974 modernized ribbon mic featuring repackaged RB motor paired with a smaller transformer.",
+ "category": "Microphones",
+ "class": "Modernized Studio Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.39,
+  "depth_mm": 150,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/MR1-Ribbon"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "reslo",
+    "ribbon",
+    "figure-8",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Vintage Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1974,
+   "impedance_ohm": 50,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

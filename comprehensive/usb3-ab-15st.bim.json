@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comprehensive/usb3-ab-15st",
+ "manufacturer": "Comprehensive",
+ "maker": "comprehensive",
+ "model": "USB3-AB-15ST",
+ "name": "Comprehensive USB3-AB-15ST",
+ "description": "15 ft USB 3.0 Type A male to Type B male cable (SuperSpeed 5 Gbps) for connecting USB 3.0 peripherals such as printers, audio interfaces, and hubs.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 3.0 TYPE A",
+   "block": "Cable",
+   "side": "input",
+   "connector": "USB 3 A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB 3.0 TYPE B",
+   "block": "Cable",
+   "side": "input",
+   "connector": "U3B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

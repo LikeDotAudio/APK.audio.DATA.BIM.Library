@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ksm11",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "KSM11",
+ "name": "Shure KSM11 Wireless Condenser Capsule",
+ "description": "Premium cardioid condenser wireless microphone capsule delivering transparent vocal reproduction.",
+ "category": "Other",
+ "class": "Shure KSM11 Wireless Condenser Capsule",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "1.25/28-thread Shure standard",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.shure.com/en-US/products/microphones/ksm11"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "shure",
+    "rf-gear",
+    "wireless-capsule"
+   ],
+   "form_factor": "wireless_capsule",
+   "release_year": 2021
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

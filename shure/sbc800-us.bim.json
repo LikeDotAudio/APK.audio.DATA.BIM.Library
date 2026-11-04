@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/sbc800-us",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "SBC800-US",
+ "name": "Shure SBC800-US",
+ "description": "8-bay Shure rechargeable battery charger for SB900-series batteries (US variant).",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CHARGE BAY",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 8,
+   "labels": [
+    "BAY-1",
+    "BAY-2",
+    "BAY-3",
+    "BAY-4",
+    "BAY-5",
+    "BAY-6",
+    "BAY-7",
+    "BAY-8"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (EN)",
+    "url": "https://pubs.shure.com/guide/SBC800/en-US"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/accessories/sbc800"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

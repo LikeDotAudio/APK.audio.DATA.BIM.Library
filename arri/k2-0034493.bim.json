@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arri/k2-0034493",
+ "manufacturer": "Arri",
+ "maker": "arri",
+ "model": "K2.0034493",
+ "name": "Arri K2.0034493",
+ "description": "ARRI accessory AC/DC power supply providing regulated 24 V DC output for ARRI lighting equipment.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "24 V DC OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

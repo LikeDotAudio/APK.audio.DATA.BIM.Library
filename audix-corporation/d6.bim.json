@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/d6",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "D6",
+ "name": "Audix D6 Large Diaphragm Dynamic Kick Drum Microphone",
+ "description": "Cardioid dynamic kick drum microphone with pre-shaped EQ curve delivering deep low-end punch from 30Hz to 15kHz.",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.217,
+  "depth_mm": 117,
+  "width_mm": 51
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00477/Audix/D6.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/D6"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "kick-drum",
+    "vlm",
+    "alnico"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "impedance_ohm": 280,
+   "max_spl_db": 144.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

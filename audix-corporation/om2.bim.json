@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/om2",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "OM2",
+ "name": "Audix OM2 Dynamic Vocal Microphone",
+ "description": "Hypercardioid dynamic vocal microphone designed for live performance with exceptional feedback isolation.",
+ "category": "Microphones",
+ "class": "Hypercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.307,
+  "depth_mm": 176,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01420/Audix/OM2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/OM2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "transformerless",
+    "end-address",
+    "handheld",
+    "vlm"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "impedance_ohm": 290,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convntrm-cb-ausdi",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVNTRM/CB/AUSDI",
+ "name": "Black Magic CONVNTRM/CB/AUSDI",
+ "description": "12G-SDI audio embedder that embeds balanced analog, AES/EBU (AES-3id), or HiFi (RCA) audio into SDI video.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AES/EBU IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "AES/EBU IN 1",
+    "AES/EBU IN 2"
+   ]
+  },
+  {
+   "group": "ANALOG AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "1/4\" TS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "ANALOG IN 1",
+    "ANALOG IN 2"
+   ]
+  },
+  {
+   "group": "HIFI AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "HIFI-L",
+    "HIFI-R"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Installation and Operation Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/TeranexMiniManual.pdf"
+   },
+   {
+    "type": "Support Center",
+    "url": "https://www.blackmagicdesign.com/support/family/teranex-mini"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1172670-REG/blackmagic_design_convntrm_cb_ausdi_teranex_mini_audio_to.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

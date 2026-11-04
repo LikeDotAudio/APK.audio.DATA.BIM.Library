@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "royer-labs/r-122v",
+ "manufacturer": "Royer Labs",
+ "maker": "royer-labs",
+ "model": "R-122V",
+ "name": "Royer Labs R-122V",
+ "description": "The R-122V is an active ribbon microphone with a tube amplifier circuit. In a sense, it is the tube version of the R-122.\nLike the R-121 and R-122, the R-122V uses Royer’s patented “offset ribbon” design, in which the ribbon element is offset slightly toward the front of the microphone. This gives the front side of the mic higher SPL capabilities (~135dB), and creates a brighter sound from the rear of the mic. See the Royer website article “2 mics in 1” (link in sidebar).\nThe amplifier circuit uses a JAN “military spec” 5840W subminiature pentode vacuum tube, wired as a triode in “cathode follower” configuration. Note that the same tube and configuration are used in the Mojave MA-100, as well as the Royer SF-24V.\nThe mic uses a Jensen output transformer. Note that there are two transformers within the microphone — a step-up transformer to amplify the signal coming from the ribbon, as well as the Jensen transformer on the output circuit (located in the external power supply). The mic outputs an unbalanced signal to the PSU, which is balanced within the PSU by this final transformer.\nThe mic’s self-noise is approximately 18dBA.\nThe 122V ships with its power supply, a 7-pin power cable, a shockmount (Royer p/n RSM-1), a mic sock, and a wooden storage case.\nIt is covered by a lifetime warranty (to the original owner); the tube is warrantied for 10 years. Royer Labs’ policy for ribbon repairs is “first re-ribbon free.” The Royer Labs R-122V is also known as: R122V. The mic was released in 2005. Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (15.8 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 2.5-micron offset aluminum ribbon 200 Ohms (Low) Max SPL: 135 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 300g (10.58oz) 206mm (8.11'') 25mm (0.98'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Bidirectional Tube Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 206,
+  "width_mm": 25
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00445/Royer-Labs/R-122V.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Royer-Labs/R-122V"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "tube",
+    "5840",
+    "transformer-coupled",
+    "offset-ribbon",
+    "neodymium",
+    "jensen",
+    "cathode-follower",
+    "made-in-usa"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

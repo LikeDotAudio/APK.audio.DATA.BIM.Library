@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/ad-p4t-wh",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "AD-P4T-WH",
+ "name": "QSC AD-P4T-WH",
+ "description": "4.5-inch two-way pendant loudspeaker with 70/100V transformer and 16Ω bypass, 150° conical DMT coverage, includes cable and fastener for suspended installation. White finish.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "IN +",
+    "IN -"
+   ]
+  },
+  {
+   "group": "THRU",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "THRU +",
+    "THRU -"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

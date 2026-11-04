@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "trendnet/tpe-3012ls",
+ "manufacturer": "Trendnet",
+ "maker": "trendnet",
+ "model": "TPE-3012LS",
+ "name": "Trendnet TPE-3012LS",
+ "description": "12-Port Gigabit PoE+ Smart Surveillance Switch with 24Gbps switching capacity, designed for IP camera and surveillance network deployments.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PORTS 1–12",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 12,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4",
+    "PORT-5",
+    "PORT-6",
+    "PORT-7",
+    "PORT-8",
+    "PORT-9",
+    "PORT-10",
+    "PORT-11",
+    "PORT-12"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.trendnet.com/products/switches/12-port-gigabit-poe-smart-surveillance-switch-tpe-3012ls"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

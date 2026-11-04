@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "schoeps-mikrofone/minicmit",
+ "manufacturer": "Schoeps Mikrofone",
+ "maker": "schoeps-mikrofone",
+ "model": "MiniCMIT",
+ "name": "Schoeps Mikrofone MiniCMIT",
+ "description": "Ultra-compact short shotgun condenser microphone offering full CMIT 5 sound character.",
+ "category": "Microphones",
+ "class": "Compact Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://schoeps.de/MiniCMIT"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid/Lobar"
+   ],
+   "tags": [
+    "condenser",
+    "supercardioid/lobar"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2016,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

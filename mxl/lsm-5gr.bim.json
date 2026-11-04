@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/lsm-5gr",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "LSM-5GR",
+ "name": "MXL LSM-5GR",
+ "description": "The LSM-5GR is an inexpensive dynamic microphone designed for stage vocal and instrument use.\nAlthough described as having a Cardioid pickup pattern, the published polar plot shows a Wide Cardioid pattern, without a distinct null at 180°. If the plot is to be believed, the mic’s rear rejection is less than is ideal.\nThe frequency response shows a smooth high-frequency boost above 1kHz, peaking at +9dB at 8kHz, then falling off quickly above 10Khz. The low frequency response is somewhat flatter, with a +6dB boost around 75Hz.\nThe mic has a steel mesh grille, and a large on/off switch on the microphone body. Permalink: MXL LSM-5GR Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (2 mV/Pa; 40 - 15,000 Hz) Coil Diameter Impedance SPL/Noise n/a 600 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 295g (10.41oz) 180mm (7.09'') 49mm (1.93'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.295,
+  "depth_mm": 180,
+  "width_mm": 49
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01354/MXL/LSM-5GR.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/LSM-5GR"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

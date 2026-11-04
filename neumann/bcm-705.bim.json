@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/bcm-705",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "BCM 705",
+ "name": "Neumann BCM 705",
+ "description": "The BCM 705 is a hypercardioid dynamic microphone intended for broadcast use. It is Neumann’s first dynamic microphone.\nWith its low sensitivity of 1.7mV/Pa and relatively high self-noise of 18dBA, the microphone would best be used with a low-noise, high-gain preamp.\nThe mic features a twist-off removable headgrille that is compatible with the BCM 104 condenser microphone. Neumann offers these headgrilles as accessories in numerous colors, allowing the staff at a broadcast facility to more easily track personal headgrilles, for reasons of hygiene (or perhaps personal style).\nThe hypercardioid capsule is shockmounted within the oversize headbasket via a network of elastic bands.\nIn use, the capsule is surrounded by a metal-mesh pop filter that can be easily removed for cleaning.\nPresumably because the microphone is intended to be used with an articulated boom arm, the mic’s built-in yoke mount does not swivel. In the absence of of an external rotating or swiveling mount, the BCM 705 is remarkably difficult to position. For example, it is all but impossible to put the face of the mic flush against a speaker cabinet grille when using a floor stand.\nThe capsule’s polar pattern varies with frequency. It is essentially hypercardioid below 1kHz, but with a narrowing of on-axis sensitivity above 2kHz and changes in the off-axis response that are most easily understood after careful examination of the graph at right.\nPermalink: Neumann BCM-705 The mic was released in 2005. Specifications Pickup Patterns Pads & Filters CHART Hypercardioid\n                                             (1.7 mV/Pa; 20 - 20,000 Hz) Coil Diameter Impedance SPL/Noise n/a 200 Ohms (Low) SPL n/a Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 110mm (4.33'') n/a 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Hypercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 110,
+  "width_mm": 60
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01133/Neumann/BCM-705.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/BCM-705"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "side-address",
+    "broadcast"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2005,
+   "phantom": false,
+   "impedance_ohm": 200,
+   "max_spl_db": 150
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

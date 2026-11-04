@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/spg8000a-bg",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "SPG8000A BG",
+ "name": "Tektronix SPG8000A BG",
+ "description": "Option BG for the Tektronix SPG8000A Master Sync/Clock Reference: adds two analog black burst or tri-level sync outputs plus two additional analog black burst or composite analog test signal outputs.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BLACK BURST / TRI-LEVEL SYNC OUT",
+   "block": "Card",
+   "card": "BG",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 2,
+   "labels": [
+    "SYNC-OUT-1",
+    "SYNC-OUT-2"
+   ]
+  },
+  {
+   "group": "ANALOG BLACK BURST / COMPOSITE TEST OUT",
+   "block": "Card",
+   "card": "BG",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "ANLG-TEST-OUT-1",
+    "ANLG-TEST-OUT-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Reference Guide",
+    "url": "https://www.tek.com/en/document/user-manual/spg8000a-and-eco8000-reference-guide"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.tek.com/en/document/datasheet/spg8000a-master-sync-clock-reference"
+   }
+  ],
+  "product_page": "https://www.tek.com/en/products/video-test/spg8000a-master-sync-clock-reference"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

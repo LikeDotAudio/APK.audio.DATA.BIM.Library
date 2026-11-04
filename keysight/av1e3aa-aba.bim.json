@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/av1e3aa-aba",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "AV1E3AA#ABA",
+ "name": "Keysight AV1E3AA#ABA",
+ "description": "USB video conferencing bar for PC-based conferencing; United States/Canada English variant.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

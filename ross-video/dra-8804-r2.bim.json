@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/dra-8804-r2",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "DRA-8804-R2",
+ "name": "Ross Video DRA-8804-R2",
+ "description": "Dual-channel 3G/HD/SD-SDI reclocking distribution amplifier openGear card with R2 rear module. Provides two SDI inputs with four reclocked outputs per input (total eight outputs) via 75Ω BNC connectors.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN A",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUT A",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT A 1",
+    "OUT A 2",
+    "OUT A 3",
+    "OUT A 4"
+   ]
+  },
+  {
+   "group": "IN B",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUT B",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT B 1",
+    "OUT B 2",
+    "OUT B 3",
+    "OUT B 4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

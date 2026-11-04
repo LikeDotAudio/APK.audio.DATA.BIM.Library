@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/gemini",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "Gemini",
+ "name": "SE Electronics Gemini",
+ "description": "The Gemini is an innovative dual-tube, large-diaphragm condenser microphone.\nThe fixed cardioid capsule has been described as having either a 27mm or 35mm Mylar diaphragm. We interpret this to mean that the mic uses a 35mm O.D. capsule, with ~27mm diaphragm diameter (measured inside the clamping rings.\nAlthough we’ve seen references claiming that the capsule is shockmounted within the microphone headbasket, the photo we’ve seen does not support this claim. The mounting post is a standard model, although with a much taller metal post than is usually used.\nThe two tubes are a 12AX7 (ECC83) on the input stage (“capsule preamplification” acc. to Resolution Magazine) and a 12AU7 (ECC82) on the output (impedance conversion). Both are dual-triode tubes and are installed in sockets, easing repair/upgrades. Because the second tube is handling impedance conversion, there is no transformer in the circuit. (Circuit photo credit: SoundOnSound — see sidebar link.)\nThe original Gemini microphone was replaced in the sE product line by the Gemini II. Permalink: SE Electronics Gemini Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 35mm 200 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) n/a 230mm (9.06'') 80mm (3.15'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 230,
+  "width_mm": 80
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00664/SE-Electronics/Gemini.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/Gemini"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformerless",
+    "12ax7",
+    "center-terminated",
+    "condenser",
+    "ecc83",
+    "socketed",
+    "dual-tube",
+    "12au7",
+    "ecc82"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

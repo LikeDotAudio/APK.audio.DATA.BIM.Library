@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dell/321-bkff",
+ "manufacturer": "Dell",
+ "maker": "dell",
+ "model": "321-BKFF",
+ "name": "Dell 321-BKFF",
+ "description": "2.5 Chassis with up to 10 Hard Drives (SAS/SATA) PERC11 1CPU",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "2.5 DRIVE BAYS (SAS/SATA)",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 10,
+   "labels": [
+    "BAY-1",
+    "BAY-2",
+    "BAY-3",
+    "BAY-4",
+    "BAY-5",
+    "BAY-6",
+    "BAY-7",
+    "BAY-8",
+    "BAY-9",
+    "BAY-10"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lenel/lnl-4420",
+ "manufacturer": "LENEL",
+ "maker": "lenel",
+ "model": "LNL-4420",
+ "name": "LENEL LNL-4420",
+ "description": "Intelligent Dual Reader Controller for electronic access control. Operates on 12 or 24 VDC at 500 mA (without reader power).",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 152,
+  "height_mm": 25,
+  "depth_mm": 203
+ },
+ "power": {
+  "voltage_v": 12,
+  "current_a": 0.5
+ },
+ "ports": [
+  {
+   "group": "12/24 VDC INPUT (500 mA w/o Rdr Power)",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "+V",
+    "GND"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

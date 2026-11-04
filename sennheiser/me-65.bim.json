@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/me-65",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "ME 65",
+ "name": "Sennheiser Electronics Corporation ME 65",
+ "description": "The ME 65 is a detachable capsule head with a supercardioid electret design, intended for use with the modular K6 series. The mic was designed for vocal and speech applications.\nThe ME65’s frequency response plot shows gentle low frequency rolloff below 400Hz, approximately -6dB at 100Hz. A 6dB presence peak is centered at 6.5kHz.\nThe mic connects to the K6 or K6-P powering modules:\nBoth head amplifier modules provide a switchable high-pass filter. Its cutoff frequency and slope are not defined, but appear to be -6dB/octave with a -3dB point at 250Hz. The amplifier circuit within both modules is flat (within 1dB) from 20Hz–25kHz. The Sennheiser Electronics Corporation ME 65 is also known as: ME65. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (10 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 142 dB Self-noise: 20.0 dB(A) Weight Length Max Diameter Interface(s) 80g (2.82oz) 131mm (5.16'') 44mm (1.73'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "Supercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.08,
+  "depth_mm": 131,
+  "width_mm": 44
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01534/Sennheiser/ME65.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/ME65"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "electret",
+    "end-address",
+    "condenser",
+    "handheld",
+    "modular",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 142.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

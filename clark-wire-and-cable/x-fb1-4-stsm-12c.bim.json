@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-fb1-4-stsm-12c",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-FB1-4-STSM-12C",
+ "name": "Clark Wire & Cable X-FB1-4-STSM-12C",
+ "description": "19-inch rack fiber breakout panel with 12 ST singlemode channels; includes splice holder, splice protectors, ST pigtails, bunny clips, Romex connector, cable glands, and hole plugs.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ST SM",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "STS-S",
+   "domain": "signal",
+   "count": 12,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8",
+    "CH-9",
+    "CH-10",
+    "CH-11",
+    "CH-12"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

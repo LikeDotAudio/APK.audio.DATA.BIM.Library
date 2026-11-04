@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adk/model-tc-mk-9",
+ "manufacturer": "ADK",
+ "maker": "adk",
+ "model": "Model TC Mk 9",
+ "name": "ADK Model TC Mk 9",
+ "description": "“True Condenser Pressure Gradient Microphone with 1” Six Micron Single Diaphragm and Valve Pre-Amplifier with Factory Stock Military Grade 6072A Tube” The ADK Model TC Mk 9 is also known as: Model-TC. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Diaphragm gauge: 6 microns 250 Ohms (Low) Max SPL: 125 dB Weight Length Max Diameter Interface(s) 550g (19.40oz) 165mm (6.50'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.55,
+  "depth_mm": 165,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00544/ADK/TC.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ADK/TC"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "condenser",
+    "6072a"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 125.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

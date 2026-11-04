@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/83435",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "83435",
+ "name": "Wheatstone 83435",
+ "description": "Wheatstone LXE Digital Audio Console Surface, 16-fader tabletop with meterbridge. Package includes external power supply and WheatNet-IP mix engine (ip88-4lxe/ip-88e class) for networked audio processing.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "WheatNet-IP",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRI",
+    "SEC"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page – LXE Console",
+    "url": "https://wheatstone.com/products/radio-consoles/lxe"
+   },
+   {
+    "type": "Product Page – IP Mix Engine (IP-88E)",
+    "url": "https://wheatstone.com/products/wheatnet-ip/console-engines/ip-88e"
+   }
+  ],
+  "product_page": "https://wheatstone.com/products/radio-consoles/lxe"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

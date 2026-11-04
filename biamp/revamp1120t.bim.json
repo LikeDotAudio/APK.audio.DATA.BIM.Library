@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "biamp/revamp1120t",
+ "manufacturer": "Biamp",
+ "maker": "biamp",
+ "model": "REVAMP1120T",
+ "name": "Biamp REVAMP1120T",
+ "description": "Class D amplifier delivering 1 x 120 W into 70/100 V constant-voltage or 4 Ω, convection cooled, 1U 19-inch rackmount.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "LINE INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "SPEAKER OUTPUT",
+   "block": "Speaker Post",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

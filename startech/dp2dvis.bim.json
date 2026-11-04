@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/dp2dvis",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "DP2DVIS",
+ "name": "Startech DP2DVIS",
+ "description": "Active DisplayPort to DVI adapter (DP male plug to DVI-D female socket), converts DP video to single-link DVI up to 1920×1200/1080p.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DVI-D",
+   "block": "Video",
+   "side": "output",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://media.startech.com/cms/pdfs/dp2dvis_manual.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://media.startech.com/cms/pdfs/dp2dvis_datasheet.pdf"
+   },
+   {
+    "type": "Product Page (Retail)",
+    "url": "https://www.amazon.com/StarTech-com-DisplayPort-Adapter-Active-DP2DVIS/dp/B0037AUS4S"
+   }
+  ],
+  "product_page": "https://www.amazon.com/StarTech-com-DisplayPort-Adapter-Active-DP2DVIS/dp/B0037AUS4S"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

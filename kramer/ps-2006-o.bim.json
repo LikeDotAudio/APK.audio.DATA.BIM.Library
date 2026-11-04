@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "kramer/ps-2006-o",
+ "manufacturer": "Kramer",
+ "maker": "kramer",
+ "model": "PS-2006-O",
+ "name": "Kramer PS-2006-O",
+ "description": "20VDC/6A desktop power supply for Kramer equipment.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "20VDC/6A",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "triple-play/sp2",
+ "manufacturer": "Triple Play",
+ "maker": "triple-play",
+ "model": "SP2",
+ "name": "Triple Play SP2",
+ "description": "TPS signage player supporting 4K video output with AC3 license; PoE-only power via LAN. Network-connected digital signage endpoint for Tripleplay platforms.",
+ "category": "Video",
+ "class": "Player / Recorder",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

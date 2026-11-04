@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "matrox/vion-nxy-na",
+ "manufacturer": "Matrox",
+ "maker": "matrox",
+ "model": "VION-NXY-NA",
+ "name": "Matrox VION-NXY-NA",
+ "description": "Compact IP Video Gateway with IP Inputs Only. Includes North America Power Cord. (TAA)",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IP MEDIA INPUT",
+   "block": "Networking-Media",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

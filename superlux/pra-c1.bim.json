@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/pra-c1",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "PRA C1",
+ "name": "Superlux PRA C1",
+ "description": "The PRA C1 is a handheld stage dynamic.\nThe mic has a supercardioid pattern and frequency response of 50 - 16,000 Hz, Frequency plot shows smooth tapering of lows from 200 Hz down. An 8dB peak appears at 3.5kHz.\nTh mic capsule uses a neodymium magnet.\nAn On/Off switch is on the mic side.\nThe mic is also sold in 3x and 5x packages as PRA-C3 and PRA-C5 respectively. The Superlux PRA C1 is also known as: PRAC, PRA-C3, PRA-C5. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (2 mV/Pa; 50 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 200 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 363g (12.80oz) 180mm (7.09'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.363,
+  "depth_mm": 180,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01486/Superlux/PRA-C1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/PRA-C1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telefunken-elektroakustik/m60-fet",
+ "manufacturer": "Telefunken Elektroakustik",
+ "maker": "telefunken-elektroakustik",
+ "model": "M60 FET",
+ "name": "Telefunken Elektroakustik M60 FET",
+ "description": "The M60 FET small-diaphragm condenser is Telefunken Elektroakustik’s first solid-state condenser mic. It is a JFET-based counterpart to the M260 tube microphone, and shares the same family of small-diaphragm capsules with that model. The circuit is a single-stage transistor design, with a US-made output transformer. The circuit is linear (±2dB) from 20Hz–50kHz. Sensitivity is rated at 8.6mV/Pa for all three capsules. (The specifications table shown on this page incorrectly lists the sensitivity at 14mV/Pa, but this is only true for the M 260 tube microphone.) The mic’s stated self-noise is 5dBA, but we assume this is for the circuit only, as small-diaphragm capsules are not capable of such low noise performance. (Note that the Ela M 260 tube SDC is rated at 19dBA.) The M60 FET was introduced at the AES Convention in Los Angeles in October, 2014, and is scheduled to begin shipping in January 2015. It will be made available in multiple configurations, e.g.: single mic with Cardioid capsule, single mic with 3 capsules, stereo pair with 6 capsules, etc. Permalink: Telefunken Elektroakustik M60-FET The mic was released in 2014. Specifications Compatible Capsules Telefunken Elektroakustik M260 Cardioid capsule Sensitivity: 14 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.111,
+  "depth_mm": 140,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01693/Telefunken-USA/M60-FET.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Telefunken-USA/M60-FET"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformer-coupled",
+    "end-address",
+    "condenser",
+    "detachable-capsules"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

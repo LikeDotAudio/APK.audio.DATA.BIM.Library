@@ -1,0 +1,116 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/ds1104z",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DS1104Z",
+ "name": "Rigol DS1104Z",
+ "description": "Digital storage oscilloscope — 4 analog channels, 100 MHz",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 4,
+  "depth_mm": 122,
+  "mount": "rack",
+  "height_mm": 177.8
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel, 1 MΩ",
+   "count": 4
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger",
+   "count": 1
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out or pass/fail, whichever the menu selects",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "SCPI over LAN",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "USBTMC — the bus this bench reaches it on",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "storage and printer",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC C13",
+   "signal": "what the instrument draws from the wall",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://like.audio/category/shop/test-equipment/",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://like.audio/wp-content/uploads/2015/11/Screen-Shot-2015-11-06-at-8.09.34-PM.png"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.rigolna.com/products/digital-oscilloscopes/1000z/"
+   },
+   {
+    "type": "Programming Guide",
+    "url": "https://beyondmeasure.rigoltech.com/acton/attachment/1579/f-03ee/1/-/-/-/-/DS1000Z_ProgrammingGuide_EN.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL TECHNOLOGIES"
+ ],
+ "sources": [
+  "os-bim"
+ ],
+ "note": "DS1000Z series user guide, front and rear panel — declared, not measured"
+}

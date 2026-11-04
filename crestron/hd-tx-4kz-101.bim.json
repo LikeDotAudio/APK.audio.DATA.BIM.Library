@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/hd-tx-4kz-101",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "HD-TX-4KZ-101",
+ "name": "Crestron HD-TX-4KZ-101",
+ "description": "DM Lite 4K60 4:4:4 HDMI transmitter for signal extension over CATx cable; pairs with HD‑RX‑4KZ‑101 to extend HDMI over a single RJ45 link.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DM LITE",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "24VDC",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.crestron.com/Products/Video/Signal-Extension/DM-Lite/HD-TX-4KZ-101"
+   }
+  ],
+  "product_page": "https://www.crestron.com/Products/Video/Signal-Extension/DM-Lite/HD-TX-4KZ-101"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

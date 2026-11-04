@@ -1,0 +1,96 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "allen-and-heath-usa/ah-dt168",
+ "manufacturer": "Allen & Heath USA",
+ "maker": "allen-and-heath-usa",
+ "model": "AH-DT168",
+ "name": "Allen & Heath USA AH-DT168",
+ "description": "16 x 8 Dante audio expander with dLive 96kHz mic preamps; operates at 96kHz or 48kHz sample rates. Provides 16 mic/line inputs and 8 line outputs over Dante with redundant Primary/Secondary ports.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUTS 1–16",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 16,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8",
+    "IN-9",
+    "IN-10",
+    "IN-11",
+    "IN-12",
+    "IN-13",
+    "IN-14",
+    "IN-15",
+    "IN-16"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "OUTPUTS 1–8",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "etherCON",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (DT164-W/DT168)",
+    "url": "https://www.allen-heath.com/media/DT164-W_DT168_UserGuide.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.allen-heath.com/media/DT168_Datasheet.pdf"
+   }
+  ],
+  "product_page": "https://www.allen-heath.com/io/dt168/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

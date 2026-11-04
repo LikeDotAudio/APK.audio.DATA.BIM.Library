@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canford/can-0096",
+ "manufacturer": "Canford",
+ "maker": "canford",
+ "model": "CAN-0096",
+ "name": "Canford CAN-0096",
+ "description": "32-point bantam patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canford",
+   "type": "Bantam",
+   "portCount": 32,
+   "portPitchMm": 12.95,
+   "labelWindowHeightMm": 10.92,
+   "stripWidthMm": 430.0,
+   "datumMm": 14.28,
+   "retaining": "direct_adhesive",
+   "index": 96
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

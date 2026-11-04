@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/sbnl18442",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "SBNL18442",
+ "name": "Whirlwind SBNL18442",
+ "description": "Splitter - Speakon stagebox with 1 NL8 and 4 NL4 connections labeled 1(+/-).",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NL8",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "SPK8S",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "NL4 1(+/-)",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "speakON NL4 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "NL4-1",
+    "NL4-2",
+    "NL4-3",
+    "NL4-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

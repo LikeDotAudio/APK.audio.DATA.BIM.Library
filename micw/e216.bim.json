@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "micw/e216",
+ "manufacturer": "MicW",
+ "maker": "micw",
+ "model": "e216",
+ "name": "MicW e216",
+ "description": "The Mic-W e216 is a small diaphragm omnidirectional microphone, from Mic-W’s entry level E-series line.\nThe e216 uses a 1/2'' electret capsule. The diaphragm material is gold-coated Mylar. According to MicW, the capsule’s housing is made of copper.\nThe capsule is detachable. Although the e216 uses the same head amplifier and body as the n201, MicW does not sell individual capsules (which would enable e216 owners to upgrade to the n201).\nThe mic’s frequency response is flat to 2kHz. A wide 6dB boost centered at 5500Hz falls to -4dB at 20kHz.\nSee the n201 profile for a listing of accessories that can be used with the e216. Permalink: MicW e216 Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (25 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 12.7mm 75 Ohms (Low) Max SPL: 135 dB Self-noise: 21.0 dB(A) Weight Length Max Diameter Interface(s) 155g (5.47oz) 155mm (6.10'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Omnidirectional Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.155,
+  "depth_mm": 155
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01270/Mic-W/e216.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mic-W/e216"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "detachable-capsule",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

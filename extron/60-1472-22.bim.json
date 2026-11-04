@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1472-22",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1472-22",
+ "name": "Extron 60-1472-22",
+ "description": "Twisted pair receiver in AAP form factor for extending USB 2.0 peripherals up to 100 m over shielded CATx. AAP R provides front-panel USB Type-A connectivity for remote peripherals and links to the host-side transmitter over a single RJ45 twisted-pair cable.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LINK",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.extron.com/images/products/usb-extender-plus-aap-r.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.extron.com/images/products/usb-extender-plus-aap-r-rear.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Product Page (USB Extender Plus Series)",
+    "url": "https://www.extron.com/product/usb-extender-plus"
+   },
+   {
+    "type": "Product Family Overview (USB Extender Plus AAP Series)",
+    "url": "https://www.extron.com/article/usbextenderplusaap"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

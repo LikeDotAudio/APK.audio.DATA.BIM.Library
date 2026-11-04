@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tnc-audio/acm-900",
+ "manufacturer": "TNC Audio",
+ "maker": "tnc-audio",
+ "model": "ACM-900",
+ "name": "TNC Audio ACM-900",
+ "description": "The ACM-900 is an active ribbon microphone with a tube amplifier/impedance conversion circuit. It was sold only as part of a “group buy” of low-cost microphones in 2007.\nThe circuit incorporates two transformers, the first of which presumably provides significant step-up gain. Both transformers are mounted in metal cans on the PCB.\nThe tube is a 6J1 subminiature pentode.\nThe mic included an elastic shockmount, power supply, cables, and a padded aluminum flightcase.\n[ACM900 photos: DJS~NJ] Permalink: TNC Audio ACM-900 The mic was released in 2007. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (14.1 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 200 Ohms (Low) Max SPL: 138 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01332/TnC-Audio/ACM-900.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/TnC-Audio/ACM-900"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "tube",
+    "transformer-coupled",
+    "6j1"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2007,
+   "max_spl_db": 138.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

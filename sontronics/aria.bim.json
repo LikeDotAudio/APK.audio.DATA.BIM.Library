@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sontronics/aria",
+ "manufacturer": "Sontronics",
+ "maker": "sontronics",
+ "model": "Aria",
+ "name": "Sontronics Aria",
+ "description": "The Sontronics Aria is a cardioid tube condenser microphone designed primarily for vocal recording. It replaces the Omega in Sontronics’ product lineup.\nThe capsule is described as a 1.07'' edge-terminated model, which we understand to be a 34mm O.D. with 27mm diaphragms. According to Sontronics founder Trevor Coley, only the front diaphragm is metallized.\nThe mic’s tube is described as an Eastern European 12AX7/ECC83. MusicTech magazine further identifies it as “a JJ-branded valve made by Tesla in the Slovak Republic.”\nThe mic’s power supply, model name SPS-2, includes a 2-position switch for pad (0, -10dB) and a 2-position switch for HPF (linear, 75Hz rolloff).\nThe mic is shipped in a wooden storage case, inside an aluminum suitcase with elastic shockmount, a hard mount, the SPS-2 power supply, and all necessary cables. Permalink: Sontronics Aria The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (18 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 75Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 27mm Capsule diameter: 34mm 200 Ohms (Low) Self-noise: 10.0 dB(A) Weight Length Max Diameter Interface(s) 744g (26.24oz) 230mm (9.06'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.744,
+  "depth_mm": 230,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01716/Sontronics/Aria.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sontronics/Aria"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "12ax7",
+    "edge-terminated",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

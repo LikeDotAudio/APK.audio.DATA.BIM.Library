@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "charteroak-acoustic-devices/m900",
+ "manufacturer": "CharterOak Acoustic Devices",
+ "maker": "charteroak-acoustic-devices",
+ "model": "M900",
+ "name": "CharterOak Acoustic Devices M900",
+ "description": "The M900 is a small-diaphragm condenser mic with three detachable capsules, providing omni, cardioid, and hypercardioid pickup patterns. The preamp body is equipped with a 3-position pad (flat, -10dB, -20dB) and 3-position filter. Although the capsules are visually similar to those used on the tube version of this mic (the M900T), the capsules are not interchangeable across the two head amps; the various capsules are sourced from different manufacturers, and in some cases require different polarization voltages. The output circuit is transformerless. The M900 is the only transformerless microphone in CharterOak’s product line, as of late 2010. The mic has a lifetime warranty on all parts and labor. The CharterOak Acoustic Devices M900 is also known as: M-900. Specifications Compatible Capsules CharterOak Acoustic Devices S-5 20mm Cardioid capsule Sensitivity: 10 mV/Pa Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00560/CharterOak/M900.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CharterOak/M900"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "pressure-gradient",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 137.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

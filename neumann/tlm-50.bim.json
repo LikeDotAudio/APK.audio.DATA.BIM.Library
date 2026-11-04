@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/tlm-50",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "TLM 50",
+ "name": "Neumann TLM 50",
+ "description": "The TLM 50 was Neumann’s first reinterpretation of the vintage M 50 omni microphone, which was dropped from the product line in 1971.\nIn contrast to the M50’s tube-and-transformer design, the TLM 50 is a transformerless FET microphone. The new mic was intended to serve the same applications as the old — namely, distant ambient miking — but retained little of the original mic’s blueprint other than the spherical capsule.\nThe idea of mounting a small-diameter omni capsule onto the face of a sphere originated at Northwest German Broadcast labs around 1948. The sphere has the effect of smoothing the capsule’s natural high-frequency peak, while making the capsule more directional at mid-to-high frequencies. The resulting mic is especially well-suited for ambient miking applications such as orchestral recording.\nThe TLM 50 dropped the sloped, 3-layer-mesh grille of the M50, in favor of a cylindrical grill with an open mesh. Because the open grille is more susceptible to EMI/RFI (radio frequency interference, or hum), Neumann’s engineers came up with a new way to prevent interference within this microphone: they embedded a first stage of amplification within the sphere, allowing the output from the capsule assembly to run at a lower impedance. Neumann describes this as an “active capsule.”\nThe first TLM 50 used a 2.25-micron (sometimes reported as 2.5-micron) nickel membrane in a capsule called the K33 (or KK33, which probably refers to the capsule + sphere assembly). According to Anselm Roessler, creating thin nickel capsules was challenging; it involved coating a copper template with nickel, and then corroding the copper away. These chemical processes were expensive.\nAround 2000, Neumann identified a source for titanium of sufficient quality, and redesigned the K33 capsule with a titanium housing and 5-micron titanium diaphragm. The TLM50 was changed to the new capsule; Neumann’s other spherical-capsule mic, the M 150 Tube, also used the new K33TI capsule.\nThe sphere upon which the capsule is mounted measures 40mm in diameter, as on the M 50.\nThe TLM 50 has two switches on the rear of the microphone body:\nThe user’s guide warns that operating the pad switch might generate a short burst of noise. The same is true when the microphone is initially powered, or when phantom power is removed.\nThe mic ships in a wooden storage case with a 10m cable and an “auditorium hangar” (Neumann p/n MNV 87 mt). The mic and hangar are finished in flat black. The pictured shockmount is available separately. The TLM 50 won a TEC Award from the MIX Foundation in 1991.\nThe Neumann TLM 50 is also known as: TLM50. The mic was released in 1990. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (20 mV/Pa; 30 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF @ 100Hz (Via Switch) Filter: HPF @ 30Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 12mm Diaphragm gauge: 5 microns 50 Ohms (Low) Max SPL: 136 dB Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 490g (17.28oz) 145mm (5.71'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.49,
+  "depth_mm": 145,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00916/Neumann/TLM-50.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/TLM-50"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "transformerless",
+    "condenser",
+    "nickel-diaphragm",
+    "titanium-diaphragm",
+    "tec-award",
+    "spherical-capsule",
+    "k33",
+    "k33ti"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1990,
+   "max_spl_db": 136.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

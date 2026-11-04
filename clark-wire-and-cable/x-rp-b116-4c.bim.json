@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-rp-b116-4c",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-RP-B116-4C",
+ "name": "Clark Wire & Cable X-RP-B116-4C",
+ "description": "1RU RP-B116 rack panel loaded with 4 BNC bulkhead connectors (75Ω) for video I/O.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3",
+    "BNC-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

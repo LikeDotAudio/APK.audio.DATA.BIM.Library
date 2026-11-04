@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/ntr",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "NTR",
+ "name": "RØDE NTR",
+ "description": "The NTR is an active bidirectional ribbon microphone that is built with several innovative processes and techniques.\nThe mic’s ribbon element is made from 1.8-micron aluminum. Although such thin material is used by many other ribbon manufacturers, Rode’s innovation is to cut the aluminum foil with a laser instead of a razor. According to Rode, blades leave rough edges on the ribbon, leading to premature wear and failure.\nThe foil is pressed between two gears to imprint the necessary corrugation, then tensioned by machine. We know of no other manufacturer using automation to tension ribbons.\nThe motor uses Neodymium (rare earth) magnets. It is shockmounted within the NTR grille to prevent mechanical noise and vibration from affecting recorded tracks.\nA step-up transformer, custom wound in Rode’s facilities, amplifies the tiny signal from the ribbon motor. The transformer is coupled to active electronics, which provide impedance conversion and presumably also gain (clarification from Rode is forthcoming).\nThe mic’s sensitivity is high, 30mV/Pa. Passive ribbon microphones, for comparison purposes, range from 1-4mV/Pa, while most active ribbons are lower than the NTR: the Royer R-122 is rated at 14mV/Pa, while the AEA N22 is ~6mV/Pa.\nDue to the high output level and active electronics, the NTR can be used with any preamp, even consumer-grade pre’s built into USB audio interfaces.\nThe NTR ships with the RM2 ring mount and a dust cover. It is covered by a 10-year warranty (with registration), which includes 1 free re-ribboning. Permalink: RØDE NTR The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (29.8 mV/Pa; 20 - 6,000 Hz) Ribbon Construction Impedance SPL/Noise Gauge: 1.8 microns 200 Ohms (Low) Max SPL: 130 dB Self-noise: 15.0 dB(A) Weight Length Max Diameter Interface(s) 1047g (36.93oz) n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.047
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01704/Rode/NTR.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/NTR"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "neodymium"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2014,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "earthworks-audio/sr30hc",
+ "manufacturer": "Earthworks Audio",
+ "maker": "earthworks-audio",
+ "model": "SR30HC",
+ "name": "Earthworks Audio SR30HC",
+ "description": "Introduced in 2000–2001 as the SR78, the SR30HC is a hypercardioid version of the cardioid SR30 (originally SR77). The mic is a transformerless electret condenser built to Earthworks’ characteristic performance specifications for uncolored sound, fast impulse response, and extended frequency response.\nEarthworks’ description of the SR30HC’s Hypercardioid pattern control as “near-perfect” refers to the mic’s unusual ability to provide a nearly flat, uncolored response across the front hemisphere (±90°), with very little frequency-specific attenuation even at the edges of the range.\nLike the other SR-series directional mics, the physical design of the SR30HC is covered by patent #6,091,829 (July, 2000). The patent describes a structural component — a tapered cone behind the capsule — that allows the mic to maintain an even Hypercardioid polar response.\nHow does the SR30 differ from the SR30HC?\nThe frequency response of the two mics is nearly identical across the front hemisphere of sensitivity (-90°–+90°). The differences are limited to sensitivity behind the microphone.\nWhereas the SR30 has deep nulls at 180° in the 1–2kHz region, the SR30HC has a rear lobe of sensitivity there, with nulls at ±145°. In general, the SR30HC is much less sensitivity to sounds from behind the microphone — as is typical for a Hypercardioid polar pattern. The Earthworks Audio SR30HC is also known as: SR78. The mic was released in 2000. Specifications Frequency Response - Hypercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Hypercardioid\n                                             (22 mV/Pa; 30 - 30,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 9mm 100 Ohms (Low) Max SPL: 145 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 225g (7.94oz) 212mm (8.35'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Hypercardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.225,
+  "depth_mm": 212,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01163/Earthworks/SR30HC.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Earthworks/SR30HC"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "made-in-usa"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2000,
+   "max_spl_db": 145.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-bb3-6",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-BB3-6",
+ "name": "Nemal PANEL-BB3-6",
+ "description": "1RU rack I/O panel with 4 BNC and 12 MTP-12 (MPO) bulkhead connectors for video and fiber trunking.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "BNC",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "BNC-1",
+    "BNC-2",
+    "BNC-3",
+    "BNC-4"
+   ]
+  },
+  {
+   "group": "MTP-12",
+   "block": "Fiber",
+   "side": "output",
+   "connector": "MP12S",
+   "domain": "network",
+   "count": 12,
+   "labels": [
+    "MTP12-1",
+    "MTP12-2",
+    "MTP12-3",
+    "MTP12-4",
+    "MTP12-5",
+    "MTP12-6",
+    "MTP12-7",
+    "MTP12-8",
+    "MTP12-9",
+    "MTP12-10",
+    "MTP12-11",
+    "MTP12-12"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

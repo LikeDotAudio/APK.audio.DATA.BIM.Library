@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/tm1",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "TM1",
+ "name": "Audix TM1",
+ "description": "The Audix TM1 is an omnidirectional condenser designed for test and measurement applications. It uses a 6mm electret element, much as is found in the Avenson STO-2 and the Earthworks omnis.\nThe mic has a uniform omnidirectional polar pattern below 1kHz, with diminished sensitivity between 3–15kHz.\nThe TM1 is also available as the “TM1 Plus,” which includes a calibration data file, a threaded acoustic windscreen, and the CA4231 machined calibration adapter. The Audix TM1 is also known as: TM1 Plus. Specifications Pickup Patterns Pads & Filters CHART Omnidirectional\n                                             (6.5 mV/Pa; 20 - 25,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 6mm n/a Weight Length Max Diameter Interface(s) n/a 150mm (5.91'') 19mm (0.75'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 18 - 52v",
+ "category": "Microphones",
+ "class": "Omnidirectional Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 150,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01408/Audix/TM1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/TM1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional"
+   ],
+   "tags": [
+    "electret",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

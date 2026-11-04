@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/ksm42",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "KSM42",
+ "name": "Shure KSM42",
+ "description": "The KSM42 is a new large-diaphragm FET condenser microphone, intended for studio vocal usage.\nThe capsule is an edge-terminated design, with dual one-inch membranes made of 2.5-micron Mylar. The same basic capsule design can be found in the KSM44, KSM44A, KSM27, SM27, and Beta 27.\nLike the KSM44A, the KSM42 uses Shure’s “Prethos” amplifier circuit design. These circuits are described as Class A, transformerless, and low-noise. The KSM42 has a self-noise level of 8.5dBA. (The self-noise measurement was verified with the capsule attached to the amplifier circuit, in a test facility capable of measuring 4dBA.)\nUnlike the KSM44A, the KSM42 is optimized for vocal applications:\nThe KSM42 uses a dual-diaphragm capsule, but the rear diaphragm is not wired into the circuit. According to Shure, the dummy membrane in the KSM42 capsule helps reduce proximity effect by “[creating] an acoustic phase shift at the rear of the microphone [capsule].”\nThe mic ships with a ShureLock® rubber shockmount (Shure p/n A42SM), spare elastics (p/n A42OR), an external “PopperStopper™” pop filter (p/n A42PF), a velveteen storage pouch (p/n A42VB), and an aluminum flight case (p/n A42SC).\nA foam windscreen (p/n A32WS) and stand mount (p/n A32M) are available separately.\nThe included shockmount has a 5.3'' diameter, and attaches magnetically to the front of the shockmount. The same shockmount/popfilter assembly can be used with the KSM32, KSM44, and KSM44A, but the filter will not attach to any shockmount other than the A42SM. Permalink: Shure KSM42 The mic was released in 2010. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (14.1 mV/Pa; 60 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Diaphragm gauge: 2.5 microns 147 Ohms (Low) Max SPL: 139 dB Self-noise: 8.5 dB(A) Weight Length Max Diameter Interface(s) 494g (17.43oz) 185mm (7.28'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 11–52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.494,
+  "depth_mm": 185,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01042/Shure/KSM42.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Shure/KSM42"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "externally-biased",
+    "edge-terminated",
+    "condenser",
+    "prethos",
+    "smc.",
+    "ksm",
+    "wireless-capsule"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2010,
+   "max_spl_db": 139.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

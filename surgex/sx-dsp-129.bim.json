@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "surgex/sx-dsp-129",
+ "manufacturer": "SurgeX",
+ "maker": "surgex",
+ "model": "SX-DSP-129",
+ "name": "SurgeX SX-DSP-129",
+ "description": "IP Connected Multi-Stage Surge Suppression with detachable power cord.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

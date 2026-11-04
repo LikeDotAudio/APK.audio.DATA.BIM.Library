@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "servoreeler/option-b",
+ "manufacturer": "Servoreeler",
+ "maker": "servoreeler",
+ "model": "OPTION B",
+ "name": "Servoreeler OPTION B",
+ "description": "Push button wall station for Servoreeler systems providing UP and DOWN dry-contact controls to the servoreeler controller.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "UP",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "UP-1",
+    "UP-2"
+   ]
+  },
+  {
+   "group": "DOWN",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "DOWN-1",
+    "DOWN-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

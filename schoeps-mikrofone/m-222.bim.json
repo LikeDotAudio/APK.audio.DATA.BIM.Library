@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "schoeps-mikrofone/m-222",
+ "manufacturer": "Schoeps Mikrofone",
+ "maker": "schoeps-mikrofone",
+ "model": "M 222",
+ "name": "Schoeps Mikrofone M 222",
+ "description": "The M 222 is a modular head amplifier with a tube circuit, designed for use with the 20 small-diaphragm capsules in the Schoeps Colette series. It is named for Schoeps’ vintage M 221 B tube microphone , but updates the original design to incorporate modern components and a transformerless output circuit. The M 222, like its namesake, originally used a selected Telefunken AC701k subminiature triode. Since 2006, new M 222 microphones have used a different tube that has not yet been identified. The M 222 can be ordered with either of two power supplies: The NT 222 AC offers a P48 mode for use with phantom-powered microphones. It has a -10dB pad and a 5-way “Harmonics” switch to alter the bias point (“Q-point”) of the tube, affecting the degree to which tube coloration is present in the output signal. The DC model changes the Harmonics switch to a single step, but offers a 5-way gain position: -10dB (“Tube direct”), 0dB, 10dB, 20dB, 30dB. Both power supplies provide a high-pass filter (-6dB/octave @ 150Hz). The M 222 ships with either power supply, a mic clip (p/n SG 20), and a foam windscreen (p/n B 5) in a padded wooden case. The head amplifier and both power supplies are manufactured exclusively for Schoeps by Elvo Mikrofonbau. Permalink: Schoeps Mikrofone M-222 The mic was released in 1996. Specifications Compatible Capsules Schoeps Mikrofone MK 2 Omnidirectional capsule Sensitivity: 16 mV/Pa Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01147/Schoeps/M-222.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Schoeps/M-222"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Supercardioid",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "tube",
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "condenser",
+    "ac701",
+    "variable-tube-voltage",
+    "dual-voice",
+    "colette"
+   ],
+   "form_factor": "pencil",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1996,
+   "max_spl_db": 142.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

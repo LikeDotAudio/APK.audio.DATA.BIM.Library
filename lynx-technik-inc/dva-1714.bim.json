@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lynx-technik-inc/dva-1714",
+ "manufacturer": "LYNX Technik Inc",
+ "maker": "lynx-technik-inc",
+ "model": "DVA 1714",
+ "name": "LYNX Technik Inc DVA 1714",
+ "description": "Wideband 1x4 analog video/sync distribution amplifier card for Series 5000 frames. 75Ω BNC I/O for composite video and analog reference sync distribution.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

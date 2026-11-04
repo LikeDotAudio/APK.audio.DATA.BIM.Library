@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "art-pro-audio/m-one",
+ "manufacturer": "Art Pro Audio",
+ "maker": "art-pro-audio",
+ "model": "M-One",
+ "name": "ART Pro Audio M-One",
+ "description": "The M-One is a fixed-cardioid FET condenser microphone.\nThe diaphragm is a large-diaphragm design with a 32mm capsule. The diaphragm diameter is likely 25mm.\nAn LED inside the headbasket indicates when the required +48V phantom power is present.\nThe mic is presented as a “no frills” design; users looking for a pad or high-pass filter can find those features on the M-Two.\nThe mic includes a ring mount.\nThe M-One is manufactured in China, according to the product spec sheet. Permalink: ART Pro Audio M-One The mic was released in 2009. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (17.8 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm 200 Ohms (Low) Max SPL: 135 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) 469g (16.54oz) 175mm (6.89'') 37mm (1.46'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.469,
+  "depth_mm": 175,
+  "width_mm": 37
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00876/ART/M-One.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ART/M-One"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/e-914",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "e 914",
+ "name": "Sennheiser Electronics Corporation e 914",
+ "description": "The Sennheiser e 914 is an electret pencil condenser with a fixed Cardioid polar pattern.\nTwo recessed 3-way rotary switches on the mic body allow selection of pad and filter options. Attenuation is switchable between 0dB -10dB, and -20dB. Two high-pass filters are available: -6dB/octave at 130Hz, or -18dB/octave at 85Hz, are available to compensate for proximity effect. In the “flat” position, the mic’s published frequency graph is flat to 40Hz.\nThe mic’s self-noise is moderately high at 19dBA. Its Cardioid pattern control below 2kHz is excellent; above 4kHz, the mic’s sensitivity narrows.\nThe published frequency response shows a flat line from 40Hz to 3kHz, with two moderate high-frequency presence peaks: +2.5dB at 6800Hz, and +5dB at 12kHz.\nThe mic has a detachable cardioid capsule, suggesting that Sennheiser might release alternative capsules to provide a selection of pickup patterns. To date (late 2009) no such capsules have been announced.\nMIX describes the capsule as a KE14, with a diametmer of 14mm and a 3.5-micron diaphragm.\nThe e914 ships with a mic clip (p/n MZQ 800), a foam windscreen (MZW 64), and a storage pouch.\nThe Sennheiser Electronics Corporation e 914 is also known as: e-914. The mic was released in 2004. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (7 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Pad: -20dB (Via Switch) Filter: HPF: -6dB/octave @ 130Hz (Via Switch) Filter: HPF: -18dB/octave @ 85Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 14mm Diaphragm gauge: 3.5 microns 100 Ohms (Low) Max SPL: 157 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 198g (6.98oz) 157mm (6.18'') 24mm (0.94'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.198,
+  "depth_mm": 157,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00905/Sennheiser/e914.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/e914"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "pencil-mic",
+    "end-address",
+    "condenser",
+    "hpf",
+    "evolution",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2004,
+   "max_spl_db": 157.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

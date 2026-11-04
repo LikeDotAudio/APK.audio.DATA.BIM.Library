@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genetec/sy-rgm758-mbpnz",
+ "manufacturer": "Genetec",
+ "maker": "genetec",
+ "model": "SY-RGM758-MBPNZ",
+ "name": "Genetec SY-RGM758-MBPNZ",
+ "description": "LifeSafety Power Synergy rack-mount managed power system: 75W UL listed Mercury rack mount with dual-voltage 8 managed outputs, networked, Z-bracket wire management, Input 110V|60Hz.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "INPUT 110V|60Hz",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "MANAGED OUTPUTS",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 8-pin",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

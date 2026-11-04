@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at822",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT822",
+ "name": "Audio-Technica AT822",
+ "description": "The AT822 was a battery-powered XY-stereo microphone intended for field recording and broadcast use.\nPermalink: Audio-Technica AT822 Specifications Frequency Response - X/Y Stereo Click Graph to Compare! Pickup Patterns Pads & Filters X/Y Stereo\n                                             (5.6 mV/Pa; 30 - 20,000 Hz) Filter: HPF: -6db/octave @ 150Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 125 dB Weight Length Max Diameter Interface(s) 165g (5.82oz) 197mm (7.76'') 62mm (2.44'') 3-pin XLR male (1) Power Specifications Has battery compartment (1.5V AA/UM3)",
+ "category": "Microphones",
+ "class": "X/Y Stereo Condenser Stereo Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.165,
+  "depth_mm": 197,
+  "width_mm": 62
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00033/Audio-Technica/AT822.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT822"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "X/Y Stereo"
+   ],
+   "tags": [
+    "electret",
+    "stereo",
+    "end-address",
+    "condenser",
+    "xy-stereo",
+    "hpf",
+    "battery-power",
+    "aa"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": true,
+   "max_spl_db": 125.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

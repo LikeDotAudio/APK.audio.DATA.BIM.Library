@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8330-stereo-sam",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8330 Stereo SAM",
+ "name": "Genelec 8330 Stereo SAM",
+ "description": "Stereo kit comprising two Genelec 8330A Smart Active Monitors (SAM) and a GLM 2.0 User Kit with volume control for calibration and network control.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NET-IN-1",
+    "NET-IN-2"
+   ]
+  },
+  {
+   "group": "NETWORK OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NET-OUT-1",
+    "NET-OUT-2"
+   ]
+  },
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "ANALOG-IN-1",
+    "ANALOG-IN-2"
+   ]
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-IN-1",
+    "AC-IN-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

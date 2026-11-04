@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/avm-c110-cam-dp",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "AVM-C110-CAM-DP",
+ "name": "Adder AVM-C110-CAM-DP",
+ "description": "AdderView Matrix C110 Computer Access Module for connecting a host computer to an AdderView Matrix system via DisplayPort video and USB for keyboard/mouse, with RJ45 link to the matrix.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LINK",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/adderview-matrix"
+   },
+   {
+    "type": "AVM-C110-CAM-DP Page",
+    "url": "https://www.adder.com/en/products/avm-c110-cam-dp"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

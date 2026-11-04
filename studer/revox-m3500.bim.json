@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "studer/revox-m3500",
+ "manufacturer": "Studer",
+ "maker": "studer",
+ "model": "Revox M3500",
+ "name": "Studer Revox M3500",
+ "description": "The Studer Revox M3500 is a vintage dynamic hypercardioid microphone manufactured by Beyerdynamic for Studer/Revox (based on the Beyerdynamic M201 with 600-ohm coil and high-mid presence boost).",
+ "category": "Microphones",
+ "class": "Dynamic Hypercardioid Studio Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.21,
+  "depth_mm": 160,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Studer/Revox M3500"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Hypercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "hypercardioid",
+    "studio",
+    "pro-audio",
+    "vintage"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1977,
+   "impedance_ohm": 600,
+   "max_spl_db": 140,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

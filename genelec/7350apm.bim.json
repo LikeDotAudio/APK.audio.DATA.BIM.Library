@@ -1,0 +1,70 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/7350apm",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "7350APM",
+ "name": "Genelec 7350APM",
+ "description": "8-inch, 150 W SAM DSP active subwoofer designed for use with Genelec 8320/8330 systems. Features stereo analog XLR inputs/outputs for bass management and GLM control network connectivity.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GLM NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "GLM-1",
+    "GLM-2"
+   ]
+  },
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "ANALOG OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.genelec.com/7350a"
+   }
+  ],
+  "product_page": "https://www.genelec.com/7350a"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

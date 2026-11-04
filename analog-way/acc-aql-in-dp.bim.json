@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "analog-way/acc-aql-in-dp",
+ "manufacturer": "ANALOG WAY",
+ "maker": "analog-way",
+ "model": "ACC-AQL-IN-DP",
+ "name": "ANALOG WAY ACC-AQL-IN-DP",
+ "description": "Aquilon input connector card providing 4x DisplayPort 1.2 inputs for Analog Way LivePremier/Aquilon systems (carrying case included).",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT IN",
+   "block": "Card",
+   "card": "ACC-AQL-IN-DP",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "DP-1",
+    "DP-2",
+    "DP-3",
+    "DP-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/d108a",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "D108A",
+ "name": "Superlux D108A",
+ "description": "The D108 is a supercardioid handheld dynamic with locking on/off switch.\nThe D108 series comes in two versions. Both are supercardioid vocal mics; they differ in frequency response. The D108A rolls the low end off at a higher frequency (~150Hz), and has a higher-amplitude presence peak (+5dB at 5.5kHz), whereas the D108B has a fuller low end below 500Hz, and a slightly flatter high-frequency response (+3.5dB at 5.5kHz).\nThe Superlux D107 series is the same as the D108A/B but with more compact construction.\nThe mic ships with hard clip and carrying pouch. The Superlux D108A is also known as: D108B, D108. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (1.78 mV/Pa; 50 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 250 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 290g (10.23oz) 177mm (6.97'') 48mm (1.89'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.29,
+  "depth_mm": 177,
+  "width_mm": 48
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01487/Superlux/D108A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/D108A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

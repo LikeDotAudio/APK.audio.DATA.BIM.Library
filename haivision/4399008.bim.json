@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "haivision/4399008",
+ "manufacturer": "Haivision",
+ "maker": "haivision",
+ "model": "4399008",
+ "name": "Haivision 4399008",
+ "description": "Compact 5-port 1G Ethernet router accessory for Haivision IP video/streaming deployments.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GIGABIT ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 5,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4",
+    "PORT-5"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

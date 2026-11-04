@@ -1,0 +1,96 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1628-11",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1628-11",
+ "name": "Extron 60-1628-11",
+ "description": "4 in / 4 out Dante audio interface with DDM and AES67 support.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "INPUTS 1-2",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "INPUTS 3-4",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "IN-3",
+    "IN-4"
+   ]
+  },
+  {
+   "group": "OUTPUTS 1-2",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "OUTPUTS 3-4",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/axi44at"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

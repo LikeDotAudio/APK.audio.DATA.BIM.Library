@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "auton/dry-contact-control-interface",
+ "manufacturer": "Auton",
+ "maker": "auton",
+ "model": "Dry Contact Control Interface",
+ "name": "Auton Dry Contact Control Interface",
+ "description": "Dry contact closure control interface for Auton lift/control systems; provides contact-closure inputs to trigger device actions (e.g., up/down/stop).",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DRY CONTACT INPUTS",
+   "block": "Gpio",
+   "side": "input",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "UP",
+    "DOWN",
+    "STOP",
+    "COM"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

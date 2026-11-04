@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rdl/tx-j2",
+ "manufacturer": "RDL",
+ "maker": "rdl",
+ "model": "TX-J2",
+ "name": "RDL TX-J2",
+ "description": "Unbalanced Input Transformer module providing transformer-isolated conversion of stereo unbalanced inputs to balanced line-level outputs.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "UNBALANCED INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "RCA",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "BALANCED OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 6-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "L +",
+    "L -",
+    "L G",
+    "R +",
+    "R -",
+    "R G"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

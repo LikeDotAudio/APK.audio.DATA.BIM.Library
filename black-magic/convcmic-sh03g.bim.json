@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convcmic-sh03g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVCMIC/SH03G",
+ "name": "Black Magic CONVCMIC/SH03G",
+ "description": "Compact SDI to HDMI converter supporting SD and HD formats up to 1080p60 with auto SD/HD/3G-SDI rate switching, HDMI video/audio output, SDI loop output, and USB-C for power and configuration.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/microconverters"
+   },
+   {
+    "type": "Support - Converters",
+    "url": "https://www.blackmagicdesign.com/support/category/converters"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/microconverters"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

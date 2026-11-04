@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "solid-state-logic/726933x1",
+ "manufacturer": "Solid State Logic",
+ "maker": "solid-state-logic",
+ "model": "726933X1",
+ "name": "Solid State Logic 726933X1",
+ "description": "High-capacity Dante-to-Dante bridge with asynchronous sample rate conversion, providing 256 bidirectional audio channels to link two independent Gigabit Dante networks.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK A",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "NETWORK B",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.solidstatelogic.com/products/hc-bridge-src"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/cp-1000e",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "CP-1000E",
+ "name": "Evertz CP-1000E",
+ "description": "Intelligent Control Panel16 BPS style1RU unit w/16 buttons featuring LCD in key cap for instant updating of source or ident labelsCan be completely configured for any use XY BPS Multimode Breakawa",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://evertz.com/products/CP-1000E"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

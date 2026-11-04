@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mark-roberts-motion-control/mrmc-had-10",
+ "manufacturer": "Mark Roberts Motion Control",
+ "maker": "mark-roberts-motion-control",
+ "model": "MRMC-HAD-10",
+ "name": "Mark Roberts Motion Control MRMC-HAD-10",
+ "description": "Slidekamera by MRMC dual footswitch controller accessory for motion-control systems. Provides foot-operated control via a single cable terminated with a 3.5mm TRS male plug for connection to compatible Slidekamera/MRMC controllers.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "FOOT CONTROLLER",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "3.5 mm TRS",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

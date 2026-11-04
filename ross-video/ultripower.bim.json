@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultripower",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRIPOWER",
+ "name": "Ross Video ULTRIPOWER",
+ "description": "Ultrix rackmount 1RU power supply frame with 1 installed power supply module for Ultrix routing systems.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "DC OUT",
+   "block": "Card",
+   "card": "POWER SUPPLY MODULE",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rossvideo.com/products-services/routing-systems/ultrix/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

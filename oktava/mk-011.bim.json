@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "oktava/mk-011",
+ "manufacturer": "Oktava",
+ "maker": "oktava",
+ "model": "MK-011",
+ "name": "Oktava MK-011",
+ "description": "The Oktava MK-011 is a medium diaphragm cardioid condenser. It uses the same transformerless impedance-conversion circuitry as the famous MK-012 SDC, built into a ball-mic form factor.\nThe capsule head is removable; it contains the 25mm true condenser capsule, mounted within a dual-layer metal mesh head. The inside of the metal mesh is lined with a fabric layer for additional blast and moisture protection.\nThe capsule looks like a larger version of the MK-012 capsule, with a perforated brass plate mounted on top of the edge-terminated diaphragm. (See a photo of the smaller MK-012 capsule in the Figure-8 Capsule Head review .)\nIts frequency response is nominally flat on-axis, from 30Hz–15kHz. The off-axis response is relatively evenly attenuated at 90°, a sign that the mic’s off-axis response is uncolored.\nAdditional details on this microphone are forthcoming. The Oktava MK-011 is also known as: MK011. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (10 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 25mm 240 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 170g (6.00oz) 190mm (7.48'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.17,
+  "depth_mm": 190
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01384/Oktava/MK-011.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Oktava/MK-011"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "transformerless",
+    "edge-terminated",
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

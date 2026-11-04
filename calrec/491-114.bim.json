@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "calrec/491-114",
+ "manufacturer": "Calrec",
+ "maker": "calrec",
+ "model": "491-114",
+ "name": "Calrec 491-114",
+ "description": "Copper RJ45 SFP transceiver module used in Calrec systems to provide 1000BASE-T Ethernet connectivity via an RJ45 port when installed in compatible SFP cages.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ45",
+   "block": "Networking (Control, Management, Media)",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP EDGE",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

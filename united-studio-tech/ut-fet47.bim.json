@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "united-studio-tech/ut-fet47",
+ "manufacturer": "United Studio Tech",
+ "maker": "united-studio-tech",
+ "model": "UT FET47",
+ "name": "United Studio Tech UT FET47",
+ "description": "Faithful recreation of the classic German FET47 microphone featuring custom Heiserman capsule and custom CineMag transformer.",
+ "category": "Microphones",
+ "class": "Large Diaphragm FET Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.71,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://unitedstudiotech.com/UT-FET47"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "fet",
+    "u47fet",
+    "cinemag",
+    "vintage"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2020,
+   "impedance_ohm": 150,
+   "max_spl_db": 136,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

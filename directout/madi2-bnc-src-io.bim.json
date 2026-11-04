@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/madi2-bnc-src-io",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "MADI2.BNC.SRC.IO",
+ "name": "DirectOut MADI2.BNC.SRC.IO",
+ "description": "2 Ports Coaxial MADI I/O Module, BNC with HD SRC. Provides two MADI inputs and two MADI outputs on 75Ω BNC with hardware sample rate conversion.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Madi",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

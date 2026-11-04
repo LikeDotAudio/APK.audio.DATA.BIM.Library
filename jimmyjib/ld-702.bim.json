@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jimmyjib/ld-702",
+ "manufacturer": "JimmyJib",
+ "maker": "jimmyjib",
+ "model": "LD-702",
+ "name": "JimmyJib LD-702",
+ "description": "Broadcast Lens Drive Combo for Canon and Fujinon broadcast lenses. Includes focus and iris motors with 32-pitch gears, and adapter cables terminating in Canon 20-pin and Fujinon 12-pin lens connectors.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CANON 20 PIN",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "HR20P",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "FUJINON 12 PIN",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "HR12P",
+   "domain": "control",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

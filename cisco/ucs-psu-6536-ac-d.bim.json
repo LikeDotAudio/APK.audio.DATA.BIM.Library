@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/ucs-psu-6536-ac-d",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "UCS-PSU-6536-AC-D",
+ "name": "Cisco UCS-PSU-6536-AC-D",
+ "description": "Cisco UCS 6536 AC 1100W Power Supply Unit with port-side exhaust airflow; modular PSU for UCS 6536 Fabric Interconnect.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet (UCS 6536 Fabric Interconnect)",
+    "url": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-6536-fabric-interconnect/index.html"
+   },
+   {
+    "type": "Hardware Installation Guide (UCS 6536 FI)",
+    "url": "https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/ucs_6536/hw/install/guide/b-UCS6536-HIG.html"
+   }
+  ],
+  "product_page": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-6536-fabric-interconnect/index.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

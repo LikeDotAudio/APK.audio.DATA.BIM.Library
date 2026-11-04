@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "assa-abloy/ks210-s-ipe555aa-b",
+ "manufacturer": "Assa Abloy",
+ "maker": "assa-abloy",
+ "model": "KS210-S-IPE555AA-B",
+ "name": "Assa Abloy KS210-S-IPE555AA-B",
+ "description": "Electronic server cabinet swing-handle lock with cam activation, RS-485 OSDP interface, black finish.",
+ "category": "Computing",
+ "class": "Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RS-485 OSDP",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "V+",
+    "V-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

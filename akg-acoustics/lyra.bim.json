@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/lyra",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "Lyra",
+ "name": "AKG Acoustics Lyra",
+ "description": "4-capsule multi-mode USB condenser microphone for podcasting, streaming, and music creation.",
+ "category": "Microphones",
+ "class": "Ultra-HD Multi-Mode USB Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://akg.com/Lyra"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Multi-Pattern"
+   ],
+   "tags": [
+    "condenser",
+    "multi-pattern"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2019,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

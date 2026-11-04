@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1566-12",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1566-12",
+ "name": "Extron 60-1566-12",
+ "description": "10-inch wall mount TouchLink Pro capacitive touchpanel (Black) with PoE and Ethernet connectivity.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/tlppro1025m"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/tlppro1025m"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

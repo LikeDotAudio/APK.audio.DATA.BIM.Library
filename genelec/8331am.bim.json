@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/8331am",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "8331AM",
+ "name": "Genelec 8331AM",
+ "description": "Genelec The Ones 8331A SAM 3-way coaxial active studio monitor with two Acoustically Concealed Woofers (LF amps 2 × 72 W), 3.5\" MDC coaxial midrange (36 W), and 0.75\" HF (36 W). Black finish.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NETWORK-1",
+    "NETWORK-2"
+   ]
+  },
+  {
+   "group": "DIGITAL IN",
+   "block": "Audio Digital",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL THRU",
+   "block": "Audio Digital",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "ANALOG IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MAINS INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

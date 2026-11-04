@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1351-03",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1351-03",
+ "name": "Extron 70-1351-03",
+ "description": "Single-space Extron AAP assembly in white with one HDMI female and one USB 2.0 Type A female on the front, each provided via short pigtail leads.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB A 2.0",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

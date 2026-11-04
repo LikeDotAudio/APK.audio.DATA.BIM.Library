@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/md-431-ii",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MD 431 II",
+ "name": "Sennheiser Electronics Corporation MD 431 II",
+ "description": "The MD 431 II is Sennheiser’s premium handheld dynamic vocal microphone. It is a revision to the original MD-431, and features higher sensitivity and a smoother frequency response.\nThe MD 431-II, like the original, has a metal body with a removable, washable grille. Both versions of the mic have a silent, lockable on/off switch on the microphone body.\nLike all of Sennheiser’s stage vocal mics, the MD 431-II has a humbucking coil to reduce EMI/RFI noise.\nThe mic’s Supercardioid polar pattern is very consistent across frequencies, until 16kHz where it narrows significantly. The published frequency plot shows a 90° trace that is an even 6–8dB below the on-axis plot, indicating that the mic does not suffer from off-axis coloration.\nThe original “ProfiPower” MD 431 was in production during the 80’s and 90’s. These are sometimes found with just the “ProfiPower” branding sans model number. The original had a larger plastic switch, and silver grille. The Sennheiser Electronics Corporation MD 431 II is also known as: MD431, 431. Specifications Pickup Patterns Pads & Filters CHART Supercardioid\n                                             (2.2 mV/Pa; 40 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 250 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 230g (8.11oz) 200mm (7.87'') 49mm (1.93'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Supercardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.23,
+  "depth_mm": 200,
+  "width_mm": 49
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01339/Sennheiser/MD-431-II.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MD-431-II"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "handheld",
+    "humbucking-coil"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

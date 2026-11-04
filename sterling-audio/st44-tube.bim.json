@@ -1,0 +1,63 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sterling-audio/st44-tube",
+ "manufacturer": "Sterling Audio",
+ "maker": "sterling-audio",
+ "model": "ST44 Tube",
+ "name": "Sterling Audio ST44 Tube",
+ "description": "The ST44 is a small-diaphragm tube condenser. It appears to be identical to the Groove Tubes GT-44, with the exception that the GT-44 had interchangeable capsules, whereas the ST44 is a fixed Cardioid microphone. Both microphones use 6-micron, 19mm capsules, subminiature GT6205 pentode tubes, and nickel-plated brass bodies. Both incorporate a switchable high-pass filter and a -15dB pad. The ST44 employs a hybrid impedance circuit, with a FET front end followed by the pentode tube. The microphone uses an output transformer. The ST44 ships with its power supply, both power and audio cables, the SM3 shockmount, and a compact aluminum case for the microphone. According to Sterling Audio, the ST44 was discontinued in 2012. Permalink: Sterling Audio ST44 Specifications Compatible Capsules Groove Tubes C1 Cardioid 19mm Cardioid capsule Sensitivity: 28 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 187,
+  "width_mm": 28
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01431/Sterling/ST44.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sterling/ST44"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "tube",
+    "pencil-mic",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "condenser",
+    "hpf",
+    "gt6205"
+   ],
+   "form_factor": "end-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 145.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

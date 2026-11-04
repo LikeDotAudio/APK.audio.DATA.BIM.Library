@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "roland/cg-1",
+ "manufacturer": "Roland",
+ "maker": "roland",
+ "model": "CG-1",
+ "name": "Roland Corporation CG-1",
+ "description": "Desktop USB condenser microphone designed for Bridge Cast gaming and livestreaming setups.",
+ "category": "Microphones",
+ "class": "USB Desktop Gaming & Streaming Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://roland.com/CG-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

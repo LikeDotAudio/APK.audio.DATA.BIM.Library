@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bittree/bit-1190",
+ "manufacturer": "Bittree",
+ "maker": "bittree",
+ "model": "BIT-1190",
+ "name": "Bittree BIT-1190",
+ "description": "24-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Bittree",
+   "type": "Data",
+   "portCount": 24,
+   "portPitchMm": 12.7,
+   "labelWindowHeightMm": 10.67,
+   "stripWidthMm": 430.0,
+   "datumMm": 68.95,
+   "retaining": "slide_in",
+   "index": 1190
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

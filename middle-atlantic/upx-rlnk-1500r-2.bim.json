@@ -1,0 +1,77 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/upx-rlnk-1500r-2",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "UPX-RLNK-1500R-2",
+ "name": "Middle Atlantic UPX-RLNK-1500R-2",
+ "description": "1500VA 120V rackmount UPS with RackLink bank control for remotely managed outlet banks.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RACKLINK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Auxiliary",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Auxiliary",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "BANK 1 (BATTERY BACKUP)",
+   "block": "Power Output",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "BANK1-1",
+    "BANK1-2",
+    "BANK1-3",
+    "BANK1-4"
+   ]
+  },
+  {
+   "group": "BANK 2 (SURGE ONLY)",
+   "block": "Power Output",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "BANK2-1",
+    "BANK2-2",
+    "BANK2-3",
+    "BANK2-4"
+   ]
+  },
+  {
+   "group": "AC INPUT 120V",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

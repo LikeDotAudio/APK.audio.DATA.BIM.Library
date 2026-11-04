@@ -1,0 +1,96 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1512-10",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1512-10",
+ "name": "Extron 60-1512-10",
+ "description": "12x8 ProDSP digital matrix audio processor with AEC and Dante network audio. Part number 60-1512-10.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/RS-485",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "MIC/LINE INPUTS",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "IN 1",
+    "IN 2",
+    "IN 3",
+    "IN 4",
+    "IN 5",
+    "IN 6",
+    "IN 7",
+    "IN 8",
+    "IN 9",
+    "IN 10",
+    "IN 11",
+    "IN 12"
+   ]
+  },
+  {
+   "group": "LINE OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4",
+    "OUT 5",
+    "OUT 6",
+    "OUT 7",
+    "OUT 8"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/dmp128pluscat"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

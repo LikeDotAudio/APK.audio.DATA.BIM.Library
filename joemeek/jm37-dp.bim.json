@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "joemeek/jm37-dp",
+ "manufacturer": "Joemeek",
+ "maker": "joemeek",
+ "model": "JM37-DP",
+ "name": "Joemeek JM37-DP",
+ "description": "The JM37-DP is a dual pattern, side-address, large diaphragm, FET condenser. It is the multipattern version of the JM37, and shares a machined-brass body.\nThe capsule is a dual-diaphragm, center-terminated model described as “1.035''” (~26mm); presumably the outside diameter is 32mm. (We await confirmation from PMI.)\nTwo switches on the front of the microphone body allow for pattern selection (Cardioid or Omni) and pad (0dB, -16dB, -20dB).\nLike the fixed-Cardioid JM37, the JM37DP has a transformerless output circuit, and relatively high self-noise of 19dBA. The Joemeek JM37-DP is also known as: JM37DP. The mic was released in 2005. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (16 mV/Pa; 25 - 20, 000 Hz) Cardioid\n                                             (16 mV/Pa; 25 - 20,000 Hz) Pad: -16dB (Via Switch) Pad: -20dB (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26.29mm 200 Ohms (Low) Max SPL: 128 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 460g (16.23oz) 137mm (5.39'') 22mm (0.87'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.46,
+  "depth_mm": 137,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01244/Joemeek/JM37-DP.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Joemeek/JM37-DP"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "multipattern",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2005,
+   "max_spl_db": 128.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

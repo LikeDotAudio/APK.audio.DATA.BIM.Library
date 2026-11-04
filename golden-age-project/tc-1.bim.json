@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "golden-age-project/tc-1",
+ "manufacturer": "Golden Age Project",
+ "maker": "golden-age-project",
+ "model": "TC-1",
+ "name": "Golden Age Project TC-1",
+ "description": "The GAP TC-1 is a large diaphragm, multipattern, vacuum tube condenser microphone.\nThe mic uses a 6072/12AT7 tube in class-A circuit with what GAP describes as “vintage style” EQ and a transformer-coupled output.\nThe mic’s capsule is believed to be a 32mm OD, 26mm diaphragm design with 3-micron membranes. It is most likely the standard Chinese-made 32mm K67 capsule found in most inexpensive imported condensers.\nSwitches on the body enable optional high-pass filter and -10dB pad.\nA 9-way rotary control on the external power supply allows selection of Omni, Cardioid, Figure-8, or any of 6 intermediate patterns. The Golden Age Project TC-1 is also known as: TC1. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (15 mV/Pa; 20 - 20,000) Pad: -10dB (Via Switch) Filter: HPF -3dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Diaphragm gauge: 3 microns 200 Ohms (Low) Max SPL: 140 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 193mm (7.60'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Multi-Pattern Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 193,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01469/GoldenAge/TC-1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/GoldenAge/TC-1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "9 polar patterns"
+   ],
+   "tags": [
+    "side-address",
+    "tube",
+    "transformer-coupled",
+    "6072",
+    "condenser",
+    "12at7"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/70-1182-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "70-1182-01",
+ "name": "Extron 70-1182-01",
+ "description": "Four-output HDMI board for Extron XTP II CrossPoint systems supporting 4K/60 4:4:4 (XTP 4K PLUS). Provides four HDMI outputs with audio de‑embedding to balanced analog line level and Dante network audio (Primary/Secondary). Installs in XTP II CrossPoint output slots.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DANTE",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "PRIMARY",
+    "SECONDARY"
+   ]
+  },
+  {
+   "group": "HDMI OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUTPUT 1",
+    "OUTPUT 2",
+    "OUTPUT 3",
+    "OUTPUT 4"
+   ]
+  },
+  {
+   "group": "AUDIO OUTPUTS",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "AUDIO OUT 1",
+    "AUDIO OUT 2",
+    "AUDIO OUT 3",
+    "AUDIO OUT 4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

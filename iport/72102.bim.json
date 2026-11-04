@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "iport/72102",
+ "manufacturer": "iPort",
+ "maker": "iport",
+ "model": "72102",
+ "name": "iPort 72102",
+ "description": "PoE+ network adapter for iPort CONNECT/CONNECT PRO systems; receives IEEE 802.3at PoE+ over Ethernet and provides power and wired connectivity to a compatible iPad.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB-C",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN/PoE+",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.iportproducts.com/connect-pro/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

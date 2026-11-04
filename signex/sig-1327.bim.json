@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "signex/sig-1327",
+ "manufacturer": "Signex",
+ "maker": "signex",
+ "model": "SIG-1327",
+ "name": "Signex SIG-1327",
+ "description": "12-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Signex",
+   "type": "Video",
+   "portCount": 12,
+   "portPitchMm": 16.76,
+   "labelWindowHeightMm": 10.92,
+   "stripWidthMm": 430.0,
+   "datumMm": 122.82,
+   "retaining": "snap_in",
+   "index": 1327
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

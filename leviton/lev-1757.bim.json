@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leviton/lev-1757",
+ "manufacturer": "Leviton",
+ "maker": "leviton",
+ "model": "LEV-1757",
+ "name": "Leviton LEV-1757",
+ "description": "12-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 12
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Leviton",
+   "type": "Video",
+   "portCount": 12,
+   "portPitchMm": 12.19,
+   "labelWindowHeightMm": 8.38,
+   "stripWidthMm": 430.0,
+   "datumMm": 147.95,
+   "retaining": "snap_in",
+   "index": 1757
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

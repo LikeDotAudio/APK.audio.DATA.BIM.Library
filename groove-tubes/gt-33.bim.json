@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "groove-tubes/gt-33",
+ "manufacturer": "Groove Tubes",
+ "maker": "groove-tubes",
+ "model": "GT-33",
+ "name": "Groove Tubes GT-33",
+ "description": "The GT-33 is a pencil condenser with interchangeable capsules and a transformer-coupled output. The mic has high sensitivity (26mV/Pa) and moderate self-noise (20dBA). Onboard switches enable a pad (-15dB, raising the max SPL to 150-155 depending on which version of the literature can be believed) and high-pass filter (-12dB/octave cutoff below 75Hz). The mic shipped with a removable Cardioid capsule; Groove Tubes sold both Omni and Hypercardioid capsules separately. These capsules were also compatible with the GT-44 tube pencil mic. The FET-based impedance-conversion circuitry is made with through-hole components. The output transformer is clearly visible on the board. The Groove Tubes GT-33 is also known as: GT33 FET, GT33. Specifications Compatible Capsules Groove Tubes C1 Cardioid 19mm Cardioid capsule Sensitivity: 28 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.4,
+  "depth_mm": 190,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01382/groovetubes/GT-33.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/groovetubes/GT-33"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "externally-biased",
+    "detachable-capsule",
+    "transformer-coupled",
+    "end-address",
+    "condenser",
+    "hpf",
+    "class-a"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 155.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

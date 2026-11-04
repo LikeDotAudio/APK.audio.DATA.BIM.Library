@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "l-com/poe10gat-plus",
+ "manufacturer": "L-Com",
+ "maker": "l-com",
+ "model": "POE10GAT+",
+ "name": "L-Com POE10GAT+",
+ "description": "PoE++ 1-port midspan injector supporting 10 Gbps Ethernet over Cat6a/7, 802.3at+ certified, with integrated 56 V 56 W power supply.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DATA IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "DATA & POWER OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

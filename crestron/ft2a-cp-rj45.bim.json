@@ -1,0 +1,25 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/ft2a-cp-rj45",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "FT2A-CP-RJ45",
+ "name": "Crestron FT2A-CP-RJ45",
+ "description": "Connector plate for Crestron FT2 ELEC Series providing a single RJ45 feed-through in an FT2 FlipTop assembly.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RJ45",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

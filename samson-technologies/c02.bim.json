@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "samson-technologies/c02",
+ "manufacturer": "Samson Technologies",
+ "maker": "samson-technologies",
+ "model": "C02",
+ "name": "Samson C02",
+ "description": "The Samson C02 is a supercardioid pencil condenser, sold as a stereo pair.\nThe Supercardioid capsules are fixed; the element inside has a diameter of 12mm.\nThe mic’s frequency response is relatively flat in the mid-range, with a gentle rolloff below 100Hz, and broad 5dB peak at 8kHz.\nThe mic specifications were updated in 2005: C02 2003: Cardioid, 40-20kHz C02 2005: Supercardioid, 50-20kHz\nThe mic ships with compact elastic shockmounts and foam windscreens. The Samson C02 is also known as: CO2. The mic was released in 2003. Specifications Pickup Patterns Pads & Filters Supercardioid\n                                             (10 mV/Pa; 50 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 12mm n/a Max SPL: 134 dB Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 170g (6.00oz) 150mm (5.91'') 20mm (0.79'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Supercardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.17,
+  "depth_mm": 150,
+  "width_mm": 20
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01516/Samson/C02.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Samson/C02"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Supercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2003,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

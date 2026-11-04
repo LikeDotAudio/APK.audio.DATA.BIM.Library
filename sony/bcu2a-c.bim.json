@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/bcu2a-c",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "BCU2A/C",
+ "name": "Sony BCU2A/C",
+ "description": "Dual battery charger for Sony BP-U series batteries, capable of charging two BP-U batteries simultaneously.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "BATTERY BAY A",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "BATTERY BAY B",
+   "block": "Front Panel",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

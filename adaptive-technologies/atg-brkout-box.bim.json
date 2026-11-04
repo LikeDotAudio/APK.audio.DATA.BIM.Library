@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adaptive-technologies/atg-brkout-box",
+ "manufacturer": "Adaptive Technologies",
+ "maker": "adaptive-technologies",
+ "model": "ATG-BRKOUT-BOX",
+ "name": "Adaptive Technologies ATG-BRKOUT-BOX",
+ "description": "220V/110V 3 Phase Electrical Power Splitter",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT 3 PHASE",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTPUT 220V",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTPUT 110V",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

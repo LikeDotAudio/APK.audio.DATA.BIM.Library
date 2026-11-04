@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-189-001-05",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.189.001.05",
+ "name": "Meyer Sound 09.189.001.05",
+ "description": "Self-powered cinema screen channel loudspeaker variant: UL-listed, auto-ranging 95–125/208–235 VAC. US cord with NEMA L6-20 plug. Balanced analog audio 3-pin XLR input with loop output. RMS remote monitoring connectors.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RMS IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "RMS OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "XLR-5 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "L6-20P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://meyersound.com/product/acheron-100/"
+   }
+  ],
+  "product_page": "https://meyersound.com/product/acheron-100/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

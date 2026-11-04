@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mark-roberts-motion-control/mrmc-8174-us-01",
+ "manufacturer": "Mark Roberts Motion Control",
+ "maker": "mark-roberts-motion-control",
+ "model": "MRMC-8174-US-01",
+ "name": "Mark Roberts Motion Control MRMC-8174-US-01",
+ "description": "Dual-joystick broadcast camera control panel with IP connectivity for controlling MRMC robotic heads and PTZ systems.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

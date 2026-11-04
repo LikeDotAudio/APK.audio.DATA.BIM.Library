@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fostex/m22rp",
+ "manufacturer": "Fostex",
+ "maker": "fostex",
+ "model": "M22RP",
+ "name": "Fostex M22RP",
+ "description": "Unique Mid/Side (M/S) stereo printed ribbon microphone combining cardioid and figure-8 RP elements for exact spatial field recording.",
+ "category": "Microphones",
+ "class": "M/S Stereo Printed Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.48,
+  "depth_mm": 215,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "5-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Fostex/M22RP"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Stereo"
+   ],
+   "tags": [
+    "fostex",
+    "ribbon",
+    "stereo",
+    "rp-series"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": true,
+   "stereo": true,
+   "release_year": 1985,
+   "impedance_ohm": 250,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

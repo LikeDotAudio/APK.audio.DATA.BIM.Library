@@ -1,0 +1,80 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nemal/panel-dd-5",
+ "manufacturer": "Nemal",
+ "maker": "nemal",
+ "model": "PANEL-DD-5",
+ "name": "Nemal PANEL-DD-5",
+ "description": "Modular breakout panel, 7 in x 2 in vertical layout, populated with four 4-BNC female socket modules in positions 8, 9, 10, and 11 (total 16 BNC).",
+ "category": "Other",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 50.8,
+  "height_mm": 177.8
+ },
+ "ports": [
+  {
+   "group": "4-BNC",
+   "block": "Card",
+   "card": "4-BNC",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "8-1",
+    "8-2",
+    "8-3",
+    "8-4"
+   ]
+  },
+  {
+   "group": "4-BNC",
+   "block": "Card",
+   "card": "4-BNC",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "9-1",
+    "9-2",
+    "9-3",
+    "9-4"
+   ]
+  },
+  {
+   "group": "4-BNC",
+   "block": "Card",
+   "card": "4-BNC",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "10-1",
+    "10-2",
+    "10-3",
+    "10-4"
+   ]
+  },
+  {
+   "group": "4-BNC",
+   "block": "Card",
+   "card": "4-BNC",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "signal",
+   "count": 4,
+   "labels": [
+    "11-1",
+    "11-2",
+    "11-3",
+    "11-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

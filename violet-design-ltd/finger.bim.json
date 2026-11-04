@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "violet-design-ltd/finger",
+ "manufacturer": "Violet Design Ltd.",
+ "maker": "violet-design-ltd",
+ "model": "Finger",
+ "name": "Violet Design Ltd. Finger",
+ "description": "Violet’s Finger is a FET condenser microphone with a fixed cardioid pickup pattern.\nThe body design is unique, in that the vent area behind the capsule is exposed. Further, the vent area is much larger than is common for this type of microphone.\nThe amplifier circuit is a Class-A transformerless design with relatively low self-noise of 12 dBA. No electronic pads or filters are provided.\nIt is available in two models, which differ only in color:\nThe mic ships with a clip and a padded hardwood box. Optional accessories include:\nLike all Violet mics, the Finger is handmade in Latvia and carries a 5-year guarantee.\nThe FRR Reflection Ring is a plastic ring that fits around the body of the Violet Finger and Pearl microphones. It alters the mic’s frequency response, directionality and sensitivity; further, these effects can be altered by moving the ring along the microphone body. For example, according to Violet, positioning the ring at the back end of the open vent area increases proximity effect, while positioning it flush with the nose of the microphone produces a “half-sphere” pickup pattern with reduced proximity effect.\nThe PSM shockmount is an elastic “spider” shockmount; it fits any microphone with a ~24mm cylindrical base.\nThe GSM compact shockmount is described in the literature as a “vertical position” shockmount, although it’s not clear why this couldn’t also be used for other orientations. It fits all 24mm mic bodies, including Violet’s Globe, Junior, Flamingo, and Pearl. The Violet Design Ltd. Finger is also known as: Black Finger, Gold Finger. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (12 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 14mm 50 Ohms (Low) Max SPL: 140 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 200g (7.05oz) 207mm (8.15'') 24mm (0.94'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 ± 4v",
+ "category": "Microphones",
+ "class": "Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.2,
+  "depth_mm": 207,
+  "width_mm": 24
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00833/Violet/Finger.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Violet/Finger"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "end-address",
+    "condenser"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

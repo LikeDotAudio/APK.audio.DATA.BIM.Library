@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lg/24ud58-b",
+ "manufacturer": "LG",
+ "maker": "lg",
+ "model": "24UD58-B",
+ "name": "LG 24UD58-B",
+ "description": "LG 24UD58-B 24-inch 4K UHD IPS monitor with AMD FreeSync. Inputs: 2x HDMI, 1x DisplayPort. Audio: 3.5 mm headphone out. External DC power input.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-1",
+    "HDMI-2"
+   ]
+  },
+  {
+   "group": "DP IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "H/P OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Owner’s Manual (EN)",
+    "url": "https://www.lg.com/us/support/product/lg-24UD58-B"
+   },
+   {
+    "type": "Quick Setup Guide",
+    "url": "https://www.lg.com/us/support/product/lg-24UD58-B"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1267731-REG/lg_24ud58_b_24_4k_uhd_ips.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

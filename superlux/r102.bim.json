@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "superlux/r102",
+ "manufacturer": "Superlux",
+ "maker": "superlux",
+ "model": "R102",
+ "name": "Superlux R102",
+ "description": "The Superlux R102 is an active ribbon microphone. It has active elecronics powering the impedance conversion/amplifier circuit, and requires +48VDC. Its sensitivity, at 10mV/Pa, is typical for a condenser microphone. Its self-noise, at 18mV/Pa, is a bit high for a modern condenser microphone.\nThe ribbon motor assembly is shockmounted within the mic body by four elastic bands. This design likely helps prevent the pickup of mechanical noise.\nIts published frequency response is nominally flat to 5kHz, with highs rolled off steeply beyond 6kHz.\nThe R102MKII has improved HF response and gold grille.\nThe mic attaches to a stand with included U-Bracket mount. It ships with a plastic carrying case, a 6M cable, U-bracket mount. Permalink: Superlux R102 The mic was released in 2007. Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (10 mV/Pa; 25 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise Gauge: 2.5 microns 250 Ohms (Low) Max SPL: 138 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 500g (17.64oz) 196mm (7.72'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 196
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01434/Superlux/R102.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Superlux/R102"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "neodymium",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2007,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

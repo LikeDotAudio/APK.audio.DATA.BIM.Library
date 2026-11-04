@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "reslo/rb-series-rb-rbl-rbm-rbh",
+ "manufacturer": "Reslo",
+ "maker": "reslo",
+ "model": "RB Series (RB / RBL / RBM / RBH)",
+ "name": "Reslo RB Series (RB / RBL / RBM / RBH)",
+ "description": "The iconic Reslo RB ribbon microphone produced from the mid-1950s through the early 1970s. Famously used by The Beatles at the Cavern Club.",
+ "category": "Microphones",
+ "class": "Bidirectional Velocity Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 140,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Reslo 3-pin / XLR",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.like.audio/Reslo/RB-Series-(RB---RBL---RBM---RBH)"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Figure-8"
+   ],
+   "tags": [
+    "reslo",
+    "ribbon",
+    "figure-8",
+    "british",
+    "vintage"
+   ],
+   "form_factor": "Vintage Ribbon",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1955,
+   "impedance_ohm": 30,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

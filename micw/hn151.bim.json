@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "micw/hn151",
+ "manufacturer": "MicW",
+ "maker": "micw",
+ "model": "HN151",
+ "name": "MicW HN151",
+ "description": "The MicW HN151 is a handheld version of the n151. Both are wide cardioid condenser microphones with high-sensitivity (40mV/Pa) transformerless amplifier circuits.\nThe capsule in both microphones is a 5-micron, nickel-diaphragm design. Although described as a “one inch” capsule, its published diameter (23.8mm) falls just short of the traditional 25mm cutoff.\nBoth microphones have +5dB presence boost centered at 8kHz.\nThe mic’s high sensitivity — among the highest we’ve seen for a handheld microphone — would make downstream input padding a necessity when used close to loud sources, so the HN151 has an onboard switchable pad (-10dB) as well as a switchable high-pass filter.\nAlthough the specifications describe the HPF as “-6dB/octave @ 75Hz,” the published graph shows it to be -3dB/octave @ 300Hz.\nThe HN151 was dropped from production in 2011. Permalink: MicW HN151 Specifications Pickup Patterns Pads & Filters CHART Wide Cardioid\n                                             (40 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF 6dB/Oct @ 75Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 23.8mm 200 Ohms (Low) Max SPL: 130 dB Self-noise: 18.0 dB(A) Weight Length Max Diameter Interface(s) 260g (9.17oz) 157mm (6.18'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Wide Cardioid Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.26,
+  "depth_mm": 157
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01277/Mic-W/HN151.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Mic-W/HN151"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "transformerless",
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-item-15",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-ITEM-15",
+ "name": "Clark Wire & Cable X-ITEM-15",
+ "description": "1RU rack I/O panel with a single RJ21 (50-pin Amphenol/Centronics) connector for multipair breakout/termination.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "RJ21",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "AMP50S",
+   "domain": "signal",
+   "count": 1,
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

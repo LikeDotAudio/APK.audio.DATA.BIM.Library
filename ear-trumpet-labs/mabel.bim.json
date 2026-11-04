@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ear-trumpet-labs/mabel",
+ "manufacturer": "Ear Trumpet Labs",
+ "maker": "ear-trumpet-labs",
+ "model": "Mabel",
+ "name": "Ear Trumpet Labs Mabel",
+ "description": "Mabel is a multipattern FET condenser microphone with a transformerless output circuit. A 3-position switch on the top of the capsule head allows selection of Cardioid, Omni, or Figure-8 polar patterns.\nThe mic uses two electret Cardioid capsules, mounted back to back. This is a somewhat unconventional approach to creating a multipattern transducer; most condenser mics use a single dual-diaphragm capsule.\nCapsules are selected and matched by hand. With a 26mm outside diameter, these capsules are slightly smaller than what we typically classify as “large diaphragm.” They are mounted in a Sorbothane harness, which provides insulation from mechanically transmitted noise.\nThe capsule head is held by a stainless steel yoke, which confers advantages for positioning the mic relative to a sound source. Permalink: Ear Trumpet Labs Mabel The mic was released in 2014. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (25 mV/Pa; n/a) Cardioid\n                                             (25 mV/Pa; n/a) Bidirectional\n                                             (25 mV/Pa; n/a) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 26mm 150 Ohms (Low) Weight Length Max Diameter Interface(s) n/a 216mm (8.50'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "depth_mm": 216
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01667/Ear-Trumpet-Labs/Mabel.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Ear-Trumpet-Labs/Mabel"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "multipattern",
+    "transformerless",
+    "dual-capsule",
+    "yoke-mount",
+    "tripolar"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "release_year": 2014,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

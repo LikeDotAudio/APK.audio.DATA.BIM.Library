@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "whirlwind/mk425",
+ "manufacturer": "Whirlwind",
+ "maker": "whirlwind",
+ "model": "MK425",
+ "name": "Whirlwind MK425",
+ "description": "25 ft Accusonic+2 microphone cable, XLR female to XLR male (MK4 series).",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "XLRF",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "XLRM",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

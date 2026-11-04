@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/videomic",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "VideoMic",
+ "name": "RØDE VideoMic",
+ "description": "The VideoMic is designed to operate from a 9 V battery (ANSI:1604A or IEC:6LR61). The battery is conveniently located within the support arm of the microphone. A fully removable access cover and a 1-way insertion mechanism ensure ease of loading. The battery will provide more than 100 hrs. of continuous use due to a low consumption of only 5.0 mA.\nThe microphone exhibits low noise and an unusually wide bandwidth for its size. It is ultra lightweight, yet rugged due to it’s ABS construction. The VideoMic is powered by a standard 9 V battery and offers a Low Battery LED status indicator and a switchable high pass filter to reduce unwanted low frequency rumble.\nThe VideoMic attaches to any Camcorder that has the standard camera-shoe fitting and utilizes a stereo mini jack for audio output. Permalink: RØDE VideoMic Specifications Pickup Patterns Pads & Filters CHART Shotgun\n                                             (15 mV/Pa; 40 - 20,000 Hz) Filter: 80 Hz HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a n/a Max SPL: 134 dB Weight Length Max Diameter Interface(s) 176g (6.21oz) 250mm (9.84'') 102mm (4.02'') Stereo 3.5mm mini jack male (1) Power Specifications Has battery compartment (9V)",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.176,
+  "depth_mm": 250,
+  "width_mm": 102
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "Stereo 3.5mm mini jack male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00361/Rode/VideoMic.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/VideoMic"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "condenser",
+    "hpf",
+    "shotgun",
+    "video-camera"
+   ],
+   "form_factor": "shotgun",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 134.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

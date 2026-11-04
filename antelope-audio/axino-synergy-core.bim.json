@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "antelope-audio/axino-synergy-core",
+ "manufacturer": "Antelope Audio",
+ "maker": "antelope-audio",
+ "model": "Axino Synergy Core",
+ "name": "Antelope Audio Axino Synergy Core",
+ "description": "All-in-one USB modeling microphone with built-in Synergy Core DSP processing.",
+ "category": "Microphones",
+ "class": "USB Modeling Microphone with Onboard DSP",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://antelopeaudio.com/Axino-Synergy-Core"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2021,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

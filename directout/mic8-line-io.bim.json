@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/mic8-line-io",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "MIC8.LINE.IO",
+ "name": "DirectOut MIC8.LINE.IO",
+ "description": "8-channel microphone/line analog input module for DirectOut PRODIGY series.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MIC/LINE IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "DB-25 F",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6",
+    "CH-7",
+    "CH-8"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page (PRODIGY.MC)",
+    "url": "https://www.directout.eu/en/products/prodigy-mc"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

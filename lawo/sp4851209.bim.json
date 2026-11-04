@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lawo/sp4851209",
+ "manufacturer": "Lawo",
+ "maker": "lawo",
+ "model": "SP4851209",
+ "name": "Lawo SP4851209",
+ "description": "Power supply unit for Lawo crystal surface, Nova29 router core, and A__line series devices.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

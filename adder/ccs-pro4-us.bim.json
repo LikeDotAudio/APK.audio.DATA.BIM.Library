@@ -1,0 +1,70 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/ccs-pro4-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "CCS-PRO4-US",
+ "name": "Adder CCS-PRO4-US",
+ "description": "Adder Command & Control Switch Pro (4-port). Seamless Free-Flow keyboard/mouse switching between up to four computers, with management Ethernet and RS-232 control.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS232",
+   "block": "Networking (Control, Management, Media)",
+   "side": "connection",
+   "connector": "DB-9 F",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 4,
+   "labels": [
+    "HOST-1",
+    "HOST-2",
+    "HOST-3",
+    "HOST-4"
+   ]
+  },
+  {
+   "group": "USB CONSOLE",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ]
+  },
+  {
+   "group": "12VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.adder.com/en/products/ccs-pro4"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

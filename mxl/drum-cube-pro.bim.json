@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/drum-cube-pro",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "Drum Cube Pro",
+ "name": "MXL Drum Cube Pro",
+ "description": "The Drum Cube Pro is a Cardioid condenser microphone intended for close-miked drum applications. It is identical to the MXL Cube, aside from the exterior finish and product name.\nBoth microphones are transformerless, large-diaphragm FET condenser with high sensitivity (20 mV/Pa) and reasonably low self-noise (14 dBA). Although initially released as a general-purpose mic, the Cube was subsequently found to excel on toms. The mic was then relaunched as the “Drum Cube.”\nThe pictured “Drum Cube Pro” branding appears to have been retired as of late 2013. Although some vendors still list the product, in our case the microphone that actually arrived was branded simply “MXL Cube.”\nThe capsule is  a 32mm K67-type, center-terminated, with a blank rear diaphragm (which is common for Cardioid-only mics). The diaphragm material is 6-micron Mylar.\nThe mic’s circuit is made with a combination of surface-mount and through-hole parts. The DC power circuit appears to be implemented primarily with through-hole components. The JFET and key capacitors on the audio board are surface-mount parts.\nCapsule polarization voltage is 61VDC in the sample we analysed. Circuit frequency response is linear from 10Hz–24kHz. 2nd harmonic distortion performance is very good, at 55–60dB below signal, 20–20kHz. 3rd harmonic is 50dB below signal above 200Hz, and 30–40dB below signal below 200Hz.\nDIY note: the Cube case is difficult to open. It requires an adjustable pin wrench with 2'' pins, or long needle-nose pliers.\nThe Cube ships with the MXL-V6-H ring mount, a cleaning cloth, and a vinyl storage pouch. Permalink: MXL Drum-Cube-Pro Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (20 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 100 Ohms (Low) Max SPL: 132 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 385g (13.58oz) 120mm (4.72'') 52mm (2.05'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48±4v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.385,
+  "depth_mm": 120,
+  "width_mm": 52
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01361/MXL/Drum-Cube-Pro.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/Drum-Cube-Pro"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "externally-biased",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "mogami"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 132.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

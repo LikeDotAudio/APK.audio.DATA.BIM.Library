@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-285-001-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.285.001.01",
+ "name": "Meyer Sound 09.285.001.01",
+ "description": "Two-channel 48 V DC external power supply for Meyer Sound loudspeakers. Provides two Phoenix 5-pin female speaker outputs and per-channel balanced audio input with loop output. Universal AC mains input.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "LOOP OUTPUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "LOOP-1",
+    "LOOP-2"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "48 V DC OUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "CH-1",
+    "CH-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crown/cm-311a",
+ "manufacturer": "Crown",
+ "maker": "crown",
+ "model": "CM-311A",
+ "name": "Crown Audio CM-311A",
+ "description": "Legendary noise-canceling headset microphone famously used by major touring vocalists.",
+ "category": "Microphones",
+ "class": "Differentially Cardioid Headset Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.3,
+  "depth_mm": 160,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://crownaudio.com/CM-311A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "condenser",
+    "cardioid"
+   ],
+   "form_factor": "Stand Mount",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1995,
+   "impedance_ohm": 200,
+   "max_spl_db": 135,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

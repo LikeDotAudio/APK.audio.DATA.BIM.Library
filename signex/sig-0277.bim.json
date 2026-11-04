@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "signex/sig-0277",
+ "manufacturer": "Signex",
+ "maker": "signex",
+ "model": "SIG-0277",
+ "name": "Signex SIG-0277",
+ "description": "32-point video patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Signex",
+   "type": "Video",
+   "portCount": 32,
+   "portPitchMm": 9.65,
+   "labelWindowHeightMm": 9.14,
+   "stripWidthMm": 430.0,
+   "datumMm": 65.42,
+   "retaining": "slide_in",
+   "index": 277
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audix-corporation/vx10",
+ "manufacturer": "Audix Corporation",
+ "maker": "audix-corporation",
+ "model": "VX10",
+ "name": "Audix VX10",
+ "description": "The VX10 is Audix’ premium stage vocal condenser microphone.\nThe mic uses a 21mm medium-diaphragm true condenser capsule, shockmounted internally to reduce handling noise. The grille is brass, with “multistage pop protection” built in.\nThe mic’s sensitivity is among the highest we’ve seen for stage vocal mics: 24 mV/Pa. Note that Audix also manufactures a lower-sensitivity version, the VX10-lo , with sensitivity of 4mV/Pa.\nThe VX10 is promoted for use on live instrument miking, including drum overheads, brass, and percussion, where its high SPL capability (138dB) would serve well.\nThe VX-10 ships with:\nThe Audix VX10 is also known as: VX-10, VX10-Lo. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (24 mV/Pa; 40 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 21mm 250 Ohms (Low) Max SPL: 138 dB Self-noise: 19.0 dB(A) Weight Length Max Diameter Interface(s) 318g (11.22oz) 180mm (7.09'') n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48 - 52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.318,
+  "depth_mm": 180
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01418/Audix/VX10.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audix/VX10"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "externally-biased",
+    "transformerless",
+    "end-address",
+    "condenser",
+    "handheld"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

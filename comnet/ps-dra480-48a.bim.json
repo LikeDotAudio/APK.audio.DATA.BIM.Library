@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comnet/ps-dra480-48a",
+ "manufacturer": "Comnet",
+ "maker": "comnet",
+ "model": "PS-DRA480-48A",
+ "name": "Comnet PS-DRA480-48A",
+ "description": "48VDC 480W (10A) DIN rail high temperature power supply",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 3-pin",
+   "domain": "power",
+   "count": 3,
+   "labels": [
+    "L",
+    "N",
+    "FG"
+   ]
+  },
+  {
+   "group": "DC OUTPUT 48V 10A",
+   "block": "Power",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "+V",
+    "-V"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

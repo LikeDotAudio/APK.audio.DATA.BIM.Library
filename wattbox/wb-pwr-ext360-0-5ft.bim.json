@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wattbox/wb-pwr-ext360-0-5ft",
+ "manufacturer": "WattBox",
+ "maker": "wattbox",
+ "model": "WB-PWR-EXT360-0.5FT",
+ "name": "WattBox WB-PWR-EXT360-0.5FT",
+ "description": "WattBox 360° rotating male power cord, 90° angle, 3-prong AC extension cord, 0.5 ft length, black.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15P",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-15S",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "televic/71-98-0081",
+ "manufacturer": "Televic",
+ "maker": "televic",
+ "model": "71.98.0081",
+ "name": "Televic 71.98.0081",
+ "description": "Wireless tabletop conference unit in the Confidea G4 family, with gooseneck microphone connector and dual headphone outputs for participant audio. Requires Confidea G4 access point and BP G4 battery pack.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "D-MIC",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "XLR-5 F",
+   "domain": "audio",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HEADPHONES",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "3.5 mm TRS",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "HP-1",
+    "HP-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

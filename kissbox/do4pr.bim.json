@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "kissbox/do4pr",
+ "manufacturer": "Kissbox",
+ "maker": "kissbox",
+ "model": "DO4PR",
+ "name": "Kissbox DO4PR",
+ "description": "4 x power-relay AC/DC output card rated 5A at 130V AC for control and automation systems.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RELAY OUTPUTS",
+   "block": "Gpio",
+   "side": "output",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "RLY-1",
+    "RLY-2",
+    "RLY-3",
+    "RLY-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

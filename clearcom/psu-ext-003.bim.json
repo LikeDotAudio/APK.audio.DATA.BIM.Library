@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clearcom/psu-ext-003",
+ "manufacturer": "ClearCom",
+ "maker": "clearcom",
+ "model": "PSU-EXT-003",
+ "name": "ClearCom PSU-EXT-003",
+ "description": "Encore PSU: In-Line for PK-7, AB-120, EB7-4W, U-BOX-RJ45 and V-BOX-RJ45",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

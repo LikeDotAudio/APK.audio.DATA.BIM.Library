@@ -1,0 +1,35 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "wheatstone/11807",
+ "manufacturer": "Wheatstone",
+ "maker": "wheatstone",
+ "model": "11807",
+ "name": "Wheatstone 11807",
+ "description": "8-button programmable OLED Smart Switch module for the Wheatstone LXE broadcast audio console surface.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OLED SMART BUTTONS",
+   "block": "Front Panel",
+   "side": "input",
+   "domain": "signal",
+   "count": 8,
+   "labels": [
+    "BTN-1",
+    "BTN-2",
+    "BTN-3",
+    "BTN-4",
+    "BTN-5",
+    "BTN-6",
+    "BTN-7",
+    "BTN-8"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

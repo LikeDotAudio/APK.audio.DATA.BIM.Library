@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "microtech-gefell/umt-800",
+ "manufacturer": "Microtech Gefell",
+ "maker": "microtech-gefell",
+ "model": "UMT 800",
+ "name": "Microtech Gefell UMT 800",
+ "description": "The UMT800 is a multipattern FET condenser built around Gefell’s PVC-membrane M7 capsule. The mic has two diaphragms and a single, shared backplate. A switch on the microphone body allows selection of five different pickup patterns: cardioid, wide cardioid, omnidirectional, figure-8, hypercardioid.\nTwo recessed DIP switches on the mic body can selectively (and separately) enable a preattenuation pad (-10dB) and a high-pass filter (-10dB @ 90 Hz).\nThe UMT 800 ships with a mic clip (p/n EA 92) in a padded wooden storage case. Two finishes are available:\nThe Microtech Gefell UMT 800 is also known as: UMT800. Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Hypercardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Frequency Response - Wide Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (8 mV/Pa; 40 - 18,000 Hz) Cardioid\n                                             (13 mV/Pa; 40 - 18,000 Hz) Hypercardioid\n                                             (8 mV/Pa; 40 - 18,000 Hz) Bidirectional\n                                             (8 mV/Pa; 40 - 18,000 Hz) Wide Cardioid\n                                             (8 mV/Pa; 40 - 18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -10dB @ 90 Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 25mm 150 Ohms (Low) Max SPL: 149 dB Weight Length Max Diameter Interface(s) 540g (19.05oz) 195mm (7.68'') 70mm (2.76'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.54,
+  "depth_mm": 195,
+  "width_mm": 70
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00620/Microtech-Gefell/UMT-800.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Microtech-Gefell/UMT-800"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid",
+    "Bidirectional",
+    "Wide Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "multipattern",
+    "transformerless",
+    "pressure-gradient",
+    "condenser",
+    "hpf",
+    "m7",
+    "single-backplate",
+    "pvc"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 149.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

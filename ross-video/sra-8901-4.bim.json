@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/sra-8901-4",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "SRA-8901-4",
+ "name": "Ross Video SRA-8901-4",
+ "description": "12G/6G/3G/HD/SD/MADI SDI distribution amplifier; 1x4 reclocking DA.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

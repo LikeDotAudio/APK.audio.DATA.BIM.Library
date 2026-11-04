@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sandhill-audio/6011a",
+ "manufacturer": "Sandhill Audio",
+ "maker": "sandhill-audio",
+ "model": "6011A",
+ "name": "Sandhill Audio 6011A",
+ "description": "The 6011A is an active ribbon microphone with a “nano-composite” ribbon that can withstand high SPL as well as air blasts.\nThe mic’s active circuitry runs at unity gain; it is not an amplifier per se, but rather an impedance converter. The gain comes from the ribbon and its 100:1 step-up transformer; a similar topology can be found in the active Royer and AEA ribbon microphones.\nOpen-circuit sensitivity is specified at 4.1mV/Pa; this is lower than other active ribbons we’ve seen, such as the R-122 (14.1mV/Pa) and AEA N22 (6.2mV/Pa).\nA switchable 6dB pad helps prevent overload of the circuitry, giving the 6011A a high max SPL of 160dB.\nThe ribbon measures 4.7mm x 60mm; this is the size of the ribbon in the RCA R44 and numerous “Big Ribbon” microphones from AEA. Unlike those microphones, the 6011A uses a variable corrugation pattern, in which the size of the corrugations changes across the length of the ribbon. This “VariGeo” design was found by the Sandhill team to perform better than standard corrugation patterns.\nNo blast filters, silk, mesh, or screens are used between the mic’s front grille and the ribbon element. Because the ribbon is essentially unbreakable, no such filters are needed, according to Sandhill.\nNo resonator element is used in front of the ribbon to boost high-frequency response.\nThe use of this “NCRT” (Nano Composite Ribbon Technology) ribbon gives the 6011A a kinship to the Crowley & Tripp ribbons, now sold by Shure as the KSM353 and KSM313, whose Roswellite ribbons are also made of a super-elastic, paramagnetic composite material with high tensile strength and shape memory.\nThe 6011A ships with a custom shockmount and a water- and airtight plastic storage case. Permalink: Sandhill Audio 6011A The mic was released in 2012. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (4.1 mV/Pa; 20 - 15,000 Hz) Pad: -6dB (Via Switch) Ribbon Construction Impedance SPL/Noise Length: 60mm Width: 4.7mm 105 Ohms (Low) Self-noise: 22.0 dB(A) Weight Length Max Diameter Interface(s) 450g (15.87oz) 172mm (6.77'') 50mm (1.97'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Bidirectional Active Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.45,
+  "depth_mm": 172,
+  "width_mm": 50
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01689/Sandhill/6011A.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sandhill/6011A"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "symmetrical"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2012,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

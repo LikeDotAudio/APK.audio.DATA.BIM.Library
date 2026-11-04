@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lg/tkple-m020",
+ "manufacturer": "LG",
+ "maker": "lg",
+ "model": "TKPLE-M020",
+ "name": "LG TKPLE-M020",
+ "description": "12G-SDI input module board (PCB-0006) providing BNC and SFP+ inputs for LG signage/display systems.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "12G SDI INPUT (BNC)",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SFP+ INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

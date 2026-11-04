@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-technica/at4050",
+ "manufacturer": "Audio-Technica",
+ "maker": "audio-technica",
+ "model": "AT4050",
+ "name": "Audio-Technica AT4050",
+ "description": "The AT4050 is a multipattern FET condenser microphone with a transformerless output circuit.\nThe condenser capsule is a center-terminated, externally-biased design. The membrane is made of 2-micron material and has an active diameter of 21.4mm.\nThe AT4050 capsule appears to be identical to the AT4047MP capsule, although in the AT4047MP the capsule is partially surrounded by a perforated metal frame.\nA switch on the microphone body provides access to three polar patterns: cardioid, omni, bidirectional.\nAdditional switches enable a pad (-10dB) and a high-pass filter (-12dB/octave @ 80Hz).\nThe large-diaphragm capsule is an externally-biased, dual-diaphragm design. The diaphragms are covered by a nickel-plated brass baffle said to provide stability and sensitivity. This baffle also acts as a passive equalizer, altering the frequency response of the microphone.\nThe mic ships with a shockmount, a “dust cover,” and a storage/carrying case.\nPermalink: Audio-Technica AT4050 Specifications Frequency Response - Omnidirectional Click Graph to Compare! Frequency Response - Cardioid Click Graph to Compare! Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Omnidirectional\n                                             (15.8 mV/Pa; 20-18,000 Hz) Cardioid\n                                             (15.8 mV/Pa; 20-18,000 Hz) Bidirectional\n                                             (15.8 mV/Pa; 20-18,000 Hz) Pad: -10dB (Via Switch) Filter: HPF: -12dB/octave @ 80Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 21.4mm Diaphragm gauge: 2 microns 100 Ohms (Low) Max SPL: 159 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) 510g (17.99oz) 188mm (7.40'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.51,
+  "depth_mm": 188,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00021/Audio-Technica/AT4050.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Audio-Technica/AT4050"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "externally-biased",
+    "multipattern",
+    "transformerless",
+    "center-terminated",
+    "condenser",
+    "hpf",
+    "surface-mount",
+    "tripolar",
+    "40-series"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 159.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

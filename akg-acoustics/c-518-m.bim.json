@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "akg-acoustics/c-518-m",
+ "manufacturer": "AKG Acoustics",
+ "maker": "akg-acoustics",
+ "model": "C 518 M",
+ "name": "AKG Acoustics C 518 M",
+ "description": "The C 518 is a miniature electret condenser designed for clip-mounting on drums, percussion, and brass. Two versions are available:\nAs is often the case with miniature electrets, the self-noise on this mic is relatively high at 31dBA. Whether this is audible depends on the volume of the source instrument.\nThe mic assembly (for both models) includes a rim clamp and short gooseneck, which facilitate positioning on a drum rim. The AKG Acoustics C 518 M is also known as: C 518 ML. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (5 mV/Pa; 60 - 20,000 Hz) Filter: HPF: -4dB/octave @ 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 130 dB Self-noise: 31.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 9–52v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01452/AKG-Acoustics/C-518-M.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/AKG-Acoustics/C-518-M"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "electret",
+    "condenser",
+    "gooseneck",
+    "rim-mount",
+    "wireless-capsule"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 130.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

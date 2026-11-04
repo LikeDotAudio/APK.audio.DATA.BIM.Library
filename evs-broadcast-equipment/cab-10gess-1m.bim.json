@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evs-broadcast-equipment/cab-10gess-1m",
+ "manufacturer": "EVS Broadcast Equipment",
+ "maker": "evs-broadcast-equipment",
+ "model": "CAB-10GESS-1M",
+ "name": "EVS Broadcast Equipment CAB-10GESS-1M",
+ "description": "10Gb Ethernet SFP+ direct attach twinax copper cable (10GBASE-CR), 1 meter length. Passive DAC for 10G links between SFP+ ports.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SFP+ END-A",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "DAC",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "SFP+ END-B",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "DAC",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

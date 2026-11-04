@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-rp-mpa8-i-2t-c",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-RP-MPA8-I-2T-C",
+ "name": "Clark Wire & Cable X-RP-MPA8-I-2T-C",
+ "description": "RP-MPA8-I rack panel loaded with 2 Triax inserts, engraved.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "TRIAX",
+   "block": "Front Panel",
+   "side": "output",
+   "connector": "TRXS",
+   "domain": "signal",
+   "count": 2,
+   "labels": [
+    "TRIAX-1",
+    "TRIAX-2"
+   ],
+   "face": "front"
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

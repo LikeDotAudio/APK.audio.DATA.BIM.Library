@@ -1,0 +1,104 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1912-01a",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1912-01A",
+ "name": "Extron 60-1912-01A",
+ "description": "IP Link Pro xi control processor with LinkLicense for User Interfaces upgrade. Provides LAN, serial, IR/serial, relays, and Flex I/O for AV system control.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/422/485",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "group": "IR/S",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "FLEX I/O",
+   "block": "Gpio",
+   "side": "connection",
+   "connector": "Phoenix 3-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "group": "RELAY",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  {
+   "group": "12V DC 1.0A MAX",
+   "block": "Power",
+   "side": "input",
+   "connector": "Phoenix 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/ipcppro350xi"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

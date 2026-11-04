@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/cr-89",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "CR-89",
+ "name": "MXL CR-89",
+ "description": "The CR-89 is a fixed Cardioid condenser microphone. It appears to be a newer revision to the company’s V89, and shares that microphone’s 64mm diameter body, capsule, and a similar, possibly identical transformerless circuit.\nBoth of these microphones are described as employing a “tuned grill cavity [to reduce] standing waves and harmonic distortion.”\nThe capsule in both microphones is a 32mm O.D. dual-backplate model, center-terminated, with 6-micron Mylar diaphragms. The rear diaphragm is not metallized; this is common for Cardioid microphones.\nThe circuit in both microphones is implemented with surface mount components, multiple integrated circuits, and two large Nichicon Muse electrolytic capacitors.\nThe CR-89 ships with a metal-frame elastic shockmount, a microfiber cleaning cloth, and an aluminum flight case. Permalink: MXL CR-89 The mic was released in 2013. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (31.6 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Capsule diameter: 32mm Diaphragm gauge: 6 microns 150 Ohms (Low) Max SPL: 138 dB Self-noise: 14.0 dB(A) Weight Length Max Diameter Interface(s) 839g (29.59oz) 185mm (7.28'') 64mm (2.52'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.839,
+  "depth_mm": 185,
+  "width_mm": 64
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01570/MXL/CR-89.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/CR-89"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "k67",
+    "transformerless",
+    "center-terminated",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2013,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

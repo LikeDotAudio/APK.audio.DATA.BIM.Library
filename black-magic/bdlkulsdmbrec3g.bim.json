@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bdlkulsdmbrec3g",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BDLKULSDMBREC3G",
+ "name": "Black Magic BDLKULSDMBREC3G",
+ "description": "Thunderbolt 3 playback interface with 3G-SDI and HDMI outputs for professional video monitoring.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Thunderbolt 3",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

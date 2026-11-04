@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/convbdc-sdi-hdmi12g-p",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "CONVBDC/SDI/HDMI12G/P",
+ "name": "Black Magic CONVBDC/SDI/HDMI12G/P",
+ "description": "Compact bidirectional 12G SDI/HDMI converter that performs simultaneous SDI-to-HDMI and HDMI-to-SDI conversion up to 2160p60. Includes 5V PSU and USB-C for power/configuration.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Power",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

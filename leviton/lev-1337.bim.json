@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "leviton/lev-1337",
+ "manufacturer": "Leviton",
+ "maker": "leviton",
+ "model": "LEV-1337",
+ "name": "Leviton LEV-1337",
+ "description": "24-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Leviton",
+   "type": "Video",
+   "portCount": 24,
+   "portPitchMm": 13.21,
+   "labelWindowHeightMm": 10.41,
+   "stripWidthMm": 430.0,
+   "datumMm": 63.08,
+   "retaining": "slide_in",
+   "index": 1337
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "brightsign/gpio-tb-6",
+ "manufacturer": "BrightSign",
+ "maker": "brightsign",
+ "model": "GPIO-TB-6",
+ "name": "BrightSign GPIO-TB-6",
+ "description": "Six-pin Phoenix terminal block plug accessory for BrightSign Series Three HD, XD, and XT player GPIO interface.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GPIO TB-6",
+   "block": "Gpio",
+   "side": "input",
+   "connector": "Phoenix 6-pin",
+   "domain": "control",
+   "count": 6,
+   "labels": [
+    "PIN-1",
+    "PIN-2",
+    "PIN-3",
+    "PIN-4",
+    "PIN-5",
+    "PIN-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

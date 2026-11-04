@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neumann/kmr-81-i",
+ "manufacturer": "Neumann",
+ "maker": "neumann",
+ "model": "KMR 81 i",
+ "name": "Neumann KMR 81 i",
+ "description": "The KMR 81 i is a short shotgun microphone. It was the second shotgun mic developed by Neumann, following the (longer) KMR 82, and was initially released in 1983.\nIts polar pattern is Supercardioid below 1kHz, and becomes increasingly directional at higher frequencies.\nThe published frequency graph shows a flat response from 100Hz to 2kHz, with a broad presence peak (+3dB at 7500Hz). The response below 100Hz rolls off rapidly; with the HPF switch engaged, the rolloff begins around 300Hz, and falls away somewhat more steeply.\nThe mic has a -10dB pad, also switchable on the body. With the pad engaged, the max SPL is 138dB at 0.5% THD.\nThe Neumann KMR 81 i is also known as: KMR-81. The mic was released in 1983. Specifications Pickup Patterns Pads & Filters CHART Shotgun\n                                             (18 mV/Pa; 20 - 20,000 Hz) Pad: -10dB (Via Switch) Filter: HPF (Via Switch) Capsule Dimensions Impedance SPL/Noise Diameter n/a 150 Ohms (Low) Max SPL: 138 dB Self-noise: 12.0 dB(A) Weight Length Max Diameter Interface(s) 145g (5.11oz) 226mm (8.90'') 21mm (0.83'') 3-pin XLR male (1) Power Specifications Requires phantom power",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.145,
+  "depth_mm": 226,
+  "width_mm": 21
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01410/Neumann/KMR-81-i.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Neumann/KMR-81-i"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "end-address",
+    "condenser",
+    "shotgun",
+    "interference-tube"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 1983,
+   "max_spl_db": 138.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

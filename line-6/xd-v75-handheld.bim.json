@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "line-6/xd-v75-handheld",
+ "manufacturer": "Line 6",
+ "maker": "line-6",
+ "model": "XD-V75 Handheld",
+ "name": "Line 6 XD-V75 Handheld",
+ "description": "Flagship 2.4GHz digital wireless handheld microphone with 10 built-in microphone capsule modeling algorithms.",
+ "category": "Microphones",
+ "class": "2.4GHz Digital Wireless Handheld Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.35,
+  "depth_mm": 150,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "2.4GHz RF",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://line6.com/XD-V75-Handheld"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "handheld_transmitter",
+    "transmitter",
+    "handheld-transmitter",
+    "wireless-capsule"
+   ],
+   "form_factor": "handheld_transmitter",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 0,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/mxwncs8",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "MXWNCS8",
+ "name": "Shure MXWNCS8",
+ "description": "8-channel networked charging station for Shure Microflex Wireless (MXW) transmitters and batteries. Provides Ethernet connectivity for inventory and status monitoring and charges up to eight transmitters simultaneously.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking (Control, Management, Media)",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

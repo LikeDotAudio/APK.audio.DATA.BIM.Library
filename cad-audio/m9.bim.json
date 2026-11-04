@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cad-audio/m9",
+ "manufacturer": "CAD Audio",
+ "maker": "cad-audio",
+ "model": "M9",
+ "name": "CAD Audio M9",
+ "description": "The M9 is a cardioid tube microphone. It was essentially the tube version of the company’s popular M177 FET condenser , with a tube amplifier stage and an Equitek-style opamp output circuit.\nThe tube was a 12AX7, sourced from Sovtek in Russia. Tubes are screened by CAD for noise, and burned in to eliminate early failures. The tube is socketed on the circuit board, facilitating replacement by the owner.\nThe capsule is reportedly a Chinese-supplied K67 copy, as is found in the M177 and M179.\nWe have heard of a “gold” version of the M9, which was supplied with an Optema 110 capsule. We believe the Optema 110 was also a K67 derivative. The Optema capsules were built by CAD in the Conneaut, OH facility, prior to 2003.\nPermalink: CAD Audio M9 The mic was released in 2002. Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (14 mV/Pa; 20 - 20,000 Hz) Pad: -16dB pad (Via Switch) Filter: HPF, -6dB@100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 28mm n/a Max SPL: 155 dB Weight Length Max Diameter Interface(s) 500g (17.64oz) 175mm (6.89'') 55mm (2.17'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.5,
+  "depth_mm": 175,
+  "width_mm": 55
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00474/CAD/M9.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/CAD/M9"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "externally-biased",
+    "k67",
+    "transformerless",
+    "12ax7",
+    "condenser",
+    "hpf"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 155.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "netgear/acc763-10000s",
+ "manufacturer": "Netgear",
+ "maker": "netgear",
+ "model": "ACC763-10000S",
+ "name": "Netgear ACC763-10000S",
+ "description": "100G QSFP28 to 100G QSFP28 3-meter passive direct attach copper (DAC) cable.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "QSFP28 END A",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "DAC",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "QSFP28 END B",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "DAC",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

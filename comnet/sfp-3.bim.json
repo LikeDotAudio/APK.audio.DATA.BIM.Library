@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comnet/sfp-3",
+ "manufacturer": "Comnet",
+ "maker": "comnet",
+ "model": "SFP-3",
+ "name": "Comnet SFP-3",
+ "description": "Small Form-Factor Pluggable optical fiber transceiver module, single-mode, LC duplex interface for use in compatible ComNet switches/media converters.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LC",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

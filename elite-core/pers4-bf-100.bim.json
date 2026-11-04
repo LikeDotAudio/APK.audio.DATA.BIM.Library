@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "elite-core/pers4-bf-100",
+ "manufacturer": "Elite Core",
+ "maker": "elite-core",
+ "model": "PERS4-BF-100",
+ "name": "Elite Core PERS4-BF-100",
+ "description": "Box-to-Fan Snake, 4-channel, 100 ft analog audio snake. Stage box end with 4 XLR female sockets to 4 XLR male fan-tail plugs.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "STAGE BOX XLR (F)",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4"
+   ]
+  },
+  {
+   "group": "FAN TAIL XLR (M)",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "laguna-designs/pd-1524",
+ "manufacturer": "Laguna Designs",
+ "maker": "laguna-designs",
+ "model": "PD-1524",
+ "name": "Laguna Designs PD-1524",
+ "description": "Rack power strip with 15A rating, 24 outlets, and 12 ft power cord.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "NEMA 5-15 OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 24,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12",
+    "OUT-13",
+    "OUT-14",
+    "OUT-15",
+    "OUT-16",
+    "OUT-17",
+    "OUT-18",
+    "OUT-19",
+    "OUT-20",
+    "OUT-21",
+    "OUT-22",
+    "OUT-23",
+    "OUT-24"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "amazon-basics/ae3101",
+ "manufacturer": "Amazon Basics",
+ "maker": "amazon-basics",
+ "model": "AE3101",
+ "name": "Amazon Basics AE3101",
+ "description": "USB 3.0 to 10/100/1000 Gigabit Ethernet Internet Adapter, 10-Pack. Single-port USB-A to RJ45 Gigabit Ethernet adapter.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB 3.0",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB 3 A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "RJ45 10/100/1000",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.amazon.com/AmazonBasics-USB-Gigabit-Ethernet-Adapter/dp/B00M7P3I60"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

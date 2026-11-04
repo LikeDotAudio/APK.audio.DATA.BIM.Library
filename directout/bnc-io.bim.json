@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "directout/bnc-io",
+ "manufacturer": "DirectOut",
+ "maker": "directout",
+ "model": "BNC.IO",
+ "name": "DirectOut BNC.IO",
+ "description": "1-port coaxial MADI I/O module with 75Ω BNC connectors for DirectOut modular systems.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MADI IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

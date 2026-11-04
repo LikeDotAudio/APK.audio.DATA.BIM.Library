@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "forecast-consoles/fc-ps0815-24in",
+ "manufacturer": "Forecast Consoles",
+ "maker": "forecast-consoles",
+ "model": "FC-PS0815-24IN",
+ "name": "Forecast Consoles FC-PS0815-24IN",
+ "description": "Standard PDU 24\" Long with 8 NEMA 5-15R 120V Outlets and a 15' NEMA 5- 15P Input Cord",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NEMA 5-15R 120V OUTLETS",
+   "block": "Ac Outlets",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 8,
+   "labels": [
+    "OUTLET-1",
+    "OUTLET-2",
+    "OUTLET-3",
+    "OUTLET-4",
+    "OUTLET-5",
+    "OUTLET-6",
+    "OUTLET-7",
+    "OUTLET-8"
+   ]
+  },
+  {
+   "group": "INPUT CORD NEMA 5-15P 15FT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

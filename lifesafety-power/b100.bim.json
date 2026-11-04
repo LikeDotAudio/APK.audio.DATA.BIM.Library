@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lifesafety-power/b100",
+ "manufacturer": "LifeSafety Power",
+ "maker": "lifesafety-power",
+ "model": "B100",
+ "name": "LifeSafety Power B100",
+ "description": "Secondary voltage power supply module providing adjustable 5–18 VDC output at up to 4 A for access control and life safety systems.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "IN +",
+    "IN -"
+   ]
+  },
+  {
+   "group": "OUTPUT 5–18V @ 4A",
+   "block": "Power",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "OUT +",
+    "OUT -"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

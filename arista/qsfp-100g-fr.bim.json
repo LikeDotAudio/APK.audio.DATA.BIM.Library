@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/qsfp-100g-fr",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "QSFP-100G-FR",
+ "name": "Arista QSFP-100G-FR",
+ "description": "100GBASE-FR single-lambda QSFP28 transceiver operating over duplex single-mode fiber (LC) up to 2 km. IEEE 802.3cu FR (1310 nm PAM4) compliant.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "100GBASE-FR OPTICAL",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  },
+  {
+   "group": "QSFP28 EDGE CONNECTOR",
+   "block": "Card",
+   "card": "QSFP28 Electrical Interface",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

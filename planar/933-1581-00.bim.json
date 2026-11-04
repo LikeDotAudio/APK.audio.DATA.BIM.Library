@@ -1,0 +1,39 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "planar/933-1581-00",
+ "manufacturer": "Planar",
+ "maker": "planar",
+ "model": "933-1581-00",
+ "name": "Planar 933-1581-00",
+ "description": "T10-SL-C5G-US, Fiber to CAT transceiver. 1x10Gb Single Mode Fiber to 4x5Gb CAT out. Slim, fits behind video wall. For CL processor.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10G FIBER IN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CAT OUT",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 4,
+   "labels": [
+    "CAT-1",
+    "CAT-2",
+    "CAT-3",
+    "CAT-4"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "winsted/30701",
+ "manufacturer": "Winsted",
+ "maker": "winsted",
+ "model": "30701",
+ "name": "Winsted 30701",
+ "description": "Six-outlet power strip for console/workstation use with integrated 15-foot input cord and NEMA 5-15 plug.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT CORD",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 6,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

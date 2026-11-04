@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hollyland/lark-max-transmitter",
+ "manufacturer": "Hollyland",
+ "maker": "hollyland",
+ "model": "Lark Max Transmitter",
+ "name": "Hollyland Lark Max Transmitter",
+ "description": "All-in-one wireless lavalier microphone transmitter with MaxTimbre audio technology and 8GB internal recording.",
+ "category": "Microphones",
+ "class": "Wireless Clip-on Microphone Transmitter",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.033,
+  "depth_mm": 150,
+  "width_mm": 45
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "2.4GHz / 3.5mm TRS",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://hollyland.com/Lark-Max-Transmitter"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "wireless",
+    "rf",
+    "bodypack_transmitter",
+    "transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2023,
+   "impedance_ohm": 0,
+   "max_spl_db": 135,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

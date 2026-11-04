@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "advanced-audio-microphones/cm-47-fet",
+ "manufacturer": "Advanced Audio Microphones",
+ "maker": "advanced-audio-microphones",
+ "model": "CM-47 fet",
+ "name": "Advanced Audio Microphones CM-47 fet",
+ "description": "The CM-47 fet is a dual-pattern FET condenser named for the Neumann U47 FET.\nUnlike its namesake, the CM-47 fet uses a K67 capsule with high-frequency deemphasis circuitry. This makes the mic somewhat more like the U87 than the Fet 47.\nAdvanced Audio sells an enhanced version of the mic, called the CM-47/CE, that uses a K47-type capsule called the AK-47. It is a 32mm OD design, with a single brass backplate and the K47’s characteristic drilling pattern.\nThe Class-A FET amplifier circuit in both the CM-47 and CM-47/CE is coupled into a transformer balanced output.\nThe mic pattern is switchable, from Cardioid to Omnidirectional.\nTwo other switches on the mic body optionally engage a -10dB pad and a 100Hz low-frequency rolloff.\nThe mic ships with an elastic shockmount and an aluminum flightcase. The Advanced Audio Microphones CM-47 fet is also known as: CM-47 FET. Specifications Pickup Patterns Pads & Filters Omnidirectional\n                                             (25 - 20,000 Hz) Cardioid\n                                             (25 - 20,000 Hz) Pad: -10 dB (Via Switch) Filter: LF Rolloff 100Hz (Via Switch) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 32mm Diaphragm gauge: 6 microns 200 Ohms (Low) Max SPL: 135 dB Self-noise: 17.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Multi-Pattern Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01467/Advanced-Audio-Microphones/CM47-FET.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Advanced-Audio-Microphones/CM47-FET"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "dual-diaphragm",
+    "transformer-coupled",
+    "condenser",
+    "k47"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": true,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "mxl/604",
+ "manufacturer": "MXL",
+ "maker": "mxl",
+ "model": "604",
+ "name": "MXL 604",
+ "description": "The MXL 604 is a detachable-capsule FET condenser in a classic “pencil mic” form factor. It is similar to the MXL 603S, but adds a high-pass filter and -10dB pad to the 603S design. Note that the HPF and pad are on the same switch; either the HPF, or the pad can be engaged, but not both simultaneously. Like the 603/603S, the 604 has a transformerless output circuit that is said to “[provide] a solid bottom and an extremely open top end sound.” The mic’s capsule, generally referred to as the “603” capsule (because it originally appeared on the MXL 603), has a 17mm diameter diaphragm stacked onto a 20mm backplate, mounted within a 22mm (OD) housing. It was designed as a copy of the Neumann KM-84 capsule, although in place of Neumann’s “ crossed-slits ” backplate design, the MXL version uses annular (circular) slits to achieve similar effect. The 604’s cardioid and omni capsules are interchangeable with the 603S. The MXL 604 is supplied with mic clip, a windscreen, and a wood storage box. Note that the mic’s specs have changed over the years. The manual included with 2010 models shows the self-noise at 18dBA (not 17dBA as previously published), impedance at 200Ω (up from 150Ω), sensitivity at 10mV/Pa (down from 15mV/Pa), and max SPL at 134dB (down from 137dB). Whether these changes reflect improvements in measurement systems, or component changes within the microphone is unknown. Permalink: MXL 604 The mic was released in 2002. Specifications Compatible Capsules MXL 603/604 Cardioid 17mm Cardioid capsule Sensitivity: 15 mV/Pa CHART Freq.",
+ "category": "Microphones",
+ "class": "Detachable-Capsule Pencil Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.13,
+  "depth_mm": 135,
+  "width_mm": 22
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00405/MXL/604.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/MXL/604"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Omnidirectional",
+    "Cardioid",
+    "Hypercardioid"
+   ],
+   "tags": [
+    "pencil-mic",
+    "transformerless",
+    "detachable-capsule",
+    "end-address",
+    "condenser",
+    "hpf",
+    "hybrid-mic",
+    "603s"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2002,
+   "max_spl_db": 134.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

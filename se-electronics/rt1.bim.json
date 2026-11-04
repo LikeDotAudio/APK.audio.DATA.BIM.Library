@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/rt1",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "RT1",
+ "name": "SE Electronics RT1",
+ "description": "Billed as the world’s first tube ribbon microphone, the RT1 combines  the R1 ribbon mic with a tube preamplifier circuit based on the ECC83A (a low-noise version of the dual-triode 12AX7 tube). sE uses the same tube in its ICIS microphone .\nThe ribbon motor in the RT1 is the same as in the passive R1 ribbon; a 1.8-micron aluminum ribbon measuring 45mm in length is suspended between a pair of Neodymium magnets. This geometry qualifies the microphone as a “long ribbon” style.\nThe RT1 ships in a flight case with a power supply and power cable, a spider-type shockmount, and a warranty that includes 3 ribbon replacements.\nAs with the R1 ribbon, the RT1 provides two different sounds from the front and back of the mic.\nThis characteristic makes the RT1 somewhat  less appropriate for use when equal frequency response is desired from both lobes of the bidirectional pickup pattern (such as mid-side or Blumlein).\nWe have noted that the published frequency-response chart on the sE Electronics website (also reproduced here) is identical for the R1 passive ribbon and RT1 active ribbon. This is almost certainly an error, as the amplifier circuit in the RT1 would have some effect on the microphone’s response.\nThe RT1 was discontinued in 2010. The SE Electronics RT1 is also known as: RT-1. The mic was released in 2006. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (8 mV/Pa; 20 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise 1.8-micron aluminum ribbon 300 Ohms (Low) Max SPL: 130 dB Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Bidirectional Tube Ribbon Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00671/SE-Electronics/RT1.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/RT1"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "active-ribbon",
+    "tube",
+    "12ax7",
+    "neodymium",
+    "ecc83a"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2006,
+   "max_spl_db": 130.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

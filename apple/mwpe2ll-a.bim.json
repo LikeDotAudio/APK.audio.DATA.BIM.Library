@@ -1,0 +1,69 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "apple/mwpe2ll-a",
+ "manufacturer": "Apple",
+ "maker": "apple",
+ "model": "MWPE2LL/A",
+ "name": "Apple MWPE2LL/A",
+ "description": "32-inch Retina 6K display with Extreme Dynamic Range (XDR), standard textured glass, superwide viewing angle, and high color accuracy.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 718,
+  "height_mm": 412,
+  "depth_mm": 27,
+  "weight_kg": 7.48
+ },
+ "ports": [
+  {
+   "group": "Thunderbolt 3 (USB‑C)",
+   "block": "Video",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB‑C",
+   "block": "Video",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 3,
+   "labels": [
+    "USB-C-1",
+    "USB-C-2",
+    "USB-C-3"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://support.apple.com/guide/pro-display-xdr/welcome/mac"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.apple.com/pro-display-xdr/specs/"
+   },
+   {
+    "type": "Ports Guide",
+    "url": "https://support.apple.com/guide/pro-display-xdr/ports-apd9f80f3df7/mac"
+   }
+  ],
+  "product_page": "https://www.apple.com/pro-display-xdr/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

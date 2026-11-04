@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "global-industrial/wb812420",
+ "manufacturer": "Global Industrial",
+ "maker": "global-industrial",
+ "model": "WB812420",
+ "name": "Global Industrial WB812420",
+ "description": "Surge Protected Power Strip with 12 outlets, 15A circuit breaker, 1500 Joules surge protection, and 15-foot power cord.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "power": {
+  "voltage_v": 125,
+  "current_a": 15
+ },
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "12 OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 12,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9",
+    "OUT-10",
+    "OUT-11",
+    "OUT-12"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.globalindustrial.com/p/surge-protected-power-strip-12-outlets-15a-1500-joules-15-cord"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

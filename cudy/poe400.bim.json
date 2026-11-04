@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cudy/poe400",
+ "manufacturer": "Cudy",
+ "maker": "cudy",
+ "model": "POE400",
+ "name": "Cudy POE400",
+ "description": "90W Gigabit PoE++ injector adapter supporting IEEE 802.3bt (PoE++ Type 4), backward compatible with 802.3af/at; 10/100/1000 Mbps data pass-through.",
+ "category": "Accessories",
+ "class": "Accessory",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PoE",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

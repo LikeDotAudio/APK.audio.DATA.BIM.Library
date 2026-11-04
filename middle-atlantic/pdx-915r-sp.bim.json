@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "middle-atlantic/pdx-915r-sp",
+ "manufacturer": "Middle Atlantic",
+ "maker": "middle-atlantic",
+ "model": "PDX-915R-SP",
+ "name": "Middle Atlantic PDX-915R-SP",
+ "description": "15A rackmount power distribution unit with nine rear outlets, Series Surge protection, with control.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "NEMA 5-15P",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 9,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4",
+    "OUT-5",
+    "OUT-6",
+    "OUT-7",
+    "OUT-8",
+    "OUT-9"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

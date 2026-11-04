@@ -1,0 +1,58 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shuaiyin/syr50",
+ "manufacturer": "ShuaiYin",
+ "maker": "shuaiyin",
+ "model": "SYR50",
+ "name": "ShuaiYin SYR50",
+ "description": "ShuaiYin’s SYR50 is most likely the original model of the rectangular form-factor dual-ribbon mics available from numerous rebadgers. The ShuaiYin SYR50 is also known as: SYR-50. Specifications Pickup Patterns Pads & Filters CHART Bidirectional\n                                             (2.2 mV/Pa; 30 - 15,000 Hz) Ribbon Construction Impedance SPL/Noise dual aluminum ribbons 600 Ohms (Low) Max SPL: 140 dB Weight Length Max Diameter Interface(s) 496g (17.50oz) 175mm (6.89'') 37mm (1.46'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.496,
+  "depth_mm": 175,
+  "width_mm": 37
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00629/ShuaiYin/SYR50.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/ShuaiYin/SYR50"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "transformer-coupled",
+    "dual-ribbon"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 140.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

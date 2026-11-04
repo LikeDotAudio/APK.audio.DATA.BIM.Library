@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "canford/can-1311",
+ "manufacturer": "Canford",
+ "maker": "canford",
+ "model": "CAN-1311",
+ "name": "Canford CAN-1311",
+ "description": "96-point bantam patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Bantam field",
+   "side": "connection",
+   "connector": "Bantam",
+   "domain": "audio",
+   "count": 96
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Canford",
+   "type": "Bantam",
+   "portCount": 96,
+   "portPitchMm": 13.97,
+   "labelWindowHeightMm": 11.18,
+   "stripWidthMm": 430.0,
+   "datumMm": 6.99,
+   "retaining": "direct_adhesive",
+   "index": 1311
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

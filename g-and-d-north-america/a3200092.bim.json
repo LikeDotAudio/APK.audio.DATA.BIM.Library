@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "g-and-d-north-america/a3200092",
+ "manufacturer": "G&D North America",
+ "maker": "g-and-d-north-america",
+ "model": "A3200092",
+ "name": "G&D North America A3200092",
+ "description": "Keyboard/monitor rack console drawer for 19\" racks with 17\" widescreen LCD, compact 105-key US keyboard with integrated touchpad; USB HID interface to KVM/system.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DVI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "DVI-D",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

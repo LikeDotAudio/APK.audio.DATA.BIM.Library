@@ -1,0 +1,34 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "crestron/uc-audio-hub-dr1",
+ "manufacturer": "Crestron",
+ "maker": "crestron",
+ "model": "UC-AUDIO-HUB-DR1",
+ "name": "Crestron UC-AUDIO-HUB-DR1",
+ "description": "Flex Hub Wireless Transceiver, DECT Region 1",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

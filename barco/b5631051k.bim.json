@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "barco/b5631051k",
+ "manufacturer": "Barco",
+ "maker": "barco",
+ "model": "B5631051K",
+ "name": "Barco B5631051K",
+ "description": "External AC power supply for Barco ClickShare CX-50 Gen 2 base unit.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sennheiser/mkh-8060",
+ "manufacturer": "Sennheiser",
+ "maker": "sennheiser",
+ "model": "MKH 8060",
+ "name": "Sennheiser Electronics Corporation MKH 8060",
+ "description": "The MKH 8060 is part of Sennheiser’s modular 8000 series. It is a short shotgun microphone for indoor and outdoor film and TV applications.\nThe mic has a supercardioid pattern to about 4kHz, then much narrower lobar pattern above. The mic is very directional but has been designed to attenuate off-axis sounds without coloration.\nThe mic uses Sennheiser’s RF Condenser technology, which confers the following benefits: low self-noise, high sensitivity, immunity to interference, and weather resistance.\nThe mic uses a transformerless and fully floating balanced output.\nThe 8000 series is a modular system. The 8060 ships with the MZX 8000 analog XLR module, the MZQ 8060 hard mount, and MZW 8060 foam windscreen.\nTwo add-on modules are available for the 8000 series:\nThe Sennheiser Electronics Corporation MKH 8060 is also known as: mkh8060. The mic was released in 2011. Specifications Pickup Patterns Pads & Filters CHART Shotgun\n                                             (63 mV/Pa; 50 - 25,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 25 Ohms (Low) Max SPL: 129 dB Self-noise: 11.0 dB(A) Weight Length Max Diameter Interface(s) 80g (2.82oz) 178mm (7.01'') 19mm (0.75'') 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 48v",
+ "category": "Microphones",
+ "class": "Shotgun Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.08,
+  "depth_mm": 178,
+  "width_mm": 19
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01346/Sennheiser/MKH-8060.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Sennheiser/MKH-8060"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Shotgun"
+   ],
+   "tags": [
+    "transformerless",
+    "end-address",
+    "condenser",
+    "shotgun",
+    "rf-condenser",
+    "video-camera",
+    "eng",
+    "wireless-capsule"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2011,
+   "max_spl_db": 129.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones",
+  "symbols-stub"
+ ]
+}

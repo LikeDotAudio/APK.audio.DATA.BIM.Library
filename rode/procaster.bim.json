@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rode/procaster",
+ "manufacturer": "RØDE",
+ "maker": "rode",
+ "model": "Procaster",
+ "name": "RØDE Procaster",
+ "description": "The Procaster is a dynamic microphone designed for the broadcast market. It owes a design debt to Electro-Voice RE-20; both are end-address dynamics tailored for close-miked vocals.\nThe dynamic capsule is internally shockmounted to reduce mechanical rumble, and protected by a foam blast filter. The metal mesh endcap is removable, presumably so the foam filter can be cleaned.\nThe published frequency-response graph shows a sharp rolloff below 100Hz, but if this was measured at 1m (as is standard) it would not be a fair representation of the mic’s performance at normal working distances of 3–10 inches.\nThe Procaster ships with a metal ring mount and a storage pouch. Available separately are an elastic shockmount and a boom arm. Permalink: RØDE Procaster The mic was released in 2009. Specifications Pickup Patterns Pads & Filters CHART Cardioid\n                                             (1.6 mV/Pa; 75 - 18,000 Hz) Coil Diameter Impedance SPL/Noise n/a 320 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 695g (24.52oz) 214mm (8.43'') 53mm (2.09'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Cardioid Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.695,
+  "depth_mm": 214,
+  "width_mm": 53
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01226/Rode/Procaster.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Rode/Procaster"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "dynamic",
+    "end-address",
+    "broadcast"
+   ],
+   "form_factor": "end-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2009,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

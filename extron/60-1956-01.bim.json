@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1956-01",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1956-01",
+ "name": "Extron 60-1956-01",
+ "description": "Control system power expansion interface with four individually controllable AC outlets. Expansion-connected to Extron IPCP Pro control processors.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "EXP",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC OUTLETS",
+   "block": "Power",
+   "side": "output",
+   "connector": "NEMA 5-15R",
+   "domain": "power",
+   "count": 4,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ ],
+ "media": {
+  "product_page": "https://www.extron.com/product/iplexppdu4h"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

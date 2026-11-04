@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/rsm-2",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "RSM-2",
+ "name": "Nady RSM-2",
+ "description": "Modeled after the AEA R84 , the RSM-2 is a bidirectional ribbon microphone sold by Alctron (model HRM-1 ) and branded variously as the T.Bone RB500, PPA R-1, and more. (The actual manufacturer is probably ShuaiYin ; see their model SYR-10.)\nReviewers commonly note the sound as “smooth” and “warm,” and invariably mention the mic’s pronounced proximity effect — worked closer than 8'', the low-end boost can be heavy, which would be useful on some sources but not on others.\nAs with most Chinese ribbon designs, the RSM-2 reviews well, and can be easily improved with a few modifications, such as stripping out the multiple layers of blast protection, retensioning the ribbon if necessary, and replacing the stock transformer.\nThe ribbon motor is known as “long ribbon / short path;” it measures approximately 50mm x 5mm and employs an hourglass-shaped yoke that minimizes the distance sound must travel around the side of the ribbon. Find more detail and analysis of the three ribbon motor types used in Chinese microphones , a RecordingHacks exclusive from Michael Joly.\nThe mic ships in a soft padded box. The mic has an integrated yoke mount. Note that the XLR cable is hardwired to the microphone.\nThe Nady RSM-2 is also known as: RSM2. Specifications Frequency Response - Bidirectional Click Graph to Compare! Pickup Patterns Pads & Filters Bidirectional\n                                             (1.78 mV/Pa; 30 - 18,000 Hz) Ribbon Construction Impedance SPL/Noise 50x5mm, 2-micron aluminum ribbon 200 Ohms (Low) Max SPL: 165 dB Weight Length Max Diameter Interface(s) 1230g (43.39oz) 185mm (7.28'') 69mm (2.72'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.23,
+  "depth_mm": 185,
+  "width_mm": 69
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00508/Nady/RSM-2.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/RSM-2"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "alctron",
+    "transformer-coupled",
+    "neodymium",
+    "yoke-mount"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 165.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

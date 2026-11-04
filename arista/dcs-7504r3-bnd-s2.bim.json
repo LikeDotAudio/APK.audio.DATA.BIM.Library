@@ -1,0 +1,124 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7504r3-bnd-s2",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7504R3-BND-S2",
+ "name": "Arista DCS-7504R3-BND-S2",
+ "description": "Arista 7504R chassis bundle. Includes 7504N chassis, 4x 3kW AC power supplies, 6x FM-R3 fabric modules, and 2x Supervisor Module 2.",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MGMT",
+   "block": "Card",
+   "card": "Supervisor Module 2",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Card",
+   "card": "Supervisor Module 2",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Card",
+   "card": "Supervisor Module 2",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "MGMT",
+   "block": "Card",
+   "card": "Supervisor Module 2",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Card",
+   "card": "Supervisor Module 2",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Card",
+   "card": "Supervisor Module 2",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Card",
+   "card": "AC Power Supply 3kW",
+   "side": "input",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Card",
+   "card": "AC Power Supply 3kW",
+   "side": "input",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Card",
+   "card": "AC Power Supply 3kW",
+   "side": "input",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "AC INPUT",
+   "block": "Card",
+   "card": "AC Power Supply 3kW",
+   "side": "input",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/7500R3.pdf"
+   },
+   {
+    "type": "Product Page",
+    "url": "https://www.arista.com/en/products/7500-series"
+   },
+   {
+    "type": "Documentation Portal",
+    "url": "https://www.arista.com/en/support/product-documentation"
+   }
+  ],
+  "product_page": "https://www.arista.com/en/products/7500-series"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

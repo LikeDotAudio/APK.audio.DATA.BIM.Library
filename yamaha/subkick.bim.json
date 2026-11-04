@@ -1,0 +1,55 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "yamaha/subkick",
+ "manufacturer": "Yamaha",
+ "maker": "yamaha",
+ "model": "Subkick",
+ "name": "Yamaha Subkick",
+ "description": "The Subkick was the original commercial version of the old recording-engineer trick of hanging an NS-10 woofer (wired through a DI) in front of the kick drum to pick up more of the low frequencies of the drum — it is a 6.5'' speaker driver mounted inside a drum shell, with Yamaha’s ball-style tom mount and a tripod drum stand attached.\nIt has a reputation for poor transient response; most reviewers pair the Subkick with a more-traditional mic to pick up the beater attack, and blend in the Subkick’s signal as desired.\nThe mic puts out a hot signal; many users suggest padding the input at the board, or inline to prevent the mic pre from clipping.\nOne of the advantages of this mic is that it has a natural low-pass filter effect; it passes very little signal above about 300Hz, which means little snare and no cymbals will be present in the Subkick channel.\nThere is a Subkick thread on Gearslutz filled with testimonials from people praising the Subkick and/or praising their DIY versions built out of throwaway speakers and discarded snare stands.\nThe Yamaha Subkick is also known as: sub-kick, SKRM100, SKRM-100. Specifications Pickup Patterns Pads & Filters Bidirectional\n                                             (4.5 mV/Pa; 50 - 2000 Hz) Coil Diameter Impedance SPL/Noise n/a 9 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 4000g (141.10oz) 127mm (5.00'') 254mm (10.00'') 3-pin XLR male (1) Power Specifications",
+ "category": "Microphones",
+ "class": "Bidirectional Dynamic Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 4.0,
+  "depth_mm": 127,
+  "width_mm": 254
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00749/Yamaha/Subkick.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Yamaha/Subkick"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "dynamic",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "dynamic",
+    "large-diaphragm",
+    "kick-drum"
+   ],
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

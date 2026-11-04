@@ -1,0 +1,79 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1525-16",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1525-16",
+ "name": "Extron 60-1525-16",
+ "description": "1G Pro AV over IP Encoder with DTP3 for HDMI transport over twisted pair to a NAV 1G stream.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Mini USB-B",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN/PoE",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "DTP3 IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "L",
+    "R"
+   ]
+  },
+  {
+   "group": "12V DC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/nave111dtp3"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/nave111dtp3"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

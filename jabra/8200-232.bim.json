@@ -1,0 +1,49 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "jabra/8200-232",
+ "manufacturer": "Jabra",
+ "maker": "jabra",
+ "model": "8200-232",
+ "name": "Jabra 8200-232",
+ "description": "180° panoramic 4K UHD video conferencing bar with integrated triple-camera array, beamforming microphones, and stereo speakers (Black).",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "USB-A",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

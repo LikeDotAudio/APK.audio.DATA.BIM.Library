@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "eeg/hd1492",
+ "manufacturer": "EEG",
+ "maker": "eeg",
+ "model": "HD1492",
+ "name": "EEG HD1492",
+ "description": "HD/SDI closed caption encoder card for openGear frames, intended to embed CEA-608/708 captions into SDI video (HD/SD).",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

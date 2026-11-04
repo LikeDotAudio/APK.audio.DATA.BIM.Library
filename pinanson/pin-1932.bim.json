@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "pinanson/pin-1932",
+ "manufacturer": "Pinanson",
+ "maker": "pinanson",
+ "model": "PIN-1932",
+ "name": "Pinanson PIN-1932",
+ "description": "64-point video patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Video field",
+   "side": "connection",
+   "connector": "Video",
+   "domain": "video",
+   "count": 64
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Pinanson",
+   "type": "Video",
+   "portCount": 64,
+   "portPitchMm": 10.41,
+   "labelWindowHeightMm": 6.6,
+   "stripWidthMm": 430.0,
+   "datumMm": 5.21,
+   "retaining": "slide_in",
+   "index": 1932
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

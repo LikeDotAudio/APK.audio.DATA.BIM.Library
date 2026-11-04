@@ -1,0 +1,50 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "datapath/aetria-srv1",
+ "manufacturer": "Datapath",
+ "maker": "datapath",
+ "model": "AETRIA-SRV1",
+ "name": "Datapath AETRIA-SRV1",
+ "description": "Datapath Aetria Server appliance providing centralized management and control for Aetria-based video wall and AV-over-IP systems.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-1",
+    "USB-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "LAN-1",
+    "LAN-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

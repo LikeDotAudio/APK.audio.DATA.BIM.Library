@@ -1,0 +1,37 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/qsfp-40g-sr4",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "QSFP-40G-SR4",
+ "name": "Arista QSFP-40G-SR4",
+ "description": "40GBASE-SR4 QSFP+ optical transceiver for parallel multimode fiber (MPO-12), 850 nm; reach up to 100 m on OM3 and 150 m on OM4.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MPO-12",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "MP12S",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Transceivers & Cables Datasheet",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/Transceivers.pdf"
+   },
+   {
+    "type": "Transceivers & Cables Product Page",
+    "url": "https://www.arista.com/en/products/transceivers-cables"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

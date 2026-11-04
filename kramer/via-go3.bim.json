@@ -1,0 +1,57 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "kramer/via-go3",
+ "manufacturer": "Kramer",
+ "maker": "kramer",
+ "model": "VIA-GO3",
+ "name": "Kramer VIA-GO3",
+ "description": "Compact & secure 4K wireless presentation gateway for BYOD collaboration, supporting AirPlay, Miracast, and Google Cast with HDMI output to a display and LAN/USB connectivity.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 2,
+   "labels": [
+    "USB-A-1",
+    "USB-A-2"
+   ],
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "12V DC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.kramerav.com/product/via-go3"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

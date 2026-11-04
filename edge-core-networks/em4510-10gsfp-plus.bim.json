@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "edge-core-networks/em4510-10gsfp-plus",
+ "manufacturer": "Edge Core Networks",
+ "maker": "edge-core-networks",
+ "model": "EM4510-10GSFP+",
+ "name": "Edge Core Networks EM4510-10GSFP+",
+ "description": "Dual-port 10G SFP+ uplink optional module for ECS4510 Series switches.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "10G SFP+",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP+-1",
+    "SFP+-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

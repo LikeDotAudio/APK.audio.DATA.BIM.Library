@@ -1,0 +1,86 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/bmd-hdl-smtwscopeduo4k2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "BMD-HDL-SMTWSCOPEDUO4K2",
+ "name": "Black Magic BMD-HDL-SMTWSCOPEDUO4K2",
+ "description": "Dual 8-inch rackmount waveform and video monitor with 6G-SDI and HDMI inputs per screen, SDI loop-through outputs, Ethernet control, and USB configuration.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-IN-1",
+    "HDMI-IN-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/SmartViewManual.pdf"
+   }
+  ],
+  "product_page": "https://www.blackmagicdesign.com/products/smartview"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

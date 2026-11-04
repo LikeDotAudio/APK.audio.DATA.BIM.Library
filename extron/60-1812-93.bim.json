@@ -1,0 +1,189 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1812-93",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1812-93",
+ "name": "Extron 60-1812-93",
+ "description": "8x2 4K presentation matrix switcher with integrated IPCP control processor and mono power amplifier.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232/IR",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 5-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "RS-232/IR-1",
+    "RS-232/IR-2",
+    "RS-232/IR-3",
+    "RS-232/IR-4"
+   ]
+  },
+  {
+   "group": "DIGITAL I/O",
+   "block": "Networking-Control",
+   "side": "connection",
+   "connector": "Phoenix 9-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "IO-1",
+    "IO-2",
+    "IO-3",
+    "IO-4",
+    "IO-5",
+    "IO-6",
+    "IO-7",
+    "IO-8"
+   ]
+  },
+  {
+   "group": "RELAY",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Phoenix 3-pin",
+   "domain": "control",
+   "count": 4,
+   "labels": [
+    "RELAY-1",
+    "RELAY-2",
+    "RELAY-3",
+    "RELAY-4"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 6,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6"
+   ]
+  },
+  {
+   "group": "DTP2 IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "DTP2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 8,
+   "labels": [
+    "IN-1",
+    "IN-2",
+    "IN-3",
+    "IN-4",
+    "IN-5",
+    "IN-6",
+    "IN-7",
+    "IN-8"
+   ]
+  },
+  {
+   "group": "MIC/LINE",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "LINE OUT",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "Phoenix 5-pin",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "OUT-1",
+    "OUT-2"
+   ]
+  },
+  {
+   "group": "AMP OUTPUT 70V/100V",
+   "block": "Speaker Post",
+   "side": "output",
+   "connector": "Phoenix 2-pin",
+   "domain": "audio",
+   "count": 1,
+   "labels": [
+    "70V",
+    "COM"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/60-1812-93"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

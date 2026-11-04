@@ -1,0 +1,94 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/hdl-smtwscopeduo4k2",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "HDL-SMTWSCOPEDUO4K2",
+ "name": "Black Magic HDL-SMTWSCOPEDUO4K2",
+ "description": "Rack-mounted dual 8-inch 6G-SDI/HDMI professional monitors with selectable broadcast scopes.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-IN-1",
+    "SDI-IN-2"
+   ]
+  },
+  {
+   "group": "SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-IN-1",
+    "HDMI-IN-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.blackmagicdesign.com/products/smartscope"
+   },
+   {
+    "type": "Tech Specs",
+    "url": "https://www.blackmagicdesign.com/products/smartscope/techspecs"
+   },
+   {
+    "type": "Installation & Operation Manual (PDF)",
+    "url": "https://documents.blackmagicdesign.com/SmartScopeDuo4K/SmartScopeDuo4K_Manual.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1046539-REG/blackmagic_design_hdl_smtwscopeduo4k_smartscope_duo_4k.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

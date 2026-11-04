@@ -1,0 +1,38 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/pwr-3kt-ac-blue",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "PWR-3KT-AC-BLUE#",
+ "name": "Arista PWR-3KT-AC-BLUE#",
+ "description": "Configurable 3kW Titanium AC Power Supply for Arista 7300 series (blue handle).",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "IEC C20",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Arista 7300 Series Product Page",
+    "url": "https://www.arista.com/en/products/7300-series"
+   },
+   {
+    "type": "Arista 7300X3 Datasheet",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/7300X3_Datasheet.pdf"
+   }
+  ],
+  "product_page": "https://www.arista.com/en/products/7300-series"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "lynx-technik-inc/rps-a100-us",
+ "manufacturer": "LYNX Technik Inc",
+ "maker": "lynx-technik-inc",
+ "model": "RPS A100 US",
+ "name": "LYNX Technik Inc RPS A100 US",
+ "description": "12V DC power supply unit for Lynx Technik devices (US variant).",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC INPUT",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "12V DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "neat/neatbarpro-se",
+ "manufacturer": "Neat",
+ "maker": "neat",
+ "model": "NEATBARPRO-SE",
+ "name": "Neat NEATBARPRO-SE",
+ "description": "Neat Bar Pro collaborative video conferencing bar, SE bundle, includes bar with integrated camera array, microphones, and wall, table, and display mounts. Certified for Zoom Rooms and Microsoft Teams Rooms.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI OUT 1",
+    "HDMI OUT 2"
+   ]
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://neat.no/products/neat-bar-pro"
+   },
+   {
+    "type": "Support Portal",
+    "url": "https://support.neat.no/"
+   }
+  ],
+  "product_page": "https://neat.no/products/neat-bar-pro"
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

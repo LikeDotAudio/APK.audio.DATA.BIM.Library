@@ -1,0 +1,51 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/dcs-7289r3a-bnd-d-f",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "DCS-7289R3A-BND-D-F",
+ "name": "Arista DCS-7289R3A-BND-D-F",
+ "description": "7289R3 System Bundle. Includes 7289 chassis, AC power supplies, fan modules, supervisor module and an R3A switch card (front-to-rear airflow).",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MGMT",
+   "block": "Card",
+   "card": "SUPERVISOR",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "CONSOLE",
+   "block": "Card",
+   "card": "SUPERVISOR",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Card",
+   "card": "SUPERVISOR",
+   "side": "input",
+   "connector": "USB-A",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

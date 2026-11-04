@@ -1,0 +1,91 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1438-51",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1438-51",
+ "name": "Extron 60-1438-51",
+ "description": "DTP HD Da8 4K 330, Long Distance HDMI To Eight Output DTP Twisted Pair Distribution Amplifier - 330 Feet (100 M)",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 1
+  },
+  {
+   "group": "CONFIG",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "Micro USB-B",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "HDMI INPUT",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUTPUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "DTP OUT 1",
+    "DTP OUT 2",
+    "DTP OUT 3",
+    "DTP OUT 4",
+    "DTP OUT 5",
+    "DTP OUT 6",
+    "DTP OUT 7",
+    "DTP OUT 8"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtphdda84k330"
+   }
+  ]
+ },
+ "sources": [
+  "symbols"
+ ]
+}

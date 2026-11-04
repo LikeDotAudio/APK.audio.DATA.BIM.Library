@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "fulcrum-acoustic/sub112",
+ "manufacturer": "Fulcrum Acoustic",
+ "maker": "fulcrum-acoustic",
+ "model": "Sub112",
+ "name": "Fulcrum Acoustic Sub112",
+ "description": "12 inch Direct- Radiating Subwoofer",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "speakON NL4 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "THRU",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "speakON NL4 F",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

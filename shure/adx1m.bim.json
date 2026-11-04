@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/adx1m",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "ADX1M",
+ "name": "Shure Axient Digital ADX1M Micro Bodypack Transmitter",
+ "description": "Micro-bodypack transmitter with internal self-tuning antenna and contoured shape for theater and broadcasting.",
+ "category": "Other",
+ "class": "Shure Axient Digital ADX1M Micro Bodypack Transmitter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "LEMO3",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.shure.com/en-US/products/transmitters/adx1m"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "rf",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "shure",
+    "rf-gear",
+    "bodypack-transmitter"
+   ],
+   "form_factor": "bodypack_transmitter",
+   "release_year": 2021
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

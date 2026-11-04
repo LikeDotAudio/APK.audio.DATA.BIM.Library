@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "stealth-computer/fr-1010-17w-4k-dp-usb",
+ "manufacturer": "Stealth Computer",
+ "maker": "stealth-computer",
+ "model": "FR-1010-17W-4K-DP-USB",
+ "name": "Stealth Computer FR-1010-17W-4K-DP-USB",
+ "description": "Rack-mount keyboard and LCD console drawer with 17\" 4K widescreen display, DisplayPort video input, and integrated USB keyboard/pointing device.",
+ "category": "Audio",
+ "class": "DSP / Mixer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DP",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB",
+   "domain": "usb",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

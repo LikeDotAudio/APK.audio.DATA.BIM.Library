@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "panasonic/at-kc2000ps1",
+ "manufacturer": "Panasonic",
+ "maker": "panasonic",
+ "model": "AT-KC2000PS1",
+ "name": "Panasonic AT-KC2000PS1",
+ "description": "KAIROS KC2000S1 Core flagship main frame with dual NIC for IT/IP video processing and switching.",
+ "category": "Infrastructure",
+ "class": "Frame / Chassis",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NIC",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "NIC-1",
+    "NIC-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

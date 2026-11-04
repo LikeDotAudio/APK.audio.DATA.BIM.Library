@@ -1,0 +1,53 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "barco/r9004786bto",
+ "manufacturer": "Barco",
+ "maker": "barco",
+ "model": "R9004786BTO",
+ "name": "Barco R9004786BTO",
+ "description": "Barco Event Master 4K output board providing tri-format 4K60 outputs via DisplayPort 1.2, HDMI 2.0, and 12G-SDI BNC. Designed for use with Barco Event Master processors.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DP 1.2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "DP-OUT-1",
+    "DP-OUT-2"
+   ]
+  },
+  {
+   "group": "HDMI 2.0 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "HDMI-OUT-1",
+    "HDMI-OUT-2"
+   ]
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "SDI-OUT-1",
+    "SDI-OUT-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

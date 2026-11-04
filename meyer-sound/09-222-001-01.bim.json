@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/09-222-001-01",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "09.222.001.01",
+ "name": "Meyer Sound 09.222.001.01",
+ "description": "Meyer Sound RMServer for RMS loudspeaker monitoring/control with two FT-10 network ports; 1 RU; may be rack- or wall-mounted; US cord variant.",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack",
+  "height_mm": 44.45
+ },
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "FT-10",
+   "block": "Networking-Control",
+   "side": "input",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "FT-10-1",
+    "FT-10-2"
+   ]
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://meyersound.com/product/rmserver/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

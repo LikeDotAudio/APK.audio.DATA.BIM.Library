@@ -1,0 +1,156 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "black-magic/swatemscn2-2me2-4k",
+ "manufacturer": "Black Magic",
+ "maker": "black-magic",
+ "model": "SWATEMSCN2/2ME2/4K",
+ "name": "Black Magic SWATEMSCN2/2ME2/4K",
+ "description": "ATEM 2 M/E Constellation UHD 4K live production switcher with 20x 12G‑SDI inputs, 12x 12G‑SDI outputs, dual multiview 12G‑SDI outputs, reference input, MADI I/O, Ethernet control, USB‑C setup, and dual redundant AC power.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "ETHERNET-1",
+    "ETHERNET-2"
+   ]
+  },
+  {
+   "group": "USB-C",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "USB-C",
+   "domain": "usb",
+   "count": 1
+  },
+  {
+   "group": "SDI INPUTS",
+   "block": "Video",
+   "side": "input",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 20,
+   "labels": [
+    "INPUT-1",
+    "INPUT-2",
+    "INPUT-3",
+    "INPUT-4",
+    "INPUT-5",
+    "INPUT-6",
+    "INPUT-7",
+    "INPUT-8",
+    "INPUT-9",
+    "INPUT-10",
+    "INPUT-11",
+    "INPUT-12",
+    "INPUT-13",
+    "INPUT-14",
+    "INPUT-15",
+    "INPUT-16",
+    "INPUT-17",
+    "INPUT-18",
+    "INPUT-19",
+    "INPUT-20"
+   ]
+  },
+  {
+   "group": "SDI OUTPUTS",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 12,
+   "labels": [
+    "OUTPUT-1",
+    "OUTPUT-2",
+    "OUTPUT-3",
+    "OUTPUT-4",
+    "OUTPUT-5",
+    "OUTPUT-6",
+    "OUTPUT-7",
+    "OUTPUT-8",
+    "OUTPUT-9",
+    "OUTPUT-10",
+    "OUTPUT-11",
+    "OUTPUT-12"
+   ]
+  },
+  {
+   "group": "MULTIVIEW",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 2,
+   "labels": [
+    "MULTIVIEW-1",
+    "MULTIVIEW-2"
+   ]
+  },
+  {
+   "group": "MADI IN",
+   "block": "Madi",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 2,
+   "labels": [
+    "MADI-IN-1",
+    "MADI-IN-2"
+   ]
+  },
+  {
+   "group": "MADI OUT",
+   "block": "Madi",
+   "side": "output",
+   "connector": "BNC",
+   "domain": "audio",
+   "count": 4,
+   "labels": [
+    "MADI-OUT-1",
+    "MADI-OUT-2",
+    "MADI-OUT-3",
+    "MADI-OUT-4"
+   ]
+  },
+  {
+   "group": "REF IN",
+   "block": "Sync",
+   "side": "input",
+   "connector": "BNC",
+   "domain": "clock",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "AC-1",
+    "AC-2"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "ATEM Switchers Manual (PDF)",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/ATEM_Switchers_Manual.pdf"
+   }
+  ],
+  "product_page": "https://www.bhphotovideo.com/c/product/1661231-REG/blackmagic_design_swatemscn2_2me2_4k_atem_2_m_e_constellation.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

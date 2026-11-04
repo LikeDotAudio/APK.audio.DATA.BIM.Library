@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "adder/ddx10-us",
+ "manufacturer": "Adder",
+ "maker": "adder",
+ "model": "DDX10-US",
+ "name": "Adder DDX10-US",
+ "description": "10-port KVM matrix switch for AdderView DDX systems. Dynamically assign User stations to Computer endpoints over CATx via proprietary DDX links. Supports DVI video, USB HID, audio, and control via connected DDX endpoints.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "NETWORK",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "PORTS",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 10,
+   "labels": [
+    "PORT-1",
+    "PORT-2",
+    "PORT-3",
+    "PORT-4",
+    "PORT-5",
+    "PORT-6",
+    "PORT-7",
+    "PORT-8",
+    "PORT-9",
+    "PORT-10"
+   ]
+  },
+  {
+   "group": "AC MAINS",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.adder.com/en/products/adderview-ddx"
+   },
+   {
+    "type": "Downloads & Documentation",
+    "url": "https://www.adder.com/en/resources/product-downloads/adderview-ddx"
+   }
+  ],
+  "product_page": "https://www.adder.com/en/products/adderview-ddx"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

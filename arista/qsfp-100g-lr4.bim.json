@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "arista/qsfp-100g-lr4",
+ "manufacturer": "Arista",
+ "maker": "arista",
+ "model": "QSFP-100G-LR4",
+ "name": "Arista QSFP-100G-LR4",
+ "description": "100GBASE-LR4 QSFP28 optical transceiver for up to 10 km over single-mode fiber using duplex LC; 4x25G WDM around 1310 nm; IEEE 802.3ba compliant.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "100GBASE-LR4",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LC Simplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.arista.com/en/products/transceivers-cables"
+   },
+   {
+    "type": "Datasheet (100G Transceivers)",
+    "url": "https://www.arista.com/assets/data/pdf/Datasheets/Transceivers/Arista_100G_Transceivers_Datasheet.pdf"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

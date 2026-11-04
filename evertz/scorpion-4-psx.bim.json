@@ -1,0 +1,31 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "evertz/scorpion-4-psx",
+ "manufacturer": "Evertz",
+ "maker": "evertz",
+ "model": "SCORPION-4-PSX",
+ "name": "Evertz SCORPION-4-PSX",
+ "description": "External power supply for the Evertz SCORPION-4 platform, providing AC-to-DC conversion for portable or auxiliary power to SCORPION-4 frames.",
+ "category": "Power",
+ "class": "Power",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "domain": "power",
+   "count": 1
+  },
+  {
+   "group": "DC OUTPUT",
+   "block": "Power",
+   "side": "output",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

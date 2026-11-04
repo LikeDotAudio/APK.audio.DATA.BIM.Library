@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "cisco/qsfp-100g-sr1-2",
+ "manufacturer": "Cisco",
+ "maker": "cisco",
+ "model": "QSFP-100G-SR1.2",
+ "name": "Cisco QSFP-100G-SR1.2",
+ "description": "Cisco QSFP28 100GBASE-SR1.2 multimode fiber transceiver module with duplex LC interface for 100 Gigabit Ethernet; OM4 up to 100 m, OM3 up to 70 m.",
+ "category": "Network",
+ "class": "Transceiver",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "100GBASE-SR1.2",
+   "block": "Networking-Media",
+   "side": "connection",
+   "connector": "LCM4D",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "TX",
+    "RX"
+   ]
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://www.router-switch.com/media/upload/product/cisco-qsfp-100g-sr1-2.jpg"
+   },
+   {
+    "view": "rear",
+    "url": "https://www.router-switch.com/media/upload/product/cisco-qsfp-100g-sr1-2.jpg"
+   }
+  ],
+  "manuals": [
+   {
+    "type": "Data Sheet",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data-sheet-c78-741646.html"
+   },
+   {
+    "type": "Transceiver Modules Compatibility Matrix",
+    "url": "https://www.cisco.com/c/en/us/support/interfaces-modules/transceiver-modules/products-device-support-tables-list.html"
+   }
+  ]
+ },
+ "sources": [
+  "symbols",
+  "symbols-stub"
+ ]
+}

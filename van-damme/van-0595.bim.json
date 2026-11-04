@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "van-damme/van-0595",
+ "manufacturer": "Van Damme",
+ "maker": "van-damme",
+ "model": "VAN-0595",
+ "name": "Van Damme VAN-0595",
+ "description": "32-point data patch panel, 2U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 482.6,
+  "height_mm": 88.9,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 32
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Van Damme",
+   "type": "Data",
+   "portCount": 32,
+   "portPitchMm": 14.99,
+   "labelWindowHeightMm": 8.64,
+   "stripWidthMm": 430.0,
+   "datumMm": 7.5,
+   "retaining": "slide_in",
+   "index": 595
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

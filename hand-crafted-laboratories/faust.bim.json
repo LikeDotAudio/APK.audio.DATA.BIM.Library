@@ -1,0 +1,62 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "hand-crafted-laboratories/faust",
+ "manufacturer": "Hand Crafted Laboratories",
+ "maker": "hand-crafted-laboratories",
+ "model": "Faust",
+ "name": "Hand Crafted Laboratories Faust",
+ "description": "The Faust is a handbuilt large-diaphragm tube microphone with a fixed cardioid pickup pattern.\nAll parts of the mic are built in the HCL facility, including the microphone body and capsule. The output transformer is supplied by Cinemag.\nThe amplifier circuit uses a Russian 6S3P triode vacuum tube selected for low noise and linear frequency response. The circuit uses discrete components. HCL staff describe the mic’s circuitry as a “pretty traditional circuit based on U47 ideas.”\nThe large-diaphragm capsule is a dual-backplate K67-style, skinned with 7-micron Mylar. In the cardioid-only Faust, the capsule has a single diaphragm; in the multipattern Faust F2, the capsule has dual diaphragms.\nThe Faust ships with a tube power supply and cable, an elastic shockmount, and a padded metal flightcase.\nPermalink: Hand Crafted Laboratories Faust Specifications Frequency Response - Cardioid Click Graph to Compare! Pickup Patterns Pads & Filters Cardioid\n                                             (44 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diaphragm diameter: 26mm Capsule diameter: 34mm Diaphragm gauge: 7 microns 200 Ohms (Low) Self-noise: 13.0 dB(A) Weight Length Max Diameter Interface(s) 800g (28.22oz) 210mm (8.27'') 56mm (2.20'') 3-pin XLR male (1) Power Specifications Includes tube power supply",
+ "category": "Microphones",
+ "class": "Cardioid Tube Condenser Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 210,
+  "width_mm": 56
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00918/Hand-Crafted-Laboratories/Faust.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Hand-Crafted-Laboratories/Faust"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "large-diaphragm",
+    "tube",
+    "transformer-coupled",
+    "center-terminated",
+    "condenser",
+    "cinemag",
+    "dual-backplate",
+    "6s3p"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

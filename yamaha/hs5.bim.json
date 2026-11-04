@@ -1,0 +1,56 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "yamaha/hs5",
+ "manufacturer": "Yamaha",
+ "maker": "yamaha",
+ "model": "HS5",
+ "name": "Yamaha HS5",
+ "description": "5\" powered studio monitor with black cabinet, white polypropylene woofer and newly designed dome tweeter. Bi-amp power amplifiers (LF 45W / HF 25W). Balanced XLR and 1/4\" TRS inputs.",
+ "category": "Audio",
+ "class": "Amplifier",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 170,
+  "height_mm": 285,
+  "depth_mm": 222,
+  "weight_kg": 5.3
+ },
+ "ports": [
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "INPUT",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "1/4\" TRS",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "HS Series Owner’s Manual (Downloads Page)",
+    "url": "https://usa.yamaha.com/products/proaudio/speakers/hs_series/downloads.html"
+   }
+  ],
+  "product_page": "https://usa.yamaha.com/products/proaudio/speakers/hs_series/hs5.html"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

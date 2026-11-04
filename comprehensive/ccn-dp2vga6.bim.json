@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "comprehensive/ccn-dp2vga6",
+ "manufacturer": "Comprehensive",
+ "maker": "comprehensive",
+ "model": "CCN-DP2VGA6",
+ "name": "Comprehensive CCN-DP2VGA6",
+ "description": "DisplayPort to VGA converter cable, 6 ft; male DisplayPort to male VGA (HD15) plug providing DP-to-VGA signal conversion.",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DISPLAYPORT",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "block": "Video",
+   "side": "input",
+   "connector": "HD15P",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

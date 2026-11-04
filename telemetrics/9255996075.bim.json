@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "telemetrics/9255996075",
+ "manufacturer": "Telemetrics",
+ "maker": "telemetrics",
+ "model": "9255996075",
+ "name": "Telemetrics 9255996075",
+ "description": "75-foot cable with 7-pin XLR male to 7-pin XLR female connectors, designated for 48VPS Telemetrics robotic/camera power/control systems.",
+ "category": "Video",
+ "class": "Camera",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "7XLR M",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "X7P",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "7XLR FM",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "X7S",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bittree/bit-1280",
+ "manufacturer": "Bittree",
+ "maker": "bittree",
+ "model": "BIT-1280",
+ "name": "Bittree BIT-1280",
+ "description": "24-point data patch panel, 1U",
+ "category": "Infrastructure",
+ "class": "Patch Panel",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "width_mm": 482.6,
+  "height_mm": 44.45,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "Data field",
+   "side": "connection",
+   "connector": "Data",
+   "domain": "signal",
+   "count": 24
+  }
+ ],
+ "ext": {
+  "patch_panel": {
+   "make": "Bittree",
+   "type": "Data",
+   "portCount": 24,
+   "portPitchMm": 14.48,
+   "labelWindowHeightMm": 10.16,
+   "stripWidthMm": 430.0,
+   "datumMm": 48.48,
+   "retaining": "slide_in",
+   "index": 1280
+  }
+ },
+ "sources": [
+  "patch-panels"
+ ]
+}

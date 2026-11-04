@@ -1,0 +1,33 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "shure/c25b",
+ "manufacturer": "Shure",
+ "maker": "shure",
+ "model": "C25B",
+ "name": "Shure C25B",
+ "description": "25 ft heavy-duty microphone cable with black XLR connector on microphone end.",
+ "category": "Microphones",
+ "class": "Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MICROPHONE END",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "CABLE OPPOSITE END",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

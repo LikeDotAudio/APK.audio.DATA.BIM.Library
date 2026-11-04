@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "se-electronics/magneto",
+ "manufacturer": "sE Electronics",
+ "maker": "se-electronics",
+ "model": "Magneto",
+ "name": "SE Electronics Magneto",
+ "description": "The Magneto is an entry-level electret condenser microphone with a fixed Cardioid polar pattern. It is intended for use as an all-purpose condenser.\nThe capsule is a back-electret design, described as a large diaphragm size although specifications have not been released.\nWe assume the circuit is implemented with surface-mount electronics, as is true of the X1.\nThe mic ships with a swivel mount. It is available in its standard black finish, or the “limited edition” metallic pink pictured above.\nPermalink: SE Electronics Magneto The mic was released in 2013. Specifications Pickup Patterns Pads & Filters Cardioid\n                                             (19.9 mV/Pa; 20 - 20,000 Hz) Capsule Dimensions Impedance SPL/Noise Diameter n/a 200 Ohms (Low) Max SPL: 140 dB Self-noise: 16.0 dB(A) Weight Length Max Diameter Interface(s) n/a n/a n/a 3-pin XLR male (1) Power Specifications Requires phantom power Phantom voltage: 12-48v",
+ "category": "Microphones",
+ "class": "Cardioid Condenser Microphone",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/01658/SE-Electronics/Magneto.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/SE-Electronics/Magneto"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "condenser",
+   "patterns": [
+    "Cardioid"
+   ],
+   "tags": [
+    "side-address",
+    "electret",
+    "transformerless",
+    "condenser"
+   ],
+   "form_factor": "side-address",
+   "tube": false,
+   "multipattern": false,
+   "stereo": false,
+   "release_year": 2013,
+   "max_spl_db": 140.0,
+   "phantom": true
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

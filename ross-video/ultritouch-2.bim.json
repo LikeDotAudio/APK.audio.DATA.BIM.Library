@@ -1,0 +1,36 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ross-video/ultritouch-2",
+ "manufacturer": "Ross Video",
+ "maker": "ross-video",
+ "model": "ULTRITOUCH-2",
+ "name": "Ross Video ULTRITOUCH-2",
+ "description": "Ethernet Enabled 2RU LCD Touchscreen Control Panel",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETHERNET",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rossvideo.com/products-services/control-systems/ultritouch/"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

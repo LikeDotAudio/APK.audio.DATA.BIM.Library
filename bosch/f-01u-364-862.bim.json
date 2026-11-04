@@ -1,0 +1,66 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "bosch/f-01u-364-862",
+ "manufacturer": "Bosch",
+ "maker": "bosch",
+ "model": "F.01U.364.862",
+ "name": "Bosch F.01U.364.862",
+ "description": "Commercial Series TriTech motion detector with anti-mask, 50 ft x 50 ft coverage; PIR + microwave detection; supervised anti-mask and tamper outputs; low-voltage DC powered.",
+ "category": "Control",
+ "class": "Control",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ALARM",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 3-pin",
+   "domain": "control",
+   "count": 3,
+   "labels": [
+    "NC",
+    "C",
+    "NO"
+   ]
+  },
+  {
+   "group": "TAMPER",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "TAMPER-1",
+    "TAMPER-2"
+   ]
+  },
+  {
+   "group": "ANTI-MASK",
+   "block": "Gpio",
+   "side": "output",
+   "connector": "Terminal Block 2-pin",
+   "domain": "control",
+   "count": 2,
+   "labels": [
+    "AM-1",
+    "AM-2"
+   ]
+  },
+  {
+   "group": "POWER",
+   "block": "Power",
+   "side": "input",
+   "connector": "Terminal Block 2-pin",
+   "domain": "power",
+   "count": 2,
+   "labels": [
+    "V+",
+    "V-"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

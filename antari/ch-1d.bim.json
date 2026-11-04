@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "antari/ch-1d",
+ "manufacturer": "Antari",
+ "maker": "antari",
+ "model": "CH-1D",
+ "name": "Antari CH-1D",
+ "description": "Theatrical pump-less haze machine in Antari's Classic Hazer line. DMX-controllable haze generation for stage and theatrical applications.",
+ "category": "Video",
+ "class": "Lighting",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "DMX IN",
+   "block": "Networking-Control",
+   "side": "input",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "DMX OUT",
+   "block": "Networking-Control",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AC IN",
+   "block": "Power",
+   "side": "input",
+   "connector": "IEC C14",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

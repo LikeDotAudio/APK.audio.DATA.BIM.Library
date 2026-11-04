@@ -1,0 +1,54 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "clark-wire-and-cable/x-item-14",
+ "manufacturer": "Clark Wire & Cable",
+ "maker": "clark-wire-and-cable",
+ "model": "X-ITEM-14",
+ "name": "Clark Wire & Cable X-ITEM-14",
+ "description": "2RU rack I/O panel with six male and six female 3-pin XLR connectors, wired.",
+ "category": "Infrastructure",
+ "class": "Rack & Enclosure",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "mount": "rack",
+  "height_mm": 88.9
+ },
+ "ports": [
+  {
+   "group": "6MXLR",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "MXLR-1",
+    "MXLR-2",
+    "MXLR-3",
+    "MXLR-4",
+    "MXLR-5",
+    "MXLR-6"
+   ]
+  },
+  {
+   "group": "6FXLR",
+   "block": "Audio Analog",
+   "side": "output",
+   "connector": "XLR-3 F",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "FXLR-1",
+    "FXLR-2",
+    "FXLR-3",
+    "FXLR-4",
+    "FXLR-5",
+    "FXLR-6"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "r-t-s-inc/f-01u-118-535",
+ "manufacturer": "R.T.S. INC.",
+ "maker": "r-t-s-inc",
+ "model": "F.01U.118.535",
+ "name": "R.T.S. INC. F.01U.118.535",
+ "description": "Source assign panel for channel assignment: 6 channels to 12 two-wire (TW) positions.",
+ "category": "Other",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CHANNELS",
+   "block": "Audio Analog",
+   "side": "input",
+   "domain": "audio",
+   "count": 6,
+   "labels": [
+    "CH-1",
+    "CH-2",
+    "CH-3",
+    "CH-4",
+    "CH-5",
+    "CH-6"
+   ]
+  },
+  {
+   "group": "TW POSITIONS",
+   "block": "Audio Analog",
+   "side": "output",
+   "domain": "audio",
+   "count": 12,
+   "labels": [
+    "TW-1",
+    "TW-2",
+    "TW-3",
+    "TW-4",
+    "TW-5",
+    "TW-6",
+    "TW-7",
+    "TW-8",
+    "TW-9",
+    "TW-10",
+    "TW-11",
+    "TW-12"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

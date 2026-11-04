@@ -1,0 +1,67 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "extron/60-1631-52",
+ "manufacturer": "Extron",
+ "maker": "extron",
+ "model": "60-1631-52",
+ "name": "Extron 60-1631-52",
+ "description": "HDMI 4K/60 DTP2 twisted‑pair transmitter with analog audio embedding.",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CONFIG",
+   "block": "Front Panel",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "HDMI IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "DTP2 OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "Terminal Block 5-pin",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "12 VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.extron.com/product/dtp2t211"
+   }
+  ],
+  "product_page": "https://www.extron.com/product/dtp2t211"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "qsc/ns10-125-plus",
+ "manufacturer": "QSC",
+ "maker": "qsc",
+ "model": "NS10-125+",
+ "name": "QSC NS10-125+",
+ "description": "10-port network switch preconfigured for Q-SYS Audio, Video and Control with 8x PoE+ ports and 125 Watts PoE budget.",
+ "category": "Network",
+ "class": "Switch",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PORTS 1–8",
+   "block": "Networking-Media",
+   "side": "input",
+   "connector": "RJ45",
+   "domain": "network",
+   "count": 8,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "group": "SFP",
+   "block": "Networking-Media",
+   "side": "output",
+   "connector": "SFP",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "SFP-1",
+    "SFP-2"
+   ]
+  }
+ ],
+ "sources": [
+  "symbols"
+ ]
+}

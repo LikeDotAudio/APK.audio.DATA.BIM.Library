@@ -1,0 +1,59 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "nady/trm-6",
+ "manufacturer": "Nady",
+ "maker": "nady",
+ "model": "TRM-6",
+ "name": "Nady TRM-6",
+ "description": "The TRM-6, like the RSM-2, is a “large-geometry” ribbon mic, utilizing a 45mm, 2-micron aluminum ribbon. Unlike the RSM-2 and all Nady’s other passive ribbon mics, the TRM-6 incorporates a tube preamp built around a 12AX7A vacuum tube.\nThis preamp generates relatively high output levels; the manual claims tha it “allows the convenience of use … without requiring external  pre-ampliﬁcation.” EQ Magazine’s reviewer found this to be true, and in fact needed an inline pad when miking amplified sources.\nThe User Manual claims a max SPL of 165, although this is likely incorrect; the Nady website gives a more believable value of 135dB.\nThe mic ships with a power supply and cable, an elastic shockmount, a foam windscreen, and an aluminum flight case. It includes a warranty that expires upon receipt — as the User Guide puts it, “the warranty on this microphone does not extend beyond an initial inspection, since these microphones can be so easy damaged during handling and use.”",
+ "category": "Microphones",
+ "class": "Bidirectional Tube Ribbon Microphone",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.8,
+  "depth_mm": 195,
+  "width_mm": 59
+ },
+ "ports": [
+  {
+   "group": "Output",
+   "side": "output",
+   "connector": "3-pin XLR male",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00559/Nady/TRM-6.jpg"
+   }
+  ],
+  "product_page": "https://recordinghacks.com/microphones/Nady/TRM-6"
+ },
+ "ext": {
+  "microphone": {
+   "transducer": "ribbon",
+   "patterns": [
+    "Bidirectional"
+   ],
+   "tags": [
+    "side-address",
+    "ribbon",
+    "tube",
+    "transformer-coupled",
+    "12ax7"
+   ],
+   "form_factor": "side-address",
+   "tube": true,
+   "multipattern": false,
+   "stereo": false,
+   "max_spl_db": 135.0,
+   "phantom": false
+  }
+ },
+ "sources": [
+  "microphones"
+ ]
+}

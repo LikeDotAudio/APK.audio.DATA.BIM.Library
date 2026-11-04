@@ -1,0 +1,60 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "aja/fido-2r-12g",
+ "manufacturer": "AJA",
+ "maker": "aja",
+ "model": "FiDO-2R-12G",
+ "name": "AJA FiDO-2R-12G",
+ "description": "2-Channel Single-Mode LC Fiber to 12G-SDI Receiver",
+ "category": "Video",
+ "class": "Video Processing",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OPTICAL IN",
+   "block": "Video",
+   "side": "input",
+   "connector": "LC Duplex",
+   "domain": "network",
+   "count": 2,
+   "labels": [
+    "IN-1",
+    "IN-2"
+   ]
+  },
+  {
+   "group": "12G-SDI OUT",
+   "block": "Video",
+   "side": "output",
+   "connector": "BNC (12G)",
+   "domain": "video",
+   "count": 4,
+   "labels": [
+    "OUT-1",
+    "OUT-2",
+    "OUT-3",
+    "OUT-4"
+   ]
+  },
+  {
+   "group": "5-20VDC",
+   "block": "Power",
+   "side": "input",
+   "connector": "Circular 2-pin F",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Product Page",
+    "url": "https://www.aja.com/products/fido-2r-12g"
+   }
+  ],
+  "product_page": "https://www.aja.com/products/fido-2r-12g"
+ },
+ "sources": [
+  "symbols"
+ ]
+}

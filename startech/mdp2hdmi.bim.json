@@ -1,0 +1,42 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "startech/mdp2hdmi",
+ "manufacturer": "Startech",
+ "maker": "startech",
+ "model": "MDP2HDMI",
+ "name": "Startech MDP2HDMI",
+ "description": "Mini DisplayPort to HDMI Video Adapter Converter (Mini DP male to HDMI female). Passive DP++ adapter that converts Mini DisplayPort source output to HDMI display input; supports up to 1080p/1920×1200 with audio pass‑through when supported by the source.",
+ "category": "Video",
+ "class": "Display",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "Mini DisplayPort",
+   "block": "Video",
+   "side": "input",
+   "connector": "DisplayPort",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "HDMI",
+   "block": "Video",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://media.startech.com/cms/pdfs/mdp2hdmi.pdf"
+   }
+  ],
+  "product_page": "https://www.startech.com/en-us/cables/mdp2hdmi"
+ },
+ "sources": [
+  "symbols"
+ ]
+}
