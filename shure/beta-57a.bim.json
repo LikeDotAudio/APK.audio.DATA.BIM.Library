@@ -3,11 +3,11 @@
  "id": "shure/beta-57a",
  "manufacturer": "Shure",
  "maker": "shure",
- "model": "Beta 57A",
+ "model": "BETA 57A",
  "name": "Shure Beta 57A",
- "description": "The Beta 57A is a supercardioid dynamic. Despite its name, it is not the same mic as the either the SM57 nor the Beta 57.\nHow is the Beta 57A different from the Beta 57?\nThe ‘A’ revision of the Beta 57 differs from the Beta 57A in two primary respects:\nThe humbucking coil was initially included to prevent electronic noise, but was found to be unnecessary, and was therefore removed from the Beta 57A.\nThe transformer was added to prevent the mic’s sound was changing when its output was split to feed multiple inputs, e.g. the mix console and a monitoring console. 1\nHow is the Beta 57A different from the SM57? The differences include: 2\nThe Beta 57A has a completely different capsule than the SM57, and employs a neodymium magnet, which provides a high signal-to-noise ratio. The Shure Beta 57A is also known as: Beta 57A, Beta57A, Beta 57. The mic was released in 1989. Specifications Frequency Response - Supercardioid Click Graph to Compare! Pickup Patterns Pads & Filters Supercardioid\n                                             (2.8 mV/Pa; 50 - 16,000 Hz) Coil Diameter Impedance SPL/Noise n/a 290 Ohms (Low) SPL n/a Weight Length Max Diameter Interface(s) 275g (9.70oz) 160mm (6.30'') 43mm (1.69'') 3-pin XLR male (1) Power Specifications",
+ "description": "Supercardioid dynamic microphone with high-output neodymium element for vocal and instrument applications.",
  "category": "Microphones",
- "class": "Supercardioid Dynamic Microphone",
+ "class": "Microphone",
  "stage": "declared",
  "physical": {
   "weight_kg": 0.275,
@@ -16,21 +16,15 @@
  },
  "ports": [
   {
-   "group": "Output",
-   "side": "output",
-   "connector": "3-pin XLR male",
+   "group": "XLR 3-PIN",
+   "block": "Audio Analog",
+   "side": "input",
+   "connector": "XLR-3 M",
    "domain": "audio",
    "count": 1
   }
  ],
  "media": {
-  "images": [
-   {
-    "view": "front",
-    "url": "https://recordinghacks.com/microphone-photo/00209/Shure/Beta-57A.jpg"
-   }
-  ],
-  "product_page": "https://recordinghacks.com/microphones/Shure/Beta-57A",
   "manuals": [
    {
     "type": "User Guide (EN)",
@@ -39,6 +33,13 @@
    {
     "type": "Product Page",
     "url": "https://www.shure.com/en-US/products/microphones/beta-57a"
+   }
+  ],
+  "product_page": "https://www.shure.com/en-US/products/microphones/beta-57a",
+  "images": [
+   {
+    "view": "front",
+    "url": "https://recordinghacks.com/microphone-photo/00209/Shure/Beta-57A.jpg"
    }
   ]
  },
