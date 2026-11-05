@@ -1,0 +1,151 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/53220a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "53220A",
+ "name": "Keysight 53220A",
+ "description": "Universal frequency counter/timer, 350 MHz, 12 digits/s",
+ "category": "Test & Measurement",
+ "class": "Counter",
+ "symbol": "⏱️",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 261.1,
+  "height_mm": 103.8,
+  "depth_mm": 303.2,
+  "weight_kg": 3.9
+ },
+ "ports": [
+  {
+   "group": "CHANNEL 1",
+   "terminal": "CHANNEL 1",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "baseband input, DC–350 MHz, 1 MΩ or 50 Ω selectable; Option 201 adds a parallel rear BNC(f)",
+   "count": 1
+  },
+  {
+   "group": "CHANNEL 2",
+   "terminal": "CHANNEL 2",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "baseband input, DC–350 MHz, 1 MΩ or 50 Ω selectable; Option 201 adds a parallel rear BNC(f)",
+   "count": 1
+  },
+  {
+   "group": "CHANNEL 3",
+   "terminal": "CHANNEL 3",
+   "side": "input",
+   "domain": "rf",
+   "connector": "Type-N female",
+   "signal": "optional microwave input, 50 Ω — Option 106 (6 GHz) or 115 (15 GHz); Option 203 moves it to a rear SMA(f)",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front-panel USB memory device",
+   "count": 1
+  },
+  {
+   "group": "GATE IN/OUT",
+   "terminal": "GATE IN/OUT",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external gate input (1 kΩ) or gate output (50 Ω), selectable",
+   "count": 1
+  },
+  {
+   "group": "TRIG IN",
+   "terminal": "TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external trigger, TTL, 1 kΩ",
+   "count": 1
+  },
+  {
+   "group": "EXT REF IN",
+   "terminal": "EXT REF IN",
+   "side": "input",
+   "domain": "clock",
+   "signal": "external timebase, 10/5/1 MHz, 1 kΩ AC coupled",
+   "count": 1
+  },
+  {
+   "group": "INT REF OUT",
+   "terminal": "INT REF OUT",
+   "side": "output",
+   "domain": "clock",
+   "signal": "internal timebase, 10 MHz sine, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LXI-C, 10/100/1000 LAN, sockets and VXI-11",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "USB 2.0 device, USBTMC",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "IEEE-488.2",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/5990-6283EN%2053200%20Series%20RF%20Universal%20Frequency%20Counters%20Timers%20-%20Data%20Sheet%20c20141029%20%5B24%5D.pdf"
+   },
+   {
+    "type": "Quick Start Guide",
+    "url": "https://www.keysight.com.cn/cn/zh/assets/9018-03352/quick-start-guides/9018-03352.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "53220A user's guide / datasheet, front and rear panel — declared, not measured"
+}

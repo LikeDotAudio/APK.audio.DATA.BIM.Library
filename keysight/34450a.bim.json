@@ -1,0 +1,140 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/34450a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "34450A",
+ "name": "Keysight 34450A",
+ "description": "5½-digit dual-display OLED bench DMM; USB + 5-pin serial standard, GPIB optional (3445GPBU / 34450A-800); no LAN, no rear inputs.",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "FRONT HI",
+   "terminal": "FRONT HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Main V/Ω/freq/cap/diode input",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT LO",
+   "terminal": "FRONT LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Main V/Ω/freq/cap/diode input",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE HI",
+   "terminal": "FRONT SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire Ω sense (200 Vpk limit)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE LO",
+   "terminal": "FRONT SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire Ω sense (200 Vpk limit)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT I (mA)",
+   "terminal": "FRONT I (mA)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Current input, 100 mA rms protection limit (fuse on back panel)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT 10 A",
+   "terminal": "FRONT 10 A",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "10 A current input (internal fuse)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR SERIAL",
+   "terminal": "REAR SERIAL",
+   "side": "connection",
+   "domain": "control",
+   "connector": "5-pin male",
+   "signal": "3-wire RS-232 (TX, RX, GND) plus pin 4 TRIGGER IN and pin 5 TRIGGER OUT; default 9600 8N1",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR USB DEVICE",
+   "terminal": "REAR USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 TMC-488.2 remote interface",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR GPIB",
+   "terminal": "REAR GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB — OPTIONAL (Option 3445GPBU / 34450A-800)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "Mains with AC line fuse and AC line voltage selector",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/7/Keysight_34450A_manual_English.pdf"
+   },
+   {
+    "type": "Spec sheet",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/7/Keysight_34450A_spec_sheet.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "34450A user's guide / datasheet, front and rear panel — declared, not measured"
+}

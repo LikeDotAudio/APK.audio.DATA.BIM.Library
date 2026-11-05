@@ -1,0 +1,97 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/34972a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "34972A",
+ "name": "Keysight 34972A",
+ "description": "Data acquisition / switch unit, 3-slot mainframe with internal 6½-digit DMM (LAN / USB)",
+ "category": "Test & Measurement",
+ "class": "DAQ",
+ "symbol": "📊",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 3.6
+ },
+ "power": {
+  "watts": 12,
+  "btu_hr": 41
+ },
+ "ports": [
+  {
+   "group": "MODULE SLOT",
+   "terminal": "SLOTS 100, 200, 300",
+   "side": "input",
+   "domain": "signal",
+   "connector": "module slot",
+   "signal": "plug-in module slot (e.g. 34901A 20-channel multiplexer)",
+   "count": 3
+  },
+  {
+   "group": "EXT TRIG / ALARMS",
+   "terminal": "EXT TRIG / ALARMS",
+   "side": "connection",
+   "domain": "control",
+   "signal": "Ext Trig input, 4 TTL alarm outputs, Channel Advance input, Channel Closed output — one rear connector",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000Base-T, LXI, web interface",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "signal": "USB 2.0 interface",
+   "count": 1
+  },
+  {
+   "group": "USB MEMORY",
+   "terminal": "USB MEMORY",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB memory port — log / copy data to a flash drive",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — 100 / 120 / 220 / 240 V ±10 %, 45–66 Hz",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Technical Overview",
+    "url": "https://www.keysight.com/content/dam/keysight/en/doc/ungate/technical-overviews/5965-5290.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Agilent",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "34972A user's guide / datasheet, front and rear panel — declared, not measured. LAN and USB replace the 34970A's GPIB and RS-232."
+}

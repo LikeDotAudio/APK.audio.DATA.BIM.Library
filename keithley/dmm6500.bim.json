@@ -1,0 +1,240 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keithley/dmm6500",
+ "manufacturer": "Keithley",
+ "maker": "keithley",
+ "model": "DMM6500",
+ "name": "Keithley DMM6500",
+ "description": "6½-digit touchscreen bench/system DMM; LAN + USB-TMC standard; GPIB / TSP-Link / RS-232 via user-installable KTTI communication card; rear scanner card slot.",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 224.0,
+  "height_mm": 107.2,
+  "depth_mm": 387.4,
+  "weight_kg": 4.54
+ },
+ "ports": [
+  {
+   "group": "FRONT USB HOST",
+   "terminal": "FRONT USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host, flash drives FAT32",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT HI",
+   "terminal": "FRONT HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Main input",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT LO",
+   "terminal": "FRONT LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Main input",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE HI",
+   "terminal": "FRONT SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "4-wire Ω / ratio sense",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE LO",
+   "terminal": "FRONT SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "4-wire Ω / ratio sense",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT I (3 A)",
+   "terminal": "FRONT I (3 A)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Current input up to 3 A; 3 A 250 V 5×20 mm fuse externally accessible",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR HI",
+   "terminal": "REAR HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Rear main input",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR LO",
+   "terminal": "REAR LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Rear main input",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE HI",
+   "terminal": "REAR SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Rear sense",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE LO",
+   "terminal": "REAR SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Rear sense",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR I (3 A)",
+   "terminal": "REAR I (3 A)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "Rear current input to 3 A",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR 10 A",
+   "terminal": "REAR 10 A",
+   "side": "input",
+   "domain": "signal",
+   "connector": "safety banana",
+   "signal": "10 A current input (rear only per data sheet 'Rear inputs including 10A current input')",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR TRIG IN",
+   "terminal": "REAR TRIG IN",
+   "side": "input",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "External trigger in, 0–5 V TTL, programmable edge",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR TRIG OUT",
+   "terminal": "REAR TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "External trigger out, 0–5 V TTL",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR LAN",
+   "terminal": "REAR LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LXI 1.5 — standard",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR USB DEVICE",
+   "terminal": "REAR USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 full speed USBTMC — standard",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR COMMUNICATION SLOT",
+   "terminal": "REAR COMMUNICATION SLOT",
+   "side": "connection",
+   "domain": "control",
+   "connector": "card slot",
+   "signal": "OPTIONAL KTTI card: KTTI-GPIB (GPIB, IEEE-488 + 6 DIO), KTTI-TSP (TSP-Link, RJ45 x2 + 6 DIO), KTTI-RS232 (DB-9 female + 6 DIO); DIO on 9-pin D-sub female",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SCANNER SLOT",
+   "terminal": "REAR SCANNER SLOT",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "card slot",
+   "signal": "OPTIONAL 2000-SCAN (9/10 ch) / 2001-TCSCAN (10 ch)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "Mains power",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data sheet",
+    "url": "https://storage.mtender.gov.md/get/3cc066ed-53fc-4bb6-a4f5-775a0012d28c-1724236949769"
+   },
+   {
+    "type": "Data sheet (older)",
+    "url": "https://xdevs.com/doc/Keithley/DMM6510/2585589.pdf"
+   },
+   {
+    "type": "User's Manual (tek.com, page 403 to fetch)",
+    "url": "https://www.tek.com/en/manual/model-dmm6500-6-1-2-digit-multimeter-user-manual"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "Keithley Instruments",
+  "Tektronix"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DMM6500 user's guide / datasheet, front and rear panel — declared, not measured"
+}

@@ -1,0 +1,159 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e3634a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E3634A",
+ "name": "Keysight E3634A",
+ "description": "200 W programmable DC supply — 25 V / 7 A or 50 V / 4 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT +",
+   "terminal": "OUTPUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "positive DC output (front; paralleled with the rear terminals)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "OUTPUT -",
+   "terminal": "OUTPUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "negative DC output (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SENSE +",
+   "terminal": "SENSE +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "remote sense + at the front",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SENSE -",
+   "terminal": "SENSE -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "remote sense − at the front",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "chassis ground binding post",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR OUT +",
+   "terminal": "REAR OUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "positive DC output, rear (AWG 22–10)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR OUT -",
+   "terminal": "REAR OUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "negative DC output, rear",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE +",
+   "terminal": "REAR SENSE +",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "remote sense +, rear — never sense front and rear at once",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE -",
+   "terminal": "REAR SENSE -",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "remote sense −, rear",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC inlet",
+   "signal": "mains — AC inlet with line-voltage selector and fuse",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide (E3634-90001)",
+    "url": "https://cse.sc.edu/~adowney2/resources/data_sheets/keysight_E3633A_and_E3634A_users_guide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E3634A user's guide / datasheet, front and rear panel — declared, not measured"
+}

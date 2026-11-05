@@ -1,0 +1,98 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e3620a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E3620A",
+ "name": "Keysight E3620A",
+ "description": "50 W dual-output bench DC supply — 2 × 0–25 V / 0–1 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "V1 +",
+   "terminal": "V1 +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "output 1 positive",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "V1 -",
+   "terminal": "V1 -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "output 1 negative",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "V2 +",
+   "terminal": "V2 +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "output 2 positive",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "V2 -",
+   "terminal": "V2 -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "output 2 negative",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "chassis ground terminal (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains — detachable 3-wire grounding line cord",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating and Service Manual",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%20E3620A%20Operating%20&%20Service.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E3620A user's guide / datasheet, front and rear panel — declared, not measured"
+}

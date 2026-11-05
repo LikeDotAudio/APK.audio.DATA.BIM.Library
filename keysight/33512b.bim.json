@@ -1,0 +1,164 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/33512b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "33512B",
+ "name": "Keysight 33512B",
+ "description": "Trueform function / arbitrary waveform generator, 20 MHz, 2 channels",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 2,
+  "width_mm": 212.8,
+  "height_mm": 88.3,
+  "depth_mm": 272.3,
+  "weight_kg": 3.3,
+  "mount": "bench"
+ },
+ "power": {
+  "watts": 45,
+  "btu_hr": 154
+ },
+ "ports": [
+  {
+   "group": "CHANNEL OUTPUT",
+   "terminal": "CH1 / CH2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel BNC, 50 Ω, shell isolated from chassis (±42 V max) — CH1 and CH2",
+   "count": 2
+  },
+  {
+   "group": "SYNC",
+   "terminal": "SYNC",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel Sync / Marker out (sync, sweep, burst or arb marker), 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front-panel USB 2.0 mass-storage port for a thumb drive",
+   "count": 1
+  },
+  {
+   "group": "MOD IN",
+   "terminal": "MOD IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel external modulation in, ±5 V full-scale, 5 kΩ",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel Ext Trig / Gate / FSK / Burst — functions as input or output, chassis-referenced",
+   "count": 1
+  },
+  {
+   "group": "10 MHz IN",
+   "terminal": "10 MHz IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "external 10 MHz reference in, 1 kΩ, isolated (±42 V max)",
+   "count": 1
+  },
+  {
+   "group": "10 MHz OUT",
+   "terminal": "10 MHz OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "internal 10 MHz reference out, 0 dBm into 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100Base-T, LXI-C (Sockets, VXI-11, web UI)",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB",
+   "signal": "rear-panel USB 2.0 interface (USB-TMC488)",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "IEEE-488.1 / 488.2 — standard on the 33500B Series",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "CHASSIS GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "chassis ground screw",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — 100–240 V ±10 %, 50/60 Hz (100–120 V at 400 Hz)",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet",
+    "url": "https://www.keysight.com/us/en/assets/7018-05928/data-sheets/5992-2572.pdf"
+   },
+   {
+    "type": "Operating and Service Guide",
+    "url": "https://www.keysight.com/us/en/assets/9018-03714/user-manuals/9018-03714.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Agilent",
+  "Keysight",
+  "33500B Series",
+  "Trueform"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "33512B user's guide / datasheet, front and rear panel — declared, not measured. Size is with bumpers removed (2U × ½ rack); power is the datasheet maximum."
+}

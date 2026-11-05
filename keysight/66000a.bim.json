@@ -1,0 +1,125 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/66000a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "66000A",
+ "name": "Keysight 66000A",
+ "description": "Modular power system mainframe — 8 slots for 661xxA DC power modules, GPIB",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 426,
+  "height_mm": 178,
+  "depth_mm": 678,
+  "weight_kg": 15,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "MODULE OUTPUT",
+   "terminal": "MODULE OUTPUT",
+   "side": "output",
+   "domain": "power",
+   "connector": "module connector",
+   "signal": "each installed 661xxA module's DC output and sense, on a separate connector attached to the rear of the mainframe",
+   "count": 8,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "SERIAL LINK",
+   "terminal": "SERIAL LINK",
+   "side": "connection",
+   "domain": "control",
+   "connector": "J1 serial-link jack",
+   "signal": "serial link to a second (AUX) mainframe or 603xA/664xA/665xA/667xA supplies sharing one GPIB address",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "KEYBOARD",
+   "terminal": "KEYBOARD",
+   "side": "connection",
+   "domain": "control",
+   "connector": "keyboard jack",
+   "signal": "66001A MPS keyboard (front and rear jacks)",
+   "count": 2
+  },
+  {
+   "group": "FLT / INH",
+   "terminal": "FLT / INH",
+   "side": "connection",
+   "domain": "control",
+   "connector": "4-pin connector with quick-disconnect plug",
+   "signal": "fault output (FLT, pins 1–2) and remote inhibit input (INH, pins 3–4)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIGGER IN",
+   "terminal": "TRIGGER IN",
+   "side": "input",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "negative-going external trigger to the modules",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIGGER OUT",
+   "terminal": "TRIGGER OUT",
+   "side": "output",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "negative-going wired-OR pulse when a module triggers",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "mains — heavy power cord with ring terminals onto the L / N / earth input terminals",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "MPS Mainframe Installation Guide",
+    "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/66000ins.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "66000A user's guide / datasheet, front and rear panel — declared, not measured"
+}

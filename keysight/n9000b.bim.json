@@ -1,0 +1,208 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/n9000b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "N9000B",
+ "name": "Keysight N9000B",
+ "description": "CXA X-Series signal analyzer, 9 kHz to 3.0, 7.5, 13.6 or 26.5 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 426,
+  "height_mm": 177,
+  "depth_mm": 368,
+  "weight_kg": 15.4
+ },
+ "ports": [
+  {
+   "group": "RF INPUT",
+   "terminal": "RF Input",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "RF input, 50 Ω, +30 dBm max",
+   "count": 1
+  },
+  {
+   "group": "USB (front)",
+   "terminal": "USB 2.0 Host (front)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host, peripherals",
+   "count": 3
+  },
+  {
+   "group": "HEADPHONES",
+   "terminal": "Headphones",
+   "side": "output",
+   "domain": "audio",
+   "connector": "3.5 mm stereo jack",
+   "signal": "headphone audio",
+   "count": 1
+  },
+  {
+   "group": "10 MHz OUT",
+   "terminal": "10 MHz OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz reference out, 50 Ω, ≥0 dBm",
+   "count": 1
+  },
+  {
+   "group": "EXT REF IN",
+   "terminal": "EXT REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "external 10 MHz reference in, 50 Ω, −5 to +10 dBm",
+   "count": 1
+  },
+  {
+   "group": "SYNC",
+   "terminal": "Sync",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "reserved for future use",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER 1 IN",
+   "terminal": "TRIGGER 1 IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external trigger in, 10 kΩ, −5 to +5 V",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER 1 OUT",
+   "terminal": "TRIGGER 1 OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "trigger out, 50 Ω, 5 V TTL",
+   "count": 1
+  },
+  {
+   "group": "NOISE SOURCE DRIVE",
+   "terminal": "Noise Source Drive +28 V (Pulsed)",
+   "side": "supply",
+   "domain": "power",
+   "connector": "BNC female",
+   "signal": "+28 V pulsed drive for 346A/B/C noise sources",
+   "count": 1
+  },
+  {
+   "group": "ANALOG OUT",
+   "terminal": "Analog Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "demod audio, 50 Ω (with Option EMC / N9063C)",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15 (15-pin mini D-SUB)",
+   "signal": "external monitor, XGA (depends on CPU)",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT",
+   "terminal": "DisplayPort",
+   "side": "output",
+   "domain": "video",
+   "connector": "Mini DisplayPort",
+   "signal": "external monitor video out (full-size DisplayPort on some CPUs)",
+   "count": 1
+  },
+  {
+   "group": "USB (rear)",
+   "terminal": "USB 3.0 Host (rear)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 3.0 host",
+   "count": 2
+  },
+  {
+   "group": "USB (stacked with LAN)",
+   "terminal": "USB 2.0 Host",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "1000Base-T TCP/IP remote control",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB Device",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "USBTMC device for PC control",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB remote control",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Line power input",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.keysight.com/us/en/support/N9000B/cxa-signal-analyzer-multi-touch-9-khz-26-5-ghz.html",
+  "manuals": [
+   {
+    "type": "Getting Started Guide",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/7/Keysight_N9000B_Getting_Started.pdf"
+   },
+   {
+    "type": "Specifications Guide",
+    "url": "https://www.keysight.com/zz/en/assets/9018-04781/technical-specifications/9018-04781.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "N9000B user's guide / datasheet, front and rear panel — declared, not measured"
+}

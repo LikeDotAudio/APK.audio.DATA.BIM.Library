@@ -1,0 +1,137 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/mso24",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "MSO24",
+ "name": "Tektronix MSO24",
+ "description": "Tektronix 2 Series MSO, 4 analog channels (70-500 MHz), portable/battery-capable, 16 digital channels optional (std on EDU), AFG multiplexed with Aux Out.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 344,
+  "height_mm": 210,
+  "depth_mm": 40.4,
+  "weight_kg": 1.8
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "Analog probe connectors (BNC passive probes/cables), 1 MOhm 14 pF",
+   "count": 4
+  },
+  {
+   "group": "AUX IN",
+   "terminal": "Aux In",
+   "side": "input",
+   "domain": "signal",
+   "signal": "Auxiliary external trigger input; 300 Vrms CAT II",
+   "count": 1
+  },
+  {
+   "group": "AFG/AUX OUT",
+   "terminal": "AFG/AUX Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "Front BNC multiplexed: AFG output OR Aux Out trigger pulse (select one)",
+   "count": 1
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "Ground and probe compensation",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp tab + ground",
+   "signal": "1 kHz 0-2.5 V, 1 kOhm",
+   "count": 1
+  },
+  {
+   "group": "Digital",
+   "terminal": "Digital probe connector",
+   "side": "input",
+   "domain": "signal",
+   "connector": "Tek P6316 logic probe connector",
+   "signal": "16 digital channels (P6316); optional on MSO24",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB Device",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USBTMC remote control (rear/side)",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "Ethernet (manual: 10/100 Base-T; datasheet also lists 1000 Mb/s full duplex)",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 host: memory/keyboard/mouse",
+   "count": 2
+  },
+  {
+   "group": "Ground",
+   "terminal": "Ground lug",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground lug",
+   "signal": "Chassis ground; use when on battery",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "terminal": "DC IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "Supplied AC adapter: 100-240 V in, 24 V DC 2.71 A out; 60 W max",
+   "count": 1
+  },
+  {
+   "group": "Battery",
+   "terminal": "Battery interface connector",
+   "side": "supply",
+   "domain": "power",
+   "signal": "For optional 2-BATPK/2-BP battery pack (2x TEKBAT-01 Li-ion 6700 mAh 14.52 V, hot-swap, ~4 h/8 h)",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "datasheet 48W-73857-11",
+    "url": "https://docs.rs-online.com/8eeb/A700000013162902.pdf"
+   },
+   {
+    "type": "quick start manual (manualslib mirror)",
+    "url": "https://www.manualslib.de/manual/906282/Tektronix-2-Serie.html?page=19"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "MSO24 user's guide / datasheet, front and rear panel — declared, not measured"
+}

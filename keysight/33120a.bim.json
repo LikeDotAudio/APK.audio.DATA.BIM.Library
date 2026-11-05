@@ -1,0 +1,111 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/33120a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "33120A",
+ "name": "Keysight 33120A",
+ "description": "Function / arbitrary waveform generator, 15 MHz",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT",
+   "terminal": "OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel OUTPUT terminal, the generated waveform, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "SYNC",
+   "terminal": "SYNC",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel SYNC terminal, TTL sync",
+   "count": 1
+  },
+  {
+   "group": "AM MOD IN",
+   "terminal": "AM MOD IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel AM modulation input, ±5 Vpk = 100 %, 5 kΩ",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel External Trigger / FSK / Burst modulation input, TTL",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) interface",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 serial interface",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "CHASSIS GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "chassis ground screw",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — line voltage set at the rear-panel fuse-holder",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.physics.wisc.edu/courses/home/spring2020/407/407_Lab_Instrument_Manuals/33120A_Function_Generator.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Agilent",
+  "Keysight",
+  "HEWLETT-PACKARD"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "33120A user's guide (33120-90006, Ed. 6), front and rear panel — declared, not measured. Option 001 (phase-lock) adds rear-panel 10 MHz connectors not declared here."
+}

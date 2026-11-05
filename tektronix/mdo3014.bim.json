@@ -1,0 +1,157 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/mdo3014",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "MDO3014",
+ "name": "Tektronix MDO3014",
+ "description": "Tektronix MDO3000 Series mixed domain oscilloscope, 4 analog channels, 100 MHz, built-in spectrum analyzer (RF IN); MSO (16 digital) and AFG are options.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 416.6,
+  "height_mm": 203.2,
+  "depth_mm": 147.4,
+  "weight_kg": 4.2
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "TekVPI BNC",
+   "signal": "Analog channel inputs with TekVPI versatile probe interface",
+   "count": 4
+  },
+  {
+   "group": "RF IN",
+   "terminal": "RF input",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type",
+   "signal": "Dedicated spectrum-analyzer RF input (N-connector); max ±40 VDC, +20 dBm",
+   "count": 1
+  },
+  {
+   "group": "D15-D0",
+   "terminal": "Logic Probe Connector",
+   "side": "input",
+   "domain": "signal",
+   "connector": "Tek P6316 logic probe connector",
+   "signal": "16 digital channels; requires option MDO3MSO (P6316 probe)",
+   "count": 1
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "PROBE COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp tab + ground",
+   "signal": "1 kHz square wave 0-2.5 V behind 1 kOhm, for probe compensation",
+   "count": 1
+  },
+  {
+   "group": "Ground",
+   "terminal": "Ground",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground terminal",
+   "signal": "Front-panel ground; side panel also has ground-strap receptacle",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB 2.0 Host (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Front USB 2.0 host for flash drive / keyboard",
+   "count": 1
+  },
+  {
+   "group": "AFG OUT",
+   "terminal": "AFG OUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Arbitrary function generator output (rear); AFG function is option MDO3AFG",
+   "count": 1
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Rear; pulse on trigger/Act-on-Event or AFG trigger/sync pulse",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100 Base-T Ethernet, LXI web interface",
+   "count": 1
+  },
+  {
+   "group": "Video Out",
+   "terminal": "Video Out",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA (DB-15 female)",
+   "signal": "External monitor/projector",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB 2.0 Device",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "High-speed device port: USBTMC PC control / PictBridge printer; GPIB only via external TEK-USB-488 adapter (not listed)",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB 2.0 Host (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Rear USB 2.0 host for memory / keyboard",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Power input",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V ±10%, 50/60 Hz (400 Hz at 100-132 V), 120 W max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "user manual 077-0968-00",
+    "url": "https://web.mit.edu/6.101/www/reference/mdo3000/MDO3000_Oscilloscope_User_Manual.pdf"
+   },
+   {
+    "type": "installation and safety 071-3249-00",
+    "url": "https://web.mit.edu/6.101/www/reference/mdo3000/MDO3000-Installation-and-Safety-Instructions.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "MDO3014 user's guide / datasheet, front and rear panel — declared, not measured"
+}

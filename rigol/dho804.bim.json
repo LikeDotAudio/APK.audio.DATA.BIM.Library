@@ -1,0 +1,134 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/dho804",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DHO804",
+ "name": "Rigol DHO804",
+ "description": "RIGOL DHO800 4-channel 70 MHz 12-bit compact oscilloscope, USB-C powered",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 265.35,
+  "height_mm": 161.75,
+  "depth_mm": 77.38,
+  "weight_kg": 1.78
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1..CH4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel inputs",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe Compensation Signal Output / Ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "1 kHz 3 Vpp square",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 host, storage (FAT32/NTFS) and mouse",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out or pass/fail pulse (100 ns-10 ms)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "signal": "10/100Base-T, LXI-C, web control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 device, SCPI",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "HDMI",
+   "terminal": "HDMI",
+   "side": "output",
+   "domain": "video",
+   "connector": "HDMI type A",
+   "signal": "HDMI 1.4 video out",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "DC IN",
+   "terminal": "USB Type-C Power Connector",
+   "side": "input",
+   "domain": "power",
+   "connector": "USB-C",
+   "signal": "DC 15 V 3 A from supplied 100-240 V adapter, max 45 W",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "Ground",
+   "terminal": "Ground Terminal",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "chassis ground",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rigol.com/intl/products/oscilloscope/DHO800.html",
+  "manuals": [
+   {
+    "type": "user guide",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/user-manual/oscillosopes/DHO800_UserGuide_EN.pdf"
+   },
+   {
+    "type": "datasheet",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/DHO800_DataSheet_EN.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL TECHNOLOGIES"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DHO804 user's guide / datasheet, front and rear panel — declared, not measured"
+}

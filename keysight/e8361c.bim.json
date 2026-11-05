@@ -1,0 +1,213 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e8361c",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E8361C",
+ "name": "Agilent E8361C",
+ "description": "PNA microwave vector network analyzer, 2-port, 10 MHz to 67 GHz",
+ "category": "Test & Measurement",
+ "class": "VNA",
+ "symbol": "🔁",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 426,
+  "height_mm": 267,
+  "depth_mm": 427,
+  "weight_kg": 29
+ },
+ "ports": [
+  {
+   "group": "Test Ports",
+   "terminal": "Port 1, Port 2",
+   "side": "output",
+   "domain": "rf",
+   "connector": "1.85 mm male",
+   "signal": "test port N — stimulus out and response in, 50 Ω",
+   "count": 2
+  },
+  {
+   "group": "USB",
+   "terminal": "Front USB",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB host, 5 V 500 mA",
+   "count": 1
+  },
+  {
+   "group": "Trigger Inputs/Outputs",
+   "terminal": "Trigger in",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL/CMOS trigger in",
+   "count": 1
+  },
+  {
+   "group": "Trigger Inputs/Outputs",
+   "terminal": "Trigger out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL/CMOS trigger out",
+   "count": 1
+  },
+  {
+   "group": "10 MHz Reference In",
+   "terminal": "10 MHz Ref In",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz ±10 ppm ref in, −15 to +20 dBm, 200 Ω nominal",
+   "count": 1
+  },
+  {
+   "group": "10 MHz Reference Out",
+   "terminal": "10 MHz Ref Out",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz sine ref out, +10 dBm ±4 dB, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "IF inputs (Option H08/H11)",
+   "terminal": "A, R1, R2, B",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external IF in, 8⅓ MHz, 50 Ω (Options H08/H11)",
+   "count": 4
+  },
+  {
+   "group": "Pulse inputs (Option H08)",
+   "terminal": "A, R1, R2, B",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "IF gate pulse inputs, TTL, 1 kΩ (Option H08)",
+   "count": 4
+  },
+  {
+   "group": "Bias Tee Inputs (Option UNL)",
+   "terminal": "Port 1, Port 2 bias",
+   "side": "input",
+   "domain": "power",
+   "connector": "BNC female",
+   "signal": "test-port bias, ±40 VDC, ±200 mA, fused 500 mA (Option UNL)",
+   "count": 2
+  },
+  {
+   "group": "VGA Video Output",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15",
+   "signal": "VGA video out",
+   "count": 1
+  },
+  {
+   "group": "Test Set IO",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25",
+   "signal": "external test set control",
+   "terminal": "Test Set IO",
+   "count": 1
+  },
+  {
+   "group": "Aux IO",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 male",
+   "signal": "analog and digital I/O",
+   "terminal": "Aux IO",
+   "count": 1
+  },
+  {
+   "group": "Handler IO",
+   "side": "connection",
+   "domain": "control",
+   "connector": "36-pin parallel",
+   "signal": "material-handler I/O, negative logic default",
+   "terminal": "Handler IO",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488 (24-pin D-24 female)",
+   "signal": "GPIB",
+   "terminal": "GPIB",
+   "count": 1
+  },
+  {
+   "group": "Parallel Port (LPT1)",
+   "terminal": "LPT1",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "parallel printer port",
+   "count": 1
+  },
+  {
+   "group": "Serial Port (COM 1)",
+   "terminal": "COM1",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 male",
+   "signal": "RS-232",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "Rear USB",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB host, 5 V 500 mA",
+   "count": 5
+  },
+  {
+   "group": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100BASE-T Ethernet",
+   "terminal": "LAN",
+   "count": 1
+  },
+  {
+   "group": "Line Power",
+   "terminal": "Line",
+   "side": "input",
+   "domain": "power",
+   "connector": "power-cord receptacle",
+   "signal": "mains, 100–120 V 50/60/400 Hz or 220–240 V 50/60 Hz, 350 W max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Technical Specifications",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/E8361-90007%20Technical%20Specifications%2C%20E8361A%20and%20E8361C%20PNA%20Series%20Network%20Analyzers%20c20140916%20%5B200%5D.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E8361C user's guide / datasheet, front and rear panel — declared, not measured"
+}

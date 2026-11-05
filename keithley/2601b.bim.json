@@ -1,0 +1,147 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keithley/2601b",
+ "manufacturer": "Keithley",
+ "maker": "keithley",
+ "model": "2601B",
+ "name": "Keithley 2601B",
+ "description": "System SourceMeter SMU, 1 channel — ±40 V, 3 A dc / 10 A pulse",
+ "category": "Test & Measurement",
+ "class": "SMU",
+ "symbol": "⚡",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB port — flash drive for data and scripts",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHANNEL A SMU",
+   "terminal": "CHANNEL A SMU",
+   "side": "output",
+   "domain": "signal",
+   "connector": "screw-terminal connector",
+   "signal": "channel A source-and-measure — HI, LO, sense HI (S HI), sense LO (S LO) and guard (G)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "DIGITAL I/O",
+   "terminal": "DIGITAL I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "14 digital I/O pins, GND and +5 V pins, output-enable pin",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LAN, RJ45, Auto-MDIX",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 Type B — remote control from a computer",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TSP-LINK",
+   "terminal": "TSP-LINK",
+   "side": "connection",
+   "domain": "control",
+   "connector": "RJ45",
+   "signal": "TSP-Link trigger / communication expansion",
+   "count": 2,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9 female",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "banana jack",
+   "signal": "low-noise ground jack for tying output HI or LO to chassis ground",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS SCREW",
+   "terminal": "CHASSIS SCREW",
+   "side": "output",
+   "domain": "power",
+   "connector": "screw",
+   "signal": "chassis ground screw",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "power module",
+   "signal": "mains — AC line receptacle and fuse, 100–240 V",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Series 2600B Reference Manual (2600BS-901-01)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2600/2600BS-901-01%20%28B%20-%20May%202013%29%28Ref%29.pdf"
+   },
+   {
+    "type": "Series 2600B Safety Supplement (PA-1084), front and rear panel",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2600/PA-1084%20Series%202600B%20UL%20Safety%20Supplement.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "2601B user's guide / datasheet, front and rear panel — declared, not measured"
+}

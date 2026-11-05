@@ -1,0 +1,234 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/n5221b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "N5221B",
+ "name": "Keysight N5221B",
+ "description": "PNA microwave vector network analyzer, 900 Hz/10 MHz to 13.5 GHz, 2- or 4-port",
+ "category": "Test & Measurement",
+ "class": "VNA",
+ "symbol": "🔁",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 425.6,
+  "height_mm": 266.1,
+  "depth_mm": 533.0,
+  "weight_kg": 27
+ },
+ "ports": [
+  {
+   "group": "Test Ports",
+   "terminal": "Port 1, Port 2",
+   "side": "output",
+   "domain": "rf",
+   "connector": "3.5 mm male",
+   "signal": "test port N — stimulus out and response in, 50 Ω (4-port options 4xx add Ports 3, 4)",
+   "count": 2
+  },
+  {
+   "group": "USB",
+   "terminal": "Front USB 2.0",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host, 500 mA each",
+   "count": 4
+  },
+  {
+   "group": "10 MHz Reference In",
+   "terminal": "10 MHz Ref In",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10/20/80/100 MHz ±1 ppm ref in, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "10 MHz Reference Out",
+   "terminal": "10 MHz Ref Out",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10/100 MHz sine ref out, +10 dBm ±4 dB, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "Trigger I/O",
+   "terminal": "MEAS TRIG IN, AUX TRIG 1 IN, AUX TRIG 2 IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL/CMOS trigger inputs",
+   "count": 3
+  },
+  {
+   "group": "Trigger I/O",
+   "terminal": "MEAS TRIG RDY, AUX TRIG 1 OUT, AUX TRIG 2 OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL/CMOS trigger outputs",
+   "count": 3
+  },
+  {
+   "group": "External IF Inputs",
+   "terminal": "A, B, R1, R2",
+   "side": "input",
+   "domain": "signal",
+   "connector": "SMA female",
+   "signal": "external IF inputs from remote mixers, 50 Ω (IF access option)",
+   "count": 4
+  },
+  {
+   "group": "External Test Set Driver",
+   "terminal": "RF OUT, LO OUT",
+   "side": "output",
+   "domain": "rf",
+   "connector": "3.5 mm female",
+   "signal": "remote-mixer drive: RF 3.2–19 GHz, LO 0.01–26.5 GHz",
+   "count": 2
+  },
+  {
+   "group": "Pulse I/O",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "DE-15 (15-pin mini D-sub)",
+   "signal": "pulse gates/modulator I/O, TTL",
+   "terminal": "Pulse I/O",
+   "count": 1
+  },
+  {
+   "group": "Bias Tee Inputs",
+   "terminal": "Bias IN port 1, port 2",
+   "side": "input",
+   "domain": "power",
+   "connector": "BNC female",
+   "signal": "test-port bias, ±40 VDC, ±200 mA, fused 500 mA",
+   "count": 2
+  },
+  {
+   "group": "Test Set IO",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25",
+   "signal": "external test set control",
+   "terminal": "Test Set IO",
+   "count": 1
+  },
+  {
+   "group": "Power IO",
+   "terminal": "Power I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 female",
+   "signal": "analog and digital I/O",
+   "count": 1
+  },
+  {
+   "group": "Handler IO",
+   "terminal": "Material Handler I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "36-pin parallel",
+   "signal": "handler I/O, negative logic default",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB controller, GPIB talker/listener",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488 (24-pin D-24 female)",
+   "signal": "dedicated controller + dedicated talker/listener",
+   "count": 2
+  },
+  {
+   "group": "USB",
+   "terminal": "Rear USB host",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 3.0 SuperSpeed host, 900 mA each; 3 on CPU 7.0/8.0, 4 on CPU 9.0",
+   "count": 3
+  },
+  {
+   "group": "USB",
+   "terminal": "USB device",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 3.0 device-side port to PC",
+   "count": 1
+  },
+  {
+   "group": "USB-C",
+   "terminal": "TB1, TB2 (CPU 9.0)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-C",
+   "signal": "USB 3.1 / Thunderbolt 3, 5 V 1 A; DisplayPort on TB1 (CPU 9.0 only)",
+   "count": 2
+  },
+  {
+   "group": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "1G Ethernet (CPU 9.0 adds a 10GBASE-T port)",
+   "terminal": "LAN",
+   "count": 1
+  },
+  {
+   "group": "Video",
+   "terminal": "VGA (CPU 7.0/8.0)",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15",
+   "signal": "VGA out (CPU 7.0/8.0; Mini DisplayPort also; CPU 9.0 has DisplayPort instead)",
+   "count": 1
+  },
+  {
+   "group": "PCIe",
+   "terminal": "PCIe x4 (CPU 7.0/8.0)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "cabled PCIe x4",
+   "signal": "reserved (CPU 7.0/8.0 only)",
+   "count": 1
+  },
+  {
+   "group": "Line Power",
+   "terminal": "Line",
+   "side": "input",
+   "domain": "power",
+   "connector": "power-cord receptacle",
+   "signal": "mains, auto-switching 100–120/220–240 VAC, 575 W max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Technical Specifications",
+    "url": "https://www.keysight.com/us/en/assets/9018-03959/technical-specifications/9018-03959.pdf"
+   },
+   {
+    "type": "Help - Rear Panel",
+    "url": "https://helpfiles.keysight.com/csg/N52xxB/Rear_Panel/XRtour.htm"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "N5221B user's guide / datasheet, front and rear panel — declared, not measured"
+}

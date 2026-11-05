@@ -1,0 +1,145 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/ds7014",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DS7014",
+ "name": "Rigol DS7014",
+ "description": "RIGOL DS7000 4-channel 100 MHz 10 GSa/s oscilloscope (DS model: no digital channels, no generator)",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 410,
+  "height_mm": 224,
+  "depth_mm": 135,
+  "weight_kg": 3.9
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1..CH4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel inputs",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe Compensation Signal Output / Ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "1 kHz 3 Vpp square",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 host (datasheet: 3 on front)",
+   "count": 3,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "signal": "10/100/1000, LXI-C",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 device, USBTMC",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 host",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "HDMI",
+   "terminal": "HDMI Video Output",
+   "side": "output",
+   "domain": "video",
+   "connector": "HDMI type A",
+   "signal": "HDMI 1.4b",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "signal": "external trigger input (1 EXT channel)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "Trigger Out and Pass/Fail",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out or pass/fail pulse 100 ns-10 ms",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC Power Cord Connector + Fuse",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V 45-440 Hz, max 200 W",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rigol.com/intl/products/oscilloscope/MSO7000.html",
+  "manuals": [
+   {
+    "type": "user guide MSO7000/DS7000 Jul 2020",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/user-manual/oscillosopes/DS7000_UserGuide_EN.pdf"
+   },
+   {
+    "type": "datasheet",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/MSO7000-DS7000_DataSheet-EN.pdf"
+   },
+   {
+    "type": "quick guide Mar 2018 (distributor copy)",
+    "url": "https://www.transcat.ca/media/pdf/rigol-mso7000-series-quick-guide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL TECHNOLOGIES"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DS7014 user's guide / datasheet, front and rear panel — declared, not measured"
+}

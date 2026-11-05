@@ -1,0 +1,244 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8568b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8568B",
+ "name": "HP 8568B",
+ "description": "Two-section benchtop spectrum analyzer (RF + IF-Display sections), 100 Hz to 1.5 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 425.5,
+  "height_mm": 279.2,
+  "depth_mm": 609.6,
+  "weight_kg": 45
+ },
+ "ports": [
+  {
+   "group": "INPUT 1",
+   "terminal": "INPUT #1",
+   "side": "input",
+   "domain": "rf",
+   "connector": "BNC female (fused)",
+   "signal": "RF input 100 Hz-1500 MHz, dc coupled, 50 Ω, 0 V dc max (Opt 001: 75 Ω BNC female, not fused)",
+   "count": 1
+  },
+  {
+   "group": "INPUT 2",
+   "terminal": "INPUT #2",
+   "side": "input",
+   "domain": "rf",
+   "connector": "Type N female",
+   "signal": "RF input 100 kHz-1500 MHz, ac coupled, 50 Ω, ±50 V dc max",
+   "count": 1
+  },
+  {
+   "group": "CAL OUTPUT",
+   "terminal": "CAL OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "20 MHz calibrator, -10 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "PROBE POWER",
+   "terminal": "PROBE POWER",
+   "side": "supply",
+   "domain": "power",
+   "signal": "+15 Vdc, -12.6 Vdc, 150 mA max each",
+   "count": 1
+  },
+  {
+   "group": "1ST LO OUTPUT",
+   "terminal": "1ST LO OUT",
+   "side": "output",
+   "domain": "rf",
+   "connector": "BNC female",
+   "signal": "first LO 2.0-3.7 GHz, >+4 dBm, 50 Ω (rear panel)",
+   "count": 1
+  },
+  {
+   "group": "FREQ REFERENCE",
+   "terminal": "EXT (IN)",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "external 10 MHz reference in, 0 to +10 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "FREQ REFERENCE",
+   "terminal": "OUT (INT)",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "internal 10 MHz reference out, 0 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "DISPLAY OUTPUTS",
+   "terminal": "X",
+   "side": "output",
+   "domain": "video",
+   "connector": "BNC female",
+   "signal": "X deflection for auxiliary CRT, 1 V full deflection",
+   "count": 1
+  },
+  {
+   "group": "DISPLAY OUTPUTS",
+   "terminal": "Y",
+   "side": "output",
+   "domain": "video",
+   "connector": "BNC female",
+   "signal": "Y deflection for auxiliary CRT, 1 V full deflection",
+   "count": 1
+  },
+  {
+   "group": "DISPLAY OUTPUTS",
+   "terminal": "Z",
+   "side": "output",
+   "domain": "video",
+   "connector": "BNC female",
+   "signal": "Z intensity, 0 to 1 V, -1 V blank",
+   "count": 1
+  },
+  {
+   "group": "DISPLAY OUTPUTS",
+   "terminal": "BLANK",
+   "side": "output",
+   "domain": "video",
+   "connector": "BNC female",
+   "signal": "blanking, TTL >2.4 V",
+   "count": 1
+  },
+  {
+   "group": "RECORDER OUTPUTS",
+   "terminal": "SWEEP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "X-Y recorder sweep 0 to +10 V, 1.7 kΩ",
+   "count": 1
+  },
+  {
+   "group": "RECORDER OUTPUTS",
+   "terminal": "VIDEO",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "X-Y recorder video 100 mV/div, 0 to 1 V, ≤475 Ω",
+   "count": 1
+  },
+  {
+   "group": "RECORDER OUTPUTS",
+   "terminal": "PENLIFT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "penlift 0 V sweep / +15 V retrace",
+   "count": 1
+  },
+  {
+   "group": "21.4 MHz IF OUTPUT",
+   "terminal": "21.4 MHz IF OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "21.4 MHz IF output, 50 Ω, -20 dBm at reference level",
+   "count": 1
+  },
+  {
+   "group": "IF INP",
+   "terminal": "IF INP",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "21.4 MHz IF loop input (Quasi-Peak Adapter), 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "IF OUT",
+   "terminal": "IF OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "21.4 MHz IF loop output (Quasi-Peak Adapter), 50 Ω; jumpered to IF INP when unused",
+   "count": 1
+  },
+  {
+   "group": "VIDEO INP",
+   "terminal": "VIDEO INP",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "video loop input 0-2 V (Quasi-Peak Adapter)",
+   "count": 1
+  },
+  {
+   "group": "VIDEO OUT",
+   "terminal": "VIDEO OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "video loop output 0-2 V; jumpered to VIDEO INP when unused",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIGGER",
+   "terminal": "EXT TRIGGER",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external sweep trigger >+2.4 V, 1 kΩ",
+   "count": 1
+  },
+  {
+   "group": "HP-IB",
+   "terminal": "HP-IB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB remote control / plotter output",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "LINE",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains, one line power cable per section (RF and IF-Display)",
+   "count": 2
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Installation & Verification Manual",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%208568B%20%20Installation%20&%20Verification.pdf"
+   },
+   {
+    "type": "Operating & Programming Manual",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%208568B%20Operating%20&%20Programming.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "8568B user's guide / datasheet, front and rear panel — declared, not measured"
+}

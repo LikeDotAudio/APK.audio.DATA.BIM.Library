@@ -1,0 +1,114 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/n9342cn",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "N9342CN",
+ "name": "Keysight N9342CN",
+ "description": "Handheld spectrum analyzer (N9342C), 100 kHz to 7 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 318,
+  "height_mm": 207,
+  "depth_mm": 69,
+  "weight_kg": 3.2
+ },
+ "ports": [
+  {
+   "group": "RF IN",
+   "terminal": "RF Input 50Ω",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "RF input, 50 Ω, +30 dBm / 50 VDC max",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "terminal": "RF Out 50Ω",
+   "side": "connection",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "tracking generator output, 50 Ω, 5 MHz–7 GHz (Option TG7)",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG/EXT REF",
+   "terminal": "EXT TRIG IN/REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz reference in (0 to +10 dBm) or 5 V TTL external trigger, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "GPS ANTENNA",
+   "terminal": "GPS Antenna",
+   "side": "input",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "external GPS antenna (Option GPA)",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 2.0 full speed host, memory stick",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB Device (PC)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB mini-AB",
+   "signal": "USB 2.0 full speed device, PC / SCPI",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10Base-T, SCPI remote control",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://www.keysight.com/us/en/assets/9018-03333/user-manuals/9018-03333.pdf"
+   },
+   {
+    "type": "Specs and manuals",
+    "url": "https://cms.trsrentelco.com/sites/default/files/resources-pdfs/Keysight_Technologies_N9342C_Specs_and_manuals.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://assets.testequity.com/te1/Documents/pdf/keysight/N9342C-ds.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "N9342C",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "N9342CN user's guide / datasheet, front and rear panel — declared, not measured"
+}

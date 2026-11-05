@@ -1,0 +1,138 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e3615a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E3615A",
+ "name": "Keysight E3615A",
+ "description": "60 W bench DC supply — 0–20 V / 0–3 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT +",
+   "terminal": "OUTPUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "positive DC output (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "OUTPUT -",
+   "terminal": "OUTPUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "negative DC output / return (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "ground terminal — either output terminal may be strapped to it",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR OUT +",
+   "terminal": "REAR OUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "positive DC output, rear (paralleled with the front)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR OUT -",
+   "terminal": "REAR OUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "negative DC output, rear",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "+S",
+   "terminal": "+S",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense + (rear-panel SENSE switch selects local/remote)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "-S",
+   "terminal": "-S",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense −",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CV / CC / VREF",
+   "terminal": "CV / CC / VREF",
+   "side": "input",
+   "domain": "signal",
+   "connector": "terminal strip",
+   "signal": "remote analogue programming of voltage (CV) and current (CC) with external voltage / resistance",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "A1–A5",
+   "terminal": "A1–A5",
+   "side": "connection",
+   "domain": "control",
+   "connector": "terminal strip",
+   "signal": "master / slave (series / parallel auto-tracking) links, set by the M/S rear switches",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains — three-conductor power cord",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating and Service Manual (5959-5310)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/36XX/5959-5310.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E3615A user's guide / datasheet, front and rear panel — declared, not measured"
+}

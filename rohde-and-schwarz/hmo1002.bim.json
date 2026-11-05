@@ -1,0 +1,143 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/hmo1002",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "HMO1002",
+ "name": "Rohde & Schwarz HMO1002",
+ "description": "2-channel 50/70/100 MHz mixed-signal-ready compact oscilloscope (R&S HMO1002 series), logic probe HO3508 optional",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 285,
+  "height_mm": 175,
+  "depth_mm": 140,
+  "weight_kg": 2.5
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1, CH2",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog inputs 1 MOhm || 16 pF; max 200 V pk",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext. In / EXT TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger input (also usable as additional digital channel), 1 MOhm || 16 pF, -5..+5 V; panel location not given in the text extracted",
+   "count": 1
+  },
+  {
+   "group": "Logic probe / digital channels",
+   "terminal": "Logic probe connectors (R&S HO3508 only)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "R&S HO3508 active logic probe connector (proprietary)",
+   "signal": "8 logic channels with optional R&S HO3508 probe; connectors standard (MSO-ready) — option: R&S HO3508 logic probe optional",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe adjust output",
+   "side": "output",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "square wave 1 kHz / 1 MHz probe adjust, ~2.5 Vpp; also pattern generator square-wave (<1 mHz-500 kHz)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Bus signal source",
+   "terminal": "Bus signal source (4 bit)",
+   "side": "output",
+   "domain": "signal",
+   "signal": "4-bit pattern generator: I2C/SPI/UART/CAN/LIN, counter, programmable pattern",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "multipurpose: component tester, trigger out (~3 V pulse per trigger), pass/fail, function generator",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB host for memory sticks, max 500 mA",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "terminal": "Ethernet",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "Ethernet remote control (permanently installed)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB device",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB device remote control (VCP/TMC/MTP)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC inlet + main power switch + fuse",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V 50-60 Hz, max 25 W",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "user manual EN v04",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/dl_common_library/dl_manuals/dl_user_manual/HMO1002_1202_DigitalOscilloscope_UserManual_en_04.pdf"
+   },
+   {
+    "type": "spec sheet (R&S Technical Data, retailer-hosted copy)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Rohde___Schwarz_HMO1002,HMO1202_Series_Spec_Sheet.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "R&S"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "HMO1002 user's guide / datasheet, front and rear panel — declared, not measured"
+}

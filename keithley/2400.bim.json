@@ -1,0 +1,193 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keithley/2400",
+ "manufacturer": "Keithley",
+ "maker": "keithley",
+ "model": "2400",
+ "name": "Keithley 2400",
+ "description": "SourceMeter SMU — ±200 V, ±1 A, 20 W",
+ "category": "Test & Measurement",
+ "class": "SMU",
+ "symbol": "⚡",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT/OUTPUT HI",
+   "terminal": "INPUT/OUTPUT HI",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "source-and-measure HI — volts, amps, ohms (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "INPUT/OUTPUT LO",
+   "terminal": "INPUT/OUTPUT LO",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "source-and-measure LO (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "4-WIRE SENSE HI",
+   "terminal": "4-WIRE SENSE HI",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "remote (4-wire) sense HI (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "4-WIRE SENSE LO",
+   "terminal": "4-WIRE SENSE LO",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "remote (4-wire) sense LO (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR INPUT/OUTPUT HI",
+   "terminal": "REAR INPUT/OUTPUT HI",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "source-and-measure HI (rear; FRONT/REAR selects)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR INPUT/OUTPUT LO",
+   "terminal": "REAR INPUT/OUTPUT LO",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "source-and-measure LO (rear)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR 4-WIRE SENSE HI",
+   "terminal": "REAR 4-WIRE SENSE HI",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "remote sense HI (rear)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR 4-WIRE SENSE LO",
+   "terminal": "REAR 4-WIRE SENSE LO",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "remote sense LO (rear)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "V, Ω GUARD",
+   "terminal": "V, Ω GUARD",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "driven guard for guarded measurements",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GUARD SENSE",
+   "terminal": "GUARD SENSE",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "guard sense — corrects IR drop in the guard lead",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "screw",
+   "signal": "earth (chassis) ground screw",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "OUTPUT ENABLE / DIGITAL I/O",
+   "terminal": "OUTPUT ENABLE / DIGITAL I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "digital output lines, output enable and component-handler signals",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIGGER LINK",
+   "terminal": "TRIGGER LINK",
+   "side": "connection",
+   "domain": "control",
+   "connector": "8-pin micro-DIN",
+   "signal": "trigger pulses in and out",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "power module",
+   "signal": "mains — AC line receptacle and fuse",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "2400 Series SourceMeter User's Manual (2400S-900-01)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2400/2400S-900-01_K-Sep%202011_User.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "2400 user's guide / datasheet, front and rear panel — declared, not measured"
+}

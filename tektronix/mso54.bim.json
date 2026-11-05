@@ -1,0 +1,161 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/mso54",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "MSO54",
+ "name": "Tektronix MSO54",
+ "description": "Tektronix 5 Series MSO (original, not B), 4 FlexChannel inputs, 350 MHz-2 GHz, 15.6 in HD display; no front Aux trigger input on 5 Series bench models.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 454,
+  "height_mm": 309,
+  "depth_mm": 205,
+  "weight_kg": 11.4
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "FlexChannel 1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "TekVPI+ BNC (FlexChannel)",
+   "signal": "TekVPI+/TekVPI probes, BNC probes/cables, or TLP058 (8 digital ch each)",
+   "count": 4
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "Probe Compensation + Ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp tab + ground",
+   "signal": "1 kHz 0-2.5 V, 1 kOhm; lower right side",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Two USB 2.0 Hi-Speed + one USB 3.0 SuperSpeed",
+   "count": 3
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Power cord connector",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V ±10% 50/60 Hz, 115 V 400 Hz; 400 W max",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "terminal": "Ref In",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz external reference; 7 Vpp max",
+   "count": 1
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "Trigger pulse, 10 MHz reference clock out, or AFG sync",
+   "count": 1
+  },
+  {
+   "group": "AFG OUT",
+   "terminal": "AFG Out",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Optional AFG signal output",
+   "count": 1
+  },
+  {
+   "group": "Video out",
+   "terminal": "DisplayPort",
+   "side": "output",
+   "domain": "video",
+   "connector": "DisplayPort",
+   "signal": "20-pin DisplayPort",
+   "count": 1
+  },
+  {
+   "group": "Video out",
+   "terminal": "DVI",
+   "side": "output",
+   "domain": "video",
+   "connector": "DVI-D",
+   "signal": "29-pin DVI",
+   "count": 1
+  },
+  {
+   "group": "Video out",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA (DB-15 female)",
+   "signal": "External monitor",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB 3.0 Device",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USBTMC remote control",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Two USB 2.0 + two USB 3.0",
+   "count": 4
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000 Base-T, LXI",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "datasheet 48W-60850-18",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/5_Series_Brochure.pdf"
+   },
+   {
+    "type": "specifications & PV 077-1306-06",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/5-Series-MSO-SpecPV-EN-US-077-1306-06_077130606.pdf"
+   },
+   {
+    "type": "4/5/6 Series MSO printable help",
+    "url": "https://www.farnell.com/datasheets/2817430.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "MSO54 user's guide / datasheet, front and rear panel — declared, not measured"
+}

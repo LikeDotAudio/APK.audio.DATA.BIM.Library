@@ -1,0 +1,186 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/dsox4024a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "DSOX4024A",
+ "name": "Keysight DSOX4024A",
+ "description": "InfiniiVision 4000 X-Series oscilloscope — 4 analog channels, 200 MHz, 5 GSa/s (MSO and dual WaveGen by license)",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 454,
+  "height_mm": 275,
+  "depth_mm": 156,
+  "weight_kg": 6.3
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC (AutoProbe interface)",
+   "signal": "analog channel, 1 MΩ (16 pF) / 50 Ω selectable",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG IN",
+   "terminal": "EXT TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger input, 1 MΩ",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GEN OUT",
+   "terminal": "GEN OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "dual 20 MHz WaveGen outputs, 50 Ω — requires DSOX4WAVEGEN2 license",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "DEMO 1 / DEMO 2",
+   "terminal": "DEMO 1 / DEMO 2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminals",
+   "signal": "probe comp (Demo 2) and demo/training signals",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "GROUND",
+   "terminal": "GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground terminal",
+   "signal": "probe ground",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out: triggers, mask, WaveGen 1/2 sync",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "10 MHz REF",
+   "terminal": "10 MHz REF",
+   "side": "connection",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz reference out or in (selectable)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "DIGITAL D0-D15",
+   "terminal": "DIGITAL D0-D15",
+   "side": "input",
+   "domain": "signal",
+   "signal": "16 digital channels — MSO models only / MSO upgrade license",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "VGA",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA",
+   "signal": "SVGA out to external monitor",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 hi-speed device, USBTMC",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100Base-T, LXI IPv6 extended function (standard)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100–120 V 50/60/400 Hz; 100–240 V 50/60 Hz; 120 W max",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet 5991-1103EN (Feb 2016)",
+    "url": "https://distrame.fr/media/productattachment/M/S/MSOX4022A-oscilloscope-tactile-keysight-EN.pdf"
+   },
+   {
+    "type": "User's Guide 54709-97037 (2014)",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/54709-97037%20English%20_%202014-11-01%20_%20PDF%209.45%20MB%20c20141014%20%5B508%5D.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DSOX4024A user's guide / datasheet, front and rear panel — declared, not measured"
+}

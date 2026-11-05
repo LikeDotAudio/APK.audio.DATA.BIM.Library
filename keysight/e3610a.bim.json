@@ -1,0 +1,78 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e3610a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E3610A",
+ "name": "Keysight E3610A",
+ "description": "30 W dual-range bench DC supply — 8 V / 3 A or 15 V / 2 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT +",
+   "terminal": "OUTPUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "positive DC output",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "OUTPUT -",
+   "terminal": "OUTPUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "negative DC output / return",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "ground terminal — either output terminal may be strapped to it",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains — three-conductor power cable",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating and Service Manual (5959-5304)",
+    "url": "https://www.ecb.torontomu.ca/guides/instrument-manuals/Agilent-HP_E3611A_User.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E3610A user's guide / datasheet, front and rear panel — declared, not measured"
+}

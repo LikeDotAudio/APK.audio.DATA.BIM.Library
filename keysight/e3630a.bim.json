@@ -1,0 +1,98 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e3630a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E3630A",
+ "name": "Keysight E3630A",
+ "description": "35 W triple-output bench DC supply — 0–6 V / 2.5 A, 0–±20 V / 0.5 A tracking",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "+6V",
+   "terminal": "+6V",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "+6 V output",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "+20V",
+   "terminal": "+20V",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "+20 V tracking output",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "-20V",
+   "terminal": "-20V",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "−20 V tracking output",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "COM",
+   "terminal": "COM",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "common return shared by all three outputs (isolated from chassis)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "chassis ground terminal (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains — detachable 3-wire grounding line cord",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating and Service Manual (5959-5329)",
+    "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/E3630AE7.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E3630A user's guide / datasheet, front and rear panel — declared, not measured"
+}

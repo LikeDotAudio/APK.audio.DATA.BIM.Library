@@ -1,0 +1,165 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8720es",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8720ES",
+ "name": "HP 8720ES",
+ "description": "S-parameter microwave vector network analyzer, 50 MHz to 20 GHz",
+ "category": "Test & Measurement",
+ "class": "VNA",
+ "symbol": "🔁",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 425,
+  "height_mm": 222,
+  "depth_mm": 457,
+  "weight_kg": 27
+ },
+ "ports": [
+  {
+   "group": "PORT 1 / PORT 2",
+   "terminal": "PORT 1, PORT 2",
+   "side": "output",
+   "domain": "rf",
+   "connector": "3.5 mm precision",
+   "signal": "test port N — stimulus out and response in, 50 Ω",
+   "count": 2
+  },
+  {
+   "group": "EXTERNAL REFERENCE INPUT",
+   "terminal": "EXT REF INPUT",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "1/2/5/10 MHz reference in, −10 to +20 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "10 MHZ PRECISION REFERENCE OUTPUT",
+   "terminal": "Option 1D5",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz high-stability ref out, ≥0 dBm, 50 Ω (Option 1D5)",
+   "count": 1
+  },
+  {
+   "group": "AUXILIARY INPUT",
+   "terminal": "AUX INPUT",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "dc/ac voltage input, ±10 V",
+   "count": 1
+  },
+  {
+   "group": "LIMIT TEST",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL limit-test result (pass high / fail low)",
+   "terminal": "LIMIT TEST",
+   "count": 1
+  },
+  {
+   "group": "TEST SEQUENCE",
+   "terminal": "TEST SEQ",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "TTL test-sequence / end-of-sweep output for part handlers",
+   "count": 1
+  },
+  {
+   "group": "TEST SET INTERCONNECT",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "external special test sets (K36, K39)",
+   "terminal": "TEST SET INTERCONNECT",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488 (24-pin microribbon, female)",
+   "signal": "GPIB controller/talker-listener",
+   "terminal": "GPIB",
+   "count": 1
+  },
+  {
+   "group": "PARALLEL",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "printer port / GPIO (8 out, 5 in)",
+   "terminal": "PARALLEL",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 male",
+   "signal": "RS-232 serial",
+   "terminal": "RS-232",
+   "count": 1
+  },
+  {
+   "group": "KEYBOARD",
+   "terminal": "Mini-DIN keyboard/barcode reader",
+   "side": "connection",
+   "domain": "control",
+   "connector": "6-pin mini-DIN (PS/2) female",
+   "signal": "external keyboard / barcode reader",
+   "count": 1
+  },
+  {
+   "group": "EXTERNAL MONITOR: VGA",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15 female",
+   "signal": "VGA video out",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "Power cord receptacle (fused)",
+   "side": "input",
+   "domain": "power",
+   "connector": "power-cord receptacle with fuse",
+   "signal": "mains, 115/230 V selectable, 47–66 Hz, 350 VA max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Reference Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%208719%2C%2020%2C%2022%20ES%26ET%20Reference.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.montana.edu/aolson/ee433/hp_8720e.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "8720ES user's guide / datasheet, front and rear panel — declared, not measured"
+}

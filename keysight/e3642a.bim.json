@@ -1,0 +1,139 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e3642a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E3642A",
+ "name": "Keysight E3642A",
+ "description": "50 W programmable DC supply — 8 V / 5 A or 20 V / 2.5 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT +",
+   "terminal": "OUTPUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "positive DC output (front, bench use)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "OUTPUT -",
+   "terminal": "OUTPUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "negative DC output (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR OUT +",
+   "terminal": "REAR OUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "positive DC output, rear",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR OUT -",
+   "terminal": "REAR OUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "negative DC output, rear",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE +",
+   "terminal": "REAR SENSE +",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "remote sense +, rear only",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE -",
+   "terminal": "REAR SENSE -",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "remote sense −, rear only",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "earth ground terminal on the rear output block",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC inlet",
+   "signal": "mains — AC inlet with line-voltage module and fuse",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's and Service Guide (E3640-90001)",
+    "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/E3640AE3.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E3642A user's guide / datasheet, front and rear panel — declared, not measured"
+}

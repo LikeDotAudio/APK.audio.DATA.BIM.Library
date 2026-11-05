@@ -1,0 +1,146 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/mso5074",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "MSO5074",
+ "name": "Rigol MSO5074",
+ "description": "RIGOL MSO5000 4-channel 70 MHz 8 GSa/s mixed-signal oscilloscope, 16 digital ch (PLA2216 probe), optional 2-ch AWG",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 367,
+  "height_mm": 200,
+  "depth_mm": 130,
+  "weight_kg": 3.5
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1..CH4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel inputs",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "Logic probe / digital channels",
+   "terminal": "Digital Channel Input Interface",
+   "side": "input",
+   "domain": "signal",
+   "connector": "RIGOL logic probe connector (proprietary)",
+   "signal": "16 digital channels; PLA2216 active logic probe must be ordered — option: PLA2216 probe optional",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GEN OUT",
+   "terminal": "GI, GII (Function/Arbitrary Waveform Generator Output)",
+   "side": "output",
+   "domain": "signal",
+   "signal": "dual-channel function/arbitrary generator — option: MSO5000-AWG",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe Compensation Signal Output / Ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "1 kHz 3 Vpp square",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "Trigger Output",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out or pass/fail pulse 100 ns-10 ms",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "signal": "10/100/1000, LXI-C",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 device, USBTMC",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "HDMI",
+   "terminal": "HDMI Video Output",
+   "side": "output",
+   "domain": "video",
+   "connector": "HDMI type A",
+   "signal": "HDMI 1.4b",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC Power Cord Connector",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V 45-440 Hz, max 75 W",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rigol.com/intl/products/oscilloscope/MSO5000.html",
+  "manuals": [
+   {
+    "type": "user guide",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/user-manual/oscillosopes/MSO5000_UserGuide_EN.pdf"
+   },
+   {
+    "type": "datasheet",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/MSO5000_DataSheet_EN.pdf"
+   },
+   {
+    "type": "quick guide May 2020 (distributor copy)",
+    "url": "https://assets.testequity.com/te1/Documents/pdf/rigol/Rigol-MSO5072-Quick-Guide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL TECHNOLOGIES"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "MSO5074 user's guide / datasheet, front and rear panel — declared, not measured"
+}

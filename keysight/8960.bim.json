@@ -1,0 +1,189 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8960",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8960",
+ "name": "Agilent 8960",
+ "description": "8960 Series 10 wireless communications test set",
+ "category": "Test & Measurement",
+ "class": "TestSet",
+ "symbol": "📡",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 235,
+  "width_mm": 425,
+  "depth_mm": 629,
+  "weight_kg": 31.8
+ },
+ "ports": [
+  {
+   "group": "RF IN/OUT",
+   "terminal": "RF IN/OUT",
+   "side": "output",
+   "domain": "rf",
+   "connector": "Type-N",
+   "signal": "the RF port — generator out and analyzer in",
+   "count": 1
+  },
+  {
+   "group": "RF OUT ONLY",
+   "terminal": "RF OUT ONLY",
+   "side": "output",
+   "domain": "rf",
+   "connector": "Type-N",
+   "signal": "alternate RF generator output for duplexed testing",
+   "count": 1
+  },
+  {
+   "group": "AUDIO IN",
+   "terminal": "AUDIO IN",
+   "side": "input",
+   "domain": "audio",
+   "connector": "BNC",
+   "signal": "audio analyzer, floating differential — High and Low",
+   "count": 2
+  },
+  {
+   "group": "AUDIO OUT",
+   "terminal": "AUDIO OUT",
+   "side": "output",
+   "domain": "audio",
+   "connector": "BNC",
+   "signal": "audio generator or FM demod out",
+   "count": 1
+  },
+  {
+   "group": "FM MOD IN",
+   "terminal": "FM MOD IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external FM of the RF generator, 20 kHz/V",
+   "count": 1
+  },
+  {
+   "group": "TRIG IN",
+   "terminal": "TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger, positive TTL",
+   "count": 1
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out to synchronise other equipment",
+   "count": 1
+  },
+  {
+   "group": "10 MHz REF IN",
+   "terminal": "10 MHz REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "external 10 MHz timebase, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "10 MHz REF OUT",
+   "terminal": "10 MHz REF OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "internal 10 MHz timebase, 0.5 Vrms, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "VGA OUT",
+   "terminal": "VGA OUT",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15",
+   "signal": "the display, out to a monitor",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "firmware upgrades, 100 Mbps",
+   "count": 1
+  },
+  {
+   "group": "LAN 2",
+   "terminal": "LAN 2",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "high data throughput, 100 Mbps (E5515C) or 1000 Mbps (E5515E)",
+   "count": 1
+  },
+  {
+   "group": "LAN 3",
+   "terminal": "LAN 3",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "for future use, 1000 Mbps",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "IEEE-488.2",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Technical Overview",
+    "url": "https://www.avalontest.com/images/uploaded/5990-3238.pdf"
+   },
+   {
+    "type": "Front Panel Connectors (8960 help)",
+    "url": "https://helpfiles.keysight.com/csg/tdscdma/Front_Panel_Connectors.htm"
+   },
+   {
+    "type": "Rear Panel Connectors (8960 help)",
+    "url": "https://helpfiles.keysight.com/csg/wcdma/wcdma_gen_rearpanel_con.html"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent",
+  "E5515C",
+  "E5515E"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "8960 user's guide / datasheet, front and rear panel — declared, not measured",
+ "model_aka": [
+  "8960 Series 10"
+ ]
+}

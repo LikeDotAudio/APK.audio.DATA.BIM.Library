@@ -1,0 +1,137 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/3458a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "3458A",
+ "name": "HP 3458A",
+ "description": "8½-digit system/metrology DMM; GPIB standard (only remote interface); front/rear terminal switch and guard switch.",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 425.5,
+  "height_mm": 88.9,
+  "depth_mm": 502.9,
+  "weight_kg": 12.0
+ },
+ "ports": [
+  {
+   "group": "FRONT HI",
+   "terminal": "FRONT HI",
+   "side": "input",
+   "domain": "signal",
+   "signal": "V, Ω 2-wire, DC/DC and AC/AC ratio input",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT LO",
+   "terminal": "FRONT LO",
+   "side": "input",
+   "domain": "signal",
+   "signal": "V, Ω 2-wire, DC/DC and AC/AC ratio input",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE HI",
+   "terminal": "FRONT SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "gold-plated tellurium copper terminals",
+   "signal": "4-wire Ω sense; exact label not confirmed",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE LO",
+   "terminal": "FRONT SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "gold-plated tellurium copper terminals",
+   "signal": "4-wire Ω sense; exact label not confirmed",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT GUARD",
+   "terminal": "FRONT GUARD",
+   "side": "input",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "Guard for max common-mode rejection (LO–Guard ±200 Vpk, Guard–Earth ±500 Vpk)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR EXT TRIG",
+   "terminal": "REAR EXT TRIG",
+   "side": "input",
+   "domain": "control",
+   "signal": "External trigger input",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR EXT OUT",
+   "terminal": "REAR EXT OUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Programmable TTL output pulse, 5 modes; defaults to voltmeter-complete",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR GPIB",
+   "terminal": "REAR GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488.1, HPML) — standard",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "Mains 100/120/220/240 V, line fuse",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data sheet",
+    "url": "https://www.yiqifuwu.com/uploadfile/file/20210630/1625047191699411.pdf"
+   },
+   {
+    "type": "User's Guide (front-panel quick reference copy)",
+    "url": "https://xDevs.com/doc/HP_Agilent_Keysight/3458A/03458-90007.pdf"
+   },
+   {
+    "type": "User's Guide (ManualsLib mirror)",
+    "url": "https://www.manualslib.fr/manual/618843/Keysight-Technologies-3458A.html"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "3458A user's guide / datasheet, front and rear panel — declared, not measured"
+}

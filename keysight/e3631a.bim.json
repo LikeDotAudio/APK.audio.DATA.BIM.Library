@@ -1,0 +1,129 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e3631a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E3631A",
+ "name": "Keysight E3631A",
+ "description": "80 W triple-output programmable DC supply — +6 V / 5 A, ±25 V / 1 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "+6V +",
+   "terminal": "+6V +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "+6 V supply positive",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "+6V -",
+   "terminal": "+6V -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "+6 V supply negative",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "+25V",
+   "terminal": "+25V",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "+25 V supply",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "COM",
+   "terminal": "COM",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "common terminal of the ±25 V supplies",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "-25V",
+   "terminal": "-25V",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "−25 V supply",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "earth ground terminal (front, for convenience)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC inlet",
+   "signal": "mains — AC inlet with line-voltage selector and fuse",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide (E3631-90002)",
+    "url": "https://mtc.yale.edu/sites/default/files/files/E3631-90002.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E3631A user's guide / datasheet, front and rear panel — declared, not measured"
+}

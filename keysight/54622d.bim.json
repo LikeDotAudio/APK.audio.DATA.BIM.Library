@@ -1,0 +1,136 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/54622d",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "54622D",
+ "name": "Agilent 54622D",
+ "description": "Mixed-signal oscilloscope — 2 analog + 16 digital channels, 100 MHz (Agilent 54620-series)",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 322.6,
+  "height_mm": 172.7,
+  "depth_mm": 317.5,
+  "weight_kg": 6.35
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel, 1 MΩ (50 Ω only on 54640-series)",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "D15-D0",
+   "terminal": "D15-D0",
+   "side": "input",
+   "domain": "signal",
+   "signal": "16 digital/logic channels",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "PROBE COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminal (with ground lug)",
+   "signal": "calibrator ~1.2 kHz, ~5 V",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger, 1 MΩ (on MSO/4-ch models it is rear; front only on 2-ch A models)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger pulse 0–5 V, 50 Ω source, ~55 ns delay",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 serial controller port (9-pin D)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "PARALLEL",
+   "terminal": "PARALLEL",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25",
+   "signal": "parallel printer port (25-pin small D)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "OPTIONAL N2757A GPIB interface module, IEEE 488.2",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100–240 VAC ±10%, 47–440 Hz, 100 W max",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide 54622-97036 (Sep 2002, 54620/40-series)",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%2054621A&D,22A&D,%2024A,%2041A&D,%2042A&D%20User.pdf"
+   },
+   {
+    "type": "User's Guide 54622-97014 (Aug 2000)",
+    "url": "https://rose-hulman.edu/class/ee/doering/From_Novell/Ec200/Doering/instrumentation/pdf/54622D_UserGuide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "54622D user's guide / datasheet, front and rear panel — declared, not measured"
+}

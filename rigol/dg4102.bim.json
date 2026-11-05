@@ -1,0 +1,118 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/dg4102",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DG4102",
+ "name": "Rigol DG4102",
+ "description": "Function / arbitrary waveform generator, 100 MHz, 2 channels, with counter",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CHANNEL OUTPUT",
+   "terminal": "CH1 / CH2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel CH1 / CH2 outputs, 50 Ω",
+   "count": 2
+  },
+  {
+   "group": "SYNC OUTPUT",
+   "terminal": "CH1 Sync / CH2 Sync",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel CH1 / CH2 sync outputs, 50 Ω",
+   "count": 2
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front-panel USB host — storage device",
+   "count": 1
+  },
+  {
+   "group": "MOD / FSK / TRIG",
+   "terminal": "CH1: Mod/FSK/Trig, CH2: Mod/FSK/Trig",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel CH1 / CH2 BNC, 50 Ω; role follows the channel's mode — Ext Mod / FSK in, Trig In or Trig Out",
+   "count": 2
+  },
+  {
+   "group": "10MHz IN / OUT",
+   "terminal": "10MHz IN / OUT",
+   "side": "connection",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel 10 MHz reference — out on internal clock, in on external clock, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "COUNTER IN",
+   "terminal": "COUNTER IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel External Signal Input (Counter), 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LXI-C LAN remote control",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "rear-panel USB device — PC remote control",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — 100–240 V, 45–440 Hz",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (DG4000)",
+    "url": "https://user-web.icecube.wisc.edu/~kjero/PDOM/DG4000%20UserGuide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL Technologies",
+  "DG4000 Series"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DG4102 user's guide / datasheet, front and rear panel — declared, not measured. From the DG4000 series user's guide."
+}

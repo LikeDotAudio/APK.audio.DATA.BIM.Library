@@ -1,0 +1,114 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/34420a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "34420A",
+ "name": "Keysight 34420A",
+ "description": "7½-digit NanoVolt/Micro-Ohm meter, 2-channel low-thermal copper input, GPIB + RS-232 standard, chart (analog) output.",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 254.4,
+  "height_mm": 103.6,
+  "depth_mm": 374.0,
+  "weight_kg": 3.0
+ },
+ "ports": [
+  {
+   "group": "FRONT INPUT (CH1 HI/LO, CH2 HI/LO)",
+   "terminal": "FRONT INPUT (CH1 HI/LO, CH2 HI/LO)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "low-thermal copper multi-pin input connector with coupling nut (34102A cable / 34104A blank / 34103A 4-wire shorting plug); body and shield earthed",
+   "signal": "Two input channels (ratio/difference), 4-wire ohms; Ch1 LO–Ch2 LO isolated 150 Vpk",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "Mains power 100/120/220(230)/240 V",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR ANALOG OUT",
+   "terminal": "REAR ANALOG OUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Analog output −3 V…+3 V proportional to reading, 1 kΩ output impedance",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR VM COMP",
+   "terminal": "REAR VM COMP",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Voltmeter complete, low-true pulse after each measurement",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR EXT TRIG",
+   "terminal": "REAR EXT TRIG",
+   "side": "input",
+   "domain": "control",
+   "signal": "External trigger, low-true pulse",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR GPIB",
+   "terminal": "REAR GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB — standard",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR RS-232",
+   "terminal": "REAR RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9 male",
+   "signal": "RS-232 serial — standard (GPIB or RS-232 selected in I/O menu)",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide Ed.3",
+    "url": "https://xDevs.com/doc/HP_Agilent_Keysight/34420A/HPAK_34420_UM_Ed3.pdf"
+   },
+   {
+    "type": "Data sheet",
+    "url": "https://www.farnell.com/datasheets/1843818.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "34420A user's guide / datasheet, front and rear panel — declared, not measured"
+}

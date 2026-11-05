@@ -1,0 +1,179 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8565e",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8565E",
+ "name": "HP 8565E",
+ "description": "Portable spectrum analyzer, 9 kHz (30 Hz Opt 006) to 50 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 337,
+  "height_mm": 187,
+  "depth_mm": 461,
+  "weight_kg": 21
+ },
+ "ports": [
+  {
+   "group": "INPUT 50Ω",
+   "terminal": "RF INPUT",
+   "side": "input",
+   "domain": "rf",
+   "connector": "APC 2.4 mm male",
+   "signal": "RF input 9 kHz-50 GHz (30 Hz with Opt 006), 50 Ω, +30 dBm max",
+   "count": 1
+  },
+  {
+   "group": "1ST LO OUTPUT",
+   "terminal": "1ST LO OUTPUT",
+   "side": "output",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "first LO out 3.000-6.8107 GHz, +16.5 dBm nominal, 50 Ω (8560E Opt 002: 3.9107-6.8107 GHz, +14.5 dBm)",
+   "count": 1
+  },
+  {
+   "group": "IF INPUT",
+   "terminal": "IF INPUT",
+   "side": "input",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "310.7 MHz IF input for external mixers, 50 Ω (deleted with Opt 002 or Opt 327)",
+   "count": 1
+  },
+  {
+   "group": "CAL OUTPUT",
+   "terminal": "CAL OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "300 MHz calibrator, -10 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "PROBE POWER",
+   "terminal": "PROBE POWER",
+   "side": "supply",
+   "domain": "power",
+   "signal": "+15 Vdc, -12.6 Vdc and Gnd, 150 mA max each",
+   "count": 1
+  },
+  {
+   "group": "J9 10 MHz REF IN/OUT",
+   "terminal": "10 MHz REF",
+   "side": "connection",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "shared 10 MHz reference in/out, 50 Ω; out 0 dBm, in -2 to +10 dBm",
+   "count": 1
+  },
+  {
+   "group": "J4 VIDEO OUTPUT",
+   "terminal": "VIDEO OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "detected video 0 to +1 V full scale, 50 Ω (deleted with Opt 327)",
+   "count": 1
+  },
+  {
+   "group": "J8 LO SWP / 0.5 V/GHz",
+   "terminal": "LO SWEEP / V/GHz OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "0-10 V LO sweep ramp or 0.5 V/GHz frequency-analog output, 120 Ω",
+   "count": 1
+  },
+  {
+   "group": "J6 BLANKING/GATE OUTPUT",
+   "terminal": "BLANKING/GATE OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "shared blanking or gate output, TTL, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "J5 EXT/GATE TRIG INPUT",
+   "terminal": "EXT/GATE TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external or gate trigger input, TTL, >10 kΩ",
+   "count": 1
+  },
+  {
+   "group": "J1 EARPHONE",
+   "terminal": "EARPHONE",
+   "side": "output",
+   "domain": "audio",
+   "connector": "subminiature mono jack",
+   "signal": "demodulated audio, 0.2 W into 4 Ω",
+   "count": 1
+  },
+  {
+   "group": "J2 GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB remote control / direct plotter-printer output",
+   "count": 1
+  },
+  {
+   "group": "J3 OPTION MODULE",
+   "terminal": "OPTION MODULE",
+   "side": "connection",
+   "domain": "control",
+   "signal": "interface for option modules (85620A mass memory, 85629B TAM)",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "LINE",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains, 115 V (47-440 Hz) or 230 V (47-66 Hz), selector switch",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://www.transcat.ca/media/pdf/keysight-8560-datasheet.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://valuetronics.com/cdn/shop/files/Agilent_8560_E_Series.pdf"
+   },
+   {
+    "type": "Quick Reference Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%208560E%20&%20EC%20Quick%20Reference%20Guide.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/08560-90146%208660E%20Users%20Guide%20Dec97.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "8565E user's guide / datasheet, front and rear panel — declared, not measured"
+}

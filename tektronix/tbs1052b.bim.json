@@ -1,0 +1,94 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/tbs1052b",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "TBS1052B",
+ "name": "Tektronix TBS1052B",
+ "description": "Tektronix TBS1000B digital storage oscilloscope, 2 channels, 50 MHz, 1 GS/s, 7 in WVGA.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 326.3,
+  "height_mm": 158.0,
+  "depth_mm": 124.2,
+  "weight_kg": 2.0
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "1, 2",
+   "side": "input",
+   "domain": "signal",
+   "signal": "Analog input connectors; 300 V CAT II max",
+   "count": 2
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext Trig",
+   "side": "input",
+   "domain": "signal",
+   "signal": "External trigger source (Ext or Ext/5)",
+   "count": 1
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "PROBE COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp tab + chassis reference",
+   "signal": "Probe compensation output and chassis reference",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB flash drive port (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Front USB host for flash drive",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB Device (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "PC connectivity (USBTMC); GPIB only via external TEK-USB-488 adapter (not listed)",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V ±10% 50/60 Hz, 115 V 400 Hz; 30 W max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.tek.com/en/oscilloscope/tbs1000-digital-storage-oscilloscope-manual/tbs1000b-and-tbs1000b-edu-series-2",
+  "manuals": [
+   {
+    "type": "user manual 077-0886-02 (manualslib mirror)",
+    "url": "https://www.manualslib.com/manual/2731116/Tektronix-Tbs1032b.html"
+   },
+   {
+    "type": "fact sheet",
+    "url": "https://assets.testequity.com/te1/Documents/pdf/TBS1000B_Fact_Sheet.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "TBS1052B user's guide / datasheet, front and rear panel — declared, not measured"
+}

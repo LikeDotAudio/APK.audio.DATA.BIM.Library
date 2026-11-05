@@ -1,0 +1,143 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/hmp2020",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "HMP2020",
+ "name": "Rohde & Schwarz HMP2020",
+ "description": "Two-channel programmable DC supply, 188 W — 32 V / 10 A + 32 V / 5 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 285,
+  "height_mm": 75,
+  "depth_mm": 365,
+  "weight_kg": 8.5
+ },
+ "ports": [
+  {
+   "group": "CH1 +",
+   "terminal": "CH1 +",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm safety socket",
+   "signal": "channel 1 positive, 0–32 V / 10 A",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CH1 -",
+   "terminal": "CH1 -",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm safety socket",
+   "signal": "channel 1 negative",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CH1 SENSE",
+   "terminal": "CH1 SENSE",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm safety socket",
+   "signal": "channel 1 sense + / − (lead compensation up to 1 V)",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "CH2 +",
+   "terminal": "CH2 +",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm safety socket",
+   "signal": "channel 2 positive, 0–32 V / 5 A",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CH2 -",
+   "terminal": "CH2 -",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm safety socket",
+   "signal": "channel 2 negative",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CH2 SENSE",
+   "terminal": "CH2 SENSE",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm safety socket",
+   "signal": "channel 2 sense + / − (lead compensation up to 1 V)",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm socket",
+   "signal": "ground socket — reference, tied to protective earth",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR OUTPUT",
+   "terminal": "REAR OUTPUT",
+   "side": "output",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "rear outputs for rack use — 4 terminals per channel (output ± and sense ±)",
+   "count": 2,
+   "face": "rear"
+  },
+  {
+   "group": "INTERFACE",
+   "terminal": "INTERFACE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "interface module slot",
+   "signal": "HO720 dual USB / RS-232 (standard); HO730 / HO732 Ethernet + USB or HO740 GPIB (options)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC C14",
+   "signal": "mains — IEC inlet with mains fuses, 115 / 230 V selector",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual, HMP series (HAMEG / R&S, DE/EN)",
+    "url": "https://llrwikieln.in2p3.fr/wp-content/uploads/2026/08/HAMEG_MAN_DE_EN_HMPSeries.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "R&S",
+  "HAMEG"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "HMP2020 user's guide / datasheet, front and rear panel — declared, not measured"
+}

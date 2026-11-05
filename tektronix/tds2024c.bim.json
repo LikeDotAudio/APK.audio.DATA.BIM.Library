@@ -1,0 +1,95 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/tds2024c",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "TDS2024C",
+ "name": "Tektronix TDS2024C",
+ "description": "Tektronix TDS2000C DSO, 4 channels, 200 MHz, 2 GS/s, 5.7 in color TFT.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 326.3,
+  "height_mm": 158.0,
+  "depth_mm": 124.2,
+  "weight_kg": 2.0
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "Analog inputs (BNC on main board); 300 Vrms CAT II",
+   "count": 4
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext Trig",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "External trigger input (all models)",
+   "count": 1
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "Probe Comp + ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminal + ground terminal",
+   "signal": "5.0 V ±10% into 1 MOhm, 1 kHz",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 Full Speed host, flash drives, 0.5 A",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB Device (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 Full Speed device: USBTMC PC / PictBridge printer; GPIB via external TEK-USB-488 (not listed)",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 VAC ±10%, <30 W",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "datasheet",
+    "url": "https://people.ece.ubc.ca/~eng-services/files/manuals/Specs_DSO_TEK-TDS2012C.pdf"
+   },
+   {
+    "type": "service manual 077-0446-02",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/TDS2000C-TDS1000C-EDU-Service-077044602_RevA.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "TDS2024C user's guide / datasheet, front and rear panel — declared, not measured"
+}

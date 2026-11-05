@@ -1,0 +1,209 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e5071c",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E5071C",
+ "name": "Agilent E5071C",
+ "description": "ENA vector network analyzer, 9 kHz to 4.5/6.5/8.5 GHz; 300 kHz to 14/20 GHz",
+ "category": "Test & Measurement",
+ "class": "VNA",
+ "symbol": "🔁",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 18.2
+ },
+ "ports": [
+  {
+   "group": "Test Port",
+   "terminal": "Port 1, Port 2",
+   "side": "output",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "test port N — stimulus out and response in, 50 Ω, 35 VDC max (2-port options 230–285; 4-port options 430–485; options 2D5/2K5/4D5/4K5 use 3.5 mm male)",
+   "count": 2
+  },
+  {
+   "group": "Front USB Port",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "ECal, multiport test set, printer, USB devices",
+   "count": 2
+  },
+  {
+   "group": "Probe Power",
+   "side": "supply",
+   "domain": "power",
+   "connector": "3-terminal probe power connector",
+   "signal": "+15 V 400 mA / −12.6 V 300 mA combined",
+   "count": 2,
+   "terminal": "Probe Power"
+  },
+  {
+   "group": "Ground Terminal",
+   "terminal": "Ground",
+   "side": "connection",
+   "domain": "power",
+   "connector": "banana jack",
+   "signal": "chassis ground",
+   "count": 1
+  },
+  {
+   "group": "Ext Trig",
+   "terminal": "External Trigger Input",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL trigger in, 0.5/2.1 V thresholds, ≥2 µs",
+   "count": 1
+  },
+  {
+   "group": "Ext Trig Out",
+   "terminal": "External Trigger Output",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "trigger out, 0/5 V, 1 µs pulse, 50 mA max",
+   "count": 1
+  },
+  {
+   "group": "Ref In",
+   "terminal": "External Reference Signal Input",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz ±10 ppm ref in, −3 to +10 dBm",
+   "count": 1
+  },
+  {
+   "group": "Ref Out",
+   "terminal": "Internal Reference Signal Output",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz ref out, 0 dBm ±3 dB, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "Ref Oven",
+   "terminal": "High Stability Frequency Reference Output (Option 1E5)",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz ±1 ppm OCXO out, 0 dBm min (Option 1E5)",
+   "count": 1
+  },
+  {
+   "group": "Bias Input Ports",
+   "terminal": "Bias tee input (per port)",
+   "side": "input",
+   "domain": "power",
+   "connector": "BNC female",
+   "signal": "test-port DC bias, ±35 VDC, ±200 mA, fused 500 mA (bias-tee options 235/245/265/285, 435/445/465/485)",
+   "count": 2
+  },
+  {
+   "group": "Aux Input Ports",
+   "terminal": "AUX input",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "DC measurement input, ±1 V or ±10 V",
+   "count": 2
+  },
+  {
+   "group": "Video",
+   "terminal": "External Monitor Output",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15 female",
+   "signal": "VGA/XGA out (serial MY477/SG477 and above also have DisplayPort)",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488 (24-pin D-24 female)",
+   "signal": "GPIB, external controller",
+   "terminal": "GPIB",
+   "count": 1
+  },
+  {
+   "group": "Rear USB Port",
+   "terminal": "USB host",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "printer, ECal, USB/GPIB, multiport test set; 5 V 500 mA",
+   "count": 4
+  },
+  {
+   "group": "USB (USBTMC) Interface Port",
+   "terminal": "USBTMC",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USBTMC-USB488 / USB 2.0 device port to PC",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "Ethernet",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000BASE-T Ethernet, LXI Class C",
+   "count": 1
+  },
+  {
+   "group": "Handler I/O Port",
+   "terminal": "Handler I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "36-pin Centronics female",
+   "signal": "handler interface",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "Power Cable Receptacle",
+   "side": "input",
+   "domain": "power",
+   "connector": "three-prong power receptacle",
+   "signal": "mains, 90–264 VAC, 47–63 Hz, 350 VA max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/English%20_%202014-12-02%20_%20PDF%202.14%20MB%205989-5479EN%20c20141202%20%5B54%5D.pdf"
+   },
+   {
+    "type": "Help - Rear Panel",
+    "url": "https://helpfiles.keysight.com/csg/e5071c/overview/rear_panel_names_and_functions_of_parts.htm"
+   },
+   {
+    "type": "Help - Front Panel",
+    "url": "https://helpfiles.keysight.com/csg/e5071c/overview/front_panel_names_and_functions_of_parts.htm"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E5071C user's guide / datasheet, front and rear panel — declared, not measured"
+}

@@ -1,0 +1,129 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/6032a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "6032A",
+ "name": "Keysight 6032A",
+ "description": "1000 W autoranging system DC supply — 0–60 V / 0–50 A, GPIB",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT +",
+   "terminal": "OUTPUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "bus bar",
+   "signal": "positive DC output (rear screw-on bus bar)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "OUTPUT -",
+   "terminal": "OUTPUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "bus bar",
+   "signal": "negative DC output (rear bus bar)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "SENSE +",
+   "terminal": "SENSE +",
+   "side": "output",
+   "domain": "power",
+   "connector": "barrier block",
+   "signal": "remote sense +",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "SENSE -",
+   "terminal": "SENSE -",
+   "side": "output",
+   "domain": "power",
+   "connector": "barrier block",
+   "signal": "remote sense −",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "ANALOG PROG IN",
+   "terminal": "ANALOG PROG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "barrier block",
+   "signal": "analogue programming of voltage / current — 0–5 V or 0–4 kΩ, common tied to output −",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "VM / IM MONITOR",
+   "terminal": "VM / IM MONITOR",
+   "side": "output",
+   "domain": "signal",
+   "connector": "barrier block",
+   "signal": "voltage and current monitor outputs, 0–5 V full scale, 10.2 kΩ",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "FLT / INH",
+   "terminal": "FLT / INH",
+   "side": "connection",
+   "domain": "control",
+   "connector": "4-terminal removable connector",
+   "signal": "fault indicator output (FLT) and remote inhibit input (INH)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "barrier block",
+   "signal": "mains — L / N / earth on the rear AC input barrier block",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating Manual (6030A–6038A)",
+    "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/603xoper.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "6032A user's guide / datasheet, front and rear panel — declared, not measured"
+}

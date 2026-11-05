@@ -1,0 +1,220 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/dsos104a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "DSOS104A",
+ "name": "Keysight DSOS104A",
+ "description": "Infiniium S-Series high-definition oscilloscope — 4 analog channels, 1 GHz, 20 GSa/s, 10-bit ADC",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 430,
+  "height_mm": 330,
+  "depth_mm": 230,
+  "weight_kg": 12.0
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC (AutoProbe interface)",
+   "signal": "analog channel, 50 Ω / 1 MΩ (14 pF)",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "PROBE COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminal",
+   "signal": "probe comp square wave or DC level",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GROUND",
+   "terminal": "GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground plug",
+   "signal": "ESD wrist-strap ground",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "configurable: DC level, probe comp, trigger out, or demo signal",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "10 MHz REF IN",
+   "terminal": "10 MHz REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "external timebase reference 10 MHz, 50 Ω, 356 mVpp–5 Vpp",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "10 MHz REF OUT",
+   "terminal": "10 MHz REF OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz timebase reference out, 1.65 Vpp into 50 Ω",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger pulses, TTL levels",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "AUX TRIG IN",
+   "terminal": "AUX TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "auxiliary trigger input, ±5 V, max 5 Vpp",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000Base-T, LXI Class C",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "USB 2.0 HOST",
+   "terminal": "USB 2.0 HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host",
+   "count": 2,
+   "face": "side"
+  },
+  {
+   "group": "USB 3.0 HOST",
+   "terminal": "USB 3.0 HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 3.0 host",
+   "count": 2,
+   "face": "side"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 3.0 device for remote control, up to 200 MB/s",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "DISPLAYPORT",
+   "terminal": "DISPLAYPORT",
+   "side": "output",
+   "domain": "video",
+   "connector": "DisplayPort",
+   "signal": "DisplayPort monitor output",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "VGA",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA",
+   "signal": "VGA monitor output (two simultaneous displays supported)",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "AUDIO",
+   "terminal": "AUDIO",
+   "side": "connection",
+   "domain": "signal",
+   "signal": "microphone, line in, line out",
+   "count": 3,
+   "face": "side"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100–120 V 50/60/400 Hz; 100–240 V 50/60 Hz; 380 W max",
+   "count": 1,
+   "face": "side"
+  }
+ ],
+ "media": {
+  "product_page": "https://www.keysight.com/us/en/product/DSOS104A",
+  "manuals": [
+   {
+    "type": "Data Sheet 5991-3904EN (Jul 2019, valuetronics copy)",
+    "url": "https://valuetronics.com/cdn/shop/files/Agilent_DSOS404A.pdf"
+   },
+   {
+    "type": "Data Sheet 5991-3904EN (Feb 2019, ATEC copy)",
+    "url": "https://www.atecorp.com/getmedia/654c701a-ed0d-47e7-b5a3-e5412f90fa1a/keysight-infiniium_1.pdf"
+   },
+   {
+    "type": "User's Guide 54911-97000",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/54911-97000%20User%27s%20Guide%20for%20Infiniium%20S-Series%20Oscilloscopes%20%5B68%5D.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DSOS104A user's guide / datasheet, front and rear panel — declared, not measured"
+}

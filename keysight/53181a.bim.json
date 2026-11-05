@@ -1,0 +1,111 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/53181a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "53181A",
+ "name": "HP 53181A",
+ "description": "RF frequency counter, 225 MHz, 10 digits/s",
+ "category": "Test & Measurement",
+ "class": "Counter",
+ "symbol": "⏱️",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 88.5,
+  "width_mm": 212.6,
+  "depth_mm": 348.3,
+  "weight_kg": 3.5
+ },
+ "ports": [
+  {
+   "group": "CHANNEL 1",
+   "terminal": "CHANNEL 1",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "counter input, 1 MΩ or 50 Ω selectable; Option 060 adds a parallel rear terminal",
+   "count": 1
+  },
+  {
+   "group": "CHANNEL 2",
+   "terminal": "CHANNEL 2",
+   "side": "input",
+   "domain": "rf",
+   "signal": "optional RF channel, 50 Ω — Option 015, 030, 050 or 124",
+   "count": 1
+  },
+  {
+   "group": "EXT ARM",
+   "terminal": "EXT ARM",
+   "side": "input",
+   "domain": "signal",
+   "signal": "external arm / gate, TTL, 1 kΩ",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "terminal": "REF IN",
+   "side": "input",
+   "domain": "clock",
+   "signal": "external timebase reference, 1 kΩ",
+   "count": 1
+  },
+  {
+   "group": "10 MHz OUT",
+   "terminal": "10 MHz OUT",
+   "side": "output",
+   "domain": "clock",
+   "signal": "internal timebase, 10 MHz",
+   "count": 1
+  },
+  {
+   "group": "HP-IB",
+   "terminal": "HP-IB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "IEEE-488.1/488.2 remote control",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 male",
+   "signal": "talk-only serial printer output; pin 4 limit output",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Service Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%2053131A,%2053132A,%2053181A%20%20Service.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "53181A user's guide / datasheet, front and rear panel — declared, not measured"
+}

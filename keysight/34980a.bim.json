@@ -1,0 +1,134 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/34980a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "34980A",
+ "name": "Keysight 34980A",
+ "description": "Multifunction switch / measure mainframe, 8 slots, optional internal DMM",
+ "category": "Test & Measurement",
+ "class": "DAQ",
+ "symbol": "📊",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "width_mm": 426,
+  "height_mm": 133,
+  "depth_mm": 341,
+  "weight_kg": 8.8,
+  "mount": "rack"
+ },
+ "power": {
+  "watts": 150,
+  "btu_hr": 512
+ },
+ "ports": [
+  {
+   "group": "MODULE SLOT",
+   "terminal": "SLOTS 1–8",
+   "side": "input",
+   "domain": "signal",
+   "connector": "module slot",
+   "signal": "plug-in module slot (e.g. 34921A 40-channel armature multiplexer)",
+   "count": 8
+  },
+  {
+   "group": "ANALOG BUS",
+   "terminal": "ANALOG BUS",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "D-sub 9 female",
+   "signal": "rear-panel access to the four 2-wire analog buses (ABus1–4 HI/LO, current I)",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "D-sub 9 male",
+   "signal": "rear-panel external trigger input (pin 6, gnd pin 9)",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10Base-T / 100Base-Tx, LXI",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "signal": "USB 2.0 interface",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "IEEE-488.2 GPIB",
+   "count": 1
+  },
+  {
+   "group": "MODULE GROUND",
+   "terminal": "MODULE GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "module ground screw",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "CHASSIS GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "chassis ground screw",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — 100–240 VAC, 50–60 Hz",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet",
+    "url": "https://www.keysight.com/content/dam/keysight/en/doc/ungate/data-sheets/5989-1437.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://archive.org/download/manualsonline-id-e7fec896-eb7b-4308-9f28-0691460b042d/e7fec896-eb7b-4308-9f28-0691460b042d.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Agilent",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "34980A user's guide / datasheet, front and rear panel — declared, not measured. Power is the datasheet's 150 VA."
+}

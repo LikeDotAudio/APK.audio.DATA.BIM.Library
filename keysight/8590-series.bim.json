@@ -1,0 +1,283 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8590-series",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8590 Series",
+ "name": "HP 8590 Series",
+ "description": "Portable spectrum analyzer family; panel below is the 8591E (9 kHz to 1.8 GHz) as specified in the 8590 E-Series Calibration Guide",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 15.4
+ },
+ "ports": [
+  {
+   "group": "INPUT 50Ω",
+   "terminal": "INPUT 50Ω",
+   "side": "input",
+   "domain": "rf",
+   "connector": "Type N female",
+   "signal": "RF input, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "INPUT 75Ω",
+   "terminal": "INPUT 75Ω (Opt 001)",
+   "side": "input",
+   "domain": "rf",
+   "connector": "BNC female",
+   "signal": "RF input, 75 Ω (Option 001, replaces INPUT 50Ω)",
+   "count": 1
+  },
+  {
+   "group": "CAL OUT",
+   "terminal": "CAL OUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "300 MHz calibrator, -20 dBm (29 dBmV with Opt 001/011)",
+   "count": 1
+  },
+  {
+   "group": "PROBE POWER",
+   "terminal": "PROBE POWER",
+   "side": "supply",
+   "domain": "power",
+   "signal": "+15 Vdc and -12.6 Vdc, 150 mA max",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "terminal": "RF OUT 50Ω (Opt 010)",
+   "side": "connection",
+   "domain": "rf",
+   "connector": "Type N female",
+   "signal": "tracking generator output 100 kHz-1.8 GHz, 50 Ω (Option 010)",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "terminal": "RF OUT 75Ω (Opt 011)",
+   "side": "connection",
+   "domain": "rf",
+   "connector": "BNC female (75 Ω)",
+   "signal": "tracking generator output 1 MHz-1.8 GHz, 75 Ω (Option 011)",
+   "count": 1
+  },
+  {
+   "group": "10 MHz REF OUTPUT",
+   "terminal": "10 MHz REF OUTPUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz reference out, >0 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "EXT REF IN",
+   "terminal": "EXT REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz external reference in, -2 to +10 dBm",
+   "count": 1
+  },
+  {
+   "group": "AUX IF OUTPUT",
+   "terminal": "AUX IF OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "21.4 MHz IF out, -10 to -60 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "AUX VIDEO OUTPUT",
+   "terminal": "AUX VIDEO OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "detected video 0 to 1 V (uncorrected)",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG INPUT",
+   "terminal": "EXT TRIG INPUT",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external trigger, positive edge TTL",
+   "count": 1
+  },
+  {
+   "group": "HI-SWEEP IN/OUT",
+   "terminal": "HI-SWEEP IN/OUT",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL high = sweep / low = retrace; open-collector input, low stops sweep",
+   "count": 1
+  },
+  {
+   "group": "SWEEP OUTPUT",
+   "terminal": "SWEEP OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "0 to +10 V sweep ramp",
+   "count": 1
+  },
+  {
+   "group": "MONITOR OUTPUT",
+   "terminal": "MONITOR OUTPUT",
+   "side": "output",
+   "domain": "video",
+   "connector": "BNC female",
+   "signal": "external monitor video (internal-monitor / NTSC / PAL sync)",
+   "count": 1
+  },
+  {
+   "group": "AUX INTERFACE",
+   "terminal": "AUX INTERFACE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 (9-pin subminiature D)",
+   "signal": "TTL control lines A-D/I plus +5/+15/-15 Vdc",
+   "count": 1
+  },
+  {
+   "group": "EXT ALC INPUT",
+   "terminal": "EXT ALC INPUT (Opt 010/011)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "tracking-generator external leveling, 1 MΩ, -66 to +6 dBV",
+   "count": 1
+  },
+  {
+   "group": "EARPHONE",
+   "terminal": "EARPHONE (Opt 102/103)",
+   "side": "output",
+   "domain": "audio",
+   "connector": "1/8 inch (3.5 mm) monaural jack",
+   "signal": "demodulated audio to earphone",
+   "count": 1
+  },
+  {
+   "group": "GATE TRIGGER INPUT",
+   "terminal": "GATE TRIGGER INPUT (Opt 105/107)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "gate trigger, TTL, min pulse >30 ns",
+   "count": 1
+  },
+  {
+   "group": "GATE OUTPUT",
+   "terminal": "GATE OUTPUT (Opt 105/107)",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "gate status, TTL high = on",
+   "count": 1
+  },
+  {
+   "group": "REMOTE INTERFACE",
+   "terminal": "GPIB (Opt 041)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB remote interface (Option 041)",
+   "count": 1
+  },
+  {
+   "group": "REMOTE INTERFACE",
+   "terminal": "PARALLEL (Opt 041/043)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female (25-pin subminiature D)",
+   "signal": "parallel printer port (Options 041 and 043)",
+   "count": 1
+  },
+  {
+   "group": "REMOTE INTERFACE",
+   "terminal": "RS-232 (Opt 043)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 male",
+   "signal": "RS-232 serial (Option 043)",
+   "count": 1
+  },
+  {
+   "group": "EXT KEYBOARD",
+   "terminal": "EXT KEYBOARD (Opt 041/043)",
+   "side": "connection",
+   "domain": "control",
+   "signal": "external keyboard, IBM/AT compatible",
+   "count": 1
+  },
+  {
+   "group": "TV IN",
+   "terminal": "TV IN (Opt 107)",
+   "side": "input",
+   "domain": "video",
+   "connector": "BNC female (75 Ω)",
+   "signal": "TV signal input, 75 Ω",
+   "count": 1
+  },
+  {
+   "group": "TV MON OUTPUT",
+   "terminal": "TV MON OUTPUT (Opt 107)",
+   "side": "output",
+   "domain": "video",
+   "connector": "BNC female",
+   "signal": "baseband video from TV receiver",
+   "count": 1
+  },
+  {
+   "group": "TV TRIG OUT",
+   "terminal": "TV TRIG OUT (Opt 101+102)",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TV line trigger, TTL negative edge",
+   "count": 1
+  },
+  {
+   "group": "POWER INPUT",
+   "terminal": "LINE",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains, 90-132 V (47-440 Hz) or 195-250 V (47-66 Hz), voltage selector",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Calibration Guide (specifications)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/HP%208590%20Series%20Calibration%20Guide.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/08590-90301%208590E%2090L%20Users%20Guide%20Jul98.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "8590 Series user's guide / datasheet, front and rear panel — declared, not measured"
+}

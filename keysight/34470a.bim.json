@@ -1,0 +1,229 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/34470a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "34470A",
+ "name": "Keysight 34470A",
+ "description": "Truevolt 7½-digit bench DMM. LAN standard; GPIB optional (34470A-GPB/3446GPBU); DIG and MEM are software licences with no connector.",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 261.2,
+  "height_mm": 103.8,
+  "depth_mm": 303.2,
+  "weight_kg": 3.76
+ },
+ "ports": [
+  {
+   "group": "FRONT USB HOST",
+   "terminal": "FRONT USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB flash drive storage: config, readings, screen captures, licenses",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT HI",
+   "terminal": "FRONT HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Main input: V, Ω 2W, freq/period, capacitance, diode, temperature; 1000 VDC/750 VAC HI-LO, LO floats 500 Vpk",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT LO",
+   "terminal": "FRONT LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Main input: V, Ω 2W, freq/period, capacitance, diode, temperature; 1000 VDC/750 VAC HI-LO, LO floats 500 Vpk",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE HI",
+   "terminal": "FRONT SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire Ω / temperature sense",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE LO",
+   "terminal": "FRONT SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire Ω / temperature sense",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT I (3 A)",
+   "terminal": "FRONT I (3 A)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "AC/DC current input, 3 A range",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT 10 A",
+   "terminal": "FRONT 10 A",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "AC/DC current input, 10 A range (front only)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR HI",
+   "terminal": "REAR HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Rear main input (selected by Front/Rear switch)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR LO",
+   "terminal": "REAR LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Rear main input (selected by Front/Rear switch)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE HI",
+   "terminal": "REAR SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Rear 4-wire sense",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR SENSE LO",
+   "terminal": "REAR SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Rear 4-wire sense",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR I (3 A)",
+   "terminal": "REAR I (3 A)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Rear AC/DC current input, 3 A",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR VM COMP",
+   "terminal": "REAR VM COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "Voltmeter Measurement Complete output, 3.3 V logic, programmable edge, ~2 µs pulse",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR EXT TRIG",
+   "terminal": "REAR EXT TRIG",
+   "side": "input",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "External Trigger input, low-power TTL, programmable edge, ≥1 µs pulse",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR LAN",
+   "terminal": "REAR LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LXI rev 1.4 LAN: Sockets, VXI-11, web UI — standard",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR USB DEVICE",
+   "terminal": "REAR USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB 2.0 USB-TMC488 & MTP remote interface",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR GPIB",
+   "terminal": "REAR GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB IEEE-488 — OPTIONAL user-installable module (34470A-GPB / 3446GPBU)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "Mains power; with line-voltage selector and line fuse access",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating and Service Guide (Truevolt series)",
+    "url": "https://www.farnell.com/datasheets/2607860.pdf"
+   },
+   {
+    "type": "Data sheet",
+    "url": "https://www.farnell.com/datasheets/3577099.pdf"
+   },
+   {
+    "type": "Data sheet (older revision)",
+    "url": "https://www.farnell.com/datasheets/1897038.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "34470A user's guide / datasheet, front and rear panel — declared, not measured"
+}

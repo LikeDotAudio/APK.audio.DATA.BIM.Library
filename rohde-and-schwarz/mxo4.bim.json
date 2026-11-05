@@ -1,0 +1,199 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/mxo4",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "MXO4",
+ "name": "Rohde & Schwarz MXO4",
+ "description": "MXO 4 series 4-channel 200 MHz-1.5 GHz 12-bit oscilloscope, 13.3in display",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 414,
+  "height_mm": 279,
+  "depth_mm": 162,
+  "weight_kg": 6.0
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1..CH4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC (R&S active probe interface)",
+   "signal": "analog inputs, 50 Ohm / 1 MOhm, passive-probe auto detection",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "External trigger input",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC (probe interface)",
+   "signal": "external trigger input",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GEN OUT",
+   "terminal": "Waveform generator outputs",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "2-ch arbitrary waveform generator, 50 Ohm — option: R&S MXO4-B6",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "Demo",
+   "terminal": "Demo lugs + GND lug",
+   "side": "output",
+   "domain": "signal",
+   "connector": "lug",
+   "signal": "generator demo signals and ground — option: R&S MXO4-B6",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Logic probe / digital channels",
+   "terminal": "Digital channel inputs D15-D8, D7-D0",
+   "side": "input",
+   "domain": "signal",
+   "connector": "R&S RT-ZL04 logic probe interface",
+   "signal": "16 digital channels via two RT-ZL04 probes (connector standard, probes in MXO4-B1) — option: R&S MXO4-B1 (2x RT-ZL04)",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe compensation output",
+   "side": "output",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "1 kHz rectangle 0-3.3 V",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "1x USB 3.1 Gen1 + 2x USB 2.0 high speed",
+   "count": 3,
+   "face": "front"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "Trigger out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "pulse per event, 0-5 V hi-Z, 16 ns-50 ms",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 3.1 Gen1 host",
+   "count": 2,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 3.1 Gen1 device",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000BASE-T, LXI",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "HDMI",
+   "terminal": "External monitor",
+   "side": "output",
+   "domain": "video",
+   "connector": "HDMI",
+   "signal": "1920x1080 @ 60 Hz display output",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REF IN",
+   "terminal": "Reference input",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz (+-20 ppm), 50 Ohm, -10..+10 dBm",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REF OUT",
+   "terminal": "Reference output",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz, 50 Ohm, 8 dBm nom.",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "Ground",
+   "terminal": "Ground jack",
+   "side": "connection",
+   "domain": "signal",
+   "signal": "chassis ground",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC supply",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V +-10 % 50-60 Hz and 400 Hz, 2.3-1.3 A",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "specifications v21.00 Aug 2026",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/3609_8473_22/MXO-4_specs_en_3609-8473-22_v2100.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "R&S"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "MXO4 user's guide / datasheet, front and rear panel — declared, not measured"
+}

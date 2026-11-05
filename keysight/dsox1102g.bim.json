@@ -1,0 +1,127 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/dsox1102g",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "DSOX1102G",
+ "name": "Keysight DSOX1102G",
+ "description": "InfiniiVision 1000 X-Series oscilloscope — 2 analog channels, 70 MHz (100 MHz with DSOX1B7T102), 2 GSa/s, 20 MHz WaveGen",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 314,
+  "height_mm": 165,
+  "depth_mm": 130,
+  "weight_kg": 3.12
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel, 1 MΩ",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG IN",
+   "terminal": "EXT TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger input, 1 MΩ",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GEN OUT",
+   "terminal": "GEN OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "20 MHz WaveGen output, 50 Ω; can also carry trigger out / mask-fail",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DEMO / PROBE COMP",
+   "terminal": "DEMO / PROBE COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminal",
+   "signal": "probe comp / demo signals",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GROUND",
+   "terminal": "GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground terminal",
+   "signal": "probe ground",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host (storage, printers, keyboards)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 hi-speed device, USBTMC",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100–120 V 50/60/400 Hz; 100–240 V 50/60 Hz; 50 W max",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide (InfiniiVision 1000 X-Series, 2018)",
+    "url": "https://www.ece.ucdavis.edu/~lewis/112/scope_user_guide.pdf"
+   },
+   {
+    "type": "Data Sheet 5992-1965EN (Jul 2017)",
+    "url": "https://s1.dtsheet.com/store/data/003018683.pdf?key=b728c162bd45f02c6c1953298ad5272a&r=1"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DSOX1102G user's guide / datasheet, front and rear panel — declared, not measured"
+}

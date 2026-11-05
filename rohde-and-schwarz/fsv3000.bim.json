@@ -1,0 +1,284 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/fsv3000",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "FSV3000",
+ "name": "Rohde & Schwarz FSV3000",
+ "description": "Signal and spectrum analyzer, 10 Hz to 4/7.5/13.6/30/44 GHz (FSV3004/3007/3013/3030/3044)",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 462,
+  "height_mm": 197,
+  "depth_mm": 417
+ },
+ "ports": [
+  {
+   "group": "RF INPUT 50 Ω",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type female (FSV3004/3007/3013); 3.5 mm male (FSV3030); 2.92 mm male (FSV3044)",
+   "signal": "RF input, 50 Ω",
+   "terminal": "RF INPUT 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER 1",
+   "terminal": "Trigger 1 Input/Output",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external trigger / gate in or TTL out, 10 kΩ",
+   "count": 1
+  },
+  {
+   "group": "PROBE POWER",
+   "side": "supply",
+   "domain": "power",
+   "connector": "3-pin probe power connector",
+   "signal": "+15 V / −12.6 V / ground, max 150 mA",
+   "terminal": "PROBE POWER",
+   "count": 1
+  },
+  {
+   "group": "NOISE SOURCE / POWER SENSOR",
+   "terminal": "LEMOSA",
+   "side": "connection",
+   "domain": "control",
+   "connector": "7-pin LEMOSA female",
+   "signal": "smart noise sources and NRP-Zxx power sensors",
+   "count": 1
+  },
+  {
+   "group": "EXT MIXER (FSV3-B21)",
+   "terminal": "LO OUT / IF IN",
+   "side": "connection",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "external mixer LO out / IF in, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "AF OUT (FSV3-B3)",
+   "side": "output",
+   "domain": "audio",
+   "connector": "3.5 mm mini jack",
+   "signal": "AM/FM audio, 32 Ω",
+   "terminal": "AF OUT (FSV3-B3)",
+   "count": 1
+  },
+  {
+   "group": "BASEBAND INPUT (option)",
+   "terminal": "I, Q, Ī, Q̄",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "analog I/Q baseband in, 50 Ω",
+   "count": 4
+  },
+  {
+   "group": "USB (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host",
+   "count": 3,
+   "terminal": "USB (front)"
+  },
+  {
+   "group": "USB (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 3.0 host",
+   "count": 2,
+   "terminal": "USB (rear)"
+  },
+  {
+   "group": "HDMI",
+   "side": "output",
+   "domain": "video",
+   "connector": "HDMI",
+   "signal": "external display",
+   "terminal": "HDMI",
+   "count": 1
+  },
+  {
+   "group": "DISPLAY PORT (FSV3-B114)",
+   "side": "output",
+   "domain": "video",
+   "connector": "DisplayPort",
+   "signal": "external display",
+   "terminal": "DISPLAY PORT (FSV3-B114)",
+   "count": 1
+  },
+  {
+   "group": "LAN 1",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000BASE-T",
+   "terminal": "LAN 1",
+   "count": 1
+  },
+  {
+   "group": "LAN 2 (FSV3-B6)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10GBASE-T, remote control / fast I/Q transfer",
+   "terminal": "LAN 2 (FSV3-B6)",
+   "count": 1
+  },
+  {
+   "group": "GPIB (FSV3-B5)",
+   "terminal": "IEEE 488 / IEC625",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB, 24-pin Amphenol female",
+   "count": 1
+  },
+  {
+   "group": "NOISE SOURCE CONTROL (FSV3-B28V)",
+   "side": "supply",
+   "domain": "power",
+   "connector": "BNC female",
+   "signal": "0 V / 28 V noise source supply, max 100 mA",
+   "terminal": "NOISE SOURCE CONTROL (FSV3-B28V)",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER 2",
+   "terminal": "Trigger 2 In/Out",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "trigger in/out, TTL 0/5 V",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER 3 (FSV3-B5/B5E)",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "trigger out, TTL 0/5 V",
+   "terminal": "TRIGGER 3 (FSV3-B5/B5E)",
+   "count": 1
+  },
+  {
+   "group": "REF INPUT 1",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "external reference 1–100 MHz, 0–15 dBm, 50 Ω",
+   "terminal": "REF INPUT 1",
+   "count": 1
+  },
+  {
+   "group": "REF OUTPUT 1",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz reference out, > 0 dBm, 50 Ω",
+   "terminal": "REF OUTPUT 1",
+   "count": 1
+  },
+  {
+   "group": "REF INPUT 2 (FSV3-K703)",
+   "side": "input",
+   "domain": "clock",
+   "connector": "SMA",
+   "signal": "external reference 10/100/128/640/1000/1280 MHz, 50 Ω",
+   "terminal": "REF INPUT 2 (FSV3-K703)",
+   "count": 1
+  },
+  {
+   "group": "REF OUTPUT 2 (FSV3-K703)",
+   "side": "output",
+   "domain": "clock",
+   "connector": "SMA female",
+   "signal": "640 MHz reference out, 10 dBm, 50 Ω",
+   "terminal": "REF OUTPUT 2 (FSV3-K703)",
+   "count": 1
+  },
+  {
+   "group": "IF OUT (FSV3-B5/B5E)",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "IF out, 50 Ω",
+   "terminal": "IF OUT (FSV3-B5/B5E)",
+   "count": 1
+  },
+  {
+   "group": "VIDEO OUT (FSV3-B5/B5E)",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "video out, 1 V into 50 Ω",
+   "terminal": "VIDEO OUT (FSV3-B5/B5E)",
+   "count": 1
+  },
+  {
+   "group": "AUX PORT (FSV3-B5/B5E)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 male",
+   "signal": "TTL control out/in, max 5 V",
+   "terminal": "AUX PORT (FSV3-B5/B5E)",
+   "count": 1
+  },
+  {
+   "group": "AUX CONTROL (FSV3-B5/B5E)",
+   "side": "input",
+   "domain": "control",
+   "connector": "DE-9 female",
+   "signal": "TTL control in (external generator control)",
+   "terminal": "AUX CONTROL (FSV3-B5/B5E)",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC power supply connection / main power switch",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rohde-schwarz.com/us/brochure-datasheet/fsv3000/",
+  "manuals": [
+   {
+    "type": "Getting Started",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_manuals/getting_started/1330_8073_01/FSV_A3000_GettingStarted_en_16.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/5216_1334_22/FSV3000_specs_en_5216-1334-22_v1601.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "FSV3004",
+  "FSV3007",
+  "FSV3013",
+  "FSV3030",
+  "FSV3044",
+  "R&S"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "FSV3000 user's guide / datasheet, front and rear panel — declared, not measured"
+}

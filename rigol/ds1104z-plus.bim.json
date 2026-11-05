@@ -1,0 +1,122 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/ds1104z-plus",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DS1104Z Plus",
+ "name": "Rigol DS1104Z Plus",
+ "description": "RIGOL DS1000Z Plus 4-channel 100 MHz oscilloscope, MSO-upgradeable (digital interface fitted, RPL1116 probe optional)",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 313.1,
+  "height_mm": 160.8,
+  "depth_mm": 122.4,
+  "weight_kg": 3.2
+ },
+ "ports": [
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host Interface",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB host, storage",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Logic probe / digital channels",
+   "terminal": "Digital Channel Input Interface",
+   "side": "input",
+   "domain": "signal",
+   "connector": "RIGOL logic probe connector (proprietary)",
+   "signal": "16 digital channels D0-D15; interface fitted on DS1000Z Plus, needs RPL1116 logic probe (MSO upgrade) to use — option: interface standard on Plus; RPL1116 probe / MSO upgrade optional",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CH",
+   "terminal": "CH1..CH4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel inputs (probe BNC per guide)",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe Compensation Signal Output / Ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "terminal (hook)",
+   "signal": "probe compensation signal + ground terminal",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "signal": "LAN, LXI CORE 2011 DEVICE",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB Device",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB device: PC (SCPI) or PictBridge printer",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "Trigger Out and Pass/Fail",
+   "side": "output",
+   "domain": "signal",
+   "signal": "trigger out (capture-rate pulse) or pass/fail pulse",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC Power Cord Connector",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V, 45-440 Hz",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rigol.com/intl/products/oscilloscope/DS1000Z.html",
+  "manuals": [
+   {
+    "type": "user guide (DS1000Z, Sep 2020)",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/user-manual/oscillosopes/DS1000Z_UserGuide_EN.pdf"
+   },
+   {
+    "type": "datasheet",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/DS1000Z_DataSheet_EN.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL TECHNOLOGIES"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DS1104Z Plus user's guide / datasheet, front and rear panel — declared, not measured"
+}

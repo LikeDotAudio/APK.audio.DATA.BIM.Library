@@ -1,0 +1,122 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/dg1022z",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DG1022Z",
+ "name": "Rigol DG1022Z",
+ "description": "Function / arbitrary waveform generator, 25 MHz, 2 channels, with counter",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "power": {
+  "watts": 30,
+  "btu_hr": 102
+ },
+ "ports": [
+  {
+   "group": "CHANNEL OUTPUT",
+   "terminal": "CH1 / CH2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel CH1 / CH2 outputs, 50 Ω",
+   "count": 2
+  },
+  {
+   "group": "COUNTER IN",
+   "terminal": "COUNTER IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel counter input, 1 MΩ, ±7 V ac+dc max",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front-panel USB host — storage, RIGOL DS, PA, USB-GPIB adapter",
+   "count": 1
+  },
+  {
+   "group": "CH1 SYNC / EXT MOD / TRIG / FSK",
+   "terminal": "CH1 SYNC / EXT MOD / TRIG / FSK",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel BNC, 50 Ω; role follows CH1's mode — Sync out, Ext Mod / FSK in (1 kΩ), Trig In or Trig Out",
+   "count": 1
+  },
+  {
+   "group": "CH2 SYNC / EXT MOD / TRIG / FSK",
+   "terminal": "CH2 SYNC / EXT MOD / TRIG / FSK",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel BNC, 50 Ω; role follows CH2's mode — Sync out, Ext Mod / FSK in (1 kΩ), Trig In or Trig Out",
+   "count": 1
+  },
+  {
+   "group": "10MHz IN / OUT",
+   "terminal": "10MHz IN / OUT",
+   "side": "connection",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel 10 MHz reference — out on internal clock, in on external clock, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LXI Core 2011 Device LAN remote control",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "rear-panel USB device — PC remote control / PictBridge",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — 100–240 V, 45–440 Hz, 30 W max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide (DG1000Z)",
+    "url": "https://intranet.ee.ucl.ac.uk/dept-facilites/teaching-lab/dg1000z-user-guide.pdf/@@download/file/DG1000Z%20User%20Guide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL Technologies",
+  "DG1000Z Series"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DG1022Z user's guide / datasheet, front and rear panel — declared, not measured. From the DG1000Z series user's guide; power is the stated maximum."
+}

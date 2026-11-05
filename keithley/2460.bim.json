@@ -1,0 +1,198 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keithley/2460",
+ "manufacturer": "Keithley",
+ "maker": "keithley",
+ "model": "2460",
+ "name": "Keithley 2460",
+ "description": "High-current interactive SourceMeter SMU — ±100 V, ±7 A, 100 W",
+ "category": "Test & Measurement",
+ "class": "SMU",
+ "symbol": "⚡",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "FORCE HI",
+   "terminal": "FORCE HI",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "source-and-measure force HI (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FORCE LO",
+   "terminal": "FORCE LO",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "source-and-measure force LO (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SENSE HI",
+   "terminal": "SENSE HI",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "sense HI at the DUT (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "SENSE LO",
+   "terminal": "SENSE LO",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "sense LO at the DUT (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "banana jack",
+   "signal": "chassis connection (front)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB host — flash drive for readings and screen snapshots",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR SCREW TERMINAL",
+   "terminal": "REAR SCREW TERMINAL",
+   "side": "output",
+   "domain": "signal",
+   "connector": "8-pin screw-terminal",
+   "signal": "source-and-measure — force HI / LO, sense HI / LO, guard, guard sense and chassis (guard only at the rear)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "PROTECTIVE EARTH",
+   "terminal": "PROTECTIVE EARTH",
+   "side": "input",
+   "domain": "power",
+   "connector": "screw",
+   "signal": "protective earth (safety ground) screw",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "screw",
+   "signal": "chassis ground screw",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "INTERLOCK",
+   "terminal": "INTERLOCK",
+   "side": "connection",
+   "domain": "control",
+   "signal": "safety interlock — must be closed to source above ±42 V",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "DIGITAL I/O",
+   "terminal": "DIGITAL I/O",
+   "side": "connection",
+   "domain": "control",
+   "signal": "6 open-drain digital I/O lines",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TSP-LINK",
+   "terminal": "TSP-LINK",
+   "side": "connection",
+   "domain": "control",
+   "connector": "RJ45",
+   "signal": "TSP-Link trigger / communication expansion bus",
+   "count": 2,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LAN 10/100, LXI 1.4 Core 2011",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB-B communication, control and data",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains — power receptacle with line fuse",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Reference Manual (2460-901-01)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2460/2460-901-01_B_May_2015_Ref.pdf"
+   },
+   {
+    "type": "User's Manual (2460-900-01)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2460/2460-900-01_B_May_2015_User.pdf"
+   },
+   {
+    "type": "2460-KIT Screw Terminal Connector Kit",
+    "url": "https://www.tek.com.cn/-/media/files/071335401_oct_2019_2460-kit.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "2460 user's guide / datasheet, front and rear panel — declared, not measured"
+}

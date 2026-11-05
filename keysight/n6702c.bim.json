@@ -1,0 +1,117 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/n6702c",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "N6702C",
+ "name": "Keysight N6702C",
+ "description": "Low-profile modular power system mainframe, 1U — 4 module slots, 1200 W",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "physical": {
+  "rack_units": 1,
+  "mount": "rack"
+ },
+ "ports": [
+  {
+   "group": "MODULE OUTPUT",
+   "terminal": "MODULE OUTPUT",
+   "side": "output",
+   "domain": "power",
+   "connector": "output connector",
+   "signal": "each installed power module's +/− output and +/− sense terminals",
+   "count": 4,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "chassis ground binding post",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "DIGITAL",
+   "terminal": "DIGITAL",
+   "side": "connection",
+   "domain": "control",
+   "connector": "8-pin connector",
+   "signal": "digital port — pin functions user-configurable (I/O, trigger, fault, inhibit); pin 8 common",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB remote control (USBTMC)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LAN 10/100/1000 Base-T — LXI remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC 320",
+   "signal": "mains — IEC 320 inlet, cord needs a ground conductor",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating and Service Guide",
+    "url": "https://static.chipdip.ru/lib/051/DOC036051960.pdf"
+   },
+   {
+    "type": "Quick Reference Guide (5991-3422)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/7/Keysight_N6700C_quick_reference_guide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "N6702C user's guide / datasheet, front and rear panel — declared, not measured"
+}

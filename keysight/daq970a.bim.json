@@ -1,0 +1,110 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/daq970a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "DAQ970A",
+ "name": "Keysight DAQ970A",
+ "description": "Data acquisition system, 3-slot mainframe with internal 6½-digit DMM (LAN / USB)",
+ "category": "Test & Measurement",
+ "class": "DAQ",
+ "symbol": "📊",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 212.6,
+  "height_mm": 88.5,
+  "depth_mm": 348.3,
+  "weight_kg": 4.2
+ },
+ "power": {
+  "watts": 75,
+  "btu_hr": 256
+ },
+ "ports": [
+  {
+   "group": "MODULE SLOT",
+   "terminal": "SLOTS 100, 200, 300",
+   "side": "input",
+   "domain": "signal",
+   "connector": "module slot",
+   "signal": "plug-in module slot (e.g. DAQM901A 20-channel multiplexer)",
+   "count": 3
+  },
+  {
+   "group": "EXT TRIG / ALARMS",
+   "terminal": "EXT TRIG / ALARMS",
+   "side": "connection",
+   "domain": "control",
+   "signal": "Ext Trig input, 4 TTL alarm outputs, Channel Advance input, Channel Closed output — one rear connector",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "Gigabit LAN, web interface",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "signal": "rear-panel USB 2.0 interface",
+   "count": 1
+  },
+  {
+   "group": "USB MEMORY",
+   "terminal": "USB MEMORY",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front-panel USB port — log / copy data to a flash drive",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "CHASSIS GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "chassis ground screw",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — 100–240 Vac, 50/60/400 Hz",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Technical Overview",
+    "url": "https://www.keysight.com/content/dam/keysight/en/doc/ungate/technical-overviews/5992-3168.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Agilent",
+  "Keysight",
+  "DAQ973A family"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DAQ970A user's guide / datasheet, front and rear panel — declared, not measured. Size is rack (W×H×D); power is the 75 VA max. GPIB is DAQ973A only."
+}

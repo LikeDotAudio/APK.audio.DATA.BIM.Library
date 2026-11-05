@@ -1,0 +1,122 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/dsa832",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DSA832",
+ "name": "Rigol DSA832",
+ "description": "Spectrum analyzer, 9 kHz to 3.2 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 361.6,
+  "height_mm": 178.8,
+  "depth_mm": 128
+ },
+ "ports": [
+  {
+   "group": "RF INPUT 50Ω",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "RF input, 50 Ω, max +20 dBm / 50 V DC",
+   "terminal": "RF INPUT 50Ω",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host (storage, USB-GPIB converter)",
+   "terminal": "USB HOST",
+   "count": 1
+  },
+  {
+   "group": "EARPHONE",
+   "side": "output",
+   "domain": "audio",
+   "connector": "earphone jack",
+   "signal": "AM/FM demodulated audio",
+   "terminal": "EARPHONE",
+   "count": 1
+  },
+  {
+   "group": "10MHz IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "external 10 MHz reference in, 50 Ω, 0 to +10 dBm",
+   "terminal": "10MHz IN",
+   "count": 1
+  },
+  {
+   "group": "10MHz OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "internal 10 MHz reference out, 50 Ω, +3 to +10 dBm",
+   "terminal": "10MHz OUT",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external trigger in (TTL), 1 kΩ",
+   "terminal": "TRIGGER IN",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100Base-T, LXI Core 2011",
+   "terminal": "LAN",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "USB 2.0 device (USBTMC remote control, PictBridge)",
+   "terminal": "USB DEVICE",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC Power Connector",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains, 100–240 V, 45–440 Hz, fused T2A",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://people.ece.ubc.ca/~eng-services/files/manuals/Man_SA_Rigol-DSA800.pdf"
+   },
+   {
+    "type": "User Guide",
+    "url": "https://cdn.shopify.com/s/files/1/1618/2733/files/DSA800_userguide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "DSA832 user's guide / datasheet, front and rear panel — declared, not measured"
+}

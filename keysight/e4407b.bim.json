@@ -1,0 +1,238 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e4407b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E4407B",
+ "name": "Agilent E4407B",
+ "description": "ESA-E series portable spectrum analyzer, 9 kHz to 26.5 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 373,
+  "height_mm": 222,
+  "depth_mm": 409,
+  "weight_kg": 17.1
+ },
+ "ports": [
+  {
+   "group": "INPUT 50Ω",
+   "terminal": "INPUT 50Ω",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "RF input, 50 Ω (APC 3.5 mm male with Option BAB)",
+   "count": 1
+  },
+  {
+   "group": "AMPTD REF OUT",
+   "terminal": "AMPTD REF OUT",
+   "side": "output",
+   "domain": "rf",
+   "connector": "BNC female",
+   "signal": "50 MHz amplitude reference, −20 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "RF OUT",
+   "terminal": "RF OUT 50Ω",
+   "side": "connection",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "tracking generator output, 50 Ω (Option 1DN; 75 Ω BNC (f) with 75 Ω tracking generator)",
+   "count": 1
+  },
+  {
+   "group": "LO OUTPUT",
+   "terminal": "LO OUTPUT",
+   "side": "output",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "LO out for external mixers, 50 Ω (Option AYZ)",
+   "count": 1
+  },
+  {
+   "group": "IF INPUT",
+   "terminal": "IF INPUT",
+   "side": "input",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "IF in from external mixer, 50 Ω (Option AYZ)",
+   "count": 1
+  },
+  {
+   "group": "EXT KEYBOARD",
+   "terminal": "EXT KEYBOARD",
+   "side": "connection",
+   "domain": "control",
+   "connector": "6-pin mini-DIN",
+   "signal": "PC keyboard for titles and file names",
+   "count": 1
+  },
+  {
+   "group": "EARPHONE",
+   "terminal": "EARPHONE",
+   "side": "output",
+   "domain": "audio",
+   "connector": "3.5 mm miniature audio jack",
+   "signal": "earphone output, bypasses internal speaker",
+   "count": 1
+  },
+  {
+   "group": "10 MHz REF OUT",
+   "terminal": "10 MHz REF OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz timebase reference out, 50 Ω, >0 dBm",
+   "count": 1
+  },
+  {
+   "group": "10 MHz REF IN",
+   "terminal": "10 MHz REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "external 10 MHz reference in, 50 Ω, −15 to +10 dBm",
+   "count": 1
+  },
+  {
+   "group": "GATE TRIG/EXT TRIG IN",
+   "terminal": "GATE TRIG/EXT TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external sweep / gate trigger in, 5 V TTL",
+   "count": 1
+  },
+  {
+   "group": "GATE/HI SWP OUT",
+   "terminal": "GATE/HI SWP OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "high while sweeping or gate active, 5 V TTL",
+   "count": 1
+  },
+  {
+   "group": "VGA OUTPUT",
+   "terminal": "VGA OUTPUT",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15 (15-pin mini D-SUB)",
+   "signal": "VGA monitor out, 640×480",
+   "count": 1
+  },
+  {
+   "group": "AUX IF OUT",
+   "terminal": "AUX IF OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "21.4 MHz IF out, 50 Ω (Option A4J or AYX)",
+   "count": 1
+  },
+  {
+   "group": "AUX VIDEO OUT",
+   "terminal": "AUX VIDEO OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "detected video out, 0 to 1 V uncorrected (Option A4J or AYX)",
+   "count": 1
+  },
+  {
+   "group": "HI SWP IN",
+   "terminal": "HI SWP IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "low stops sweep, 5 V TTL (Option A4J or AYX)",
+   "count": 1
+  },
+  {
+   "group": "HI SWP OUT (option)",
+   "terminal": "HI SWP OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "high while sweeping, 5 V TTL (Option A4J or AYX)",
+   "count": 1
+  },
+  {
+   "group": "SWP OUT",
+   "terminal": "SWP OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "sweep ramp 0 to +10 V (Option A4J or AYX)",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "remote control (Option A4H)",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 male",
+   "signal": "serial remote control (Option 1AX)",
+   "count": 1
+  },
+  {
+   "group": "PARALLEL",
+   "terminal": "Parallel",
+   "side": "output",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "printer port only (Option A4H or 1AX)",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Line power input",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Getting Started Guide",
+    "url": "https://valuetronics.com/cdn/shop/files/Agilent_ESA_Series_Getting_Started_Guide.pdf"
+   },
+   {
+    "type": "Getting Started Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/ESA%20Spectrum%20Analyzer%20Getting%20Started%20Guide%20E4401-90473%20%5B98%5D.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://valuetronics.com/cdn/shop/files/Agilent_E4401B_E4402B_E4404B_E4405B_E4407B.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E4407B user's guide / datasheet, front and rear panel — declared, not measured"
+}

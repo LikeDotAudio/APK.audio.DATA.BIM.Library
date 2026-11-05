@@ -1,0 +1,154 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/n9918a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "N9918A",
+ "name": "Keysight N9918A",
+ "description": "FieldFox handheld microwave combination analyzer (CAT/VNA/SA), up to 26.5 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 188,
+  "height_mm": 292,
+  "depth_mm": 72,
+  "weight_kg": 3.0
+ },
+ "ports": [
+  {
+   "group": "PORT 1",
+   "terminal": "Port 1 RF Output",
+   "side": "output",
+   "domain": "rf",
+   "connector": "3.5 mm male",
+   "signal": "test port 1 — stimulus out and response in, 50 Ω, +27 dBm / ±50 VDC max",
+   "count": 1
+  },
+  {
+   "group": "PORT 2",
+   "terminal": "Port 2 SA RF Input",
+   "side": "output",
+   "domain": "rf",
+   "connector": "3.5 mm male",
+   "signal": "test port 2 — stimulus out and response in (SA RF input; transmission port in CAT/NA), +27 dBm / ±50 VDC max",
+   "count": 1
+  },
+  {
+   "group": "GPS ANT",
+   "terminal": "GPS Ant",
+   "side": "input",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "GPS antenna, 3.3 V bias",
+   "count": 1
+  },
+  {
+   "group": "REF IN/TRIG IN",
+   "terminal": "Ref In/Trig In",
+   "side": "input",
+   "domain": "clock",
+   "connector": "SMA female",
+   "signal": "10 MHz reference in (−5 to +10 dBm) or 3.3/5 V TTL trigger in, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "REF OUT",
+   "terminal": "Freq Ref Out",
+   "side": "output",
+   "domain": "clock",
+   "connector": "SMB male",
+   "signal": "10 MHz reference out, 50 Ω, ≥0 dBm",
+   "count": 1
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "Trigger Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "SMB male",
+   "signal": "trigger out, reserved for future use",
+   "count": 1
+  },
+  {
+   "group": "IF OUT",
+   "terminal": "IF Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "SMB male",
+   "signal": "SA IF out, 33.75 MHz",
+   "count": 1
+  },
+  {
+   "group": "DC BIAS",
+   "terminal": "DC Voltage Source",
+   "side": "supply",
+   "domain": "power",
+   "connector": "SMB male",
+   "signal": "variable DC bias +1 to +32 V, 0.65 A max",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "100Base-T, SCPI / Data Link",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB-A",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host, power sensor / flash drive / keyboard",
+   "count": 2
+  },
+  {
+   "group": "MINI USB",
+   "terminal": "Mini USB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB mini",
+   "signal": "USB 2.0, reserved for future use",
+   "count": 1
+  },
+  {
+   "group": "HEADPHONE",
+   "terminal": "Audio output",
+   "side": "output",
+   "domain": "audio",
+   "connector": "3.5 mm miniature audio jack",
+   "signal": "SA tune-and-listen audio",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/N9927-90001%20FieldFox%20Handheld%20Analyzers%20Users%20Guide%20c20141028%20%5B200%5D.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/5990-9783EN%20FieldFox%20Handheld%20Analyzers%20-%20Data%20Sheet%20c20140902%20%5B34%5D.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "N9918A user's guide / datasheet, front and rear panel — declared, not measured"
+}

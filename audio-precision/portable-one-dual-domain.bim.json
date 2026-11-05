@@ -1,0 +1,181 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "audio-precision/portable-one-dual-domain",
+ "manufacturer": "Audio Precision",
+ "maker": "audio-precision",
+ "model": "Portable One Dual Domain",
+ "name": "Audio Precision Portable One Dual Domain",
+ "description": "Portable analog + digital (AES/EBU, SPDIF, optical) audio analyser and generator",
+ "category": "Test & Measurement",
+ "class": "Distortion",
+ "symbol": "🎛️",
+ "stage": "declared",
+ "power": {
+  "watts": 60,
+  "btu_hr": 205
+ },
+ "ports": [
+  {
+   "group": "ANALOG OUTPUTS",
+   "terminal": "A / B",
+   "side": "output",
+   "domain": "audio",
+   "connector": "XLR",
+   "signal": "front-panel analog generator outputs A / B to the device under test",
+   "count": 2
+  },
+  {
+   "group": "ANALOG INPUTS",
+   "terminal": "A / B",
+   "side": "input",
+   "domain": "audio",
+   "connector": "XLR",
+   "signal": "front-panel analog analyser inputs A / B, 350 Vpk max",
+   "count": 2
+  },
+  {
+   "group": "MONITOR",
+   "terminal": "MONITOR",
+   "side": "output",
+   "domain": "audio",
+   "signal": "front-panel stereo headphone jack",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL GENERATOR OUT BAL",
+   "terminal": "DIGITAL GENERATOR OUT BAL",
+   "side": "output",
+   "domain": "audio",
+   "connector": "XLR",
+   "signal": "rear-panel AES/EBU balanced digital out",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL GENERATOR OUT UNBAL",
+   "terminal": "DIGITAL GENERATOR OUT UNBAL",
+   "side": "output",
+   "domain": "audio",
+   "connector": "BNC",
+   "signal": "rear-panel SPDIF unbalanced digital out",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL GENERATOR OUT OPTICAL",
+   "terminal": "DIGITAL GENERATOR OUT OPTICAL",
+   "side": "output",
+   "domain": "audio",
+   "connector": "optical",
+   "signal": "rear-panel optical digital out",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL ANALYZER IN BAL",
+   "terminal": "DIGITAL ANALYZER IN BAL",
+   "side": "input",
+   "domain": "audio",
+   "connector": "XLR",
+   "signal": "rear-panel AES/EBU balanced digital in",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL ANALYZER IN UNBAL",
+   "terminal": "DIGITAL ANALYZER IN UNBAL",
+   "side": "input",
+   "domain": "audio",
+   "connector": "BNC",
+   "signal": "rear-panel SPDIF / EIAJ unbalanced digital in (becomes a monitor out when the XLR is in use)",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL ANALYZER IN OPTICAL",
+   "terminal": "DIGITAL ANALYZER IN OPTICAL",
+   "side": "input",
+   "domain": "audio",
+   "connector": "optical",
+   "signal": "rear-panel optical digital in",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL REFERENCE INPUT",
+   "terminal": "DIGITAL REFERENCE INPUT",
+   "side": "input",
+   "domain": "clock",
+   "connector": "XLR",
+   "signal": "rear-panel AES/EBU reference (house sync) — only the timing is used",
+   "count": 1
+  },
+  {
+   "group": "MONITOR OUTPUTS",
+   "terminal": "INPUT / ANALYZER",
+   "side": "output",
+   "domain": "audio",
+   "signal": "rear-panel INPUT and ANALYZER monitor outputs",
+   "count": 2
+  },
+  {
+   "group": "TRIGGER OUTPUTS",
+   "terminal": "ANALOG / DIGITAL",
+   "side": "output",
+   "domain": "signal",
+   "signal": "rear-panel ANALOG and DIGITAL scope trigger outputs, 5 Vpp max",
+   "count": 2
+  },
+  {
+   "group": "PRINTER",
+   "terminal": "PRINTER",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "parallel printer port",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "IEEE-488 interface — only with option P1P-488",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "power cord connector",
+   "signal": "mains — 100 / 120 / 230 / 240 VAC, 50/60 Hz, 60 VA max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Manual",
+    "url": "https://www.ap.com/fileadmin-ap/technical-library/P1_DD_Users_Manual.pdf"
+   },
+   {
+    "type": "User's Manual (Portable One Plus)",
+    "url": "https://www.ap.com/fileadmin-ap/technical-library/8211_1_.0029_P1_PA_Users_Manual.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Portable One",
+  "P1DD",
+  "AP"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "Portable One Dual Domain user's manual, front and rear panel — declared, not measured. Power is the rear label's 60 VA max.",
+ "model_aka": [
+  "Porta_one"
+ ]
+}

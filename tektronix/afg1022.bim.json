@@ -1,0 +1,113 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/afg1022",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "AFG1022",
+ "name": "Tektronix AFG1022",
+ "description": "Arbitrary / function generator, 25 MHz, 2 channels, with 200 MHz counter",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "power": {
+  "watts": 28,
+  "btu_hr": 96
+ },
+ "ports": [
+  {
+   "group": "CHANNEL OUTPUT",
+   "terminal": "Out1 / Out2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel CH1 / CH2 outputs, 50 Ω",
+   "count": 2
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front-panel USB memory port (setups, waveforms, firmware)",
+   "count": 1
+  },
+  {
+   "group": "EXT MOD IN",
+   "terminal": "EXT MOD IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel external modulation input",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "EXT TRIG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel Ext Trig / Burst / FSK In",
+   "count": 1
+  },
+  {
+   "group": "REF CLK / COUNTER IN",
+   "terminal": "REF CLK / COUNTER IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel external reference clock or counter input",
+   "count": 1
+  },
+  {
+   "group": "REF CLK OUT",
+   "terminal": "REF CLK OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel reference clock output",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "rear-panel USB type B — remote control from a PC",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains — 100–120 / 220–240 VAC, 50/60 Hz, selector on the rear",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Quick Start User Manual (077-1097-00)",
+    "url": "https://122.physics.ucdavis.edu/sites/default/files/files/Electronics/AFG1022-man.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Tektronix",
+  "AFG1000 Series"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "AFG1022 Quick Start user manual (077-1097-00), front and rear panel — declared, not measured. Power is the manual's 'less than 28 W'."
+}

@@ -1,0 +1,107 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/u1272a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "U1272A",
+ "name": "Keysight U1272A",
+ "description": "Handheld 4½-digit true-RMS DMM (U1270 series, CAT III 1000 V/CAT IV 600 V), ZLOW, Smart Ω; IR comms only.",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 92,
+  "height_mm": 207,
+  "depth_mm": 59
+ },
+ "ports": [
+  {
+   "group": "V Ω",
+   "terminal": "V Ω",
+   "side": "input",
+   "domain": "signal",
+   "signal": "Voltage/resistance/other functions, 1000 Vrms protection",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "COM",
+   "terminal": "COM",
+   "side": "input",
+   "domain": "signal",
+   "signal": "Common",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "µA mA",
+   "terminal": "µA mA",
+   "side": "input",
+   "domain": "signal",
+   "signal": "Low-current input, 440 mA/1000 V fast fuse",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "A",
+   "terminal": "A",
+   "side": "input",
+   "domain": "signal",
+   "signal": "High-current input, 11 A/1000 V fast fuse",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "IR PORT",
+   "terminal": "IR PORT",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "IR optical",
+   "signal": "Remote control / data logging to PC via Keysight GUI Data Logger",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "BATTERY",
+   "terminal": "BATTERY",
+   "side": "supply",
+   "domain": "power",
+   "connector": "4 × AAA",
+   "signal": "4 x AAA 1.5 V alkaline batteries (supply)",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide (U1271A/U1272A)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Keysight-U1270-Series-User-Guide-A.pdf"
+   },
+   {
+    "type": "Quick Start Guide",
+    "url": "https://www.keysight.com/hk/en/assets/9018-03348/quick-start-guides/9018-03348.pdf"
+   },
+   {
+    "type": "User's Guide (multilingual, keysight.com)",
+    "url": "https://www.keysight.com/dk/en/assets/9018-03364/user-manuals/9018-03364.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "U1272A user's guide / datasheet, front and rear panel — declared, not measured"
+}

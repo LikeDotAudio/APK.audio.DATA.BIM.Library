@@ -1,0 +1,139 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/dm3058",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DM3058",
+ "name": "Rigol DM3058",
+ "description": "5½-digit bench DMM; USB device, RS-232, LAN and GPIB on rear (DM3058E variant lacks LAN and GPIB); no Ext Trig/VM Comp shown.",
+ "category": "Test & Measurement",
+ "class": "DMM",
+ "symbol": "🔢",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 231.6,
+  "height_mm": 107.0,
+  "depth_mm": 290.5,
+  "weight_kg": 2.5
+ },
+ "ports": [
+  {
+   "group": "FRONT USB HOST",
+   "terminal": "FRONT USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB storage",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT HI",
+   "terminal": "FRONT HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Main input, 1000 VDC/750 VAC, LO floats 500 Vpk",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT LO",
+   "terminal": "FRONT LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Main input, 1000 VDC/750 VAC, LO floats 500 Vpk",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE HI",
+   "terminal": "FRONT SENSE HI",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire resistance sense (200 Vpk)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT SENSE LO",
+   "terminal": "FRONT SENSE LO",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "4-wire resistance sense (200 Vpk)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "FRONT I",
+   "terminal": "FRONT I",
+   "side": "input",
+   "domain": "signal",
+   "connector": "banana",
+   "signal": "Current input up to 10 A (rear-panel fuse)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "REAR LAN",
+   "terminal": "REAR LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LAN — DM3058 only (not DM3058E)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR GPIB",
+   "terminal": "REAR GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB — DM3058 only (not DM3058E)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR USB DEVICE",
+   "terminal": "REAR USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB remote interface",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "REAR RS-232",
+   "terminal": "REAR RS-232",
+   "side": "connection",
+   "domain": "control",
+   "signal": "Serial remote interface",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide UGC03118-1110 (Nov 2009)",
+    "url": "https://www.lemona.lt/Files/Instrukcijos/NI/En/Pdf/DM3058-EN.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "VOLTMETER"
+  }
+ },
+ "aka": [
+  "RIGOL TECHNOLOGIES"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DM3058 user's guide / datasheet, front and rear panel — declared, not measured"
+}

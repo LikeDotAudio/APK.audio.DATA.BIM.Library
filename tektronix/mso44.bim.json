@@ -1,0 +1,148 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/mso44",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "MSO44",
+ "name": "Tektronix MSO44",
+ "description": "Tektronix 4 Series MSO (original, not B), 4 FlexChannel inputs (each 1 analog or 8 digital via TLP058), 200 MHz-1.5 GHz, 13.3 in HD display.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 405,
+  "height_mm": 249,
+  "depth_mm": 155,
+  "weight_kg": 7.6
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "FlexChannel 1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "TekVPI+ BNC (FlexChannel)",
+   "signal": "TekVPI+/TekVPI probes, BNC passive probes, BNC cables, or TLP058 logic probe (8 digital ch each)",
+   "count": 4
+  },
+  {
+   "group": "AUX IN",
+   "terminal": "Aux In",
+   "side": "input",
+   "domain": "signal",
+   "signal": "Auxiliary trigger input (edge trigger only), <=300 Vrms",
+   "count": 1
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "Probe Compensation + Ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp tab + ground",
+   "signal": "1 kHz 0-2.5 V, 1 kOhm; lower right side near front",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 Hi-Speed host",
+   "count": 3
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000 Base-T",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB 2.0 Device",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USBTMC remote control",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB 2.0 Host (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Memory / keyboard / mouse",
+   "count": 2
+  },
+  {
+   "group": "Video out",
+   "terminal": "HDMI",
+   "side": "output",
+   "domain": "video",
+   "connector": "HDMI",
+   "signal": "1920x1080@60 only; monitor must be attached before power-on",
+   "count": 1
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "Trigger pulse, 10 MHz reference clock out, or AFG sync",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "terminal": "Ref In",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz external reference (±4 ppm lock)",
+   "count": 1
+  },
+  {
+   "group": "AFG OUT",
+   "terminal": "AFG Out",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Optional AFG signal output",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Power cord connector",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V ±10% 50/60 Hz, 115 V 400 Hz; 400 W max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.tek.com/en/datasheet/4-series-mso",
+  "manuals": [
+   {
+    "type": "datasheet 48W-61558",
+    "url": "https://www.farnell.com/datasheets/2816281.pdf"
+   },
+   {
+    "type": "4/5/6 Series MSO printable help (fw 1.18)",
+    "url": "https://www.farnell.com/datasheets/2817430.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "MSO44 user's guide / datasheet, front and rear panel — declared, not measured"
+}

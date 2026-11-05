@@ -1,0 +1,202 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e5061b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E5061B",
+ "name": "Agilent E5061B",
+ "description": "ENA vector network analyzer, 100 kHz to 1.5/3 GHz; 5 Hz to 3 GHz with Option 3L5",
+ "category": "Test & Measurement",
+ "class": "VNA",
+ "symbol": "🔁",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 432,
+  "height_mm": 235,
+  "depth_mm": 296,
+  "weight_kg": 14.0
+ },
+ "ports": [
+  {
+   "group": "Port 1 / Port 2",
+   "terminal": "Port 1, Port 2",
+   "side": "output",
+   "domain": "rf",
+   "connector": "N-type female",
+   "signal": "test port N — stimulus out and response in, 50 Ω (75 Ω on options 117/137/217/237); Port 1 can carry DC bias (3L5)",
+   "count": 2
+  },
+  {
+   "group": "Gain-phase (Option 3L5)",
+   "terminal": "R, T",
+   "side": "input",
+   "domain": "rf",
+   "connector": "BNC female",
+   "signal": "gain-phase receiver inputs, 50 Ω or 1 MΩ selectable (Option 3L5/3L4/3L3)",
+   "count": 2
+  },
+  {
+   "group": "Gain-phase (Option 3L5)",
+   "terminal": "LF Out",
+   "side": "output",
+   "domain": "rf",
+   "connector": "BNC female",
+   "signal": "LF source out, 50 Ω, DC bias capable (Option 3L5/3L4/3L3)",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "Front USB",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB host — ECal, keyboard, mouse, memory, printer",
+   "count": 2
+  },
+  {
+   "group": "Ground terminal",
+   "terminal": "Ground",
+   "side": "connection",
+   "domain": "power",
+   "connector": "banana jack",
+   "signal": "chassis ground",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext Trig In",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL trigger in, 0.5/2.1 V thresholds, ≥2 µs",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext Trig Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "trigger out, 0/5 V, 50 mA max, width 1 µs–1 s",
+   "count": 1
+  },
+  {
+   "group": "Reference Signal Ports (10MHz)",
+   "terminal": "REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz ±10 ppm ref in, 0 dBm ±3 dB",
+   "count": 1
+  },
+  {
+   "group": "Reference Signal Ports (10MHz)",
+   "terminal": "REF OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz ref out, 0 dBm ±3 dB into 50 Ω, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "REF OVEN",
+   "terminal": "High Stability Frequency Reference Output (Option 1E5)",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz ±1 ppm OCXO ref out, 0 dBm min (Option 1E5)",
+   "count": 1
+  },
+  {
+   "group": "VIDEO",
+   "terminal": "External Monitor Output",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15 female",
+   "signal": "VGA out (serial MY498/SG498 and above also have DisplayPort)",
+   "count": 1
+  },
+  {
+   "group": "GPIB (Option)",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488 (24-pin D-24 female)",
+   "signal": "GPIB, external controller",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "Rear USB host",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "printer, ECal, USB/GPIB interface",
+   "count": 4
+  },
+  {
+   "group": "USB (USBTMC)",
+   "terminal": "USB Interface Port",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USBTMC-USB488 / USB 2.0 device port to PC",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "Ethernet",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000BASE-T Ethernet",
+   "count": 1
+  },
+  {
+   "group": "24 Bit (Handler) I/O Port (Option)",
+   "terminal": "Handler I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "36-pin Centronics female",
+   "signal": "handler interface",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "Power Cable Receptacle",
+   "side": "input",
+   "domain": "power",
+   "connector": "three-prong power receptacle",
+   "signal": "mains, 90–264 VAC, 47–63 Hz, 300 VA max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/E5061B%20Network%20Analyzer%20Data%20Sheet%205990-4392EN%20c20140829%20%5B35%5D.pdf"
+   },
+   {
+    "type": "Help - Rear Panel",
+    "url": "https://helpfiles.keysight.com/csg/e5061b/overview/rear_panel.htm"
+   },
+   {
+    "type": "Help - Front Panel",
+    "url": "https://helpfiles.keysight.com/csg/e5061b/overview/front_panel.htm"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E5061B user's guide / datasheet, front and rear panel — declared, not measured"
+}

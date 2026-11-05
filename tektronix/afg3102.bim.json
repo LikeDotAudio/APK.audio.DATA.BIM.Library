@@ -1,0 +1,154 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/afg3102",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "AFG3102",
+ "name": "Tektronix AFG3102",
+ "description": "Arbitrary / function generator, 100 MHz, 2 channels",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "CHANNEL OUTPUT",
+   "terminal": "CH1 / CH2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel CH1 / CH2 outputs",
+   "count": 2
+  },
+  {
+   "group": "TRIGGER INPUT",
+   "terminal": "TRIGGER INPUT",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel trigger input",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER OUTPUT",
+   "terminal": "TRIGGER OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel trigger output",
+   "count": 1
+  },
+  {
+   "group": "USB MEMORY",
+   "terminal": "USB MEMORY",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front-panel USB memory port",
+   "count": 1
+  },
+  {
+   "group": "EXT REF INPUT",
+   "terminal": "EXT REF INPUT",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel external reference input — sync several generators",
+   "count": 1
+  },
+  {
+   "group": "EXT REF OUTPUT",
+   "terminal": "EXT REF OUTPUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel reference output — sync several generators",
+   "count": 1
+  },
+  {
+   "group": "ADD INPUT",
+   "terminal": "ADD INPUT",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel additional input, summed into the CH1 output (dual-channel models)",
+   "count": 1
+  },
+  {
+   "group": "EXT MODULATION IN",
+   "terminal": "EXT MODULATION CH1 / CH2 INPUT",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel external modulation inputs, CH1 and CH2",
+   "count": 2
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LAN remote control",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "rear-panel USB device — remote control",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB interface",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "CHASSIS GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "chassis ground screw",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Reference Manual",
+    "url": "https://www.manualsdir.com/manuals/213151/tektronix-afg3000.html"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Tektronix",
+  "AFG3000 Series"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "AFG3102 user's guide / datasheet, front and rear panel — declared, not measured. From the AFG3000 Series Reference Manual, Figure 1-1 (AFG3102 front) and Figure 1-21 (rear)."
+}

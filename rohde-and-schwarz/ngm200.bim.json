@@ -1,0 +1,155 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/ngm200",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "NGM200",
+ "name": "Rohde & Schwarz NGM200",
+ "description": "High-speed two-quadrant DC supply series — NGM201 (1 ch) / NGM202 (2 ch), 20 V / 6 A per channel",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 222,
+  "height_mm": 97,
+  "depth_mm": 436
+ },
+ "ports": [
+  {
+   "group": "FRONT TERMINALS",
+   "terminal": "FRONT TERMINALS",
+   "side": "output",
+   "domain": "power",
+   "connector": "4 mm safety socket",
+   "signal": "4 front terminals — source / sink: output ± and sense ± on the 1-channel model, output ± of both channels on the 2-channel model",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB host (Type A) — flash drive for firmware, logging, screenshots",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CH1 REAR",
+   "terminal": "CH1 REAR",
+   "side": "output",
+   "domain": "power",
+   "connector": "channel connector",
+   "signal": "channel 1 rear connector — force F+ / F− and sense S+ / S−; DVM+ / DVM− pins with option NGM-K104",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CH2 REAR",
+   "terminal": "CH2 REAR",
+   "side": "output",
+   "domain": "power",
+   "connector": "channel connector",
+   "signal": "channel 2 rear connector (2-channel models only) — F± and S±; DVM+ / DVM− pins with option NGM-K104",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "DIGITAL I/O",
+   "terminal": "DIGITAL I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "15-pin female socket",
+   "signal": "inhibit, external trigger, digital in / out and fault per channel — option K103",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) — option B105, factory fitted",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "Ethernet 10/100 remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB device (Type B) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB host (Type A) — mass storage or mouse",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "M4 screw",
+   "signal": "ground terminal to the chassis",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC inlet",
+   "signal": "mains — AC inlet with fuse holder and 100 / 115 / 230 V selector",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual (1178.8736.02, v10)",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_manuals/user_manual/1178_8736_01/NGL200_NGM200_UserManual_en_10.pdf"
+   },
+   {
+    "type": "Getting Started",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_manuals/getting_started/1178_8720_01/NGL200_NGM200_GettingStarted_en_07.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "R&S"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "NGM200 user's guide / datasheet, front and rear panel — declared, not measured"
+}

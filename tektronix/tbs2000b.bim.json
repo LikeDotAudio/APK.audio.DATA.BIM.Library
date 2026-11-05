@@ -1,0 +1,111 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/tbs2000b",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "TBS2000B",
+ "name": "Tektronix TBS2000B",
+ "description": "Tektronix TBS2000B Series DSO, 9 in WVGA, 70/100/200 MHz; 2-channel models TBS2072B/TBS2102B/TBS2202B, 4-channel models TBS2074B/TBS2104B/TBS2204B (chassis size differs).",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 412.8,
+  "height_mm": 201.5,
+  "depth_mm": 128.1,
+  "weight_kg": 4.17
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "1-2 or 1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "TekVPI BNC",
+   "signal": "TekVPI probe interface (passive BNC + active probes); 2 on TBS2xx2B, 4 on TBS2xx4B",
+   "count": 4
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "Probe compensator",
+   "side": "output",
+   "domain": "signal",
+   "signal": "5 V, 1 kHz",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB 2.0 Host (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Save/recall; mass storage or Wi-Fi dongle",
+   "count": 1
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "Aux output",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Auxiliary output signal (rear)",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100BASE-T Ethernet remote",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB 2.0 Host (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Wi-Fi dongle / mass storage",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB 2.0 Device (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USBTMC; GPIB via external TEK-USB-488 adapter (not listed)",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 VAC ±10% 47-63 Hz / 360-440 Hz at 100-132 V; 80 W max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "datasheet (tek.com printout)",
+    "url": "https://assets.testequity.com/te1/Documents/pdf/tektronix/Tektronix-TBS2000B-Series-Model-Overview.pdf"
+   },
+   {
+    "type": "datasheet (Chinese)",
+    "url": "https://docs.rs-online.com/27c5/A700000015413843.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "TBS2000B user's guide / datasheet, front and rear panel — declared, not measured"
+}

@@ -1,0 +1,99 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/n3300a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "N3300A",
+ "name": "Keysight N3300A",
+ "description": "Modular electronic load mainframe — 6 slots for N3302A–N3307A load modules, 1800 W",
+ "category": "Test & Measurement",
+ "class": "Load",
+ "symbol": "🪫",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "MODULE INPUT",
+   "terminal": "MODULE INPUT",
+   "side": "input",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "DC load input — the supply under test lands here — each module's + / − input binding posts",
+   "count": 6,
+   "face": "rear"
+  },
+  {
+   "group": "MODULE CONTROL",
+   "terminal": "MODULE CONTROL",
+   "side": "connection",
+   "domain": "control",
+   "connector": "14-pin connector",
+   "signal": "each module: remote sense ±S, V / I monitor outputs, external programming input, fault and port outputs",
+   "count": 6,
+   "face": "rear"
+  },
+  {
+   "group": "TRIGGER / DIGITAL",
+   "terminal": "TRIGGER / DIGITAL",
+   "side": "connection",
+   "domain": "control",
+   "connector": "6-pin connector",
+   "signal": "trigger and digital I/O",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "9-pin",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC 320",
+   "signal": "mains — 3-pin IEC 320 inlet, cord needs a ground conductor",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide, N3300A–N3307A",
+    "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/N330xusr.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "N3300A user's guide / datasheet, front and rear panel — declared, not measured"
+}

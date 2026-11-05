@@ -1,0 +1,129 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/6632b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "6632B",
+ "name": "Keysight 6632B",
+ "description": "100 W system DC supply — 0–20 V / 0–5 A, GPIB and RS-232",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT +",
+   "terminal": "OUTPUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "positive DC output",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "OUTPUT -",
+   "terminal": "OUTPUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "negative DC output",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "SENSE +",
+   "terminal": "SENSE +",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "remote sense + (jumpered to + for local sense)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "SENSE -",
+   "terminal": "SENSE -",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "remote sense − (jumpered to − for local sense)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "terminal block",
+   "signal": "earth ground terminal on the output block",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "INH / FLT",
+   "terminal": "INH / FLT",
+   "side": "connection",
+   "domain": "control",
+   "connector": "removable plug connector",
+   "signal": "remote inhibit input and fault output",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "IEC 320",
+   "signal": "mains — IEC 320 power cord connector",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide (5962-8196)",
+    "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/66332usr.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "6632B user's guide / datasheet, front and rear panel — declared, not measured"
+}

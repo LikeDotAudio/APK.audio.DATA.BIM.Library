@@ -1,0 +1,128 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/33250a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "33250A",
+ "name": "Keysight 33250A",
+ "description": "Function / arbitrary waveform generator, 80 MHz",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "OUTPUT",
+   "terminal": "OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel main output, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "SYNC",
+   "terminal": "SYNC",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "front-panel Sync connector",
+   "count": 1
+  },
+  {
+   "group": "10 MHz IN",
+   "terminal": "10 MHz IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel external 10 MHz reference input",
+   "count": 1
+  },
+  {
+   "group": "10 MHz OUT",
+   "terminal": "10 MHz OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear-panel internal 10 MHz reference output",
+   "count": 1
+  },
+  {
+   "group": "MOD IN",
+   "terminal": "MOD IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel external modulation input",
+   "count": 1
+  },
+  {
+   "group": "TRIG IN / OUT",
+   "terminal": "TRIG IN / OUT",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear-panel External Trig / FSK / Burst Gate in; Trigger Output out",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB interface",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "RS-232 interface",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "CHASSIS GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "screw terminal",
+   "signal": "chassis ground screw",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power inlet",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%2033250A%20User.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Agilent",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "33250A user's guide, front and rear panel — declared, not measured"
+}

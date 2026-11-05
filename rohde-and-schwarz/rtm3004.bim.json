@@ -1,0 +1,169 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/rtm3004",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "RTM3004",
+ "name": "Rohde & Schwarz RTM3004",
+ "description": "R&S RTM3000 4-channel 100 MHz-1 GHz 10-bit bench oscilloscope, MSO option RTM-B1, generator RTM-B6",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 390,
+  "height_mm": 220,
+  "depth_mm": 152,
+  "weight_kg": 3.3
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1..CH4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC (R&S active probe interface)",
+   "signal": "analog inputs 50 Ohm / 1 MOhm, probe auto detection",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "External trigger input",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "1 MOhm, +-5 V level",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GEN OUT",
+   "terminal": "Waveform generator",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "arbitrary/function generator output, hi-Z or 50 Ohm — option: R&S RTM-B6",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Demo",
+   "terminal": "Demo lug + GND lug",
+   "side": "output",
+   "domain": "signal",
+   "connector": "lug",
+   "signal": "demo signal — option: R&S RTM-B6",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe compensation output",
+   "side": "output",
+   "domain": "signal",
+   "connector": "lug",
+   "signal": "1 kHz rectangle 0 / 1.5-3.3 V",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Pattern Generator",
+   "terminal": "P3..P0",
+   "side": "output",
+   "domain": "signal",
+   "connector": "lug",
+   "signal": "4-bit pattern source 1 mHz-25 MHz — option: R&S RTM-B6",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "Ground",
+   "terminal": "Ground lug",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "lug",
+   "signal": "ground",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB host",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0, FAT32 flash drives only",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "terminal": "Ethernet",
+   "side": "connection",
+   "domain": "network",
+   "signal": "1 Gbit Ethernet",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out (0-4.8 V hi-Z), 10 MHz reference out +-3.5 ppm, mask-violation pulse",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB device",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 device",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "Logic probe / digital channels",
+   "terminal": "Digital channel inputs D15-D8, D7-D0",
+   "side": "input",
+   "domain": "signal",
+   "connector": "R&S logic probe connector (proprietary)",
+   "signal": "16 digital channels — option: R&S RTM-B1",
+   "count": 2,
+   "face": "side"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC supply",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V 50-60 Hz, 1.6-0.7 A, max 160 W",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "specifications v14.00 Oct 2025",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/5214_9144_22/RTM3000_specs_en_5214-9144-22_v1400.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "R&S"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "RTM3004 user's guide / datasheet, front and rear panel — declared, not measured"
+}

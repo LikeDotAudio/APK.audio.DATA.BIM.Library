@@ -1,0 +1,122 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/rth1002",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "RTH1002",
+ "name": "Rohde & Schwarz RTH1002",
+ "description": "Scope Rider RTH1002 handheld 2-channel isolated oscilloscope with DMM (60-500 MHz), battery powered",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 201,
+  "height_mm": 293,
+  "depth_mm": 74,
+  "weight_kg": 2.4
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1, CH2",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "isolated oscilloscope inputs",
+   "count": 2
+  },
+  {
+   "group": "DMM",
+   "terminal": "Meter inputs",
+   "side": "input",
+   "domain": "signal",
+   "connector": "4 mm banana",
+   "signal": "2 banana jacks, DMM fully isolated from scope inputs; also usable as external trigger input",
+   "count": 2
+  },
+  {
+   "group": "Probe comp",
+   "terminal": "Probe compensation output",
+   "side": "output",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "1 kHz, 1 Vpp rectangle",
+   "count": 1
+  },
+  {
+   "group": "Logic probe / digital channels",
+   "terminal": "Logic probe input",
+   "side": "input",
+   "domain": "signal",
+   "connector": "R&S logic probe connector (proprietary)",
+   "signal": "8 logic channels D0-D7 — option: R&S RTH-B1 mixed signal option",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB host",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0, memory sticks only",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB device",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "mini USB-B",
+   "signal": "remote control only",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100BASE-T",
+   "count": 1
+  },
+  {
+   "group": "SD",
+   "terminal": "microSD card slot",
+   "side": "connection",
+   "domain": "control",
+   "connector": "microSD",
+   "signal": "SDHC 4-32 GB storage",
+   "count": 1
+  },
+  {
+   "group": "DC IN",
+   "terminal": "Power adapter input",
+   "side": "input",
+   "domain": "power",
+   "signal": "+15 V DC 4.0 A from supplied 100-240 V adapter; internal 72 Wh Li-ion battery",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "specifications v30.00",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/3607_0517_22/RTH_Scope_Rider_specs_en_3607-0517-22_v3000.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "R&S"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "RTH1002 user's guide / datasheet, front and rear panel — declared, not measured"
+}

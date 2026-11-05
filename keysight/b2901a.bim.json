@@ -1,0 +1,118 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/b2901a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "B2901A",
+ "name": "Keysight B2901A",
+ "description": "Precision SMU, 1 channel — ±210 V, ±3 A dc / 10.5 A pulse, 100 fA resolution",
+ "category": "Test & Measurement",
+ "class": "SMU",
+ "symbol": "⚡",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 213,
+  "height_mm": 88,
+  "depth_mm": 450,
+  "weight_kg": 5.0
+ },
+ "ports": [
+  {
+   "group": "CHANNEL 1",
+   "terminal": "CHANNEL 1",
+   "side": "output",
+   "domain": "signal",
+   "connector": "banana jack",
+   "signal": "channel 1 source-and-measure — force / sense, 2-wire or 4-wire (front); banana-to-triax adapter below 1 nA",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 mass-storage port",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DIGITAL I/O",
+   "terminal": "DIGITAL I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "14 open-drain I/O bits — trigger in / out, handler control, safety interlock (>42 V), +5 V",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 — USB-TMC488",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "LAN 10/100Base-T, LXI Core",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "B2900A Series Data Sheet (5990-7009EN)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/B2900A%20Series%20Precision%20Source%20Measure%20Unit%20-%20Data%20Sheet%205990-7009EN%20c20141205%20%5B18%5D.pdf"
+   },
+   {
+    "type": "B2900A Series Brochure (5990-7515EN)",
+    "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/B2900A%20Series%20Precision%20Source%20Measure%20Unit%20Product%20-%20Brochure%205990-7515EN%20c20130425%20%5B16%5D.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "B2901A user's guide / datasheet, front and rear panel — declared, not measured"
+}

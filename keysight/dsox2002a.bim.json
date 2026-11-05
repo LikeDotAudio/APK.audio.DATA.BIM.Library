@@ -1,0 +1,186 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/dsox2002a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "DSOX2002A",
+ "name": "Keysight DSOX2002A",
+ "description": "InfiniiVision 2000 X-Series oscilloscope — 2 analog channels, 70 MHz, 2 GSa/s (MSO and WaveGen by license)",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 381,
+  "height_mm": 204,
+  "depth_mm": 142,
+  "weight_kg": 3.9
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel, 1 MΩ (11 pF)",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "DIGITAL D0-D7",
+   "terminal": "DIGITAL D0-D7",
+   "side": "input",
+   "domain": "signal",
+   "signal": "8 digital channels — MSO models only / DSOX2MSO upgrade license",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GEN OUT",
+   "terminal": "GEN OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "20 MHz WaveGen output — requires DSOX2WAVEGEN license",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DEMO 1 / DEMO 2",
+   "terminal": "DEMO 1 / DEMO 2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminals",
+   "signal": "probe comp (Demo 2) and demo/training signals",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "GROUND",
+   "terminal": "GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground terminal",
+   "signal": "probe ground",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG IN",
+   "terminal": "EXT TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger input",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger output",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 hi-speed device, USBTMC",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "OPTIONAL DSOXLAN LAN/VGA module — LAN, LXI class C",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "VGA",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA",
+   "signal": "OPTIONAL DSOXLAN LAN/VGA module — WVGA video out",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "OPTIONAL DSOXGPIB module (only one module at a time)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100–120 V 50/60/400 Hz; 100–240 V 50/60 Hz; 100 W",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet 5990-6618EN (Aug 2014)",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/5990-6618EN%20English%20_%202014-04-03%20_%20PDF%202.41%20MB%20c20140925%20%5B23%5D.pdf"
+   },
+   {
+    "type": "User's Guide (Agilent 2000 X-Series, 2011)",
+    "url": "https://www.ee.torontomu.ca/~fernando/ELE635/Agilent%20DSO-X%202000%20Series%20User's%20Guide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DSOX2002A user's guide / datasheet, front and rear panel — declared, not measured"
+}

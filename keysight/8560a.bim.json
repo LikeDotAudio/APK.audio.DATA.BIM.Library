@@ -1,0 +1,155 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8560a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8560A",
+ "name": "HP 8560A",
+ "description": "Portable spectrum analyzer, 50 Hz to 2.9 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 325,
+  "height_mm": 163,
+  "depth_mm": 427,
+  "weight_kg": 18.2
+ },
+ "ports": [
+  {
+   "group": "INPUT 50Ω",
+   "terminal": "RF INPUT",
+   "side": "input",
+   "domain": "rf",
+   "connector": "Type N female (precision)",
+   "signal": "RF input 50 Hz-2.9 GHz, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "1ST LO OUTPUT",
+   "terminal": "1ST LO OUTPUT",
+   "side": "output",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "first LO out 3.0-6.8107 GHz, +16.5 dBm (+14.5 dBm Opt 002), 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "IF INPUT",
+   "terminal": "SECOND IF INPUT",
+   "side": "input",
+   "domain": "rf",
+   "connector": "SMA female",
+   "signal": "310.7 MHz IF input for external mixers",
+   "count": 1
+  },
+  {
+   "group": "CAL OUTPUT",
+   "terminal": "CAL OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "calibrator output, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "RF OUT 50Ω",
+   "terminal": "RF OUT (Opt 002)",
+   "side": "connection",
+   "domain": "rf",
+   "connector": "Type N",
+   "signal": "built-in tracking generator output 300 kHz-2.9 GHz, -10 to +1 dBm, 50 Ω (Option 002)",
+   "count": 1
+  },
+  {
+   "group": "10 MHz REF IN/OUT",
+   "terminal": "10 MHz REF",
+   "side": "connection",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz reference input/output, 50 Ω; input -2 to +10 dBm",
+   "count": 1
+  },
+  {
+   "group": "VIDEO OUTPUT",
+   "terminal": "VIDEO OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "detected video, dc-coupled, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "LO SWP / 0.5 V/GHz",
+   "terminal": "LO SWEEP / 0.5 V/GHz OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "shared LO sweep (0 to +10 V) / 0.5 V/GHz output, 2 kΩ, dc-coupled",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG INPUT",
+   "terminal": "EXT TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external trigger, rising edge TTL, >10 kΩ",
+   "count": 1
+  },
+  {
+   "group": "EXT ALC INPUT",
+   "terminal": "EXT ALC IN (Opt 002)",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "tracking-generator external leveling input, use with negative detector (rear, Option 002)",
+   "count": 1
+  },
+  {
+   "group": "HP-IB",
+   "terminal": "HP-IB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB remote control / plotter-printer output",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "LINE",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains, 115 V (90-140 V, 47-440 Hz) or 230 V (180-250 V, 47-66 Hz)",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Datasheet",
+    "url": "https://atecorp.com/getmedia/17d4a5dc-995c-436f-b000-a070d596b379/hp-agilent-8562a_datasheet_1.pdf"
+   },
+   {
+    "type": "Service Guide",
+    "url": "https://xdevs.com/doc/HP/8560.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "8560A user's guide / datasheet, front and rear panel — declared, not measured"
+}

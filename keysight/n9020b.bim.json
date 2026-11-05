@@ -1,0 +1,216 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/n9020b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "N9020B",
+ "name": "Keysight N9020B",
+ "description": "MXA X-Series signal analyzer, 10 Hz to 3.6, 8.4, 13.6, 26.5, 32, 44 or 50 GHz",
+ "category": "Test & Measurement",
+ "class": "Spectrum",
+ "symbol": "📶",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 426,
+  "height_mm": 177,
+  "depth_mm": 368
+ },
+ "ports": [
+  {
+   "group": "RF INPUT",
+   "terminal": "RF Input",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type female (Opt 503/508/513/526); 2.4 mm male (Opt 532/544/550)",
+   "signal": "RF input, 50 Ω, +30 dBm max",
+   "count": 1
+  },
+  {
+   "group": "USB (front)",
+   "terminal": "USB 2.0 Host (front)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host, peripherals",
+   "count": 3
+  },
+  {
+   "group": "HEADPHONES",
+   "terminal": "Headphones",
+   "side": "output",
+   "domain": "audio",
+   "connector": "3.5 mm stereo jack",
+   "signal": "headphone audio",
+   "count": 1
+  },
+  {
+   "group": "10 MHz OUT",
+   "terminal": "10 MHz OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz reference out, 50 Ω, ≥0 dBm",
+   "count": 1
+  },
+  {
+   "group": "EXT REF IN",
+   "terminal": "EXT REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "external reference in, 1 to 50 MHz, 50 Ω, −5 to +10 dBm",
+   "count": 1
+  },
+  {
+   "group": "SYNC",
+   "terminal": "Sync",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "reserved for future use",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER IN",
+   "terminal": "TRIGGER 1 IN / TRIGGER 2 IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external trigger in, 10 kΩ, −5 to +5 V",
+   "count": 2
+  },
+  {
+   "group": "TRIGGER OUT",
+   "terminal": "TRIGGER 1 OUT / TRIGGER 2 OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "trigger out, 50 Ω, 0 to 5 V CMOS",
+   "count": 2
+  },
+  {
+   "group": "NOISE SOURCE DRIVE",
+   "terminal": "Noise Source Drive +28 V (Pulsed)",
+   "side": "supply",
+   "domain": "power",
+   "connector": "BNC female",
+   "signal": "+28 V pulsed drive for 346A/B/C noise sources",
+   "count": 1
+  },
+  {
+   "group": "ANALOG OUT",
+   "terminal": "Analog Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "screen video / demod audio, 50 Ω (with Option YAS/YAV/EMC)",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL BUS",
+   "terminal": "Digital Bus",
+   "side": "connection",
+   "domain": "control",
+   "connector": "MDR-80",
+   "signal": "for N5105/N5106 only, not general purpose",
+   "count": 1
+  },
+  {
+   "group": "VGA",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15 (15-pin mini D-SUB)",
+   "signal": "external monitor, XGA (depends on CPU)",
+   "count": 1
+  },
+  {
+   "group": "DISPLAYPORT",
+   "terminal": "DisplayPort",
+   "side": "output",
+   "domain": "video",
+   "connector": "Mini DisplayPort",
+   "signal": "external monitor video out (full-size DisplayPort on some CPUs)",
+   "count": 1
+  },
+  {
+   "group": "USB (rear)",
+   "terminal": "USB 3.0 Host (rear)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 3.0 host",
+   "count": 2
+  },
+  {
+   "group": "USB (stacked with LAN)",
+   "terminal": "USB 2.0 Host",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "1000Base-T TCP/IP remote control",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB Device",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "USBTMC device for PC control",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB remote control",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Line power input",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.keysight.com/product/N9020B/n9020b-mxa-signal-analyzer-multi-touch-10-hz-50-ghz.html",
+  "manuals": [
+   {
+    "type": "Getting Started Guide",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/7/Keysight_N9000B_Getting_Started.pdf"
+   },
+   {
+    "type": "Specifications Guide",
+    "url": "https://go.keysight.com/au/en/assets/9018-04846/technical-specifications/9018-04846.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "N9020B user's guide / datasheet, front and rear panel — declared, not measured"
+}

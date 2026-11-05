@@ -1,0 +1,97 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rigol/dp711",
+ "manufacturer": "Rigol",
+ "maker": "rigol",
+ "model": "DP711",
+ "name": "Rigol DP711",
+ "description": "Single-output programmable linear DC supply — 30 V / 5 A",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔋",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 140,
+  "height_mm": 202,
+  "depth_mm": 332,
+  "weight_kg": 6.9
+ },
+ "ports": [
+  {
+   "group": "OUTPUT +",
+   "terminal": "OUTPUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "channel output positive",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "OUTPUT -",
+   "terminal": "OUTPUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "channel output negative",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "CHASSIS GND",
+   "terminal": "CHASSIS GND",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "ground terminal — tied to the chassis and the power-cord ground",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9 male",
+   "signal": "RS-232 serial remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC inlet",
+   "signal": "mains — AC power connector with fuse and AC selector",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "product_page": "https://www.rigol.com/intl/products/dc-power-supply/DP700.html",
+  "manuals": [
+   {
+    "type": "User's Guide",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/user-manual/dc-powers/DP700_UserGuide_EN.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/dc-powers/DP700_DataSheet_EN.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "RIGOL Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DP711 user's guide / datasheet, front and rear panel — declared, not measured"
+}

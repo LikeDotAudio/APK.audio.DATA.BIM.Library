@@ -1,0 +1,159 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "rohde-and-schwarz/rtb2002",
+ "manufacturer": "Rohde & Schwarz",
+ "maker": "rohde-and-schwarz",
+ "model": "RTB2002",
+ "name": "Rohde & Schwarz RTB2002",
+ "description": "R&S RTB2000 2-channel 70-300 MHz bench oscilloscope, 10.1in touch, MSO option RTB-B1, generator option RTB-B6",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 390,
+  "height_mm": 220,
+  "depth_mm": 152,
+  "weight_kg": 2.5
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH1..CH2",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "analog channel input, 1 MOhm; max 400 V pk / 300 V RMS",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext. Trig",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger input, 1 MOhm, level -5..+5 V",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "Logic probe",
+   "terminal": "D0-D7, D8-D15",
+   "side": "input",
+   "domain": "signal",
+   "connector": "R&S logic probe connector (proprietary)",
+   "signal": "2 logic probe connectors, 8 digital channels each; 100 kOhm, max 40 V pk — option: R&S RTB-B1 (MSO option)",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "Probe Comp.",
+   "terminal": "Probe comp / ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "pin/lug",
+   "signal": "1 kHz square wave (0 / 2.5 V) for probe compensation + ground lug",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "Pattern Generator",
+   "terminal": "P0..P3",
+   "side": "output",
+   "domain": "signal",
+   "connector": "lug",
+   "signal": "4-bit pattern generator outputs — option: R&S RTB-B6",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "Demo",
+   "terminal": "Demo 1",
+   "side": "output",
+   "domain": "signal",
+   "connector": "lug",
+   "signal": "demonstration signal",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 host, memory stick / mouse / keyboard",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "Aux Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "multipurpose: trigger out (0-4.8 V hi-Z), pass/fail pulse, 10 MHz reference out (+-3.5 ppm meas.), waveform generator out with RTB-B6",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "Ethernet, up to 1 Gbit/s",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 device, remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "AC supply",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V wide range, no selector",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "user manual (EN v15, RTB 2 + RTB2000 FW3.0)",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_manuals/user_manual/1333_1611_01/RTB2_UserManual_en_03.pdf"
+   },
+   {
+    "type": "user manual (FR v11, RTB2000)",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_manuals/user_manual/1333_1611_01/RTB_UserManual_fr_11.pdf"
+   },
+   {
+    "type": "specifications v17.00",
+    "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/3607_4270_22/RTB2000_dat-sw_en_3607-4270-22_v1700.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "R&S"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "RTB2002 user's guide / datasheet, front and rear panel — declared, not measured"
+}

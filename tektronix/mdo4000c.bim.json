@@ -1,0 +1,173 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/mdo4000c",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "MDO4000C",
+ "name": "Tektronix MDO4000C",
+ "description": "Tektronix MDO4000C Series mixed domain oscilloscope (all models 4 analog channels, 200 MHz-1 GHz: MDO4024C/4034C/4054C/4104C); common panel described; RF input only with option SA3/SA6.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 439,
+  "height_mm": 229,
+  "depth_mm": 147,
+  "weight_kg": 5.0
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "TekVPI BNC",
+   "signal": "Analog channel inputs with TekVPI versatile probe interface",
+   "count": 4
+  },
+  {
+   "group": "RF IN",
+   "terminal": "RF input",
+   "side": "input",
+   "domain": "rf",
+   "connector": "N-type",
+   "signal": "Dedicated RF input; ONLY with option SA3 or SA6",
+   "count": 1
+  },
+  {
+   "group": "AUX IN",
+   "terminal": "Auxiliary Input",
+   "side": "input",
+   "domain": "signal",
+   "signal": "External trigger input; ONLY on instruments WITHOUT option SA3/SA6",
+   "count": 1
+  },
+  {
+   "group": "Digital",
+   "terminal": "Digital channel input",
+   "side": "input",
+   "domain": "signal",
+   "connector": "Tek logic probe connector",
+   "signal": "16 digital channels (MSO option)",
+   "count": 1
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "PROBE COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp tab + ground",
+   "signal": "1 kHz, 0-2.5 V (1 kOhm source)",
+   "count": 1
+  },
+  {
+   "group": "Ground",
+   "terminal": "Ground / ground strap",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground terminal",
+   "signal": "Front ground + ground-strap connector",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB 2.0 Host (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Front high-speed host ports",
+   "count": 2
+  },
+  {
+   "group": "AFG OUT",
+   "terminal": "AFG OUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Arbitrary/function generator output (rear)",
+   "count": 1
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Selectable Trigger Out / Event / 10 MHz Reference Clock Out / AFG sync; Vout HI >=2.5 V open",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "terminal": "REF IN",
+   "side": "input",
+   "domain": "clock",
+   "signal": "10 MHz external timebase reference input; 1.5 Vpp sens, 7 Vpp max, 1.5 kOhm||15 pF",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000 Base-T Ethernet",
+   "count": 1
+  },
+  {
+   "group": "Video Out",
+   "terminal": "Video Out",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA (DB-15 female)",
+   "signal": "External monitor/projector",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB 2.0 Device",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USBTMC PC control / PictBridge; GPIB via external TEK-USB-488 adapter (not listed)",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB 2.0 Host (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Rear high-speed host ports",
+   "count": 2
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Power input",
+   "side": "input",
+   "domain": "power",
+   "signal": "AC line with integral safety ground",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "user manual 077-1167-00",
+    "url": "https://web.eecs.utk.edu/~dcostine/ECE482/components/equipment/MDO4000C-Series-Oscilloscope-User-Manual-077116700.pdf"
+   },
+   {
+    "type": "specifications & performance verification 077-1178-01",
+    "url": "https://assets.testequity.com/te1/Documents/pdf/tektronix/Tektronix_MDO4000C-Series_Datasheet_0724.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "MDO4000C user's guide / datasheet, front and rear panel — declared, not measured"
+}

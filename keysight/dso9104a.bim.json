@@ -1,0 +1,213 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/dso9104a",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "DSO9104A",
+ "name": "Keysight DSO9104A",
+ "description": "Infiniium 9000 Series digital storage oscilloscope — 4 analog channels, 1 GHz, 10 GSa/s (20 GSa/s 2-ch)",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 430,
+  "height_mm": 330,
+  "depth_mm": 230,
+  "weight_kg": 11.8
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC (AutoProbe interface)",
+   "signal": "analog channel, 50 Ω ±2.5% / 1 MΩ ±1% (11 pF)",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "auxiliary/calibration output: DC ±2.4 V or ~755 Hz square, ~200 ps rise",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "PROBE COMP",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminal (square-wave label)",
+   "signal": "probe compensation square wave",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 3,
+   "face": "front"
+  },
+  {
+   "group": "AUX TRIG IN",
+   "terminal": "AUX TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "auxiliary trigger input, ±5 V range (50 Ω up to 500 MHz)",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "10 MHz REF IN",
+   "terminal": "10 MHz REF IN",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz timebase reference in, 50 Ω, 500 mVpp–2.0 Vpp",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "10 MHz REF OUT",
+   "terminal": "10 MHz REF OUT",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz timebase reference out, 800 mVpp–1.26 Vpp into 50 Ω",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "TTL trigger output",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000Base-T, LXI Class C",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 4,
+   "face": "side"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB device port for instrument control",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "VIDEO OUT",
+   "terminal": "VIDEO OUT",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA (15-pin)",
+   "signal": "15-pin XGA video out (datasheet also mentions DVI / dual-monitor output)",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "RS-232",
+   "terminal": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-9",
+   "signal": "9-pin COM1 serial",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "PARALLEL",
+   "terminal": "PARALLEL",
+   "side": "connection",
+   "domain": "control",
+   "signal": "parallel printer",
+   "count": 1,
+   "face": "side"
+  },
+  {
+   "group": "PS/2",
+   "terminal": "PS/2",
+   "side": "connection",
+   "domain": "control",
+   "connector": "PS/2",
+   "signal": "PS/2 pointing/input devices",
+   "count": 2,
+   "face": "side"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100–120 V 50/60/400 Hz; 100–240 V 50/60 Hz; 375 W max",
+   "count": 1,
+   "face": "side"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet 5990-3746EN (Aug 2014)",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/5990-3746EN%20English%20_%202014-08-03%20_%20PDF%202.67%20MB%20c20140829%20%5B28%5D.pdf"
+   },
+   {
+    "type": "User's Guide 54904-97016",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/54904-97016%20Infiniium%209000%20Series%20Oscilloscope%20User%27s%20Guide%20%5B102%5D.pdf"
+   },
+   {
+    "type": "Service Guide 54904-97014",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/54904-97014%20Infiniium%209000%20Series%20Oscilloscope%20Service%20Guide%20%5B128%5D.pdf"
+   },
+   {
+    "type": "Data Sheet (ATEC copy)",
+    "url": "https://atecorp.com/getmedia/6dd93cd4-4368-4c87-bcaa-21ff0a082ec1/keysight-dso9104a-datasheet-new.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "DSO9104A user's guide / datasheet, front and rear panel — declared, not measured"
+}

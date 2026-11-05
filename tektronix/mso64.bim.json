@@ -1,0 +1,166 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/mso64",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "MSO64",
+ "name": "Tektronix MSO64",
+ "description": "Tektronix 6 Series MSO (original, not B), 4 FlexChannel inputs, 1-8 GHz, 25 GS/s, 15.6 in HD display, front Aux trigger input.",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 454,
+  "height_mm": 309,
+  "depth_mm": 205,
+  "weight_kg": 12.88
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "FlexChannel 1-4",
+   "side": "input",
+   "domain": "signal",
+   "connector": "TekVPI+ BNC (FlexChannel)",
+   "signal": "TekVPI+/TekVPI probes, BNC probes/cables, or TLP058 (8 digital ch each)",
+   "count": 4
+  },
+  {
+   "group": "AUX IN",
+   "terminal": "Aux In",
+   "side": "input",
+   "domain": "signal",
+   "signal": "Auxiliary trigger, <=5 Vrms, 50 Ohm, 400 MHz, edge only",
+   "count": 1
+  },
+  {
+   "group": "PROBE COMP",
+   "terminal": "Probe Compensation + Ground",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp tab + ground",
+   "signal": "1 kHz 0-2.5 V, 1 kOhm; lower front right",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host (front)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Two USB 2.0 Hi-Speed + one USB 3.0 SuperSpeed",
+   "count": 3
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "Power cord connector",
+   "side": "input",
+   "domain": "power",
+   "signal": "100-240 V ±10% 50/60 Hz, 115 V 400 Hz; 400 W max",
+   "count": 1
+  },
+  {
+   "group": "REF IN",
+   "terminal": "Ref In",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "10 MHz external reference; 7 Vpp max",
+   "count": 1
+  },
+  {
+   "group": "AUX OUT",
+   "terminal": "AUX Out",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "Trigger pulse, 10 MHz reference clock out, or AFG sync",
+   "count": 1
+  },
+  {
+   "group": "AFG OUT",
+   "terminal": "AFG Out",
+   "side": "output",
+   "domain": "signal",
+   "signal": "Optional AFG signal output",
+   "count": 1
+  },
+  {
+   "group": "Video out",
+   "terminal": "DisplayPort",
+   "side": "output",
+   "domain": "video",
+   "connector": "DisplayPort",
+   "signal": "20-pin DisplayPort",
+   "count": 1
+  },
+  {
+   "group": "Video out",
+   "terminal": "DVI",
+   "side": "output",
+   "domain": "video",
+   "connector": "DVI",
+   "signal": "29-pin DVI",
+   "count": 1
+  },
+  {
+   "group": "Video out",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA (DB-15 female)",
+   "signal": "External monitor",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB 3.0 Device",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USBTMC remote control",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB Host (rear)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "Two USB 2.0 + two USB 3.0",
+   "count": 4
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "10/100/1000 Base-T, LXI",
+   "count": 1
+  }
+ ],
+ "media": {
+  "product_page": "https://www.tek.com/de/datasheet/6-series-mso",
+  "manuals": [
+   {
+    "type": "datasheet 48W-61353-1",
+    "url": "https://static.chipdip.ru/lib/894/DOC003894977.pdf"
+   },
+   {
+    "type": "4/5/6 Series MSO printable help",
+    "url": "https://www.farnell.com/datasheets/2817430.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "sources": [
+  "manual"
+ ],
+ "note": "MSO64 user's guide / datasheet, front and rear panel — declared, not measured"
+}

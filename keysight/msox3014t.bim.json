@@ -1,0 +1,186 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/msox3014t",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "MSOX3014T",
+ "name": "Keysight MSOX3014T",
+ "description": "InfiniiVision 3000T X-Series mixed-signal oscilloscope — 4 analog + 16 digital channels, 100 MHz, 5 GSa/s",
+ "category": "Test & Measurement",
+ "class": "Oscilloscope",
+ "symbol": "📟",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 381,
+  "height_mm": 204,
+  "depth_mm": 142,
+  "weight_kg": 4.0
+ },
+ "ports": [
+  {
+   "group": "CH",
+   "terminal": "CH",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC (AutoProbe interface)",
+   "signal": "analog channel, 1 MΩ (14 pF) / 50 Ω selectable",
+   "count": 4,
+   "face": "front"
+  },
+  {
+   "group": "DIGITAL D0-D15",
+   "terminal": "DIGITAL D0-D15",
+   "side": "input",
+   "domain": "signal",
+   "signal": "16 digital channels (MSO)",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "GEN OUT",
+   "terminal": "GEN OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "20 MHz WaveGen output, 50 Ω — license-enabled",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "DEMO 1 / DEMO 2",
+   "terminal": "DEMO 1 / DEMO 2",
+   "side": "output",
+   "domain": "signal",
+   "connector": "probe-comp terminals",
+   "signal": "probe comp (Demo 2) and demo/training signals",
+   "count": 2,
+   "face": "front"
+  },
+  {
+   "group": "GROUND",
+   "terminal": "GROUND",
+   "side": "connection",
+   "domain": "power",
+   "connector": "ground terminal",
+   "signal": "probe ground",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 1,
+   "face": "front"
+  },
+  {
+   "group": "EXT TRIG IN",
+   "terminal": "EXT TRIG IN",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "external trigger input, 1 MΩ",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIG OUT",
+   "terminal": "TRIG OUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "trigger out: triggers, mask, WaveGen sync",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB HOST",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "USB 2.0 hi-speed host",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB DEVICE",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-B",
+   "signal": "USB 2.0 hi-speed device, USBTMC",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "OPTIONAL DSOXLAN LAN/VGA module — 10/100Base-T",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "VGA",
+   "terminal": "VGA",
+   "side": "output",
+   "domain": "video",
+   "connector": "VGA",
+   "signal": "OPTIONAL DSOXLAN LAN/VGA module — WVGA video out",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "OPTIONAL DSOXGPIB module",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "100–120 V 50/60/400 Hz; 100–240 V 50/60 Hz; 100 W max",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Data Sheet 5992-0140EN (Nov 2014)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/3000T_X-Series_DataSheet.pdf"
+   },
+   {
+    "type": "User's Guide (InfiniiVision 3000T X-Series)",
+    "url": "https://valuetronics.com/cdn/shop/files/Keysight_3000T-X_Series_Users_Guide.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "AGILENT TECHNOLOGIES",
+  "HEWLETT-PACKARD",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "MSOX3014T user's guide / datasheet, front and rear panel — declared, not measured"
+}

@@ -1,0 +1,128 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/6063b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "6063B",
+ "name": "Keysight 6063B",
+ "description": "Electronic load — 250 W, 3–240 V, 0–10 A, GPIB",
+ "category": "Test & Measurement",
+ "class": "Load",
+ "symbol": "🪫",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INPUT +",
+   "terminal": "INPUT +",
+   "side": "input",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "DC load input — the supply under test lands here (positive)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "INPUT -",
+   "terminal": "INPUT -",
+   "side": "input",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "DC load input — the supply under test lands here (return)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "SENSE +S / -S",
+   "terminal": "SENSE +S / -S",
+   "side": "input",
+   "domain": "signal",
+   "connector": "10-pin terminal block",
+   "signal": "remote sense leads from the source under test (control connector pins 1–2)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "IM / VM",
+   "terminal": "IM / VM",
+   "side": "output",
+   "domain": "signal",
+   "connector": "10-pin terminal block",
+   "signal": "input current / voltage monitors, 0–10 V full scale (pins 3–4, common pin 5)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "EXT PRG",
+   "terminal": "EXT PRG",
+   "side": "input",
+   "domain": "signal",
+   "connector": "10-pin terminal block",
+   "signal": "external programming of CC / CV, 0–10 V ac or dc, summed with GPIB setting (pin 6)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "FLT / PORT",
+   "terminal": "FLT / PORT",
+   "side": "output",
+   "domain": "control",
+   "connector": "10-pin terminal block",
+   "signal": "TTL fault output (pin 8) and general-purpose PORT output (pin 9)",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "TRIGGER",
+   "terminal": "TRIGGER",
+   "side": "connection",
+   "domain": "control",
+   "connector": "4-pin terminal block",
+   "signal": "trigger in and trigger out",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "GPIB (IEEE-488) remote control",
+   "count": 1,
+   "face": "rear"
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "signal": "mains — power cord, fused module on the rear panel",
+   "count": 1,
+   "face": "rear"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Operating Manual, Single Input Electronic Load Family (5951-2826)",
+    "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/6060oper.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "6063B user's guide / datasheet, front and rear panel — declared, not measured"
+}

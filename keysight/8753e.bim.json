@@ -1,0 +1,178 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/8753e",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "8753E",
+ "name": "HP 8753E",
+ "description": "RF vector network analyzer with S-parameter test set, 30 kHz to 3 GHz (6 GHz with Option 006)",
+ "category": "Test & Measurement",
+ "class": "VNA",
+ "symbol": "🔁",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 425,
+  "height_mm": 222,
+  "depth_mm": 457,
+  "weight_kg": 21
+ },
+ "ports": [
+  {
+   "group": "PORT 1 / PORT 2",
+   "terminal": "PORT 1, PORT 2",
+   "side": "output",
+   "domain": "rf",
+   "connector": "7 mm precision",
+   "signal": "test port N — stimulus out and response in, 50 Ω (Option 011: Type-N 50 Ω; Option 075: Type-N 75 Ω)",
+   "count": 2
+  },
+  {
+   "group": "EXT REF INPUT",
+   "terminal": "EXTERNAL REFERENCE INPUT",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "1/2/5/10 MHz reference in, −10 to +20 dBm, 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "10 MHZ PRECISION REFERENCE OUTPUT",
+   "terminal": "Option 1D5",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC female",
+   "signal": "10 MHz high-stability ref out, 0 dBm min, 50 Ω (Option 1D5)",
+   "count": 1
+  },
+  {
+   "group": "EXT AM",
+   "terminal": "EXTERNAL AM",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "external AM input, ±1 V into 5 kΩ, 1 kHz max",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIGGER",
+   "terminal": "EXTERNAL TRIGGER",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "trigger in, negative TTL transition or contact closure",
+   "count": 1
+  },
+  {
+   "group": "TEST SEQ",
+   "terminal": "TEST SEQUENCE",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL end-of-sweep / test-sequence output",
+   "count": 1
+  },
+  {
+   "group": "LIMIT TEST",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC female",
+   "signal": "TTL limit-test result",
+   "terminal": "LIMIT TEST",
+   "count": 1
+  },
+  {
+   "group": "BIAS INPUTS AND FUSES",
+   "terminal": "BIAS CONNECT port 1 / port 2",
+   "side": "input",
+   "domain": "power",
+   "connector": "BNC female",
+   "signal": "test-port bias, +30 VDC max, fused 1 A",
+   "count": 2
+  },
+  {
+   "group": "HP-IB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "HP-IB controller/talker-listener",
+   "terminal": "HP-IB",
+   "count": 1
+  },
+  {
+   "group": "PARALLEL",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DB-25 female",
+   "signal": "Centronics printer port / GPIO",
+   "terminal": "PARALLEL",
+   "count": 1
+  },
+  {
+   "group": "RS-232",
+   "side": "connection",
+   "domain": "control",
+   "connector": "DE-9 male",
+   "signal": "RS-232C serial",
+   "terminal": "RS-232",
+   "count": 1
+  },
+  {
+   "group": "KEYBOARD",
+   "terminal": "KEYBOARD input",
+   "side": "connection",
+   "domain": "control",
+   "connector": "mini-DIN",
+   "signal": "PC-AT compatible keyboard",
+   "count": 1
+  },
+  {
+   "group": "EXTERNAL MONITOR: VGA",
+   "terminal": "EXT MON",
+   "side": "output",
+   "domain": "video",
+   "connector": "DE-15",
+   "signal": "VGA video out",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "Power cord receptacle (fused)",
+   "side": "input",
+   "domain": "power",
+   "connector": "power-cord receptacle with fuse",
+   "signal": "mains, 115/230 V selectable, 48–66 Hz, 280 VA max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Installation and Quick Start Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/8753E/8753E_Install_QuickStart.pdf"
+   },
+   {
+    "type": "Quick Reference Guide",
+    "url": "https://xdevs.com/doc/HP_Agilent_Keysight/8753E/8753E_Quick%20Reference%20Guide.pdf"
+   },
+   {
+    "type": "Datasheet",
+    "url": "https://www.manualsdir.com/manuals/318371/atec-agilent-8753e.html?page=17"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "HP",
+  "Hewlett-Packard",
+  "Agilent"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "8753E user's guide / datasheet, front and rear panel — declared, not measured"
+}
