@@ -5,12 +5,74 @@
  "maker": "keysight",
  "model": "66101A",
  "name": "Keysight 66101A",
+ "description": "8 V / 16 A (150 W) DC power module for the 66000A modular power system",
  "category": "Test & Measurement",
  "class": "Power",
- "stage": "stub",
- "sources": [
-  "discovered"
+ "stage": "declared",
+ "physical": {
+  "rack_units": 3,
+  "mount": "rack",
+  "height_mm": 133.35
+ },
+ "ports": [
+  {
+   "group": "DC OUT +",
+   "terminal": "DC OUT +",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "the rail the supply delivers",
+   "count": 1
+  },
+  {
+   "group": "DC OUT -",
+   "terminal": "DC OUT -",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "the return leg",
+   "count": 1
+  },
+  {
+   "group": "SENSE +",
+   "terminal": "SENSE +",
+   "side": "input",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense — what the supply reads back from the load",
+   "count": 1
+  },
+  {
+   "group": "SENSE -",
+   "terminal": "SENSE -",
+   "side": "input",
+   "domain": "power",
+   "connector": "terminal strip",
+   "signal": "remote sense return",
+   "count": 1
+  },
+  {
+   "group": "MPS BUS",
+   "terminal": "MPS BUS",
+   "side": "connection",
+   "domain": "control",
+   "connector": "mainframe backplane",
+   "signal": "the modular power system bus the mainframe addresses it on",
+   "count": 1
+  },
+  {
+   "group": "MAINS IN",
+   "terminal": "MAINS IN",
+   "side": "input",
+   "domain": "power",
+   "connector": "mainframe backplane",
+   "signal": "AC drawn through the mainframe",
+   "count": 1
+  }
  ],
- "note": "seen on the bench by the Discovery Engine; no catalogue entry yet — a stub to fill in",
- "updated_at": "2026-11-05T00:03:42+0000"
+ "sources": [
+  "edited"
+ ],
+ "note": "declared from the 66000A module family (same form and terminals as the 66102A), rating from the family data sheet — not measured",
+ "updated_at": "2026-11-05T02:36:18+0000"
 }
