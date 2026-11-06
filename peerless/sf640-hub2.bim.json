@@ -8,7 +8,13 @@
  "description": "Flat wall mount specifically designed for the 55\" Microsoft Surface Hub 2S / 2X.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 564.9,
+  "width_mm": 564.9,
+  "depth_mm": 13.2,
+  "weight_kg": 6.26
+ },
  "media": {
   "manuals": [
    {
@@ -19,6 +25,8 @@
   "product_page": "https://www.peerless-av.com/products/sf640-hub2"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "maker-page"
+ ],
+ "note": "physical from the maker's page https://www.peerless-av.com/products/sf640-hub2 (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

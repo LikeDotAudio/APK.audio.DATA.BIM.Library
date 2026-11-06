@@ -8,11 +8,18 @@
  "description": "Pre-install backbox for JBL Control 300 Series 12-inch ceiling loudspeakers (Backbox for 12 C300). Provides enclosure volume and isolation for compatible 12\" Control 300 models.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 308.0,
+  "width_mm": 587.0,
+  "depth_mm": 461.0
+ },
  "media": {
   "product_page": "https://jblpro.com/en/products/mtc-300bb12"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "maker-page"
+ ],
+ "note": "physical from the maker's page https://jblpro.com/en/products/mtc-300bb12 (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }
