@@ -1,0 +1,199 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tektronix/afg31000",
+ "manufacturer": "Tektronix",
+ "maker": "tektronix",
+ "model": "AFG31000",
+ "name": "Tektronix AFG31000 Series",
+ "description": "Arbitrary / function generator series, 25–250 MHz, 1 or 2 channels (AFG310x1 one channel, AFG310x2 two)",
+ "category": "Test & Measurement",
+ "class": "Generator",
+ "symbol": "〰️",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 191.8,
+  "width_mm": 412.8,
+  "depth_mm": 143.3,
+  "weight_kg": 4.7,
+  "mount": "bench"
+ },
+ "power": {
+  "watts": 120,
+  "btu_hr": 409
+ },
+ "ports": [
+  {
+   "group": "CH1 OUTPUT",
+   "terminal": "CH1 OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "channel 1 waveform, 50 Ω, floating common",
+   "count": 1
+  },
+  {
+   "group": "CH2 OUTPUT",
+   "terminal": "CH2 OUTPUT",
+   "side": "output",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "channel 2 waveform, 50 Ω — two-channel models (AFG310x2) only",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER",
+   "terminal": "Trigger Input",
+   "side": "input",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "front: external trigger / gate, TTL, 10 kΩ",
+   "count": 1
+  },
+  {
+   "group": "TRIGGER",
+   "terminal": "Trigger Output",
+   "side": "output",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "front: CH1 trigger out, positive TTL pulse",
+   "count": 1
+  },
+  {
+   "group": "USB HOST",
+   "terminal": "USB (Type A)",
+   "side": "connection",
+   "domain": "usb",
+   "connector": "USB-A",
+   "signal": "front: USB flash drive",
+   "count": 1
+  },
+  {
+   "group": "ADD IN",
+   "terminal": "Add In",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear: external signal added to CH1, 50 Ω, ±1 V, DC–10 MHz",
+   "count": 1
+  },
+  {
+   "group": "EXT MOD INPUT",
+   "terminal": "Ext Mod Input CH1",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear: CH1 AM/FM/PM/PWM ±1 V, FSK 3.3 V logic",
+   "count": 1
+  },
+  {
+   "group": "EXT MOD INPUT",
+   "terminal": "Ext Mod Input CH2",
+   "side": "input",
+   "domain": "signal",
+   "connector": "BNC",
+   "signal": "rear: CH2 external modulation",
+   "count": 1
+  },
+  {
+   "group": "EXT REF",
+   "terminal": "Ext Ref Input",
+   "side": "input",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear: 10 MHz reference in, 1 kΩ AC coupled",
+   "count": 1
+  },
+  {
+   "group": "EXT REF",
+   "terminal": "Ext Ref Output",
+   "side": "output",
+   "domain": "clock",
+   "connector": "BNC",
+   "signal": "rear: 10 MHz reference out, 1.2 Vpp into 50 Ω",
+   "count": 1
+  },
+  {
+   "group": "LAN",
+   "terminal": "LAN",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "signal": "rear: Ethernet remote control (10/100/1000BASE-T)",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB (Type B)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB-B",
+   "signal": "rear: USB 2.0 to a controller (USBTMC)",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "rear: GPIB remote control, standard",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "Chassis ground screw",
+   "side": "connection",
+   "domain": "power",
+   "connector": "#6-32 screw",
+   "signal": "rear: chassis ground",
+   "count": 1
+  },
+  {
+   "group": "MAINS",
+   "terminal": "Power receptacle",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC power receptacle",
+   "signal": "what the instrument draws from the wall: 100–240 V 47–63 Hz, 120 W",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User Manual (077-1473-03)",
+    "url": "https://download.tek.com/manual/077147303_AFG31000_Series_User_Manual_EN_Nov2020.pdf"
+   },
+   {
+    "type": "Datasheet (75W-61444-3)",
+    "url": "https://download.tek.com/datasheet/AFG31000-Arbitrary-Function-Generators-Datasheet-75W614443.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Tektronix",
+  "AFG31000 Series"
+ ],
+ "model_aka": [
+  "AFG31021",
+  "AFG31022",
+  "AFG31051",
+  "AFG31052",
+  "AFG31101",
+  "AFG31102",
+  "AFG31151",
+  "AFG31152",
+  "AFG31251",
+  "AFG31252"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "AFG31000 Series User Manual 077-1473-03 (front-panel and rear-panel overview) and datasheet 75W-61444-3 (physical, power) — the panel common to the series, declared, not measured. One-channel models have no CH2 OUTPUT; whether they keep a CH2 Ext Mod input is not stated."
+}

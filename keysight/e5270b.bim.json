@@ -1,0 +1,146 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e5270b",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E5270B",
+ "name": "Agilent E5270B",
+ "description": "8-slot precision measurement mainframe (precision IV analyzer) for E5280B HPSMU, E5281B MPSMU and E5287A HRSMU modules",
+ "category": "Test & Measurement",
+ "class": "SMU",
+ "symbol": "⚡",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 235,
+  "width_mm": 426,
+  "depth_mm": 575,
+  "weight_kg": 17
+ },
+ "ports": [
+  {
+   "group": "SLOTS 1–8",
+   "terminal": "SMU Force",
+   "side": "output",
+   "domain": "signal",
+   "connector": "Triax",
+   "signal": "Kelvin force, one per SMU slot (an E5280B HPSMU takes two slots)",
+   "count": 8
+  },
+  {
+   "group": "SLOTS 1–8",
+   "terminal": "SMU Sense",
+   "side": "input",
+   "domain": "signal",
+   "connector": "Triax",
+   "signal": "Kelvin sense, one per SMU slot",
+   "count": 8
+  },
+  {
+   "group": "GNDU",
+   "terminal": "GNDU",
+   "side": "output",
+   "domain": "signal",
+   "connector": "Triax",
+   "signal": "front: ground unit, 0 V, sinks up to 4 A (N1254A-100 adapter gives Kelvin force + sense)",
+   "count": 1
+  },
+  {
+   "group": "INTERLOCK",
+   "terminal": "Interlock",
+   "side": "input",
+   "domain": "control",
+   "connector": "interlock terminal",
+   "signal": "front: open limits SMU output to ±42 V",
+   "count": 1
+  },
+  {
+   "group": "CIRCUIT COMMON",
+   "terminal": "Circuit Common",
+   "side": "connection",
+   "domain": "signal",
+   "connector": "terminal",
+   "signal": "front: measurement common, shorting bar to frame",
+   "count": 1
+  },
+  {
+   "group": "FRAME GROUND",
+   "terminal": "Frame Ground",
+   "side": "connection",
+   "domain": "power",
+   "connector": "terminal",
+   "signal": "front: chassis ground",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext Trig In",
+   "side": "input",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "rear: TTL trigger in, edge or gate",
+   "count": 1
+  },
+  {
+   "group": "EXT TRIG",
+   "terminal": "Ext Trig Out",
+   "side": "output",
+   "domain": "control",
+   "connector": "BNC",
+   "signal": "rear: TTL trigger out, edge or gate",
+   "count": 1
+  },
+  {
+   "group": "DIGITAL I/O",
+   "terminal": "Digital I/O",
+   "side": "connection",
+   "domain": "control",
+   "connector": "D-sub 25",
+   "signal": "rear: 16 general-purpose digital I/O / trigger lines",
+   "count": 1
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "IEEE-488",
+   "signal": "rear: remote control (USB only through an 82357B USB-GPIB adapter)",
+   "count": 1
+  },
+  {
+   "group": "LINE",
+   "terminal": "LINE",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC line inlet",
+   "signal": "what the mainframe draws from the wall: 90–264 Vac, 47–63 Hz, 600 VA max",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "E5260/E5270 Series User's Guide (E5260-90000, Ed. 6)",
+    "url": "https://www.keysight.com/kz/en/assets/9018-01855/user-manuals/9018-01855.pdf"
+   },
+   {
+    "type": "E5270B Technical Overview (5989-1355EN)",
+    "url": "https://www.transcat.com/media/pdf/Keysight-E5270B-Datasheet.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Agilent",
+  "Keysight"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E5260/E5270 Series User's Guide E5260-90000 (front view, rear view, power requirements) and technical overview 5989-1355EN (size, weight) — declared, not measured. No LAN or USB on the box. Interlock and terminal connector types are not named in either document. Weight is the empty mainframe."
+}

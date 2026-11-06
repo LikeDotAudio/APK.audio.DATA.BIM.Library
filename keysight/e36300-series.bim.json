@@ -1,0 +1,105 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e36300-series",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E36300 Series",
+ "name": "Keysight E36300 Series",
+ "description": "Triple-output programmable bench DC power supply series: E36311A (6 V/5 A, ±25 V/1 A tracking, 80 W), E36312A (6 V/5 A, 2 × 25 V/1 A, 80 W), E36313A (6 V/10 A, 2 × 25 V/2 A, 160 W)",
+ "category": "Test & Measurement",
+ "class": "Power",
+ "symbol": "🔌",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 145,
+  "width_mm": 216,
+  "mount": "bench"
+ },
+ "ports": [
+  {
+   "group": "OUTPUT 1",
+   "terminal": "OUTPUT 1 +/−",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "front: output 1, 0–6 V",
+   "count": 2
+  },
+  {
+   "group": "OUTPUT 2",
+   "terminal": "OUTPUT 2",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "front: output 2, 25 V (E36311A: +25 V, sharing COM with output 3)",
+   "count": 1
+  },
+  {
+   "group": "OUTPUT 3",
+   "terminal": "OUTPUT 3",
+   "side": "output",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "front: output 3, 25 V (E36311A: −25 V, sharing COM with output 2)",
+   "count": 1
+  },
+  {
+   "group": "CHASSIS GROUND",
+   "terminal": "Earth ground",
+   "side": "connection",
+   "domain": "power",
+   "connector": "binding post",
+   "signal": "front: chassis / earth ground reference",
+   "count": 1
+  },
+  {
+   "group": "USB DEVICE",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "USB",
+   "signal": "rear: USB 2.0 remote control (SCPI)",
+   "count": 1
+  },
+  {
+   "group": "MAINS",
+   "terminal": "AC inlet",
+   "side": "input",
+   "domain": "power",
+   "connector": "AC inlet",
+   "signal": "what the supply draws from the wall: 100/115/230 V ±10 %, 50/60 Hz, fused, line selector at the rear",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "User's Guide (9018-04576)",
+    "url": "https://www.keysight.com/content/dam/keysight/en/doc/gate/user-manuals/9018-04576.pdf"
+   },
+   {
+    "type": "Data Sheet (5992-2124EN)",
+    "url": "https://www.keysight.com/content/dam/keysight/en/doc/ungate/data-sheets/5992-2124.pdf"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcFlowInstrument",
+   "predefined_type": "USERDEFINED"
+  }
+ },
+ "aka": [
+  "Keysight",
+  "Agilent"
+ ],
+ "model_aka": [
+  "E36311A",
+  "E36312A",
+  "E36313A"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "E36300 Series User's Guide 9018-04576 (front and rear panel at a glance) and data sheet 5992-2124EN (ratings, size) — the panel common to the series, declared, not measured. E36312A and E36313A add a front USB-A host, rear 4-wire output terminal blocks, a 4-pin digital I/O, LAN and an optional GPIB module; the E36311A rear is USB and mains only. Depth 364 mm (E36311A) or 367 mm; weight 8.1 / 8.3 / 9.8 kg."
+}
