@@ -6,11 +6,17 @@ one file per model, served by that container at `/api/bim/`.
 ```
 <maker>/_maker.json          the maker: name, aka, icon, sector, portal links
 <maker>/<model>.bim.json     one part, schema apk.bim.part/1 (see ../bim/part.py)
+<maker>/<model>.ifc          its IFC4X3_ADD2 twin: exactly ../bim/ifc.py build(<the JSON>), never hand-edited
 ```
 
 The path is the id: `qsc/core-110f` lives at `qsc/core-110f.bim.json`. Dimensions are millimetres,
-weight kilograms, power watts; a field nobody knows is absent, never 0. IFC4, the front-panel SVG
-and the OcaBin view are built on request by the server and never stored here.
+weight kilograms, power watts; a field nobody knows is absent, never 0.
+
+**Every part is stored twice** (owner decision 1, 2026-11-06): the JSON and its `.ifc` twin. A save
+through the server writes both or neither (`../bim/twin.py`); after an import, a hand edit or a change
+to `../bim/ifc.py`, run `python3 ../tools/ifc/write_twins.py` (idempotent) and commit the twins with
+the JSON — `--check` (in `../tests/test_ifc_oracle.py`) fails on any twin that is missing, stale or
+orphaned. The front-panel SVG and the OcaBin view are still built on request and never stored here.
 
 **How parts get here.** `../importers/import_all.py` folds every device list the tree used to keep
 (OS/BIM parts, the Device editor, BlockBuddy, PanelBuddy's patch-panel vendors, the microphone brands,
