@@ -9,6 +9,9 @@
  "category": "Accessories",
  "class": "Cable",
  "stage": "declared",
+ "power": {
+  "voltage_v": 5
+ },
  "ports": [
   {
    "group": "3G-SDI IN",
@@ -52,6 +55,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

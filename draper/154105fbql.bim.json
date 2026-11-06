@@ -9,6 +9,9 @@
  "category": "Video",
  "class": "Display",
  "stage": "declared",
+ "power": {
+  "voltage_v": 110
+ },
  "ports": [
   {
    "group": "LOW VOLTAGE CONTROL",
@@ -32,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

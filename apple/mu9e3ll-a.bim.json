@@ -9,6 +9,10 @@
  "category": "Computing",
  "class": "Server & Parts",
  "stage": "declared",
+ "power": {
+  "voltage_v": 100,
+  "current_a": 1.5
+ },
  "ports": [
   {
    "group": "Ethernet",
@@ -69,6 +73,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

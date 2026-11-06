@@ -9,6 +9,10 @@
  "category": "Audio",
  "class": "Audio",
  "stage": "declared",
+ "power": {
+  "voltage_v": 15,
+  "current_a": 4
+ },
  "ports": [
   {
    "group": "AC MAINS",
@@ -27,6 +31,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

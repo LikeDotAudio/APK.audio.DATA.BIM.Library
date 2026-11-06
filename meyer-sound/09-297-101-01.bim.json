@@ -9,6 +9,10 @@
  "category": "Audio",
  "class": "Audio",
  "stage": "declared",
+ "power": {
+  "voltage_v": 48,
+  "current_a": 5
+ },
  "ports": [
   {
    "group": "INPUT",
@@ -28,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

@@ -9,6 +9,10 @@
  "category": "Network",
  "class": "Network",
  "stage": "declared",
+ "power": {
+  "voltage_v": 100,
+  "current_a": 1
+ },
  "ports": [
   {
    "group": "SFP MODULE BAY 1",
@@ -164,6 +168,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

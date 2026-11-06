@@ -9,6 +9,10 @@
  "category": "Accessories",
  "class": "Cable",
  "stage": "declared",
+ "power": {
+  "voltage_v": 125,
+  "current_a": 20
+ },
  "ports": [
   {
    "group": "4\"MPR 20A TWLK L5-20R",
@@ -20,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

@@ -9,6 +9,10 @@
  "category": "Accessories",
  "class": "Cable",
  "stage": "declared",
+ "power": {
+  "voltage_v": 125,
+  "current_a": 20
+ },
  "ports": [
   {
    "group": "DUPLEX ISOLATED GROUND 20A",
@@ -25,6 +29,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

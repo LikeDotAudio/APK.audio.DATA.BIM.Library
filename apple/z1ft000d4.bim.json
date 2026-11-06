@@ -9,6 +9,10 @@
  "category": "Computing",
  "class": "Peripheral",
  "stage": "declared",
+ "power": {
+  "voltage_v": 28,
+  "current_a": 5
+ },
  "ports": [
   {
    "group": "THUNDERBOLT 4 (USB‑C)",
@@ -58,6 +62,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

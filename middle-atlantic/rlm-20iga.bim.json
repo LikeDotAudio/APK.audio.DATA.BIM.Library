@@ -9,6 +9,10 @@
  "category": "Power",
  "class": "Power",
  "stage": "declared",
+ "power": {
+  "voltage_v": 120,
+  "current_a": 20
+ },
  "ports": [
   {
    "group": "AC FEED (MPR BUS)",
@@ -38,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

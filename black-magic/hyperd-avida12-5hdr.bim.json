@@ -9,6 +9,9 @@
  "category": "Control",
  "class": "Control",
  "stage": "declared",
+ "power": {
+  "voltage_v": 12
+ },
  "ports": [
   {
    "group": "SDI IN",
@@ -52,6 +55,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

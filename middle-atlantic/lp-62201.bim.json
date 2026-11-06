@@ -9,6 +9,10 @@
  "category": "Power",
  "class": "Power",
  "stage": "declared",
+ "power": {
+  "voltage_v": 208,
+  "current_a": 16
+ },
  "ports": [
   {
    "group": "L6-20P",
@@ -64,6 +68,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

@@ -101,11 +101,22 @@
    {
     "type": "User Guide",
     "url": "https://media.extron.com/public/download/files/userman/dtp3_t_203_ug.pdf"
+   },
+   {
+    "type": "Series Brochure",
+    "url": "https://www.extron.com/company/article.aspx?id=dtp3"
    }
   ],
   "product_page": "https://www.extron.com/product/dtp3t203"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media"
+  ]
+ }
 }

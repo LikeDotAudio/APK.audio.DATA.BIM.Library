@@ -9,6 +9,9 @@
  "category": "Accessories",
  "class": "Mount & Hardware",
  "stage": "declared",
+ "power": {
+  "voltage_v": 220
+ },
  "ports": [
   {
    "group": "AC SUPPLY 220V 3 PHASE",
@@ -19,6 +22,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

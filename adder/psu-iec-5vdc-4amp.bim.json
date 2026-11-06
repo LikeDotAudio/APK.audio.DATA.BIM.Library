@@ -9,6 +9,10 @@
  "category": "Power",
  "class": "Power",
  "stage": "declared",
+ "power": {
+  "voltage_v": 5,
+  "current_a": 4
+ },
  "ports": [
   {
    "group": "IEC INPUT 100–240V ~ 50/60Hz",
@@ -28,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

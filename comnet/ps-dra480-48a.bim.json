@@ -9,6 +9,10 @@
  "category": "Power",
  "class": "Power",
  "stage": "declared",
+ "power": {
+  "voltage_v": 48,
+  "current_a": 10
+ },
  "ports": [
   {
    "group": "AC INPUT",
@@ -37,6 +41,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

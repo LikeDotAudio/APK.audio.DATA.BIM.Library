@@ -9,6 +9,9 @@
  "category": "Audio",
  "class": "Loudspeaker",
  "stage": "declared",
+ "power": {
+  "voltage_v": 48
+ },
  "ports": [
   {
    "group": "PHOENIX 5-pin INPUT",
@@ -28,6 +31,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

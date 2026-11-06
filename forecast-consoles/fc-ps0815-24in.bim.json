@@ -9,6 +9,10 @@
  "category": "Power",
  "class": "Power",
  "stage": "declared",
+ "power": {
+  "voltage_v": 120,
+  "current_a": 15
+ },
  "ports": [
   {
    "group": "NEMA 5-15R 120V OUTLETS",
@@ -38,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }

@@ -9,6 +9,10 @@
  "category": "Accessories",
  "class": "Mount & Hardware",
  "stage": "declared",
+ "power": {
+  "voltage_v": 13.8,
+  "current_a": 7.2
+ },
  "ports": [
   {
    "group": "AC IN",
@@ -32,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "power"
+  ]
+ }
 }
