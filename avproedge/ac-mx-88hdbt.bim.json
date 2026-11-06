@@ -8,8 +8,22 @@
  "description": "18Gbps 8x8 HDBaseT Matrix with ICT and Uncompressed mirrored HDMI, IR Routing, Encapsulated RS232 Command Routing, Audio Matrixing, Scalers, EDID Management, Audio Delay.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 441.3,
+  "depth_mm": 228.6,
+  "height_mm": 89.5,
+  "rack_units": 2,
+  "weight_kg": 4.536,
+  "mount": "rack"
+ },
+ "power": {
+  "watts": 56,
+  "btu_hr": 191
+ },
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, power from the maker's page https://www.avproglobal.com/products/ac-mx-88hdbt (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

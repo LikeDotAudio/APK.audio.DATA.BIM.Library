@@ -8,8 +8,20 @@
  "description": "AC-MX82-AUHD-RM ~ (Rack Version), 18Gbps True 4K60 4:4:4, 8x2 Matrix & Auto Switch/AVR Bypass",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 233.0,
+  "depth_mm": 94.0,
+  "height_mm": 20.5,
+  "weight_kg": 1.451
+ },
+ "power": {
+  "watts": 12,
+  "btu_hr": 41
+ },
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, power from the maker's page https://www.avproglobal.com/products/ac-mx-82rm (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

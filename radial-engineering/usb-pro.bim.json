@@ -8,8 +8,24 @@
  "description": "Digital USB DI for laptops, 24/96 with heapdhone amp & isolated outs",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 0.68
+ },
+ "ports": [
+  {
+   "group": "Output Connectors",
+   "terminal": "XLR-M",
+   "side": "output",
+   "domain": "audio",
+   "connector": "XLR",
+   "count": 2,
+   "signal": "Output Connectors: XLR-M"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, ports from the maker's page https://www.radialeng.com/product/usb-pro/specifications (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

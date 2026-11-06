@@ -8,8 +8,24 @@
  "description": "Directout Technologies Exbox.Md A Bidire",
  "category": "Audio",
  "class": "Audio (by maker)",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.0
+ },
+ "ports": [
+  {
+   "group": "MADI ports (I/O)",
+   "terminal": "coaxial BNC",
+   "side": "connection",
+   "domain": "video",
+   "connector": "BNC",
+   "count": 1,
+   "signal": "MADI ports (I/O): coaxial BNC"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, ports from the maker's page https://www.directout.eu/product/exbox-md/ (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

@@ -8,8 +8,354 @@
  "description": "Smart Audio Platform",
  "category": "Audio",
  "class": "Audio (by maker)",
- "stage": "stub",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "AN8.IO",
+   "terminal": "DSUB-25",
+   "side": "connection",
+   "domain": "control",
+   "connector": "D-sub",
+   "count": 2,
+   "signal": "AN8.IO: DSUB-25"
+  },
+  {
+   "group": "MIC8.HD.IO",
+   "terminal": "DSUB-25",
+   "side": "connection",
+   "domain": "control",
+   "connector": "D-sub",
+   "count": 2,
+   "signal": "MIC8.HD.IO: DSUB-25"
+  },
+  {
+   "group": "MIC8.LINE.IO",
+   "terminal": "DSUB-25",
+   "side": "connection",
+   "domain": "control",
+   "connector": "D-sub",
+   "count": 2,
+   "signal": "MIC8.LINE.IO: DSUB-25"
+  },
+  {
+   "group": "AES4.IO",
+   "terminal": "DSUB-25 (8 audio channels)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "D-sub",
+   "count": 1,
+   "signal": "AES4.IO: DSUB-25 (8 audio channels)"
+  },
+  {
+   "group": "AES4.SRC.IO",
+   "terminal": "DSUB-25 (8 audio channels)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "D-sub",
+   "count": 1,
+   "signal": "AES4.SRC.IO: DSUB-25 (8 audio channels)"
+  },
+  {
+   "group": "MADI2.SRC.IO",
+   "terminal": "SFP cage *",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 2,
+   "signal": "MADI2.SRC.IO: SFP cage *"
+  },
+  {
+   "group": "MADI2.BNC.SRC.IO",
+   "terminal": "coaxial BNC input",
+   "side": "connection",
+   "domain": "video",
+   "connector": "BNC",
+   "count": 2,
+   "signal": "MADI2.BNC.SRC.IO: coaxial BNC input"
+  },
+  {
+   "group": "MADI2.BNC.SRC.IO",
+   "terminal": "coaxial BNC output",
+   "side": "connection",
+   "domain": "video",
+   "connector": "BNC",
+   "count": 2,
+   "signal": "MADI2.BNC.SRC.IO: coaxial BNC output"
+  },
+  {
+   "group": "MADI4.IO",
+   "terminal": "SFP cage *",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 4,
+   "signal": "MADI4.IO: SFP cage *"
+  },
+  {
+   "group": "MADI4.SRC.IO",
+   "terminal": "SFP cage *",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 4,
+   "signal": "MADI4.SRC.IO: SFP cage *"
+  },
+  {
+   "group": "RAV.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "RAV.IO: RJ45"
+  },
+  {
+   "group": "RAV.IO",
+   "terminal": "SFP **)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "RAV.IO: SFP **)"
+  },
+  {
+   "group": "RAV.SRC.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "RAV.SRC.IO: RJ45"
+  },
+  {
+   "group": "RAV.SRC.IO",
+   "terminal": "SFP **)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "RAV.SRC.IO: SFP **)"
+  },
+  {
+   "group": "DANTE.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "DANTE.IO: RJ45"
+  },
+  {
+   "group": "DANTE.IO",
+   "terminal": "SFP **)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "DANTE.IO: SFP **)"
+  },
+  {
+   "group": "DANTE.SRC.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "DANTE.SRC.IO: RJ45"
+  },
+  {
+   "group": "DANTE.SRC.IO",
+   "terminal": "SFP **)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "DANTE.SRC.IO: SFP **)"
+  },
+  {
+   "group": "SG.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "SG.IO: RJ45"
+  },
+  {
+   "group": "SG.IO",
+   "terminal": "SFP **)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "SG.IO: SFP **)"
+  },
+  {
+   "group": "SG.SRC.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "SG.SRC.IO: RJ45"
+  },
+  {
+   "group": "SG.SRC.IO",
+   "terminal": "SFP **)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "SG.SRC.IO: SFP **)"
+  },
+  {
+   "group": "MILAN.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "MILAN.IO: RJ45"
+  },
+  {
+   "group": "MILAN.IO",
+   "terminal": "SFP **)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "MILAN.IO: SFP **)"
+  },
+  {
+   "group": "MILAN.SRC.IO",
+   "terminal": "RJ45",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "MILAN.SRC.IO: RJ45"
+  },
+  {
+   "group": "MILAN.SRC.IO",
+   "terminal": "SFP)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 1,
+   "signal": "MILAN.SRC.IO: SFP)"
+  },
+  {
+   "group": "DANTE.DANTE.SRC.IO",
+   "terminal": "64 ch Network Audio Dante (2x 2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "DANTE.DANTE.SRC.IO: 64 ch Network Audio Dante (2x 2 RJ45)"
+  },
+  {
+   "group": "DANTE.MILAN.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "DANTE.MILAN.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "DANTE.RAV.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "DANTE.RAV.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "DANTE.SG.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "DANTE.SG.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "RAV.RAV.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "RAV.RAV.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "RAV.MILAN.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "RAV.MILAN.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "RAV.SG.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "RAV.SG.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "MILAN.MILAN.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "MILAN.MILAN.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "MILAN.SG.SRC.IO",
+   "terminal": "2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "MILAN.SG.SRC.IO: 2 RJ45)"
+  },
+  {
+   "group": "SG.SG.SRC.IO",
+   "terminal": "64 ch Network Audio SoundGrid (2x 2 RJ45)",
+   "side": "connection",
+   "domain": "network",
+   "connector": "RJ45",
+   "count": 2,
+   "signal": "SG.SG.SRC.IO: 64 ch Network Audio SoundGrid (2x 2 RJ45)"
+  },
+  {
+   "group": "Headphone Output #1",
+   "terminal": "6.3 mm TRS jack",
+   "side": "output",
+   "domain": "audio",
+   "connector": "TRS",
+   "count": 1,
+   "signal": "Headphone Output #1: 6.3 mm TRS jack"
+  },
+  {
+   "group": "Headphone Output #2",
+   "terminal": "3.5 mm TRS jack",
+   "side": "output",
+   "domain": "audio",
+   "connector": "TRS",
+   "count": 1,
+   "signal": "Headphone Output #2: 3.5 mm TRS jack"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "ports from the maker's page https://www.directout.eu/product/maven-a/ (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

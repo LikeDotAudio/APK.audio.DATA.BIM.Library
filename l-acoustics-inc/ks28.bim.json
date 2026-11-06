@@ -8,8 +8,24 @@
  "description": "Flyable subwoofer 2 x 18''",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 79.0
+ },
+ "ports": [
+  {
+   "group": "Connectors",
+   "terminal": "4-point speakON",
+   "side": "connection",
+   "domain": "audio",
+   "connector": "speakON",
+   "count": 1,
+   "signal": "Connectors: 4-point speakON"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, ports from the maker's page https://www.l-acoustics.com/products/ks28/ (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

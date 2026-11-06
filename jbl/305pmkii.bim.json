@@ -8,8 +8,36 @@
  "description": "Powered 5 Two-Way Studio Monitor",
  "category": "Video",
  "class": "Display",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 298.0,
+  "width_mm": 185.0,
+  "depth_mm": 231.0,
+  "weight_kg": 4.73
+ },
+ "ports": [
+  {
+   "group": "Input Connectors",
+   "terminal": "XLR female",
+   "side": "input",
+   "domain": "audio",
+   "connector": "XLR",
+   "count": 1,
+   "signal": "Input Connectors: XLR female"
+  },
+  {
+   "group": "Input Connectors",
+   "terminal": "TRS female",
+   "side": "input",
+   "domain": "audio",
+   "connector": "TRS",
+   "count": 1,
+   "signal": "Input Connectors: TRS female"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, ports from the maker's page https://jblpro.com/en/products/305p-mkii (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

@@ -8,8 +8,36 @@
  "description": "10 Two-Way Multipurpose Self-Powered Sound Reinforcement Speakers",
  "category": "Audio",
  "class": "Audio",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 558.0,
+  "width_mm": 322.0,
+  "depth_mm": 295.0,
+  "weight_kg": 11.79
+ },
+ "ports": [
+  {
+   "group": "Inputs",
+   "terminal": "Balanced XLR-1",
+   "side": "input",
+   "domain": "audio",
+   "connector": "XLR",
+   "count": 2,
+   "signal": "Inputs: Balanced XLR-1"
+  },
+  {
+   "group": "Outputs",
+   "terminal": "male XLR loop thru out",
+   "side": "output",
+   "domain": "audio",
+   "connector": "XLR",
+   "count": 1,
+   "signal": "Outputs: male XLR loop thru out"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, ports from the maker's page https://jblpro.com/en/products/eon610 (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

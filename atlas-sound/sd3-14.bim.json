@@ -8,8 +8,17 @@
  "description": "Storage Drawer - Recessed 3RU w/ 14\" Extension.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 133.0,
+  "rack_units": 3,
+  "width_mm": 483.0,
+  "depth_mm": 366.0,
+  "mount": "rack"
+ },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "maker-page"
+ ],
+ "note": "physical from the maker's page https://www.atlasied.com/sd3-14 (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

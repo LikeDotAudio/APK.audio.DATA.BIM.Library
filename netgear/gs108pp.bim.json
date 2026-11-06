@@ -8,8 +8,15 @@
  "description": "Switch - 8 x 10/100/1000 (PoE+) - deskto",
  "category": "Network",
  "class": "Network",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 236.0,
+  "depth_mm": 102.0,
+  "height_mm": 27.0
+ },
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical from the maker's page https://www.netgear.com/business/wired/switches/unmanaged/gs108pp/ (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

@@ -8,8 +8,43 @@
  "description": "Dual 12G SDI/Fiber to HDMI Converter",
  "category": "Accessories",
  "class": "Cable",
- "stage": "stub",
+ "stage": "declared",
+ "power": {
+  "watts": 5,
+  "btu_hr": 17
+ },
+ "ports": [
+  {
+   "group": "Connectors",
+   "terminal": "HDBNC (One per conversion path)",
+   "side": "connection",
+   "domain": "video",
+   "connector": "BNC",
+   "count": 2,
+   "signal": "Connectors: HDBNC (One per conversion path)"
+  },
+  {
+   "group": "Connectors",
+   "terminal": "HDBNC (One per conversion path)",
+   "side": "connection",
+   "domain": "video",
+   "connector": "BNC",
+   "count": 2,
+   "signal": "Connectors: HDBNC (One per conversion path)"
+  },
+  {
+   "group": "Connectors",
+   "terminal": "HDMI 2.0b (One per conversion path)",
+   "side": "connection",
+   "domain": "video",
+   "connector": "HDMI",
+   "count": 2,
+   "signal": "Connectors: HDMI 2.0b (One per conversion path)"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "power, ports from the maker's page https://www.rossvideo.com/products/signal-processing/opengear/gator/shc-8932-f/ (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

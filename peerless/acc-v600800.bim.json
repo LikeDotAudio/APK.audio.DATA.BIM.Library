@@ -8,8 +8,16 @@
  "description": "Mounting pattern adapter for Peerless-AV DS-VW series video wall mounts; widens the mounting pattern by 200 mm to accommodate displays with wider VESA hole spacing.",
  "category": "Video",
  "class": "Display",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 431.8,
+  "width_mm": 136.9,
+  "depth_mm": 2.5,
+  "weight_kg": 1.406
+ },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "maker-page"
+ ],
+ "note": "physical from the maker's page https://peerless-av.com/products/ACC-V600800 (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

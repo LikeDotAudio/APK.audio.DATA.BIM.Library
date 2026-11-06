@@ -8,8 +8,20 @@
  "description": "150 Meter 4K HDMI Extender Kit over Category Cable, with both RX and TX Units",
  "category": "Test & Measurement",
  "class": "Instrument",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 100.0,
+  "depth_mm": 69.0,
+  "height_mm": 23.0,
+  "weight_kg": 0.177
+ },
+ "power": {
+  "watts": 16.8,
+  "btu_hr": 57
+ },
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, power from the maker's page https://www.avproglobal.com/products/ac-ex150-bkt (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

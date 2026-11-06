@@ -8,8 +8,24 @@
  "description": "FM Plus Large-area Dual FM and Wi-Fi assistive listening system with 4 FM R38 receivers with coaxial cable and rack panel kit for professional installation",
  "category": "Network",
  "class": "Network",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 1.451
+ },
+ "ports": [
+  {
+   "group": "Audio Inputs",
+   "terminal": ") Combination 3-pin XLR",
+   "side": "input",
+   "domain": "audio",
+   "connector": "XLR",
+   "count": 1,
+   "signal": "Audio Inputs: ) Combination 3-pin XLR"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, ports from the maker's page https://williamsav.com/product/fm-558-pro/ (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

@@ -8,8 +8,15 @@
  "description": "SmartMount Tilt Box for flat panel displays up to 90\". Mechanical mounting component providing adjustable tilt for Peerless display mounting systems.",
  "category": "Video",
  "class": "Display",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "height_mm": 140.5,
+  "width_mm": 142.2,
+  "weight_kg": 1.225
+ },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "maker-page"
+ ],
+ "note": "physical from the maker's page https://peerless-av.com/products/PLCM-2 (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }

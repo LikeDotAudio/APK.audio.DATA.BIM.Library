@@ -8,8 +8,42 @@
  "description": "32ch Analog to MADI (2x SFP) Converter with EARS and Summing",
  "category": "Network",
  "class": "Network",
- "stage": "stub",
+ "stage": "declared",
+ "physical": {
+  "weight_kg": 4.0
+ },
+ "ports": [
+  {
+   "group": "MADI ports (I/O)",
+   "terminal": "SFP (empty cage without transceiver)*",
+   "side": "connection",
+   "domain": "network",
+   "connector": "SFP",
+   "count": 2,
+   "signal": "MADI ports (I/O): SFP (empty cage without transceiver)*"
+  },
+  {
+   "group": "Analog (I/O)",
+   "terminal": "DSUB-25 (balanced)",
+   "side": "connection",
+   "domain": "control",
+   "connector": "D-sub",
+   "count": 8,
+   "signal": "Analog (I/O): DSUB-25 (balanced)"
+  },
+  {
+   "group": "Word clock (I/O)",
+   "terminal": "coaxial BNC (75 Ω switchable)",
+   "side": "connection",
+   "domain": "video",
+   "connector": "BNC",
+   "count": 2,
+   "signal": "Word clock (I/O): coaxial BNC (75 Ω switchable)"
+  }
+ ],
  "sources": [
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "maker-page"
+ ],
+ "note": "physical, ports from the maker's page https://www.directout.eu/product/andiamo/ (read 2026-11-05 by enrich_from_pages.py) — declared, not measured"
 }
