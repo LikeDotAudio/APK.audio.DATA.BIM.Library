@@ -5,9 +5,21 @@
  "maker": "google",
  "model": "RUX-J42",
  "name": "Chromecast Audio Receiver",
+ "description": "Chromecast Audio: a Google Cast audio receiver — one 3.5 mm jack carrying stereo analog (2 Vrms) and optical digital audio, 96 kHz / 24-bit, Wi-Fi, Micro-USB power.",
  "category": "Computing",
  "class": "Media Player",
+ "symbol": "🎵",
  "stage": "declared",
+ "physical": {
+  "width_mm": 51.9,
+  "height_mm": 13.49,
+  "depth_mm": 51.9,
+  "weight_kg": 0.0307
+ },
+ "power": {
+  "voltage_v": 5,
+  "current_a": 1
+ },
  "ports": [
   {
    "group": "WiFi 802.11ac (2.4/5GHz)",
@@ -23,16 +35,16 @@
    "terminal": "AUDIO_ANALOG",
    "side": "output",
    "connector": "TRS",
-   "signal": "Analog Audio",
+   "signal": "Stereo analog, 2 Vrms",
    "count": 1,
    "domain": "audio"
   },
   {
-   "group": "Mini-TOSLINK 24/96 Digital",
+   "group": "Optical digital (in the 3.5 mm jack)",
    "terminal": "AUDIO_OPTICAL",
    "side": "output",
-   "connector": "OpticalCON",
-   "signal": "AES3",
+   "connector": "3.5 mm combo jack (mini-TOSLINK)",
+   "signal": "S/PDIF optical, 96 kHz / 24-bit",
    "count": 1,
    "domain": "audio"
   },
@@ -40,13 +52,27 @@
    "group": "Micro-USB 5V 1A DC",
    "terminal": "USB_5V_PWR",
    "side": "input",
-   "connector": "USB-C",
+   "connector": "Micro USB",
    "signal": "DC Low Voltage",
    "count": 1,
    "domain": "power"
   }
  ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Chromecast Audio specifications",
+    "url": "https://support.google.com/chromecast/answer/6279377"
+   }
+  ]
+ },
+ "model_aka": [
+  "Chromecast Audio"
+ ],
  "sources": [
-  "blockbuddy"
- ]
+  "blockbuddy",
+  "google-spec-page"
+ ],
+ "note": "Ports and dimensions corrected from Google's Chromecast Audio specifications page (2026-11-05): power is Micro-USB (was recorded USB-C), the optical output is S/PDIF in the same 3.5 mm jack (was recorded AES3 on OpticalCON). Cast reports md \"Chromecast Audio\".",
+ "updated_at": "2026-11-05T21:25:03-0500"
 }

@@ -1,0 +1,88 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "google/google-home",
+ "manufacturer": "Google",
+ "maker": "google",
+ "model": "Google Home",
+ "name": "Google Home",
+ "description": "Smart speaker: high-excursion speaker with a 2 in driver and dual 2 in passive radiators, 2 far-field microphones, Wi-Fi and Bluetooth 4.1, a Google Cast target.",
+ "category": "Audio",
+ "class": "Smart Speaker",
+ "symbol": "🔊",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 96.4,
+  "height_mm": 142.8,
+  "depth_mm": 96.4,
+  "weight_kg": 0.477
+ },
+ "power": {
+  "voltage_v": 16.5,
+  "current_a": 2
+ },
+ "ports": [
+  {
+   "group": "DC POWER",
+   "terminal": "DC_IN",
+   "side": "input",
+   "connector": "DC jack",
+   "domain": "power",
+   "signal": "16.5 V, 2 A adapter included (100-240 V)",
+   "count": 1
+  },
+  {
+   "group": "MICRO USB (SERVICE)",
+   "terminal": "USB_SVC",
+   "side": "connection",
+   "connector": "Micro USB",
+   "domain": "usb",
+   "signal": "for service only",
+   "count": 1
+  },
+  {
+   "group": "Wi-Fi",
+   "terminal": "WIFI",
+   "side": "connection",
+   "domain": "rf",
+   "signal": "802.11b/g/n/ac (2.4 GHz or 5 GHz) Wi-Fi",
+   "count": 1
+  },
+  {
+   "group": "Bluetooth",
+   "terminal": "BT",
+   "side": "connection",
+   "domain": "rf",
+   "signal": "Bluetooth 4.1",
+   "count": 1
+  },
+  {
+   "group": "SPEAKER",
+   "terminal": "SPK",
+   "side": "output",
+   "domain": "audio",
+   "signal": "2 in driver + dual 2 in passive radiators",
+   "count": 1
+  },
+  {
+   "group": "MICROPHONES",
+   "terminal": "MIC",
+   "side": "input",
+   "domain": "audio",
+   "signal": "far-field microphone",
+   "count": 2
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Device specifications",
+    "url": "https://support.google.com/googlenest/answer/7072284"
+   }
+  ]
+ },
+ "sources": [
+  "google-spec-page"
+ ],
+ "note": "Declared from Google's own device specifications page (2026-11-05). Cast reports md \"Google Home\".",
+ "updated_at": "2026-11-05T21:25:03-0500"
+}

@@ -1,0 +1,83 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "google/google-nest-mini",
+ "manufacturer": "Google",
+ "maker": "google",
+ "model": "Google Nest Mini",
+ "name": "Google Nest Mini (2nd gen)",
+ "description": "Smart speaker: 360-degree sound with a 40 mm driver, 3 far-field microphones, Wi-Fi and Bluetooth 5.0, a Google Cast target.",
+ "category": "Audio",
+ "class": "Smart Speaker",
+ "symbol": "🔈",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 98,
+  "height_mm": 42,
+  "depth_mm": 98,
+  "weight_kg": 0.181
+ },
+ "power": {
+  "watts": 15,
+  "voltage_v": "100-240",
+  "btu_hr": 51
+ },
+ "ports": [
+  {
+   "group": "DC POWER",
+   "terminal": "DC_IN",
+   "side": "input",
+   "connector": "DC jack",
+   "domain": "power",
+   "signal": "15 W power adapter (100-240 V)",
+   "count": 1
+  },
+  {
+   "group": "Wi-Fi",
+   "terminal": "WIFI",
+   "side": "connection",
+   "domain": "rf",
+   "signal": "802.11b/g/n/ac (2.4 GHz or 5 GHz) Wi-Fi",
+   "count": 1
+  },
+  {
+   "group": "Bluetooth",
+   "terminal": "BT",
+   "side": "connection",
+   "domain": "rf",
+   "signal": "Bluetooth 5.0",
+   "count": 1
+  },
+  {
+   "group": "SPEAKER",
+   "terminal": "SPK",
+   "side": "output",
+   "domain": "audio",
+   "signal": "360-degree sound, 40 mm driver",
+   "count": 1
+  },
+  {
+   "group": "MICROPHONES",
+   "terminal": "MIC",
+   "side": "input",
+   "domain": "audio",
+   "signal": "far-field microphone",
+   "count": 3
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Device specifications",
+    "url": "https://support.google.com/googlenest/answer/7072284"
+   }
+  ]
+ },
+ "model_aka": [
+  "Nest Mini"
+ ],
+ "sources": [
+  "google-spec-page"
+ ],
+ "note": "Declared from Google's own device specifications page (2026-11-05). Cast reports md \"Google Nest Mini\". Diameter 98 mm, so width = depth = 98.",
+ "updated_at": "2026-11-05T21:25:03-0500"
+}

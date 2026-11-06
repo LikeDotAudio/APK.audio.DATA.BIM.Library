@@ -1,0 +1,64 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "google/chromecast",
+ "manufacturer": "Google",
+ "maker": "google",
+ "model": "Chromecast",
+ "name": "Google Chromecast",
+ "description": "HDMI streaming dongle, a Google Cast video target: HDMI (CEC) up to 1080p, Wi-Fi, Micro-USB power.",
+ "category": "Video",
+ "class": "Media Player",
+ "symbol": "📺",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 51.9,
+  "height_mm": 13.8,
+  "depth_mm": 51.9,
+  "weight_kg": 0.04
+ },
+ "power": {
+  "voltage_v": 5,
+  "current_a": 1
+ },
+ "ports": [
+  {
+   "group": "HDMI",
+   "terminal": "HDMI_OUT",
+   "side": "output",
+   "connector": "HDMI",
+   "domain": "video",
+   "signal": "HDMI, CEC-compatible, up to 1080p",
+   "count": 1
+  },
+  {
+   "group": "MICRO USB POWER",
+   "terminal": "USB_PWR",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "power",
+   "signal": "5 V DC, 1 A",
+   "count": 1
+  },
+  {
+   "group": "Wi-Fi",
+   "terminal": "WIFI",
+   "side": "connection",
+   "domain": "rf",
+   "signal": "802.11 b/g/n/ac Wi-Fi (2.4 GHz/5 GHz)",
+   "count": 1
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Chromecast specifications",
+    "url": "https://support.google.com/chromecast/answer/3046409"
+   }
+  ]
+ },
+ "sources": [
+  "google-spec-page"
+ ],
+ "note": "Declared from the unnumbered \"Chromecast\" entry on Google's Chromecast specifications page (2026-11-05). Cast reports md \"Chromecast\" and no generation; the page names none either, so no generation is claimed. Chromecast Ultra and Chromecast with Google TV are other parts.",
+ "updated_at": "2026-11-05T21:25:03-0500"
+}

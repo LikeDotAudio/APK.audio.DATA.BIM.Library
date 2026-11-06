@@ -1,0 +1,82 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "google/google-home-mini",
+ "manufacturer": "Google",
+ "maker": "google",
+ "model": "Google Home Mini",
+ "name": "Google Home Mini (1st gen)",
+ "description": "Smart speaker: 360-degree sound with a 40 mm driver, 2 far-field microphones, Wi-Fi and Bluetooth 4.1, a Google Cast target.",
+ "category": "Audio",
+ "class": "Smart Speaker",
+ "symbol": "🔈",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 98,
+  "height_mm": 42,
+  "depth_mm": 98,
+  "weight_kg": 0.173
+ },
+ "power": {
+  "voltage_v": 5,
+  "current_a": 1.8
+ },
+ "ports": [
+  {
+   "group": "MICRO USB POWER",
+   "terminal": "USB_PWR",
+   "side": "input",
+   "connector": "Micro USB",
+   "domain": "power",
+   "signal": "5 V, 1.8 A (adapter 120-240 V)",
+   "count": 1
+  },
+  {
+   "group": "Wi-Fi",
+   "terminal": "WIFI",
+   "side": "connection",
+   "domain": "rf",
+   "signal": "802.11b/g/n/ac (2.4 GHz or 5 GHz) Wi-Fi",
+   "count": 1
+  },
+  {
+   "group": "Bluetooth",
+   "terminal": "BT",
+   "side": "connection",
+   "domain": "rf",
+   "signal": "Bluetooth 4.1",
+   "count": 1
+  },
+  {
+   "group": "SPEAKER",
+   "terminal": "SPK",
+   "side": "output",
+   "domain": "audio",
+   "signal": "360-degree sound, 40 mm driver",
+   "count": 1
+  },
+  {
+   "group": "MICROPHONES",
+   "terminal": "MIC",
+   "side": "input",
+   "domain": "audio",
+   "signal": "far-field microphone",
+   "count": 2
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "Device specifications",
+    "url": "https://support.google.com/googlenest/answer/7072284"
+   }
+  ]
+ },
+ "model_aka": [
+  "Home Mini"
+ ],
+ "sources": [
+  "google-spec-page"
+ ],
+ "note": "Declared from Google's own device specifications page (2026-11-05). Cast reports md \"Google Home Mini\".",
+ "updated_at": "2026-11-05T21:25:03-0500"
+}
