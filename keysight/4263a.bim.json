@@ -123,6 +123,1747 @@
    "predefined_type": "USERDEFINED"
   }
  },
+ "roles": [
+  "inputs",
+  "metering"
+ ],
+ "protocols": {
+  "scpi": {
+   "set": {
+    "Limit_Lower": {
+     "scpi": ":CALCulate:LIMit:LOWer <limit>",
+     "scpiFast": ":CALC:LIM:LOW <limit>",
+     "description": "Sets the lower limit for the comparator.",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "limit"
+     ],
+     "subsystem": "CALCulate",
+     "unverified": true
+    },
+    "Limit_State": {
+     "scpi": ":CALCulate:LIMit:STATe <state>",
+     "scpiFast": ":CALC:LIM:STAT <state>",
+     "description": "Enables or disables the comparator function.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "CALCulate",
+     "unverified": true
+    },
+    "Limit_Upper": {
+     "scpi": ":CALCulate:LIMit:UPPer <limit>",
+     "scpiFast": ":CALC:LIM:UPP <limit>",
+     "description": "Sets the higher limit for the comparator.",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "limit"
+     ],
+     "subsystem": "CALCulate",
+     "unverified": true
+    },
+    "Set_Curr": {
+     "scpi": "CURR <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "A",
+      "limits": "query"
+     }
+    },
+    "Set_Curr_Lev": {
+     "scpi": "CURR:LEV <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "A",
+      "limits": "query"
+     }
+    },
+    "Set_Curr_Slew": {
+     "scpi": "CURR:SLEW <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "A/s",
+      "limits": "query"
+     }
+    },
+    "Set_Curr_Tlev": {
+     "scpi": "CURR:TLEV <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "A",
+      "limits": "query"
+     }
+    },
+    "Display_State": {
+     "scpi": ":DISPlay:STATe <state>",
+     "scpiFast": ":DISP:STAT <state>",
+     "description": "Turns the display ON or OFF.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "DISPlay",
+     "unverified": true
+    },
+    "Set_Inp": {
+     "scpi": "INP <state>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     }
+    },
+    "Set_Mode": {
+     "scpi": "MODE <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true
+    },
+    "Set_Res": {
+     "scpi": "RES <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "Ohm",
+      "limits": "query"
+     }
+    },
+    "Average_Count": {
+     "scpi": ":SENSe:AVERage:COUNt <count>",
+     "scpiFast": ":SENS:AVER:COUN <count>",
+     "description": "Sets the number of measurement averages (1 to 256).",
+     "arg": {
+      "kind": "integer"
+     },
+     "args": [
+      "count"
+     ],
+     "subsystem": "SENSe",
+     "unverified": true
+    },
+    "Current_Range": {
+     "scpi": ":SENSe:CURRent:RANGe <range>",
+     "scpiFast": ":SENS:CURR:RANG <range>",
+     "description": "Sets the current measurement range.",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "range"
+     ],
+     "subsystem": "SENSe",
+     "unverified": true
+    },
+    "Set_Test_Frequency": {
+     "scpi": ":SENSe:FREQuency <freq>",
+     "scpiFast": ":SENS:FREQ <freq>",
+     "description": "Sets the test signal frequency (100, 1k, 10k, 100k Hz).",
+     "arg": {
+      "kind": "numeric",
+      "unit": "Hz"
+     },
+     "args": [
+      "freq"
+     ],
+     "subsystem": "SENSe",
+     "unverified": true
+    },
+    "Measurement_Function": {
+     "scpi": ":SENSe:FUNCtion <function>",
+     "scpiFast": ":SENS:FUNC <function>",
+     "description": "Selects measurement parameters (e.g., CP-D, LS-Q).",
+     "arg": {
+      "kind": "enum"
+     },
+     "args": [
+      "function"
+     ],
+     "subsystem": "SENSe",
+     "unverified": true
+    },
+    "Voltage_Range_Auto": {
+     "scpi": ":SENSe:VOLTage:RANGe:AUTO <state>",
+     "scpiFast": ":SENS:VOLT:RANG:AUTO <state>",
+     "description": "Enables or disables auto-ranging.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "SENSe",
+     "unverified": true
+    },
+    "Set_Bias_State": {
+     "scpi": ":SOURce:BIAS:STATe <state>",
+     "scpiFast": ":SOUR:BIAS:STAT <state>",
+     "description": "Turns the DC bias ON or OFF.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "SOURce",
+     "unverified": true
+    },
+    "Set_Bias_Voltage": {
+     "scpi": ":SOURce:BIAS:VOLTage <volt>",
+     "scpiFast": ":SOUR:BIAS:VOLT <volt>",
+     "description": "Sets the internal DC bias voltage level.",
+     "arg": {
+      "kind": "numeric",
+      "unit": "V"
+     },
+     "args": [
+      "volt"
+     ],
+     "subsystem": "SOURce",
+     "unverified": true
+    },
+    "Set_Test_Level": {
+     "scpi": ":SOURce:VOLTage <level>",
+     "scpiFast": ":SOUR:VOLT <level>",
+     "description": "Sets the test signal level (e.g., 100m, 500m, 1V).",
+     "arg": {
+      "kind": "numeric",
+      "unit": "V"
+     },
+     "args": [
+      "level"
+     ],
+     "subsystem": "SOURce",
+     "unverified": true
+    },
+    "Set_Beeper": {
+     "scpi": ":SYSTem:BEEPer:STATe <state>",
+     "scpiFast": ":SYST:BEEP:STAT <state>",
+     "description": "Turns the front-panel beeper ON or OFF.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "SYSTem",
+     "unverified": true
+    },
+    "Key_Lock": {
+     "scpi": ":SYSTem:KLOCk <state>",
+     "scpiFast": ":SYST:KLOC <state>",
+     "description": "Locks or unlocks the front-panel keys.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "SYSTem",
+     "unverified": true
+    },
+    "Set_Tran_Dcyc": {
+     "scpi": "TRAN:DCYC <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "%",
+      "limits": "query"
+     }
+    },
+    "Set_Tran_Freq": {
+     "scpi": "TRAN:FREQ <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "Hz",
+      "limits": "query"
+     }
+    },
+    "Set_Tran_Stat": {
+     "scpi": "TRAN:STAT <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     }
+    },
+    "Trigger_Delay": {
+     "scpi": ":TRIGger:DELay <seconds>",
+     "scpiFast": ":TRIG:DEL <seconds>",
+     "description": "Sets the delay time before measurement starts.",
+     "arg": {
+      "kind": "numeric",
+      "unit": "s"
+     },
+     "args": [
+      "seconds"
+     ],
+     "subsystem": "TRIGger",
+     "unverified": true
+    },
+    "Trigger_Source": {
+     "scpi": ":TRIGger:SOURce <source>",
+     "scpiFast": ":TRIG:SOUR <source>",
+     "description": "Selects trigger source (INT, MAN, EXT, or BUS).",
+     "arg": {
+      "kind": "enum"
+     },
+     "args": [
+      "source"
+     ],
+     "subsystem": "TRIGger",
+     "unverified": true
+    },
+    "Set_Volt": {
+     "scpi": "VOLT <value>",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "arg": {
+      "kind": "numeric",
+      "unit": "V",
+      "limits": "query"
+     }
+    }
+   },
+   "do": {
+    "Clear_Status": {
+     "scpi": "*CLS",
+     "description": "Clears the status byte and error queue.",
+     "subsystem": "Common",
+     "unverified": true
+    },
+    "Reset_Device": {
+     "scpi": "*RST",
+     "description": "Resets the unit to its factory default settings.",
+     "subsystem": "Common",
+     "unverified": true
+    },
+    "Trigger_Bus": {
+     "scpi": "*TRG",
+     "description": "Triggers the unit (equivalent to the Bus trigger).",
+     "subsystem": "Common",
+     "unverified": true
+    },
+    "Correction_Open": {
+     "scpi": ":SENSe:CORRection:OPEN",
+     "scpiFast": ":SENS:CORR:OPEN",
+     "description": "Executes the OPEN correction.",
+     "subsystem": "SENSe",
+     "unverified": true
+    },
+    "Correction_Short": {
+     "scpi": ":SENSe:CORRection:SHORt",
+     "scpiFast": ":SENS:CORR:SHOR",
+     "description": "Executes the SHORT correction.",
+     "subsystem": "SENSe",
+     "unverified": true
+    },
+    "Trigger_Immediate": {
+     "scpi": ":TRIGger",
+     "scpiFast": ":TRIG",
+     "description": "Manually triggers a measurement.",
+     "subsystem": "TRIGger",
+     "unverified": true
+    }
+   },
+   "nab": {
+    "Read_IDN": {
+     "scpi": "*IDN?",
+     "description": "Queries the instrument identification (Manufacturer, Model, Serial, Firmware).",
+     "returns": {
+      "count": 1,
+      "type": "AARD"
+     },
+     "subsystem": "Common",
+     "unverified": true
+    },
+    "Get_Operation_Complete": {
+     "scpi": "*OPC?",
+     "description": "Returns '1' once all pending operations are completed.",
+     "returns": {
+      "count": 1,
+      "type": "NR1"
+     },
+     "subsystem": "Common",
+     "unverified": true
+    },
+    "Fetch_Existing": {
+     "scpi": ":FETCh?",
+     "scpiFast": ":FETC?",
+     "description": "Retrieves the most recent measurement data.",
+     "returns": {
+      "count": 1
+     },
+     "subsystem": "MEASure",
+     "unverified": true
+    },
+    "Get_Meas_All": {
+     "scpi": "MEAS:ALL?",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "retired": true,
+     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
+    },
+    "Get_Meas_Curr": {
+     "scpi": "MEAS:CURR?",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "retired": true,
+     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
+    },
+    "Get_Meas_Pow": {
+     "scpi": "MEAS:POW?",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "retired": true,
+     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
+    },
+    "Get_Meas_Volt": {
+     "scpi": "MEAS:VOLT?",
+     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "unverified": true,
+     "retired": true,
+     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
+    },
+    "Measure": {
+     "scpi": ":MEASure?",
+     "scpiFast": ":MEAS?",
+     "description": "Executes a complete measurement and retrieves data.",
+     "returns": {
+      "count": 1
+     },
+     "subsystem": "MEASure",
+     "unverified": true
+    },
+    "Read_Measurement": {
+     "scpi": ":READ?",
+     "description": "Triggers a measurement and retrieves the results.",
+     "returns": {
+      "count": 1
+     },
+     "subsystem": "MEASure",
+     "unverified": true
+    },
+    "lcr_reading": {
+     "scpi": ":SENSe:FUNCtion?;:FETCh?",
+     "scpiFast": ":SENS:FUNC?;:FETC?",
+     "description": "What the meter is measuring, and its last measurement, together.",
+     "group": "Readback Queries",
+     "subsystem": "MEASure",
+     "returns": {
+      "count": 2,
+      "separator": ";",
+      "fields": [
+       {
+        "name": "function",
+        "type": "CRD"
+       },
+       {
+        "name": "measurement",
+        "type": "AARD"
+       }
+      ]
+     },
+     "unverified": true,
+     "notes": "The LCR's reading for the capture recorder's READ ALWAYS (2026-11-04). No HP 4263A manual was obtainable (owner, 2026-10-31), so nothing is claimed about the answer's inner layout: `measurement` is the whole :FETCh? answer as the meter gives it. :FETCh? returns the last result without triggering one. Unverified: the bench qualifies :SENS:FUNC? and :FETC? each ALONE before this stack is ever asked; if :SENS:FUNC? loses, :FETC? is asked alone."
+    },
+    "Get_Error_Queue": {
+     "scpi": ":SYSTem:ERRor?",
+     "scpiFast": ":SYST:ERR?",
+     "description": "Queries the next entry in the error queue.",
+     "returns": {
+      "count": 1,
+      "type": "ERROR"
+     },
+     "subsystem": "SYSTem",
+     "unverified": true
+    }
+   },
+   "rig": {},
+   "hash": "793cfc4bfc0d52d713e65b1f31ec04b682067e78ca3b323a9af2229f4259b451",
+   "origin": "INSTRUMENTS/INSTRUMENT.LCR/4263A/4263A.komand"
+  }
+ },
+ "panel": {
+  "template": "LCR",
+  "frames": {
+   "LCR.json": {
+    "LCR_Instrument": {
+     "type": "OcaBin",
+     "id": "50.100.7.1",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "blocks": {
+      "DC_Load_Station": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Energy Dissipation Interface",
+        "Fr": "Interface de dissipation d'énergie",
+        "De": "Energiedissipations-Schnittstelle",
+        "Es": "Interfaz de disipación de energía"
+       },
+       "fields": {
+        "Activation_Sector": {
+         "type": "OcaBlock",
+         "description": {
+          "En": "MAIN INPUT CONTROL",
+          "Fr": "MAIN INPUT CONTROL",
+          "De": "MAIN INPUT CONTROL",
+          "Es": "MAIN INPUT CONTROL"
+         },
+         "fields": {
+          "Master_Input_Switch": {
+           "type": "_TrapezoidButton",
+           "label": {
+            "active": {
+             "text": {
+              "En": "🔥 LOAD ACTIVE (SINKING) 🔥",
+              "Fr": "🔥 LOAD ACTIVE (SINKING) 🔥",
+              "De": "🔥 LOAD ACTIVE (SINKING) 🔥",
+              "Es": "🔥 LOAD ACTIVE (SINKING) 🔥"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            },
+            "inactive": {
+             "text": {
+              "En": "LOAD DISENGAGED",
+              "Fr": "CHARGE DÉSENGAGÉE",
+              "De": "LAST GETRENNT",
+              "Es": "CARGA DESENGANCHADA"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "state_default": false,
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "set",
+              "sub_path": "LCR",
+              "command": "Set_Inp",
+              "input_name": "state",
+              "converter": ""
+             }
+            }
+           }
+          }
+         }
+        },
+        "Telemetry_Deck": {
+         "type": "OcaBlock",
+         "description": {
+          "En": "Real-Time Drain Analysis",
+          "Fr": "Analyse de consommation en temps réel",
+          "De": "Echtzeit-Entladungsanalyse",
+          "Es": "Análisis de drenaje en temps réel"
+         },
+         "fields": {
+          "Meter_Volts": {
+           "type": "_NeedleVUMeter",
+           "domain": {
+            "min": "0",
+            "max": "100",
+            "units": "V"
+           },
+           "label": {
+            "active": {
+             "text": {
+              "En": "INPUT VOLTS",
+              "Fr": "VOLTS D'ENTRÉE",
+              "De": "EINGANGSSPANNUNG",
+              "Es": "VOLTIOS DE ENTRADA"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "nab",
+              "sub_path": "LCR",
+              "command": "Get_Meas_Volt",
+              "converter": ""
+             }
+            }
+           }
+          },
+          "Meter_Amps": {
+           "type": "_NeedleVUMeter",
+           "domain": {
+            "min": "0",
+            "max": "60",
+            "units": "A"
+           },
+           "label": {
+            "active": {
+             "text": {
+              "En": "SINK CURRENT",
+              "Fr": "SINK CURRENT",
+              "De": "SINK CURRENT",
+              "Es": "SINK CURRENT"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "nab",
+              "sub_path": "LCR",
+              "command": "Get_Meas_Curr",
+              "converter": ""
+             }
+            }
+           }
+          },
+          "Meter_Watts": {
+           "type": "_NeedleVUMeter",
+           "domain": {
+            "min": "0",
+            "max": "300",
+            "units": "W"
+           },
+           "label": {
+            "active": {
+             "text": {
+              "En": "DISSIPATION",
+              "Fr": "DISSIPATION",
+              "De": "DISSIPATION",
+              "Es": "DISSIPATION"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "nab",
+              "sub_path": "LCR",
+              "command": "Get_Meas_Pow",
+              "converter": ""
+             }
+            }
+           }
+          }
+         }
+        },
+        "History_Sector": {
+         "type": "OcaBlock",
+         "description": {
+          "En": "Visual Log",
+          "Fr": "Visual Log",
+          "De": "Visual Log",
+          "Es": "Visual Log"
+         },
+         "fields": {
+          "Load_Graph": {
+           "type": "_GuiGraph",
+           "label": {
+            "active": {
+             "text": {
+              "En": "Drain Timeline",
+              "Fr": "Chronologie de consommation",
+              "De": "Entladungs-Zeitachse",
+              "Es": "Línea de tiempo de drenaje"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "description": {
+            "En": "Voltage/Current Drop over Time",
+            "Fr": "Tension/Courant Drop over Temps",
+            "De": "Spannenung/Strom Drop over Zeit",
+            "Es": "Voltaje/Corriente Drop over Tiempo"
+           },
+           "height": 200,
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "nab",
+              "sub_path": "LCR",
+              "command": "Get_Meas_All",
+              "converter": ""
+             }
+            }
+           }
+          }
+         }
+        },
+        "Mode_Logic_Sector": {
+         "type": "OcaBlock",
+         "description": {
+          "En": "Physics Configuration",
+          "Fr": "Physics Configuration",
+          "De": "Physics Konfiguration",
+          "Es": "Physics Configuración"
+         },
+         "fields": {
+          "Mode_Selector": {
+           "type": "_GuiDropDownOption",
+           "label": {
+            "active": {
+             "text": {
+              "En": "Operating Mode",
+              "Fr": "Operating Mode",
+              "De": "Operating Modus",
+              "Es": "Operating Modo"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "options": [
+            "CC (Const Current)",
+            "CV (Const Volt)",
+            "CR (Const Res)",
+            "CP (Const Power)"
+           ],
+           "default_option": "CC (Const Current)",
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "set",
+              "sub_path": "LCR",
+              "command": "Set_Mode",
+              "input_name": "value",
+              "converter": ""
+             }
+            }
+           }
+          }
+         }
+        },
+        "Control_Banks": {
+         "type": "OcaBlock",
+         "description": {
+          "En": "Parameter Adjustment",
+          "Fr": "Parameter Adjustment",
+          "De": "Parameter Adjustment",
+          "Es": "Parameter Adjustment"
+         },
+         "fields": {
+          "CC_Controls": {
+           "type": "OcaBlock",
+           "description": {
+            "En": "Constant Current (CC)",
+            "Fr": "Constant Courant (CC)",
+            "De": "Constant Strom (CC)",
+            "Es": "Constant Corriente (CC)"
+           },
+           "fields": {
+            "Set_Current": {
+             "type": "_GuiHorizontalKnob",
+             "domain": {
+              "min": "0.0",
+              "max": "60.0",
+              "units": "A"
+             },
+             "value": {
+              "default_value": "0.0"
+             },
+             "label": {
+              "active": {
+               "text": {
+                "En": "Current Set",
+                "Fr": "Réglage de courant",
+                "De": "Stromeinstellung",
+                "Es": "Ajuste de corriente"
+               },
+               "text_size": 12,
+               "text_color": "#cccccc"
+              }
+             },
+             "message_details": {
+              "DC_LOAD_MODEL": {
+               "type": "_GuiActuator",
+               "style": {
+                "active": {
+                 "font_style": "bold",
+                 "font_size": null,
+                 "text_color": "#FF902C",
+                 "bg_color": "#000000",
+                 "border_color": "#FF9900",
+                 "border_thickness": 2,
+                 "glow_intensity": 1.944
+                },
+                "inactive": {
+                 "font_style": "normal",
+                 "font_size": null,
+                 "text_color": "#888888",
+                 "bg_color": "#2b2b2b",
+                 "border_color": "#555555",
+                 "border_thickness": 2,
+                 "glow_intensity": 0
+                }
+               },
+               "trigger": false,
+               "komand_handler": {
+                "enable": true,
+                "komand_type": "set",
+                "sub_path": "LCR",
+                "command": "Set_Curr",
+                "input_name": "value",
+                "converter": ""
+               }
+              }
+             }
+            },
+            "Set_Slew": {
+             "type": "_GuiHorizontalKnob",
+             "domain": {
+              "min": "10",
+              "max": "5000",
+              "units": "A/s"
+             },
+             "value": {
+              "default_value": "1000"
+             },
+             "label": {
+              "active": {
+               "text": {
+                "En": "Slew Rate",
+                "Fr": "Slew Rate",
+                "De": "Slew Rate",
+                "Es": "Slew Rate"
+               },
+               "text_size": 12,
+               "text_color": "#cccccc"
+              }
+             },
+             "message_details": {
+              "DC_LOAD_MODEL": {
+               "type": "_GuiActuator",
+               "style": {
+                "active": {
+                 "font_style": "bold",
+                 "font_size": null,
+                 "text_color": "#FF902C",
+                 "bg_color": "#000000",
+                 "border_color": "#FF9900",
+                 "border_thickness": 2,
+                 "glow_intensity": 1.944
+                },
+                "inactive": {
+                 "font_style": "normal",
+                 "font_size": null,
+                 "text_color": "#888888",
+                 "bg_color": "#2b2b2b",
+                 "border_color": "#555555",
+                 "border_thickness": 2,
+                 "glow_intensity": 0
+                }
+               },
+               "trigger": false,
+               "komand_handler": {
+                "enable": true,
+                "komand_type": "set",
+                "sub_path": "LCR",
+                "command": "Set_Curr_Slew",
+                "input_name": "value",
+                "converter": ""
+               }
+              }
+             }
+            }
+           }
+          },
+          "CV_CR_Controls": {
+           "type": "OcaBlock",
+           "description": {
+            "En": "CV / CR Parameters",
+            "Fr": "CV / CR Parameters",
+            "De": "CV / CR Parameters",
+            "Es": "CV / CR Parameters"
+           },
+           "fields": {
+            "Set_Voltage": {
+             "type": "_GuiHorizontalKnob",
+             "domain": {
+              "min": "0.1",
+              "max": "100.0",
+              "units": "V"
+             },
+             "value": {
+              "default_value": "12.0"
+             },
+             "label": {
+              "active": {
+               "text": {
+                "En": "Voltage Set",
+                "Fr": "Réglage de tension",
+                "De": "Spannungseinstellung",
+                "Es": "Ajuste de voltaje"
+               },
+               "text_size": 12,
+               "text_color": "#cccccc"
+              }
+             },
+             "message_details": {
+              "DC_LOAD_MODEL": {
+               "type": "_GuiActuator",
+               "style": {
+                "active": {
+                 "font_style": "bold",
+                 "font_size": null,
+                 "text_color": "#FF902C",
+                 "bg_color": "#000000",
+                 "border_color": "#FF9900",
+                 "border_thickness": 2,
+                 "glow_intensity": 1.944
+                },
+                "inactive": {
+                 "font_style": "normal",
+                 "font_size": null,
+                 "text_color": "#888888",
+                 "bg_color": "#2b2b2b",
+                 "border_color": "#555555",
+                 "border_thickness": 2,
+                 "glow_intensity": 0
+                }
+               },
+               "trigger": false,
+               "komand_handler": {
+                "enable": true,
+                "komand_type": "set",
+                "sub_path": "LCR",
+                "command": "Set_Volt",
+                "input_name": "value",
+                "converter": ""
+               }
+              }
+             }
+            },
+            "Set_Resistance": {
+             "type": "_GuiHorizontalKnob",
+             "domain": {
+              "min": "0.1",
+              "max": "10000",
+              "units": "Ω"
+             },
+             "value": {
+              "default_value": "100"
+             },
+             "label": {
+              "active": {
+               "text": {
+                "En": "Resistance Set",
+                "Fr": "Résistance Set",
+                "De": "Breitrstand Set",
+                "Es": "Resistencia Set"
+               },
+               "text_size": 12,
+               "text_color": "#cccccc"
+              }
+             },
+             "message_details": {
+              "DC_LOAD_MODEL": {
+               "type": "_GuiActuator",
+               "style": {
+                "active": {
+                 "font_style": "bold",
+                 "font_size": null,
+                 "text_color": "#FF902C",
+                 "bg_color": "#000000",
+                 "border_color": "#FF9900",
+                 "border_thickness": 2,
+                 "glow_intensity": 1.944
+                },
+                "inactive": {
+                 "font_style": "normal",
+                 "font_size": null,
+                 "text_color": "#888888",
+                 "bg_color": "#2b2b2b",
+                 "border_color": "#555555",
+                 "border_thickness": 2,
+                 "glow_intensity": 0
+                }
+               },
+               "trigger": false,
+               "komand_handler": {
+                "enable": true,
+                "komand_type": "set",
+                "sub_path": "LCR",
+                "command": "Set_Res",
+                "input_name": "value",
+                "converter": ""
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        },
+        "Transient_Lab": {
+         "type": "OcaBlock",
+         "description": {
+          "En": "Dynamic Pulse Testing",
+          "Fr": "Test de pulsation dynamique",
+          "De": "Dynamische Impulsprüfung",
+          "Es": "Prueba de pulso dinámico"
+         },
+         "fields": {
+          "Trans_Enable": {
+           "type": "_GuiButtonToggle",
+           "label": {
+            "active": {
+             "text": {
+              "En": "PULSE MODE ON",
+              "Fr": "PULSE MODE ON",
+              "De": "PULSE MODE ON",
+              "Es": "PULSE MODE ON"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            },
+            "inactive": {
+             "text": {
+              "En": "PULSE MODE OFF",
+              "Fr": "MODE PULSÉ DÉSACTIVÉ",
+              "De": "IMPULSMODUS AUS",
+              "Es": "MODO PULSO DESACTIVADO"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "style": {
+            "active": {
+             "font_style": "bold",
+             "font_size": null,
+             "text_color": "#1a1a1a",
+             "bg_color": "#000000",
+             "border_color": "#FF9900",
+             "border_thickness": 2,
+             "glow_intensity": 1.944
+            },
+            "inactive": {
+             "font_style": "normal",
+             "font_size": null,
+             "text_color": "#888888",
+             "bg_color": "#2b2b2b",
+             "border_color": "#555555",
+             "border_thickness": 2,
+             "glow_intensity": 0
+            }
+           },
+           "state_default": false,
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "set",
+              "sub_path": "LCR",
+              "command": "Set_Tran_Stat",
+              "input_name": "value",
+              "converter": ""
+             }
+            }
+           }
+          },
+          "Level_A": {
+           "type": "_GuiHorizontalKnob",
+           "domain": {
+            "units": "A"
+           },
+           "value": {
+            "default_value": "1.0"
+           },
+           "label": {
+            "active": {
+             "text": {
+              "En": "Level A (Base)",
+              "Fr": "Niveau A (Base)",
+              "De": "Pegel A (Base)",
+              "Es": "Nivel A (Base)"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "set",
+              "sub_path": "LCR",
+              "command": "Set_Curr_Lev",
+              "input_name": "value",
+              "converter": ""
+             }
+            }
+           }
+          },
+          "Level_B": {
+           "type": "_GuiHorizontalKnob",
+           "domain": {
+            "units": "A"
+           },
+           "value": {
+            "default_value": "5.0"
+           },
+           "label": {
+            "active": {
+             "text": {
+              "En": "Level B (Peak)",
+              "Fr": "Niveau B (Peak)",
+              "De": "Pegel B (Peak)",
+              "Es": "Nivel B (Peak)"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "set",
+              "sub_path": "LCR",
+              "command": "Set_Curr_Tlev",
+              "input_name": "value",
+              "converter": ""
+             }
+            }
+           }
+          },
+          "Pulse_Freq": {
+           "type": "_GuiHorizontalKnob",
+           "domain": {
+            "min": "0.1",
+            "max": "10000",
+            "units": "Hz"
+           },
+           "value": {
+            "default_value": "100"
+           },
+           "label": {
+            "active": {
+             "text": {
+              "En": "Frequency",
+              "Fr": "Fréquence",
+              "De": "Frequenz",
+              "Es": "Frecuencia"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "set",
+              "sub_path": "LCR",
+              "command": "Set_Tran_Freq",
+              "input_name": "value",
+              "converter": ""
+             }
+            }
+           }
+          },
+          "Pulse_Duty": {
+           "type": "_GuiHorizontalKnob",
+           "domain": {
+            "min": "1",
+            "max": "99",
+            "units": "%"
+           },
+           "value": {
+            "default_value": "50"
+           },
+           "label": {
+            "active": {
+             "text": {
+              "En": "Duty Cycle",
+              "Fr": "Duty Cycle",
+              "De": "Duty Cycle",
+              "Es": "Duty Cycle"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "message_details": {
+            "DC_LOAD_MODEL": {
+             "type": "_GuiActuator",
+             "style": {
+              "active": {
+               "font_style": "bold",
+               "font_size": null,
+               "text_color": "#FF902C",
+               "bg_color": "#000000",
+               "border_color": "#FF9900",
+               "border_thickness": 2,
+               "glow_intensity": 1.944
+              },
+              "inactive": {
+               "font_style": "normal",
+               "font_size": null,
+               "text_color": "#888888",
+               "bg_color": "#2b2b2b",
+               "border_color": "#555555",
+               "border_thickness": 2,
+               "glow_intensity": 0
+              }
+             },
+             "trigger": false,
+             "komand_handler": {
+              "enable": true,
+              "komand_type": "set",
+              "sub_path": "LCR",
+              "command": "Set_Tran_Dcyc",
+              "input_name": "value",
+              "converter": ""
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "Setup": {
+     "type": "OcaBin",
+     "id": "50.100.7.9",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "blocks": {
+      "Instrument_Setup": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Reset, identity and calibration",
+        "Fr": "Réinitialisation, identité et étalonnage",
+        "De": "Zurücksetzen, Identität und Kalibrierung",
+        "Es": "Reinicio, identidad y calibración"
+       },
+       "fields": {
+        "Reset_Device": {
+         "type": "_GuiActuator",
+         "label": {
+          "inactive": {
+           "text": {
+            "En": "RESET INSTRUMENT (*RST)",
+            "Fr": "RÉINITIALISER (*RST)",
+            "De": "ZURÜCKSETZEN (*RST)",
+            "Es": "REINICIAR (*RST)"
+           },
+           "text_size": 12,
+           "text_color": "#FF6B6B"
+          }
+         },
+         "AES70": "OcaBooleanActuator",
+         "style": {
+          "active": {
+           "font_style": "bold",
+           "font_size": null,
+           "text_color": "#FF6B6B",
+           "bg_color": "#000000",
+           "border_color": "#FF3B30",
+           "border_thickness": 2,
+           "glow_intensity": 1.944
+          },
+          "inactive": {
+           "font_style": "normal",
+           "font_size": null,
+           "text_color": "#888888",
+           "bg_color": "#2b2b2b",
+           "border_color": "#555555",
+           "border_thickness": 2,
+           "glow_intensity": 0
+          }
+         },
+         "komand_handler": {
+          "enable": true,
+          "komand_type": "do",
+          "sub_path": "LCR",
+          "command": "Reset_Device"
+         }
+        },
+        "Beeper_State": {
+         "type": "_GuiButtonToggle",
+         "AES70": "OcaBooleanActuator",
+         "label": {
+          "inactive": {
+           "text": {
+            "En": "BEEPER",
+            "Fr": "AVERTISSEUR",
+            "De": "SIGNALGEBER",
+            "Es": "AVISADOR"
+           },
+           "text_size": 12,
+           "text_color": "#cccccc"
+          }
+         },
+         "style": {
+          "active": {
+           "font_style": "bold",
+           "font_size": null,
+           "text_color": "#FF902C",
+           "bg_color": "#000000",
+           "border_color": "#FF9900",
+           "border_thickness": 2,
+           "glow_intensity": 1.944
+          },
+          "inactive": {
+           "font_style": "normal",
+           "font_size": null,
+           "text_color": "#888888",
+           "bg_color": "#2b2b2b",
+           "border_color": "#555555",
+           "border_thickness": 2,
+           "glow_intensity": 0
+          }
+         },
+         "options": {
+          "ON": {
+           "label": {
+            "active": {
+             "text": {
+              "En": "BEEPER ON",
+              "Fr": "AVERTISSEUR ACTIVÉ",
+              "De": "SIGNALGEBER EIN",
+              "Es": "AVISADOR ENC"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            },
+            "inactive": {
+             "text": {
+              "En": "BEEPER ON",
+              "Fr": "AVERTISSEUR ACTIVÉ",
+              "De": "SIGNALGEBER EIN",
+              "Es": "AVISADOR ENC"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "selected": true
+          },
+          "OFF": {
+           "label": {
+            "active": {
+             "text": {
+              "En": "BEEPER OFF",
+              "Fr": "AVERTISSEUR OFF",
+              "De": "SIGNALGEBER AUS",
+              "Es": "AVISADOR DES"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            },
+            "inactive": {
+             "text": {
+              "En": "BEEPER OFF",
+              "Fr": "AVERTISSEUR OFF",
+              "De": "SIGNALGEBER AUS",
+              "Es": "AVISADOR DES"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "selected": false
+          }
+         },
+         "komand_handler": {
+          "enable": true,
+          "komand_type": "set",
+          "sub_path": "LCR",
+          "command": "Set_Beeper",
+          "input_name": "state_bool",
+          "converter": "bool_on_off"
+         }
+        },
+        "Setup_Break": {
+         "type": "OcaSeparator",
+         "description": "------------------------------------------------"
+        },
+        "Identity": {
+         "type": "OcaBlock",
+         "description": {
+          "En": "Identity",
+          "Fr": "Identité",
+          "De": "Identität",
+          "Es": "Identidad"
+         },
+         "fields": {
+          "Read_IDN": {
+           "type": "_GuiActuator",
+           "label": {
+            "inactive": {
+             "text": {
+              "En": "READ IDENTITY (*IDN?)",
+              "Fr": "LIRE L'IDENTITÉ (*IDN?)",
+              "De": "IDENTITÄT LESEN (*IDN?)",
+              "Es": "LEER IDENTIDAD (*IDN?)"
+             },
+             "text_size": 12,
+             "text_color": "#cccccc"
+            }
+           },
+           "AES70": "OcaBooleanActuator",
+           "style": {
+            "active": {
+             "font_style": "bold",
+             "font_size": null,
+             "text_color": "#FF902C",
+             "bg_color": "#000000",
+             "border_color": "#FF9900",
+             "border_thickness": 2,
+             "glow_intensity": 1.944
+            },
+            "inactive": {
+             "font_style": "normal",
+             "font_size": null,
+             "text_color": "#888888",
+             "bg_color": "#2b2b2b",
+             "border_color": "#555555",
+             "border_thickness": 2,
+             "glow_intensity": 0
+            }
+           },
+           "komand_handler": {
+            "enable": true,
+            "komand_type": "nab",
+            "sub_path": "LCR",
+            "command": "Read_IDN"
+           }
+          },
+          "Identity_Readout": {
+           "type": "_TextInput",
+           "label": {
+            "En": "Identity",
+            "Fr": "Identité",
+            "De": "Identität",
+            "Es": "Identidad"
+           },
+           "value_default": "---",
+           "komand_readout": true,
+           "read_only": true,
+           "layout": {
+            "width": "100%",
+            "font": 13
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "descriptor": {
+   "model": "4263A",
+   "manufacturer": "HP / Agilent / Keysight",
+   "type": "LCR",
+   "notes": "LCR Meter (100 Hz - 100 kHz test signal)"
+  },
+  "origin": {
+   "LCR.json": "INSTRUMENTS/INSTRUMENT.LCR/gui/LCR.json",
+   "descriptor": "INSTRUMENTS/INSTRUMENT.LCR/4263A/4263A.gui"
+  },
+  "hash": "5d04379fb778ec3d58b3a210979f4768bd44c79260f286207f2d210582780d99"
+ },
  "aka": [
   "Agilent Technologies",
   "HEWLETT-PACKARD",

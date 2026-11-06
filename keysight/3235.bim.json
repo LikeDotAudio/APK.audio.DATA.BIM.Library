@@ -69,16 +69,6636 @@
    "predefined_type": "USERDEFINED"
   }
  },
+ "roles": [
+  "inputs"
+ ],
+ "protocols": {
+  "scpi": {
+   "set": {
+    "Close_Channels": {
+     "scpi": "CLOSE <channel_list>",
+     "scpiFast": "CLOS <channel_list>",
+     "description": "Close Channels",
+     "arg": {
+      "kind": "string"
+     },
+     "group": "Close Relays",
+     "args": [
+      "channel_list"
+     ]
+    },
+    "Open_Channels": {
+     "scpi": "OPEN <channel_list>",
+     "description": "Open Channels",
+     "arg": {
+      "kind": "string"
+     },
+     "group": "Open Relays",
+     "args": [
+      "channel_list"
+     ]
+    }
+   },
+   "do": {
+    "Close_All": {
+     "scpi": "CLOSE 000-999",
+     "description": "Close every relay in the frame — everything connected to everything.",
+     "group": "System Reset & Control",
+     "subsystem": "Root",
+     "notes": "The other half of THE HOUR's chak-chuck (3235.gui `declared.on_the_hour`): every relay pulls in, then Open_All lets every one go, so the frame is heard to work at exactly the top of each hour and is left with nothing connected. Never sent on its own by anything automatic — left closed it ties every input to every output."
+    },
+    "Clear_State": {
+     "scpi": "CLR",
+     "description": "Clear State",
+     "group": "System Reset & Control"
+    },
+    "Card_Reset": {
+     "scpi": "CRESET <slot>",
+     "scpiFast": "CRES <slot>",
+     "description": "Card Reset",
+     "group": "System Reset & Control"
+    },
+    "Open_All": {
+     "scpi": "OPEN 000-999",
+     "description": "Open every relay in the frame — nothing connected to anything.",
+     "group": "System Reset & Control",
+     "subsystem": "Root",
+     "notes": "The 3235 has no clear-all: `CLR` clears the STATE, `RESET` restarts the unit, and neither is defined as leaving every crosspoint open. A range across the whole address space is, and it says exactly what it does. Sent as the panel comes up so the matrix starts from a known state rather than from whatever was left closed. Verified on the bench 2026-08-08 against TCPIP::44.44.44.222::gpib7,10::INSTR."
+    },
+    "Reset_Device": {
+     "scpi": "RESET",
+     "scpiFast": "RES",
+     "description": "Reset System",
+     "group": "System Reset & Control"
+    },
+    "Select_Channel": {
+     "scpi": "SELECT <chan>",
+     "scpiFast": "SEL <chan>",
+     "description": "Select Channel",
+     "group": "Break-Before-Make"
+    }
+   },
+   "rig": {},
+   "nab": {
+    "Query_Channel_State": {
+     "scpi": "CLOSE? <chan>",
+     "scpiFast": "CLOS? <chan>",
+     "description": "Query Channel State",
+     "returns": {
+      "count": 1
+     },
+     "group": "Query specific relay state",
+     "notes": "Unusable on this unit: the 3235 here is listen-only and answers no query, so this can only ever time out and stall the write queue behind it. Left in the table because the command is real on a talk-capable frame.",
+     "unverified": true
+    },
+    "Query_Slot_ID": {
+     "scpi": "ID? <slot>",
+     "description": "Query Slot ID",
+     "returns": {
+      "count": 1
+     },
+     "group": "Hardware Identification",
+     "notes": "Unusable on this unit: the 3235 here is listen-only and answers no query, so this can only ever time out and stall the write queue behind it. Left in the table because the command is real on a talk-capable frame.",
+     "unverified": true
+    }
+   },
+   "hash": "1173496b86e200113774dcfe83f7e8446585ceb136caed59623d2cf6eef70a16",
+   "origin": "INSTRUMENTS/INSTRUMENT.Router/3235/3235.komand"
+  }
+ },
+ "panel": {
+  "template": "Router",
+  "frames": {
+   "Router.json": {
+    "Coax": {
+     "left": {
+      "type": "OcaBin",
+      "id": "50.100.1.1.0.1",
+      "geometry": {
+       "anchor": "NSEW"
+      },
+      "behavior": {
+       "overflow_ns": "auto",
+       "overflow_ew": "auto",
+       "fluid_ew": true
+      },
+      "blocks": {
+       "Card_000_Coax_Matrix": {
+        "type": "OcaBlock",
+        "description": {
+         "En": "Card 000 — 8×4 coax crosspoint matrix, slot 0",
+         "Fr": "Card 000 — 8×4 coax crosspoint matrix, slot 0",
+         "De": "Card 000 — 8×4 coax crosspoint matrix, slot 0",
+         "Es": "Card 000 — 8×4 coax crosspoint matrix, slot 0",
+         "show_label": true
+        },
+        "layout_columns": 1,
+        "layout": {
+         "weight": 0
+        },
+        "fields": {
+         "Matrix": {
+          "type": "_GuiMatrix",
+          "slot": 0,
+          "corner": {
+           "En": "BUS  \\  SOURCE",
+           "Fr": "BUS  \\  SOURCE",
+           "De": "BUS  \\  SOURCE",
+           "Es": "BUS  \\  SOURCE"
+          },
+          "buses": [
+           {
+            "label": {
+             "En": "SCOPE IN 1",
+             "Fr": "SCOPE IN 1",
+             "De": "SCOPE IN 1",
+             "Es": "SCOPE IN 1"
+            }
+           },
+           {
+            "label": {
+             "En": "SCOPE IN 2",
+             "Fr": "SCOPE IN 2",
+             "De": "SCOPE IN 2",
+             "Es": "SCOPE IN 2"
+            }
+           },
+           {
+            "label": {
+             "En": "SCOPE IN 3",
+             "Fr": "SCOPE IN 3",
+             "De": "SCOPE IN 3",
+             "Es": "SCOPE IN 3"
+            }
+           },
+           {
+            "label": {
+             "En": "SCOPE IN 4",
+             "Fr": "SCOPE IN 4",
+             "De": "SCOPE IN 4",
+             "Es": "SCOPE IN 4"
+            }
+           }
+          ],
+          "sources": [
+           {
+            "label": {
+             "En": "Patch Panel OUT",
+             "Fr": "Patch Panel OUT",
+             "De": "Patch Panel OUT",
+             "Es": "Patch Panel OUT"
+            }
+           },
+           {
+            "label": {
+             "En": "Patch Panel IN",
+             "Fr": "Patch Panel IN",
+             "De": "Patch Panel IN",
+             "Es": "Patch Panel IN"
+            }
+           },
+           {
+            "label": {
+             "En": "HP-xformer 1 IN",
+             "Fr": "HP-xformer 1 IN",
+             "De": "HP-xformer 1 IN",
+             "Es": "HP-xformer 1 IN"
+            }
+           },
+           {
+            "label": {
+             "En": "HP-xformer 2 IN",
+             "Fr": "HP-xformer 2 IN",
+             "De": "HP-xformer 2 IN",
+             "Es": "HP-xformer 2 IN"
+            }
+           },
+           {
+            "label": {
+             "En": "TO AMPLIFIER L",
+             "Fr": "TO AMPLIFIER L",
+             "De": "TO AMPLIFIER L",
+             "Es": "TO AMPLIFIER L"
+            }
+           },
+           {
+            "label": {
+             "En": "TO AMPLIFIER R",
+             "Fr": "TO AMPLIFIER R",
+             "De": "TO AMPLIFIER R",
+             "Es": "TO AMPLIFIER R"
+            }
+           },
+           {
+            "label": {
+             "En": "From Signal Gen",
+             "Fr": "From Signal Gen",
+             "De": "From Signal Gen",
+             "Es": "From Signal Gen"
+            }
+           },
+           {
+            "label": {
+             "En": "From Signal Gen",
+             "Fr": "From Signal Gen",
+             "De": "From Signal Gen",
+             "Es": "From Signal Gen"
+            }
+           }
+          ],
+          "cell": {
+           "width": 150,
+           "height": 34,
+           "name_width": 190
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": 11,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 8
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": 11,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "opens": "Open_Cmd",
+          "closes": "Close_Cmd",
+          "value": {
+           "default_value": ""
+          },
+          "komand_seed": false
+         },
+         "Open_Cmd": {
+          "type": "_GuiValue",
+          "hidden": true,
+          "layout": {
+           "height": 0,
+           "width": 0
+          },
+          "value": {
+           "default_value": ""
+          },
+          "komand_seed": false,
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Open_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          }
+         },
+         "Close_Cmd": {
+          "type": "_GuiValue",
+          "hidden": true,
+          "layout": {
+           "height": 0,
+           "width": 0
+          },
+          "value": {
+           "default_value": ""
+          },
+          "komand_seed": false,
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          }
+         }
+        }
+       }
+      },
+      "fields": {
+       "geometry": {
+        "width": 1379,
+        "height": 620
+       }
+      }
+     },
+     "Right": {
+      "type": "OcaBin",
+      "id": "50.100.1.1.0.2",
+      "geometry": {
+       "anchor": "NSEW"
+      },
+      "behavior": {
+       "overflow_ns": "auto",
+       "overflow_ew": "auto",
+       "fluid_ew": true
+      },
+      "blocks": {
+       "Card_001_Coax_Matrix": {
+        "type": "OcaBlock",
+        "description": {
+         "En": "Card 001 — 8×4 coax crosspoint matrix, slot 1",
+         "Fr": "Card 001 — 8×4 coax crosspoint matrix, slot 1",
+         "De": "Card 001 — 8×4 coax crosspoint matrix, slot 1",
+         "Es": "Card 001 — 8×4 coax crosspoint matrix, slot 1",
+         "show_label": true
+        },
+        "layout_columns": 1,
+        "layout": {
+         "weight": 0
+        },
+        "fields": {
+         "Matrix": {
+          "type": "_GuiMatrix",
+          "slot": 1,
+          "corner": {
+           "En": "BUS  \\  SOURCE",
+           "Fr": "BUS  \\  SOURCE",
+           "De": "BUS  \\  SOURCE",
+           "Es": "BUS  \\  SOURCE"
+          },
+          "buses": [
+           {
+            "label": {
+             "En": "SCOPE IN 1",
+             "Fr": "SCOPE IN 1",
+             "De": "SCOPE IN 1",
+             "Es": "SCOPE IN 1"
+            }
+           },
+           {
+            "label": {
+             "En": "SCOPE IN 2",
+             "Fr": "SCOPE IN 2",
+             "De": "SCOPE IN 2",
+             "Es": "SCOPE IN 2"
+            }
+           },
+           {
+            "label": {
+             "En": "SCOPE IN 3",
+             "Fr": "SCOPE IN 3",
+             "De": "SCOPE IN 3",
+             "Es": "SCOPE IN 3"
+            }
+           },
+           {
+            "label": {
+             "En": "SCOPE IN 4",
+             "Fr": "SCOPE IN 4",
+             "De": "SCOPE IN 4",
+             "Es": "SCOPE IN 4"
+            }
+           }
+          ],
+          "sources": [
+           {
+            "label": {
+             "En": "Patch Panel OUT",
+             "Fr": "Patch Panel OUT",
+             "De": "Patch Panel OUT",
+             "Es": "Patch Panel OUT"
+            }
+           },
+           {
+            "label": {
+             "En": "Patch Panel IN",
+             "Fr": "Patch Panel IN",
+             "De": "Patch Panel IN",
+             "Es": "Patch Panel IN"
+            }
+           },
+           {
+            "label": {
+             "En": "HP-xformer 1 IN",
+             "Fr": "HP-xformer 1 IN",
+             "De": "HP-xformer 1 IN",
+             "Es": "HP-xformer 1 IN"
+            }
+           },
+           {
+            "label": {
+             "En": "HP-xformer 2 IN",
+             "Fr": "HP-xformer 2 IN",
+             "De": "HP-xformer 2 IN",
+             "Es": "HP-xformer 2 IN"
+            }
+           },
+           {
+            "label": {
+             "En": "TO AMPLIFIER L",
+             "Fr": "TO AMPLIFIER L",
+             "De": "TO AMPLIFIER L",
+             "Es": "TO AMPLIFIER L"
+            }
+           },
+           {
+            "label": {
+             "En": "TO AMPLIFIER R",
+             "Fr": "TO AMPLIFIER R",
+             "De": "TO AMPLIFIER R",
+             "Es": "TO AMPLIFIER R"
+            }
+           },
+           {
+            "label": {
+             "En": "From Signal Gen",
+             "Fr": "From Signal Gen",
+             "De": "From Signal Gen",
+             "Es": "From Signal Gen"
+            }
+           },
+           {
+            "label": {
+             "En": "From Signal Gen",
+             "Fr": "From Signal Gen",
+             "De": "From Signal Gen",
+             "Es": "From Signal Gen"
+            }
+           }
+          ],
+          "cell": {
+           "width": 150,
+           "height": 34,
+           "name_width": 190
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": 11,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 8
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": 11,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "opens": "Open_Cmd",
+          "closes": "Close_Cmd",
+          "value": {
+           "default_value": ""
+          },
+          "komand_seed": false
+         },
+         "Open_Cmd": {
+          "type": "_GuiValue",
+          "hidden": true,
+          "layout": {
+           "height": 0,
+           "width": 0
+          },
+          "value": {
+           "default_value": ""
+          },
+          "komand_seed": false,
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Open_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          }
+         },
+         "Close_Cmd": {
+          "type": "_GuiValue",
+          "hidden": true,
+          "layout": {
+           "height": 0,
+           "width": 0
+          },
+          "value": {
+           "default_value": ""
+          },
+          "komand_seed": false,
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "EDAC_1_12": {
+     "EDAC_1_12": {
+      "type": "OcaBin",
+      "id": "50.100.1.1.1.1",
+      "geometry": {
+       "anchor": "NSEW"
+      },
+      "behavior": {
+       "overflow_ns": "auto",
+       "overflow_ew": "auto",
+       "fluid_ew": true
+      },
+      "blocks": {
+       "Card_4_Snake_Interface": {
+        "type": "OcaBlock",
+        "description": {
+         "En": "EDAC 1 - Snake Channel Routing",
+         "Fr": "EDAC 1 - Snake Canal Routing",
+         "De": "EDAC 1 - Snake Kanal Routing",
+         "Es": "EDAC 1 - Snake Canal Routing",
+         "show_label": false
+        },
+        "layout": {
+         "sticky": ""
+        },
+        "fields": {
+         "Bus_AB0_Left_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_left",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "401",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 1 (L)",
+               "Fr": "Ch 1",
+               "De": "Ch 1",
+               "Es": "Ch 1"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 1 (L)",
+               "Fr": "Ch 1",
+               "De": "Ch 1",
+               "Es": "Ch 1"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 1 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "2": {
+            "value": "402",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 3 (L)",
+               "Fr": "Ch 3",
+               "De": "Ch 3",
+               "Es": "Ch 3"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 3 (L)",
+               "Fr": "Ch 3",
+               "De": "Ch 3",
+               "Es": "Ch 3"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 3 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "3": {
+            "value": "403",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 5 (L)",
+               "Fr": "Ch 5",
+               "De": "Ch 5",
+               "Es": "Ch 5"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 5 (L)",
+               "Fr": "Ch 5",
+               "De": "Ch 5",
+               "Es": "Ch 5"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 5 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "4": {
+            "value": "404",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 7 (L)",
+               "Fr": "Ch 7",
+               "De": "Ch 7",
+               "Es": "Ch 7"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 7 (L)",
+               "Fr": "Ch 7",
+               "De": "Ch 7",
+               "Es": "Ch 7"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 7 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "5": {
+            "value": "405",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 9 (L)",
+               "Fr": "Ch 9",
+               "De": "Ch 9",
+               "Es": "Ch 9"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 9 (L)",
+               "Fr": "Ch 9",
+               "De": "Ch 9",
+               "Es": "Ch 9"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 9 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "6": {
+            "value": "406",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 11 (L)",
+               "Fr": "Ch 11",
+               "De": "Ch 11",
+               "Es": "Ch 11"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 11 (L)",
+               "Fr": "Ch 11",
+               "De": "Ch 11",
+               "Es": "Ch 11"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 11 Left/Odd OUT to Bus AB0"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB2_Right_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_right",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "421",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 2 (R)",
+               "Fr": "Ch 2",
+               "De": "Ch 2",
+               "Es": "Ch 2"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 2 (R)",
+               "Fr": "Ch 2",
+               "De": "Ch 2",
+               "Es": "Ch 2"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 2 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 2 D/Pair SORT vers Bus AB2",
+             "De": "Snake Ch 2 R/Gerade AUS an Bus AB2",
+             "Es": "Snake Ch 2 Der/Par SAL a Bus AB2"
+            }
+           },
+           "2": {
+            "value": "422",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 4 (R)",
+               "Fr": "Ch 4",
+               "De": "Ch 4",
+               "Es": "Ch 4"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 4 (R)",
+               "Fr": "Ch 4",
+               "De": "Ch 4",
+               "Es": "Ch 4"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 4 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 4 D/Pair SORT vers Bus AB2",
+             "De": "Snake Ch 4 R/Gerade AUS an Bus AB2",
+             "Es": "Snake Ch 4 Der/Par SAL a Bus AB2"
+            }
+           },
+           "3": {
+            "value": "423",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 6 (R)",
+               "Fr": "Ch 6",
+               "De": "Ch 6",
+               "Es": "Ch 6"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 6 (R)",
+               "Fr": "Ch 6",
+               "De": "Ch 6",
+               "Es": "Ch 6"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 6 Right/Even OUT to Bus AB2"
+            }
+           },
+           "4": {
+            "value": "424",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 8 (R)",
+               "Fr": "Ch 8",
+               "De": "Ch 8",
+               "Es": "Ch 8"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 8 (R)",
+               "Fr": "Ch 8",
+               "De": "Ch 8",
+               "Es": "Ch 8"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 8 Right/Even OUT to Bus AB2"
+            }
+           },
+           "5": {
+            "value": "425",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 10 (R)",
+               "Fr": "Ch 10",
+               "De": "Ch 10",
+               "Es": "Ch 10"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 10 (R)",
+               "Fr": "Ch 10",
+               "De": "Ch 10",
+               "Es": "Ch 10"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 10 Right/Even OUT to Bus AB2"
+            }
+           },
+           "6": {
+            "value": "426",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 12 (R)",
+               "Fr": "Ch 12",
+               "De": "Ch 12",
+               "Es": "Ch 12"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 12 (R)",
+               "Fr": "Ch 12",
+               "De": "Ch 12",
+               "Es": "Ch 12"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 12 Right/Even OUT to Bus AB2"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB1_Left_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_left",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "411",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 13 (L)",
+               "Fr": "Ch 13",
+               "De": "Ch 13",
+               "Es": "Ch 13"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 13 (L)",
+               "Fr": "Ch 13",
+               "De": "Ch 13",
+               "Es": "Ch 13"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 13 Left/Odd IN from Bus AB1"
+            }
+           },
+           "2": {
+            "value": "412",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 15 (L)",
+               "Fr": "Ch 15",
+               "De": "Ch 15",
+               "Es": "Ch 15"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 15 (L)",
+               "Fr": "Ch 15",
+               "De": "Ch 15",
+               "Es": "Ch 15"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 15 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 15 G/Impair ENT de Bus AB1",
+             "De": "Snake Ch 15 L/Ungerade EIN von Bus AB1",
+             "Es": "Snake Ch 15 Izq/Impar ENT de Bus AB1"
+            }
+           },
+           "3": {
+            "value": "413",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 17 (L)",
+               "Fr": "Ch 17",
+               "De": "Ch 17",
+               "Es": "Ch 17"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 17 (L)",
+               "Fr": "Ch 17",
+               "De": "Ch 17",
+               "Es": "Ch 17"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 17 Left/Odd IN from Bus AB1"
+            }
+           },
+           "4": {
+            "value": "414",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 19 (L)",
+               "Fr": "Ch 19",
+               "De": "Ch 19",
+               "Es": "Ch 19"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 19 (L)",
+               "Fr": "Ch 19",
+               "De": "Ch 19",
+               "Es": "Ch 19"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 19 Left/Odd IN from Bus AB1"
+            }
+           },
+           "5": {
+            "value": "415",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 21 (L)",
+               "Fr": "Ch 21",
+               "De": "Ch 21",
+               "Es": "Ch 21"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 21 (L)",
+               "Fr": "Ch 21",
+               "De": "Ch 21",
+               "Es": "Ch 21"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 21 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 21 G/Impair ENT de Bus AB1",
+             "De": "Snake Ch 21 L/Ungerade EIN von Bus AB1",
+             "Es": "Snake Ch 21 Izq/Impar ENT de Bus AB1"
+            }
+           },
+           "6": {
+            "value": "416",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 23 (L)",
+               "Fr": "Ch 23",
+               "De": "Ch 23",
+               "Es": "Ch 23"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 23 (L)",
+               "Fr": "Ch 23",
+               "De": "Ch 23",
+               "Es": "Ch 23"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 23 Left/Odd IN from Bus AB1"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB3_Right_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_right",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "431",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 14 (R)",
+               "Fr": "Ch 14",
+               "De": "Ch 14",
+               "Es": "Ch 14"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 14 (R)",
+               "Fr": "Ch 14",
+               "De": "Ch 14",
+               "Es": "Ch 14"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 14 Right/Even IN from Bus AB3"
+            }
+           },
+           "2": {
+            "value": "432",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 16 (R)",
+               "Fr": "Ch 16",
+               "De": "Ch 16",
+               "Es": "Ch 16"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 16 (R)",
+               "Fr": "Ch 16",
+               "De": "Ch 16",
+               "Es": "Ch 16"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 16 Right/Even IN from Bus AB3"
+            }
+           },
+           "3": {
+            "value": "433",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 18 (R)",
+               "Fr": "Ch 18",
+               "De": "Ch 18",
+               "Es": "Ch 18"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 18 (R)",
+               "Fr": "Ch 18",
+               "De": "Ch 18",
+               "Es": "Ch 18"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 18 Right/Even IN from Bus AB3"
+            }
+           },
+           "4": {
+            "value": "434",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 20 (R)",
+               "Fr": "Ch 20",
+               "De": "Ch 20",
+               "Es": "Ch 20"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 20 (R)",
+               "Fr": "Ch 20",
+               "De": "Ch 20",
+               "Es": "Ch 20"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 20 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 20 D/Pair ENT de Bus AB3",
+             "De": "Snake Ch 20 R/Gerade EIN von Bus AB3",
+             "Es": "Snake Ch 20 Der/Par ENT de Bus AB3"
+            }
+           },
+           "5": {
+            "value": "435",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 22 (R)",
+               "Fr": "Ch 22",
+               "De": "Ch 22",
+               "Es": "Ch 22"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 22 (R)",
+               "Fr": "Ch 22",
+               "De": "Ch 22",
+               "Es": "Ch 22"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 22 Right/Even IN from Bus AB3"
+            }
+           },
+           "6": {
+            "value": "436",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 24 (R)",
+               "Fr": "Ch 24",
+               "De": "Ch 24",
+               "Es": "Ch 24"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 24 (R)",
+               "Fr": "Ch 24",
+               "De": "Ch 24",
+               "Es": "Ch 24"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 24 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 24 D/Pair ENT de Bus AB3",
+             "De": "Snake Ch 24 R/Gerade EIN von Bus AB3",
+             "Es": "Snake Ch 24 Der/Par ENT de Bus AB3"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         }
+        }
+       }
+      }
+     },
+     "EDAC_13_24": {
+      "type": "OcaBin",
+      "id": "50.100.1.1.1.13",
+      "geometry": {
+       "anchor": "NSEW"
+      },
+      "behavior": {
+       "overflow_ns": "auto",
+       "overflow_ew": "auto",
+       "fluid_ew": true
+      },
+      "blocks": {
+       "Card_5_Snake_Interface": {
+        "type": "OcaBlock",
+        "description": {
+         "En": "EDAC 2 - Snake Channel Routing",
+         "Fr": "EDAC 2 - Snake Canal Routing",
+         "De": "EDAC 2 - Snake Kanal Routing",
+         "Es": "EDAC 2 - Snake Canal Routing",
+         "show_label": false
+        },
+        "layout": {
+         "sticky": ""
+        },
+        "fields": {
+         "Bus_AB0_Left_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_left",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "501",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 1 (L)",
+               "Fr": "Ch 1",
+               "De": "Ch 1",
+               "Es": "Ch 1"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 1 (L)",
+               "Fr": "Ch 1",
+               "De": "Ch 1",
+               "Es": "Ch 1"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 1 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "2": {
+            "value": "502",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 3 (L)",
+               "Fr": "Ch 3",
+               "De": "Ch 3",
+               "Es": "Ch 3"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 3 (L)",
+               "Fr": "Ch 3",
+               "De": "Ch 3",
+               "Es": "Ch 3"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 3 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "3": {
+            "value": "503",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 5 (L)",
+               "Fr": "Ch 5",
+               "De": "Ch 5",
+               "Es": "Ch 5"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 5 (L)",
+               "Fr": "Ch 5",
+               "De": "Ch 5",
+               "Es": "Ch 5"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 5 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "4": {
+            "value": "504",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 7 (L)",
+               "Fr": "Ch 7",
+               "De": "Ch 7",
+               "Es": "Ch 7"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 7 (L)",
+               "Fr": "Ch 7",
+               "De": "Ch 7",
+               "Es": "Ch 7"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 7 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "5": {
+            "value": "505",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 9 (L)",
+               "Fr": "Ch 9",
+               "De": "Ch 9",
+               "Es": "Ch 9"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 9 (L)",
+               "Fr": "Ch 9",
+               "De": "Ch 9",
+               "Es": "Ch 9"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 9 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "6": {
+            "value": "506",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 11 (L)",
+               "Fr": "Ch 11",
+               "De": "Ch 11",
+               "Es": "Ch 11"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 11 (L)",
+               "Fr": "Ch 11",
+               "De": "Ch 11",
+               "Es": "Ch 11"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 11 Left/Odd OUT to Bus AB0"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB2_Right_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_right",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "521",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 2 (R)",
+               "Fr": "Ch 2",
+               "De": "Ch 2",
+               "Es": "Ch 2"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 2 (R)",
+               "Fr": "Ch 2",
+               "De": "Ch 2",
+               "Es": "Ch 2"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 2 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 2 D/Pair SORT vers Bus AB2",
+             "De": "Snake Ch 2 R/Gerade AUS an Bus AB2",
+             "Es": "Snake Ch 2 Der/Par SAL a Bus AB2"
+            }
+           },
+           "2": {
+            "value": "522",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 4 (R)",
+               "Fr": "Ch 4",
+               "De": "Ch 4",
+               "Es": "Ch 4"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 4 (R)",
+               "Fr": "Ch 4",
+               "De": "Ch 4",
+               "Es": "Ch 4"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 4 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 4 D/Pair SORT vers Bus AB2",
+             "De": "Snake Ch 4 R/Gerade AUS an Bus AB2",
+             "Es": "Snake Ch 4 Der/Par SAL a Bus AB2"
+            }
+           },
+           "3": {
+            "value": "523",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 6 (R)",
+               "Fr": "Ch 6",
+               "De": "Ch 6",
+               "Es": "Ch 6"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 6 (R)",
+               "Fr": "Ch 6",
+               "De": "Ch 6",
+               "Es": "Ch 6"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 6 Right/Even OUT to Bus AB2"
+            }
+           },
+           "4": {
+            "value": "524",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 8 (R)",
+               "Fr": "Ch 8",
+               "De": "Ch 8",
+               "Es": "Ch 8"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 8 (R)",
+               "Fr": "Ch 8",
+               "De": "Ch 8",
+               "Es": "Ch 8"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 8 Right/Even OUT to Bus AB2"
+            }
+           },
+           "5": {
+            "value": "525",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 10 (R)",
+               "Fr": "Ch 10",
+               "De": "Ch 10",
+               "Es": "Ch 10"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 10 (R)",
+               "Fr": "Ch 10",
+               "De": "Ch 10",
+               "Es": "Ch 10"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 10 Right/Even OUT to Bus AB2"
+            }
+           },
+           "6": {
+            "value": "526",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 12 (R)",
+               "Fr": "Ch 12",
+               "De": "Ch 12",
+               "Es": "Ch 12"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 12 (R)",
+               "Fr": "Ch 12",
+               "De": "Ch 12",
+               "Es": "Ch 12"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 12 Right/Even OUT to Bus AB2"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB1_Left_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_left",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "511",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 13 (L)",
+               "Fr": "Ch 13",
+               "De": "Ch 13",
+               "Es": "Ch 13"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 13 (L)",
+               "Fr": "Ch 13",
+               "De": "Ch 13",
+               "Es": "Ch 13"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 13 Left/Odd IN from Bus AB1"
+            }
+           },
+           "2": {
+            "value": "512",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 15 (L)",
+               "Fr": "Ch 15",
+               "De": "Ch 15",
+               "Es": "Ch 15"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 15 (L)",
+               "Fr": "Ch 15",
+               "De": "Ch 15",
+               "Es": "Ch 15"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 15 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 15 G/Impair ENT de Bus AB1",
+             "De": "Snake Ch 15 L/Ungerade EIN von Bus AB1",
+             "Es": "Snake Ch 15 Izq/Impar ENT de Bus AB1"
+            }
+           },
+           "3": {
+            "value": "513",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 17 (L)",
+               "Fr": "Ch 17",
+               "De": "Ch 17",
+               "Es": "Ch 17"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 17 (L)",
+               "Fr": "Ch 17",
+               "De": "Ch 17",
+               "Es": "Ch 17"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 17 Left/Odd IN from Bus AB1"
+            }
+           },
+           "4": {
+            "value": "514",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 19 (L)",
+               "Fr": "Ch 19",
+               "De": "Ch 19",
+               "Es": "Ch 19"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 19 (L)",
+               "Fr": "Ch 19",
+               "De": "Ch 19",
+               "Es": "Ch 19"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 19 Left/Odd IN from Bus AB1"
+            }
+           },
+           "5": {
+            "value": "515",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 21 (L)",
+               "Fr": "Ch 21",
+               "De": "Ch 21",
+               "Es": "Ch 21"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 21 (L)",
+               "Fr": "Ch 21",
+               "De": "Ch 21",
+               "Es": "Ch 21"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 21 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 21 G/Impair ENT de Bus AB1",
+             "De": "Snake Ch 21 L/Ungerade EIN von Bus AB1",
+             "Es": "Snake Ch 21 Izq/Impar ENT de Bus AB1"
+            }
+           },
+           "6": {
+            "value": "516",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 23 (L)",
+               "Fr": "Ch 23",
+               "De": "Ch 23",
+               "Es": "Ch 23"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 23 (L)",
+               "Fr": "Ch 23",
+               "De": "Ch 23",
+               "Es": "Ch 23"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 23 Left/Odd IN from Bus AB1"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB3_Right_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_right",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "531",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 14 (R)",
+               "Fr": "Ch 14",
+               "De": "Ch 14",
+               "Es": "Ch 14"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 14 (R)",
+               "Fr": "Ch 14",
+               "De": "Ch 14",
+               "Es": "Ch 14"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 14 Right/Even IN from Bus AB3"
+            }
+           },
+           "2": {
+            "value": "532",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 16 (R)",
+               "Fr": "Ch 16",
+               "De": "Ch 16",
+               "Es": "Ch 16"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 16 (R)",
+               "Fr": "Ch 16",
+               "De": "Ch 16",
+               "Es": "Ch 16"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 16 Right/Even IN from Bus AB3"
+            }
+           },
+           "3": {
+            "value": "533",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 18 (R)",
+               "Fr": "Ch 18",
+               "De": "Ch 18",
+               "Es": "Ch 18"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 18 (R)",
+               "Fr": "Ch 18",
+               "De": "Ch 18",
+               "Es": "Ch 18"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 18 Right/Even IN from Bus AB3"
+            }
+           },
+           "4": {
+            "value": "534",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 20 (R)",
+               "Fr": "Ch 20",
+               "De": "Ch 20",
+               "Es": "Ch 20"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 20 (R)",
+               "Fr": "Ch 20",
+               "De": "Ch 20",
+               "Es": "Ch 20"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 20 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 20 D/Pair ENT de Bus AB3",
+             "De": "Snake Ch 20 R/Gerade EIN von Bus AB3",
+             "Es": "Snake Ch 20 Der/Par ENT de Bus AB3"
+            }
+           },
+           "5": {
+            "value": "535",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 22 (R)",
+               "Fr": "Ch 22",
+               "De": "Ch 22",
+               "Es": "Ch 22"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 22 (R)",
+               "Fr": "Ch 22",
+               "De": "Ch 22",
+               "Es": "Ch 22"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 22 Right/Even IN from Bus AB3"
+            }
+           },
+           "6": {
+            "value": "536",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 24 (R)",
+               "Fr": "Ch 24",
+               "De": "Ch 24",
+               "Es": "Ch 24"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 24 (R)",
+               "Fr": "Ch 24",
+               "De": "Ch 24",
+               "Es": "Ch 24"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 24 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 24 D/Pair ENT de Bus AB3",
+             "De": "Snake Ch 24 R/Gerade EIN von Bus AB3",
+             "Es": "Snake Ch 24 Der/Par ENT de Bus AB3"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         }
+        }
+       }
+      }
+     },
+     "EDAC_25_36": {
+      "type": "OcaBin",
+      "id": "50.100.1.1.1.25",
+      "geometry": {
+       "anchor": "NSEW"
+      },
+      "behavior": {
+       "overflow_ns": "auto",
+       "overflow_ew": "auto",
+       "fluid_ew": true
+      },
+      "blocks": {
+       "Card_6_Snake_Interface": {
+        "type": "OcaBlock",
+        "description": {
+         "En": "Card 5 - Snake Channel Routing",
+         "Fr": "Card 5 - Snake Canal Routing",
+         "De": "Card 5 - Snake Kanal Routing",
+         "Es": "Card 5 - Snake Canal Routing",
+         "show_label": false
+        },
+        "layout": {
+         "sticky": ""
+        },
+        "fields": {
+         "Bus_AB0_Left_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_left_c5",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "601",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 1 (L)",
+               "Fr": "Ch 1",
+               "De": "Ch 1",
+               "Es": "Ch 1"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 1 (L)",
+               "Fr": "Ch 1",
+               "De": "Ch 1",
+               "Es": "Ch 1"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 1 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 1 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "2": {
+            "value": "602",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 3 (L)",
+               "Fr": "Ch 3",
+               "De": "Ch 3",
+               "Es": "Ch 3"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 3 (L)",
+               "Fr": "Ch 3",
+               "De": "Ch 3",
+               "Es": "Ch 3"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 3 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 3 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "3": {
+            "value": "603",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 5 (L)",
+               "Fr": "Ch 5",
+               "De": "Ch 5",
+               "Es": "Ch 5"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 5 (L)",
+               "Fr": "Ch 5",
+               "De": "Ch 5",
+               "Es": "Ch 5"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 5 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 5 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "4": {
+            "value": "604",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 7 (L)",
+               "Fr": "Ch 7",
+               "De": "Ch 7",
+               "Es": "Ch 7"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 7 (L)",
+               "Fr": "Ch 7",
+               "De": "Ch 7",
+               "Es": "Ch 7"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 7 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 7 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "5": {
+            "value": "605",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 9 (L)",
+               "Fr": "Ch 9",
+               "De": "Ch 9",
+               "Es": "Ch 9"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 9 (L)",
+               "Fr": "Ch 9",
+               "De": "Ch 9",
+               "Es": "Ch 9"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 9 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 9 Left/Odd OUT to Bus AB0"
+            }
+           },
+           "6": {
+            "value": "606",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 11 (L)",
+               "Fr": "Ch 11",
+               "De": "Ch 11",
+               "Es": "Ch 11"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 11 (L)",
+               "Fr": "Ch 11",
+               "De": "Ch 11",
+               "Es": "Ch 11"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "Fr": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "De": "Snake Ch 11 Left/Odd OUT to Bus AB0",
+             "Es": "Snake Ch 11 Left/Odd OUT to Bus AB0"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB2_Right_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_right_c5",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "621",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 2 (R)",
+               "Fr": "Ch 2",
+               "De": "Ch 2",
+               "Es": "Ch 2"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 2 (R)",
+               "Fr": "Ch 2",
+               "De": "Ch 2",
+               "Es": "Ch 2"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 2 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 2 D/Pair SORT vers Bus AB2",
+             "De": "Snake Ch 2 R/Gerade AUS an Bus AB2",
+             "Es": "Snake Ch 2 Der/Par SAL a Bus AB2"
+            }
+           },
+           "2": {
+            "value": "622",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 4 (R)",
+               "Fr": "Ch 4",
+               "De": "Ch 4",
+               "Es": "Ch 4"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 4 (R)",
+               "Fr": "Ch 4",
+               "De": "Ch 4",
+               "Es": "Ch 4"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 4 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 4 D/Pair SORT vers Bus AB2",
+             "De": "Snake Ch 4 R/Gerade AUS an Bus AB2",
+             "Es": "Snake Ch 4 Der/Par SAL a Bus AB2"
+            }
+           },
+           "3": {
+            "value": "623",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 6 (R)",
+               "Fr": "Ch 6",
+               "De": "Ch 6",
+               "Es": "Ch 6"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 6 (R)",
+               "Fr": "Ch 6",
+               "De": "Ch 6",
+               "Es": "Ch 6"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 6 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 6 Right/Even OUT to Bus AB2"
+            }
+           },
+           "4": {
+            "value": "624",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 8 (R)",
+               "Fr": "Ch 8",
+               "De": "Ch 8",
+               "Es": "Ch 8"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 8 (R)",
+               "Fr": "Ch 8",
+               "De": "Ch 8",
+               "Es": "Ch 8"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 8 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 8 Right/Even OUT to Bus AB2"
+            }
+           },
+           "5": {
+            "value": "625",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 10 (R)",
+               "Fr": "Ch 10",
+               "De": "Ch 10",
+               "Es": "Ch 10"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 10 (R)",
+               "Fr": "Ch 10",
+               "De": "Ch 10",
+               "Es": "Ch 10"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 10 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 10 Right/Even OUT to Bus AB2"
+            }
+           },
+           "6": {
+            "value": "626",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 12 (R)",
+               "Fr": "Ch 12",
+               "De": "Ch 12",
+               "Es": "Ch 12"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 12 (R)",
+               "Fr": "Ch 12",
+               "De": "Ch 12",
+               "Es": "Ch 12"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "Fr": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "De": "Snake Ch 12 Right/Even OUT to Bus AB2",
+             "Es": "Snake Ch 12 Right/Even OUT to Bus AB2"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB1_Left_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_left_c5",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "611",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 13 (L)",
+               "Fr": "Ch 13",
+               "De": "Ch 13",
+               "Es": "Ch 13"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 13 (L)",
+               "Fr": "Ch 13",
+               "De": "Ch 13",
+               "Es": "Ch 13"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 13 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 13 Left/Odd IN from Bus AB1"
+            }
+           },
+           "2": {
+            "value": "612",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 15 (L)",
+               "Fr": "Ch 15",
+               "De": "Ch 15",
+               "Es": "Ch 15"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 15 (L)",
+               "Fr": "Ch 15",
+               "De": "Ch 15",
+               "Es": "Ch 15"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 15 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 15 G/Impair ENT de Bus AB1",
+             "De": "Snake Ch 15 L/Ungerade EIN von Bus AB1",
+             "Es": "Snake Ch 15 Izq/Impar ENT de Bus AB1"
+            }
+           },
+           "3": {
+            "value": "613",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 17 (L)",
+               "Fr": "Ch 17",
+               "De": "Ch 17",
+               "Es": "Ch 17"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 17 (L)",
+               "Fr": "Ch 17",
+               "De": "Ch 17",
+               "Es": "Ch 17"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 17 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 17 Left/Odd IN from Bus AB1"
+            }
+           },
+           "4": {
+            "value": "614",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 19 (L)",
+               "Fr": "Ch 19",
+               "De": "Ch 19",
+               "Es": "Ch 19"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 19 (L)",
+               "Fr": "Ch 19",
+               "De": "Ch 19",
+               "Es": "Ch 19"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 19 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 19 Left/Odd IN from Bus AB1"
+            }
+           },
+           "5": {
+            "value": "615",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 21 (L)",
+               "Fr": "Ch 21",
+               "De": "Ch 21",
+               "Es": "Ch 21"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 21 (L)",
+               "Fr": "Ch 21",
+               "De": "Ch 21",
+               "Es": "Ch 21"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 21 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 21 G/Impair ENT de Bus AB1",
+             "De": "Snake Ch 21 L/Ungerade EIN von Bus AB1",
+             "Es": "Snake Ch 21 Izq/Impar ENT de Bus AB1"
+            }
+           },
+           "6": {
+            "value": "616",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 23 (L)",
+               "Fr": "Ch 23",
+               "De": "Ch 23",
+               "Es": "Ch 23"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 23 (L)",
+               "Fr": "Ch 23",
+               "De": "Ch 23",
+               "Es": "Ch 23"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "Fr": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "De": "Snake Ch 23 Left/Odd IN from Bus AB1",
+             "Es": "Snake Ch 23 Left/Odd IN from Bus AB1"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB3_Right_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_right_c5",
+          "layout": {
+           "height": 30,
+           "alpha": 0.9,
+           "max_cols": 6,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "631",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 14 (R)",
+               "Fr": "Ch 14",
+               "De": "Ch 14",
+               "Es": "Ch 14"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 14 (R)",
+               "Fr": "Ch 14",
+               "De": "Ch 14",
+               "Es": "Ch 14"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 14 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 14 Right/Even IN from Bus AB3"
+            }
+           },
+           "2": {
+            "value": "632",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 16 (R)",
+               "Fr": "Ch 16",
+               "De": "Ch 16",
+               "Es": "Ch 16"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 16 (R)",
+               "Fr": "Ch 16",
+               "De": "Ch 16",
+               "Es": "Ch 16"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 16 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 16 Right/Even IN from Bus AB3"
+            }
+           },
+           "3": {
+            "value": "633",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 18 (R)",
+               "Fr": "Ch 18",
+               "De": "Ch 18",
+               "Es": "Ch 18"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 18 (R)",
+               "Fr": "Ch 18",
+               "De": "Ch 18",
+               "Es": "Ch 18"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 18 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 18 Right/Even IN from Bus AB3"
+            }
+           },
+           "4": {
+            "value": "634",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 20 (R)",
+               "Fr": "Ch 20",
+               "De": "Ch 20",
+               "Es": "Ch 20"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 20 (R)",
+               "Fr": "Ch 20",
+               "De": "Ch 20",
+               "Es": "Ch 20"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 20 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 20 D/Pair ENT de Bus AB3",
+             "De": "Snake Ch 20 R/Gerade EIN von Bus AB3",
+             "Es": "Snake Ch 20 Der/Par ENT de Bus AB3"
+            }
+           },
+           "5": {
+            "value": "635",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 22 (R)",
+               "Fr": "Ch 22",
+               "De": "Ch 22",
+               "Es": "Ch 22"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 22 (R)",
+               "Fr": "Ch 22",
+               "De": "Ch 22",
+               "Es": "Ch 22"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "De": "Snake Ch 22 Right/Even IN from Bus AB3",
+             "Es": "Snake Ch 22 Right/Even IN from Bus AB3"
+            }
+           },
+           "6": {
+            "value": "636",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Ch 24 (R)",
+               "Fr": "Ch 24",
+               "De": "Ch 24",
+               "Es": "Ch 24"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Ch 24 (R)",
+               "Fr": "Ch 24",
+               "De": "Ch 24",
+               "Es": "Ch 24"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake Ch 24 Right/Even IN from Bus AB3",
+             "Fr": "Snake Ch 24 D/Pair ENT de Bus AB3",
+             "De": "Snake Ch 24 R/Gerade EIN von Bus AB3",
+             "Es": "Snake Ch 24 Der/Par ENT de Bus AB3"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         }
+        }
+       }
+      }
+     }
+    },
+    "Peripherals": {
+     "Peripherals": {
+      "type": "OcaBin",
+      "id": "50.100.1.1.0.2",
+      "geometry": {
+       "anchor": "NSEW"
+      },
+      "behavior": {
+       "overflow_ns": "auto",
+       "overflow_ew": "auto",
+       "fluid_ew": true
+      },
+      "blocks": {
+       "Card_8_Peripheral_Interface": {
+        "type": "OcaBlock",
+        "description": {
+         "En": "Card 8 - Peripheral Channel Routing",
+         "Fr": "Card 8 - Peripheral Canal Routing",
+         "De": "Card 8 - Peripheral Kanal Routing",
+         "Es": "Card 8 - Peripheral Canal Routing",
+         "show_label": false
+        },
+        "layout": {
+         "sticky": ""
+        },
+        "fields": {
+         "Bus_AB00_Periph_Left_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_periph_out_left_c8",
+          "layout": {
+           "height": 30,
+           "max_cols": 5,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "801",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Comp DAC L",
+               "Fr": "Comp DAC L",
+               "De": "Comp DAC L",
+               "Es": "Comp DAC L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Comp DAC L",
+               "Fr": "Comp DAC L",
+               "De": "Comp DAC L",
+               "Es": "Comp DAC L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Computer DAC Left OUT to Bus AB-00",
+             "Fr": "Computer DAC Left OUT to Bus AB-00",
+             "De": "Computer DAC Left OUT to Bus AB-00",
+             "Es": "Computer DAC Left OUT to Bus AB-00"
+            }
+           },
+           "2": {
+            "value": "802",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Sig Gen L",
+               "Fr": "Géné Sig G",
+               "De": "Sig-Gen L",
+               "Es": "Gen Señal Izq"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Sig Gen L",
+               "Fr": "Géné Sig G",
+               "De": "Sig-Gen L",
+               "Es": "Gen Señal Izq"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Signal Generator Left OUT to Bus AB-00",
+             "Fr": "Générateur de signal SORT G vers Bus AB-00",
+             "De": "Signalgenerator AUS L an Bus AB-00",
+             "Es": "Generador de señal SAL Izq a Bus AB-00"
+            }
+           },
+           "3": {
+            "value": "803",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Distortion L",
+               "Fr": "Distortion L",
+               "De": "Distortion L",
+               "Es": "Distortion L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Distortion L",
+               "Fr": "Distortion L",
+               "De": "Distortion L",
+               "Es": "Distortion L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Distortion Analyzer Left OUT to Bus AB-00",
+             "Fr": "Distortion Analyzer Left OUT to Bus AB-00",
+             "De": "Distortion Analyzer Left OUT to Bus AB-00",
+             "Es": "Distortion Analyzer Left OUT to Bus AB-00"
+            }
+           },
+           "4": {
+            "value": "804",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Aux IN L",
+               "Fr": "Aux IN L",
+               "De": "Aux IN L",
+               "Es": "Aux IN L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Aux IN L",
+               "Fr": "Aux IN L",
+               "De": "Aux IN L",
+               "Es": "Aux IN L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Aux Input Left OUT to Bus AB-00",
+             "Fr": "Aux Entrée Left OUT to Bus AB-00",
+             "De": "Aux Eingang Left OUT to Bus AB-00",
+             "Es": "Aux Entrada Left OUT to Bus AB-00"
+            }
+           },
+           "5": {
+            "value": "805",
+            "label": {
+             "active": {
+              "text": {
+               "En": "DUT OUT L",
+               "Fr": "DUT OUT L",
+               "De": "DUT OUT L",
+               "Es": "DUT OUT L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "DUT OUT L",
+               "Fr": "DUT OUT L",
+               "De": "DUT OUT L",
+               "Es": "DUT OUT L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Device Under Test Left OUT to Bus AB-00",
+             "Fr": "Device Under Test Left OUT to Bus AB-00",
+             "De": "Device Under Test Left OUT to Bus AB-00",
+             "Es": "Device Under Test Left OUT to Bus AB-00"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB02_Periph_Right_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_periph_out_right_c8",
+          "layout": {
+           "height": 30,
+           "max_cols": 5,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "821",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Comp DAC R",
+               "Fr": "Comp DAC R",
+               "De": "Comp DAC R",
+               "Es": "Comp DAC R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Comp DAC R",
+               "Fr": "Comp DAC R",
+               "De": "Comp DAC R",
+               "Es": "Comp DAC R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Computer DAC Right OUT to Bus AB-02",
+             "Fr": "DAC ordinateur D SORT vers Bus AB-02",
+             "De": "Computer-DAC R AUS an Bus AB-02",
+             "Es": "DAC de computadora Der SAL a Bus AB-02"
+            }
+           },
+           "2": {
+            "value": "822",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Sig Gen R",
+               "Fr": "Sig Gen R",
+               "De": "Sig Gen R",
+               "Es": "Sig Gen R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Sig Gen R",
+               "Fr": "Sig Gen R",
+               "De": "Sig Gen R",
+               "Es": "Sig Gen R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Signal Generator Right OUT to Bus AB-02",
+             "Fr": "Signal Générateur Right OUT to Bus AB-02",
+             "De": "Signal Generator Right OUT to Bus AB-02",
+             "Es": "Signal Generador Right OUT to Bus AB-02"
+            }
+           },
+           "3": {
+            "value": "823",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Distortion R",
+               "Fr": "Distortion R",
+               "De": "Distortion R",
+               "Es": "Distortion R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Distortion R",
+               "Fr": "Distortion R",
+               "De": "Distortion R",
+               "Es": "Distortion R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Distortion Analyzer Right OUT to Bus AB-02",
+             "Fr": "Distortion Analyzer Right OUT to Bus AB-02",
+             "De": "Distortion Analyzer Right OUT to Bus AB-02",
+             "Es": "Distortion Analyzer Right OUT to Bus AB-02"
+            }
+           },
+           "4": {
+            "value": "824",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Aux IN R",
+               "Fr": "Aux IN R",
+               "De": "Aux IN R",
+               "Es": "Aux IN R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Aux IN R",
+               "Fr": "Aux IN R",
+               "De": "Aux IN R",
+               "Es": "Aux IN R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Aux Input Right OUT to Bus AB-02",
+             "Fr": "Aux Entrée Right OUT to Bus AB-02",
+             "De": "Aux Eingang Right OUT to Bus AB-02",
+             "Es": "Aux Entrada Right OUT to Bus AB-02"
+            }
+           },
+           "5": {
+            "value": "825",
+            "label": {
+             "active": {
+              "text": {
+               "En": "DUT OUT R",
+               "Fr": "DUT OUT R",
+               "De": "DUT OUT R",
+               "Es": "DUT OUT R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "DUT OUT R",
+               "Fr": "DUT OUT R",
+               "De": "DUT OUT R",
+               "Es": "DUT OUT R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Device Under Test Right OUT to Bus AB-02",
+             "Fr": "Device Under Test Right OUT to Bus AB-02",
+             "De": "Device Under Test Right OUT to Bus AB-02",
+             "Es": "Device Under Test Right OUT to Bus AB-02"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB01_Periph_Left_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_periph_in_left_c8",
+          "layout": {
+           "height": 30,
+           "max_cols": 5,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "811",
+            "label": {
+             "active": {
+              "text": {
+               "En": "DUT In L",
+               "Fr": "DUT In L",
+               "De": "DUT In L",
+               "Es": "DUT In L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "DUT In L",
+               "Fr": "DUT In L",
+               "De": "DUT In L",
+               "Es": "DUT In L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Device Under Test Left IN from Bus AB-01",
+             "Fr": "Appareil en test G ENT de Bus AB-01",
+             "De": "Prüfling L EIN von Bus AB-01",
+             "Es": "Dispositivo bajo prueba Izq ENT de Bus AB-01"
+            }
+           },
+           "2": {
+            "value": "812",
+            "label": {
+             "active": {
+              "text": {
+               "En": "DAC IN L",
+               "Fr": "DAC IN L",
+               "De": "DAC IN L",
+               "Es": "DAC IN L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "DAC IN L",
+               "Fr": "DAC IN L",
+               "De": "DAC IN L",
+               "Es": "DAC IN L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "DAC Left IN from Bus AB-01",
+             "Fr": "DAC Left IN from Bus AB-01",
+             "De": "DAC Left IN from Bus AB-01",
+             "Es": "DAC Left IN from Bus AB-01"
+            }
+           },
+           "3": {
+            "value": "813",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Monitor 1 L",
+               "Fr": "Monitor 1 L",
+               "De": "Monitor 1 L",
+               "Es": "Monitor 1 L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Monitor 1 L",
+               "Fr": "Monitor 1 L",
+               "De": "Monitor 1 L",
+               "Es": "Monitor 1 L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Monitor 1 Left IN from Bus AB-01",
+             "Fr": "Moniteur 1 G ENT de Bus AB-01",
+             "De": "Monitor 1 L EIN von Bus AB-01",
+             "Es": "Monitor 1 Izq ENT de Bus AB-01"
+            }
+           },
+           "4": {
+            "value": "814",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Monitor 2 L",
+               "Fr": "Monitor 2 L",
+               "De": "Monitor 2 L",
+               "Es": "Monitor 2 L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Monitor 2 L",
+               "Fr": "Monitor 2 L",
+               "De": "Monitor 2 L",
+               "Es": "Monitor 2 L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Monitor 2 Left IN from Bus AB-01",
+             "Fr": "Monitor 2 Left IN from Bus AB-01",
+             "De": "Monitor 2 Left IN from Bus AB-01",
+             "Es": "Monitor 2 Left IN from Bus AB-01"
+            }
+           },
+           "5": {
+            "value": "815",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Monitor 3 L",
+               "Fr": "Monitor 3 L",
+               "De": "Monitor 3 L",
+               "Es": "Monitor 3 L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Monitor 3 L",
+               "Fr": "Monitor 3 L",
+               "De": "Monitor 3 L",
+               "Es": "Monitor 3 L"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Monitor 3 Left IN from Bus AB-01",
+             "Fr": "Moniteur 3 G ENT de Bus AB-01",
+             "De": "Monitor 3 L EIN von Bus AB-01",
+             "Es": "Monitor 3 Izq ENT de Bus AB-01"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         },
+         "Bus_AB03_Periph_Right_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_periph_in_right_c8",
+          "layout": {
+           "height": 30,
+           "max_cols": 5,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "831",
+            "label": {
+             "active": {
+              "text": {
+               "En": "DUT In R",
+               "Fr": "DUT In R",
+               "De": "DUT In R",
+               "Es": "DUT In R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "DUT In R",
+               "Fr": "DUT In R",
+               "De": "DUT In R",
+               "Es": "DUT In R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Device Under Test Right IN from Bus AB-03",
+             "Fr": "Device Under Test Right IN from Bus AB-03",
+             "De": "Device Under Test Right IN from Bus AB-03",
+             "Es": "Device Under Test Right IN from Bus AB-03"
+            }
+           },
+           "2": {
+            "value": "832",
+            "label": {
+             "active": {
+              "text": {
+               "En": "DAC IN R",
+               "Fr": "ENT DAC D",
+               "De": "DAC EIN R",
+               "Es": "ENT DAC Der"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "DAC IN R",
+               "Fr": "ENT DAC D",
+               "De": "DAC EIN R",
+               "Es": "ENT DAC Der"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "DAC Right IN from Bus AB-03",
+             "Fr": "DAC Right IN from Bus AB-03",
+             "De": "DAC Right IN from Bus AB-03",
+             "Es": "DAC Right IN from Bus AB-03"
+            }
+           },
+           "3": {
+            "value": "833",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Monitor 1 R",
+               "Fr": "Monitor 1 R",
+               "De": "Monitor 1 R",
+               "Es": "Monitor 1 R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Monitor 1 R",
+               "Fr": "Monitor 1 R",
+               "De": "Monitor 1 R",
+               "Es": "Monitor 1 R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Monitor 1 Right IN from Bus AB-03",
+             "Fr": "Monitor 1 Right IN from Bus AB-03",
+             "De": "Monitor 1 Right IN from Bus AB-03",
+             "Es": "Monitor 1 Right IN from Bus AB-03"
+            }
+           },
+           "4": {
+            "value": "834",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Monitor 2 R",
+               "Fr": "Monitor 2 R",
+               "De": "Monitor 2 R",
+               "Es": "Monitor 2 R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Monitor 2 R",
+               "Fr": "Monitor 2 R",
+               "De": "Monitor 2 R",
+               "Es": "Monitor 2 R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Monitor 2 Right IN from Bus AB-03",
+             "Fr": "Moniteur 2 D ENT de Bus AB-03",
+             "De": "Monitor 2 R EIN von Bus AB-03",
+             "Es": "Monitor 2 Der ENT de Bus AB-03"
+            }
+           },
+           "5": {
+            "value": "835",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Monitor 3 R",
+               "Fr": "Monitor 3 R",
+               "De": "Monitor 3 R",
+               "Es": "Monitor 3 R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Monitor 3 R",
+               "Fr": "Monitor 3 R",
+               "De": "Monitor 3 R",
+               "Es": "Monitor 3 R"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Monitor 3 Right IN from Bus AB-03",
+             "Fr": "Moniteur 3 D ENT de Bus AB-03",
+             "De": "Monitor 3 R EIN von Bus AB-03",
+             "Es": "Monitor 3 Der ENT de Bus AB-03"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "komand_seed": false
+         }
+        },
+        "Orientation": "vertical",
+        "style": {
+         "active": {
+          "text_color": "#1a1a1a",
+          "bg_color": "#000000",
+          "border_color": "#FF9900",
+          "glow_intensity": 1,
+          "font_style": "bold",
+          "font_size": null
+         },
+         "inactive": {
+          "text_color": "#888888",
+          "bg_color": "#2b2b2b",
+          "font_style": "normal",
+          "font_size": null,
+          "glow_intensity": 0
+         }
+        }
+       }
+      }
+     },
+     "Test_Gear": {
+      "type": "OcaBin",
+      "id": "50.100.1.1.0.1",
+      "description": {
+       "En": "Root container locked to window edges with smart auto-scrolling.",
+       "Fr": "Conteneur racine verrouillé sur les bords de la fenêtre avec défilement automatique intelligent.",
+       "De": "Root-Container an Fensterrändern fixiert mit intelligentem automatischem Scrollen.",
+       "Es": "Contenedor raíz bloqueado en los bordes de la ventana con desplazamiento automático inteligente."
+      },
+      "geometry": {
+       "anchor": "NSEW"
+      },
+      "behavior": {
+       "overflow_ns": "auto",
+       "overflow_ew": "auto",
+       "fluid_ew": true
+      },
+      "blocks": {
+       "Card_7_Snake_Interface": {
+        "type": "OcaBlock",
+        "description": {
+         "En": "Card 7 - Bench & Patch Routing",
+         "Fr": "Card 7 - Bench & Patch Routing",
+         "De": "Card 7 - Bench & Patch Routing",
+         "Es": "Card 7 - Bench & Patch Routing",
+         "show_label": false
+        },
+        "layout": {
+         "sticky": ""
+        },
+        "fields": {
+         "Bus_AB0_Left_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_left_c7",
+          "layout": {
+           "height": 30,
+           "max_cols": 8,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "701",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Test Patch (L)",
+               "Fr": "Test Patch (L)",
+               "De": "Test Patch (L)",
+               "Es": "Test Patch (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Test Patch (L)",
+               "Fr": "Test Patch (L)",
+               "De": "Test Patch (L)",
+               "Es": "Test Patch (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Test Patch Panel OUT to Bus AB0",
+             "Fr": "Test Patch Panel OUT to Bus AB0",
+             "De": "Test Patch Panel OUT to Bus AB0",
+             "Es": "Test Patch Panel OUT to Bus AB0"
+            }
+           },
+           "2": {
+            "value": "702",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench AP (L)",
+               "Fr": "Bench AP (L)",
+               "De": "Bench AP (L)",
+               "Es": "Bench AP (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench AP (L)",
+               "Fr": "Bench AP (L)",
+               "De": "Bench AP (L)",
+               "Es": "Bench AP (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench AP OUT to Bus AB0",
+             "Fr": "Left Bench AP OUT to Bus AB0",
+             "De": "Left Bench AP OUT to Bus AB0",
+             "Es": "Left Bench AP OUT to Bus AB0"
+            }
+           },
+           "3": {
+            "value": "703",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench Neutrik (L)",
+               "Fr": "Bench Neutrik (L)",
+               "De": "Bench Neutrik (L)",
+               "Es": "Bench Neutrik (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench Neutrik (L)",
+               "Fr": "Bench Neutrik (L)",
+               "De": "Bench Neutrik (L)",
+               "Es": "Bench Neutrik (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench Neutrik RM-1 OUT to Bus AB0",
+             "Fr": "Banc gauche Neutrik RM-1 SORT vers Bus AB0",
+             "De": "Linke Bank Neutrik RM-1 AUS an Bus AB0",
+             "Es": "Banco izquierdo Neutrik RM-1 SAL a Bus AB0"
+            }
+           },
+           "4": {
+            "value": "704",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Music Src (L)",
+               "Fr": "Music Src (L)",
+               "De": "Music Src (L)",
+               "Es": "Music Src (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Music Src (L)",
+               "Fr": "Music Src (L)",
+               "De": "Music Src (L)",
+               "Es": "Music Src (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Balanced Music Source to Bus AB0",
+             "Fr": "Balanced Music Source to Bus AB0",
+             "De": "Balanced Music Source to Bus AB0",
+             "Es": "Balanced Music Source to Bus AB0"
+            }
+           },
+           "5": {
+            "value": "705",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 1 XLR (L)",
+               "Fr": "Snk 1 XLR (L)",
+               "De": "Snk 1 XLR (L)",
+               "Es": "Snk 1 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 1 XLR (L)",
+               "Fr": "Snk 1 XLR (L)",
+               "De": "Snk 1 XLR (L)",
+               "Es": "Snk 1 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 1 Balanced XLR-M OUT to Bus AB0",
+             "Fr": "Snake 1 Balanced XLR-M OUT to Bus AB0",
+             "De": "Snake 1 Balanced XLR-M OUT to Bus AB0",
+             "Es": "Snake 1 Balanced XLR-M OUT to Bus AB0"
+            }
+           },
+           "6": {
+            "value": "706",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 3 XLR (L)",
+               "Fr": "Snk 3 XLR (G)",
+               "De": "Snk 3 XLR (L)",
+               "Es": "Snk 3 XLR (Izq)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 3 XLR (L)",
+               "Fr": "Snk 3 XLR (G)",
+               "De": "Snk 3 XLR (L)",
+               "Es": "Snk 3 XLR (Izq)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 3 Balanced XLR-M OUT to Bus AB0",
+             "Fr": "Snake 3 Balanced XLR-M OUT to Bus AB0",
+             "De": "Snake 3 Balanced XLR-M OUT to Bus AB0",
+             "Es": "Snake 3 Balanced XLR-M OUT to Bus AB0"
+            }
+           },
+           "7": {
+            "value": "707",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 5 XLR (L)",
+               "Fr": "Snk 5 XLR (L)",
+               "De": "Snk 5 XLR (L)",
+               "Es": "Snk 5 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 5 XLR (L)",
+               "Fr": "Snk 5 XLR (L)",
+               "De": "Snk 5 XLR (L)",
+               "Es": "Snk 5 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 5 Balanced XLR-M OUT to Bus AB0",
+             "Fr": "Snake 5 Balanced XLR-M OUT to Bus AB0",
+             "De": "Snake 5 Balanced XLR-M OUT to Bus AB0",
+             "Es": "Snake 5 Balanced XLR-M OUT to Bus AB0"
+            }
+           },
+           "8": {
+            "value": "708",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 7 XLR (L)",
+               "Fr": "Snk 7 XLR (L)",
+               "De": "Snk 7 XLR (L)",
+               "Es": "Snk 7 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 7 XLR (L)",
+               "Fr": "Snk 7 XLR (L)",
+               "De": "Snk 7 XLR (L)",
+               "Es": "Snk 7 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 7 Balanced XLR-M OUT to Bus AB0",
+             "Fr": "Snake 7 Balanced XLR-M OUT to Bus AB0",
+             "De": "Snake 7 Balanced XLR-M OUT to Bus AB0",
+             "Es": "Snake 7 Balanced XLR-M OUT to Bus AB0"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "geometry": {
+           "width": 100
+          },
+          "komand_seed": false
+         },
+         "Bus_AB2_Right_Out": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_out_right_c7",
+          "layout": {
+           "height": 30,
+           "max_cols": 8,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "721",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Test Patch (R)",
+               "Fr": "Test Patch (R)",
+               "De": "Test Patch (R)",
+               "Es": "Test Patch (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Test Patch (R)",
+               "Fr": "Test Patch (R)",
+               "De": "Test Patch (R)",
+               "Es": "Test Patch (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Test Patch Panel OUT to Bus AB2",
+             "Fr": "Test Patch Panel OUT to Bus AB2",
+             "De": "Test Patch Panel OUT to Bus AB2",
+             "Es": "Test Patch Panel OUT to Bus AB2"
+            }
+           },
+           "2": {
+            "value": "722",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench AP (R)",
+               "Fr": "Bench AP (R)",
+               "De": "Bench AP (R)",
+               "Es": "Bench AP (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench AP (R)",
+               "Fr": "Bench AP (R)",
+               "De": "Bench AP (R)",
+               "Es": "Bench AP (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench AP OUT to Bus AB2",
+             "Fr": "Banc gauche AP SORT vers Bus AB2",
+             "De": "Linke Bank AP AUS an Bus AB2",
+             "Es": "Banco izquierdo AP SAL a Bus AB2"
+            }
+           },
+           "3": {
+            "value": "723",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench Neutrik (R)",
+               "Fr": "Bench Neutrik (R)",
+               "De": "Bench Neutrik (R)",
+               "Es": "Bench Neutrik (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench Neutrik (R)",
+               "Fr": "Bench Neutrik (R)",
+               "De": "Bench Neutrik (R)",
+               "Es": "Bench Neutrik (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench Neutrik RM-1 OUT to Bus AB2",
+             "Fr": "Banc gauche Neutrik RM-1 SORT vers Bus AB2",
+             "De": "Linke Bank Neutrik RM-1 AUS an Bus AB2",
+             "Es": "Banco izquierdo Neutrik RM-1 SAL a Bus AB2"
+            }
+           },
+           "4": {
+            "value": "724",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Music Src (R)",
+               "Fr": "Music Src (R)",
+               "De": "Music Src (R)",
+               "Es": "Music Src (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Music Src (R)",
+               "Fr": "Music Src (R)",
+               "De": "Music Src (R)",
+               "Es": "Music Src (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Balanced Music Source to Bus AB2",
+             "Fr": "Balanced Music Source to Bus AB2",
+             "De": "Balanced Music Source to Bus AB2",
+             "Es": "Balanced Music Source to Bus AB2"
+            }
+           },
+           "5": {
+            "value": "725",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 2 XLR (R)",
+               "Fr": "Snk 2 XLR (R)",
+               "De": "Snk 2 XLR (R)",
+               "Es": "Snk 2 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 2 XLR (R)",
+               "Fr": "Snk 2 XLR (R)",
+               "De": "Snk 2 XLR (R)",
+               "Es": "Snk 2 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 2 Balanced XLR-M OUT to Bus AB2",
+             "Fr": "Snake 2 Balanced XLR-M OUT to Bus AB2",
+             "De": "Snake 2 Balanced XLR-M OUT to Bus AB2",
+             "Es": "Snake 2 Balanced XLR-M OUT to Bus AB2"
+            }
+           },
+           "6": {
+            "value": "726",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 4 XLR (R)",
+               "Fr": "Snk 4 XLR (R)",
+               "De": "Snk 4 XLR (R)",
+               "Es": "Snk 4 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 4 XLR (R)",
+               "Fr": "Snk 4 XLR (R)",
+               "De": "Snk 4 XLR (R)",
+               "Es": "Snk 4 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 4 Balanced XLR-M OUT to Bus AB2",
+             "Fr": "Snake 4 Balanced XLR-M OUT to Bus AB2",
+             "De": "Snake 4 Balanced XLR-M OUT to Bus AB2",
+             "Es": "Snake 4 Balanced XLR-M OUT to Bus AB2"
+            }
+           },
+           "7": {
+            "value": "727",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 6 XLR (R)",
+               "Fr": "Snk 6 XLR (R)",
+               "De": "Snk 6 XLR (R)",
+               "Es": "Snk 6 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 6 XLR (R)",
+               "Fr": "Snk 6 XLR (R)",
+               "De": "Snk 6 XLR (R)",
+               "Es": "Snk 6 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 6 Balanced XLR-M OUT to Bus AB2",
+             "Fr": "Snake 6 Balanced XLR-M OUT to Bus AB2",
+             "De": "Snake 6 Balanced XLR-M OUT to Bus AB2",
+             "Es": "Snake 6 Balanced XLR-M OUT to Bus AB2"
+            }
+           },
+           "8": {
+            "value": "728",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 8 XLR (R)",
+               "Fr": "Snk 8 XLR (R)",
+               "De": "Snk 8 XLR (R)",
+               "Es": "Snk 8 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 8 XLR (R)",
+               "Fr": "Snk 8 XLR (R)",
+               "De": "Snk 8 XLR (R)",
+               "Es": "Snk 8 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 8 Balanced XLR-M OUT to Bus AB2",
+             "Fr": "Snake 8 Balanced XLR-M OUT to Bus AB2",
+             "De": "Snake 8 Balanced XLR-M OUT to Bus AB2",
+             "Es": "Snake 8 Balanced XLR-M OUT to Bus AB2"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "geometry": {
+           "width": 100
+          },
+          "komand_seed": false
+         },
+         "Bus_AB1_Left_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_left_c7",
+          "layout": {
+           "height": 30,
+           "max_cols": 8,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "711",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Test Patch (L)",
+               "Fr": "Test Patch (L)",
+               "De": "Test Patch (L)",
+               "Es": "Test Patch (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Test Patch (L)",
+               "Fr": "Test Patch (L)",
+               "De": "Test Patch (L)",
+               "Es": "Test Patch (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Test Patch Panel IN from Bus AB1",
+             "Fr": "Test Patch Panel IN from Bus AB1",
+             "De": "Test Patch Panel IN from Bus AB1",
+             "Es": "Test Patch Panel IN from Bus AB1"
+            }
+           },
+           "2": {
+            "value": "712",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench AP (L)",
+               "Fr": "Bench AP (L)",
+               "De": "Bench AP (L)",
+               "Es": "Bench AP (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench AP (L)",
+               "Fr": "Bench AP (L)",
+               "De": "Bench AP (L)",
+               "Es": "Bench AP (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench AP IN from Bus AB1",
+             "Fr": "Left Bench AP IN from Bus AB1",
+             "De": "Left Bench AP IN from Bus AB1",
+             "Es": "Left Bench AP IN from Bus AB1"
+            }
+           },
+           "3": {
+            "value": "713",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench Neutrik (L)",
+               "Fr": "Bench Neutrik (L)",
+               "De": "Bench Neutrik (L)",
+               "Es": "Bench Neutrik (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench Neutrik (L)",
+               "Fr": "Bench Neutrik (L)",
+               "De": "Bench Neutrik (L)",
+               "Es": "Bench Neutrik (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench Neutrik RM-1 IN from Bus AB1",
+             "Fr": "Left Bench Neutrik RM-1 IN from Bus AB1",
+             "De": "Left Bench Neutrik RM-1 IN from Bus AB1",
+             "Es": "Left Bench Neutrik RM-1 IN from Bus AB1"
+            }
+           },
+           "4": {
+            "value": "714",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Speakers (L)",
+               "Fr": "Speakers (L)",
+               "De": "Speakers (L)",
+               "Es": "Speakers (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Speakers (L)",
+               "Fr": "Speakers (L)",
+               "De": "Speakers (L)",
+               "Es": "Speakers (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Balanced Speakers IN from Bus AB1",
+             "Fr": "Haut-parleurs symétriques ENT de Bus AB1",
+             "De": "Symmetrische Lautsprecher EIN von Bus AB1",
+             "Es": "Altavoces balanceados ENT de Bus AB1"
+            }
+           },
+           "5": {
+            "value": "715",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 1 XLR (L)",
+               "Fr": "Snk 1 XLR (L)",
+               "De": "Snk 1 XLR (L)",
+               "Es": "Snk 1 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 1 XLR (L)",
+               "Fr": "Snk 1 XLR (L)",
+               "De": "Snk 1 XLR (L)",
+               "Es": "Snk 1 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 1 Balanced XLR-M IN from Bus AB1",
+             "Fr": "Snake 1 XLR-M symétrique ENT de Bus AB1",
+             "De": "Snake 1 Symmetrisch XLR-M EIN von Bus AB1",
+             "Es": "Snake 1 XLR-M balanceado ENT de Bus AB1"
+            }
+           },
+           "6": {
+            "value": "716",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 3 XLR (L)",
+               "Fr": "Snk 3 XLR (G)",
+               "De": "Snk 3 XLR (L)",
+               "Es": "Snk 3 XLR (Izq)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 3 XLR (L)",
+               "Fr": "Snk 3 XLR (G)",
+               "De": "Snk 3 XLR (L)",
+               "Es": "Snk 3 XLR (Izq)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 3 Balanced XLR-M IN from Bus AB1",
+             "Fr": "Snake 3 Balanced XLR-M IN from Bus AB1",
+             "De": "Snake 3 Balanced XLR-M IN from Bus AB1",
+             "Es": "Snake 3 Balanced XLR-M IN from Bus AB1"
+            }
+           },
+           "7": {
+            "value": "717",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 5 XLR (L)",
+               "Fr": "Snk 5 XLR (L)",
+               "De": "Snk 5 XLR (L)",
+               "Es": "Snk 5 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 5 XLR (L)",
+               "Fr": "Snk 5 XLR (L)",
+               "De": "Snk 5 XLR (L)",
+               "Es": "Snk 5 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 5 Balanced XLR-M IN from Bus AB1",
+             "Fr": "Snake 5 Balanced XLR-M IN from Bus AB1",
+             "De": "Snake 5 Balanced XLR-M IN from Bus AB1",
+             "Es": "Snake 5 Balanced XLR-M IN from Bus AB1"
+            }
+           },
+           "8": {
+            "value": "718",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 7 XLR (L)",
+               "Fr": "Snk 7 XLR (L)",
+               "De": "Snk 7 XLR (L)",
+               "Es": "Snk 7 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 7 XLR (L)",
+               "Fr": "Snk 7 XLR (L)",
+               "De": "Snk 7 XLR (L)",
+               "Es": "Snk 7 XLR (L)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 7 Balanced XLR-M IN from Bus AB1",
+             "Fr": "Snake 7 Balanced XLR-M IN from Bus AB1",
+             "De": "Snake 7 Balanced XLR-M IN from Bus AB1",
+             "Es": "Snake 7 Balanced XLR-M IN from Bus AB1"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "geometry": {
+           "width": 100
+          },
+          "komand_seed": false
+         },
+         "Bus_AB3_Right_In": {
+          "type": "_GuiButtonToggler",
+          "AES70": "OcaSwitch",
+          "handler": "set_snake_in_right_c7",
+          "layout": {
+           "height": 30,
+           "max_cols": 8,
+           "width": "100%",
+           "font": 14,
+           "padx": 0,
+           "pady": 0,
+           "alpha": 0.9
+          },
+          "style": {
+           "active": {
+            "font_style": "bold",
+            "font_size": null,
+            "text_color": "#FF9900",
+            "bg_color": "#000000",
+            "border_color": "#FF9900",
+            "border_thickness": 2,
+            "glow_intensity": 50
+           },
+           "inactive": {
+            "font_style": "normal",
+            "font_size": null,
+            "text_color": "#888888",
+            "bg_color": "#2b2b2b",
+            "border_color": "#555555",
+            "border_thickness": 2,
+            "glow_intensity": 0
+           }
+          },
+          "options": {
+           "1": {
+            "value": "731",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Test Patch (R)",
+               "Fr": "Test Patch (R)",
+               "De": "Test Patch (R)",
+               "Es": "Test Patch (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Test Patch (R)",
+               "Fr": "Test Patch (R)",
+               "De": "Test Patch (R)",
+               "Es": "Test Patch (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Test Patch Panel IN from Bus AB3",
+             "Fr": "ENT panneau de brassage de test de Bus AB3",
+             "De": "Test-Patchpanel EIN von Bus AB3",
+             "Es": "ENT panel de conexiones de prueba de Bus AB3"
+            }
+           },
+           "2": {
+            "value": "732",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench AP (R)",
+               "Fr": "Bench AP (R)",
+               "De": "Bench AP (R)",
+               "Es": "Bench AP (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench AP (R)",
+               "Fr": "Bench AP (R)",
+               "De": "Bench AP (R)",
+               "Es": "Bench AP (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench AP IN from Bus AB3",
+             "Fr": "Left Bench AP IN from Bus AB3",
+             "De": "Left Bench AP IN from Bus AB3",
+             "Es": "Left Bench AP IN from Bus AB3"
+            }
+           },
+           "3": {
+            "value": "733",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Bench Neutrik (R)",
+               "Fr": "Bench Neutrik (R)",
+               "De": "Bench Neutrik (R)",
+               "Es": "Bench Neutrik (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Bench Neutrik (R)",
+               "Fr": "Bench Neutrik (R)",
+               "De": "Bench Neutrik (R)",
+               "Es": "Bench Neutrik (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Left Bench Neutrik RM-1 IN from Bus AB3",
+             "Fr": "Left Bench Neutrik RM-1 IN from Bus AB3",
+             "De": "Left Bench Neutrik RM-1 IN from Bus AB3",
+             "Es": "Left Bench Neutrik RM-1 IN from Bus AB3"
+            }
+           },
+           "4": {
+            "value": "734",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Speakers (R)",
+               "Fr": "Speakers (R)",
+               "De": "Speakers (R)",
+               "Es": "Speakers (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Speakers (R)",
+               "Fr": "Speakers (R)",
+               "De": "Speakers (R)",
+               "Es": "Speakers (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Balanced Speakers IN from Bus AB3",
+             "Fr": "Balanced Speakers IN from Bus AB3",
+             "De": "Balanced Speakers IN from Bus AB3",
+             "Es": "Balanced Speakers IN from Bus AB3"
+            }
+           },
+           "5": {
+            "value": "735",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 2 XLR (R)",
+               "Fr": "Snk 2 XLR (R)",
+               "De": "Snk 2 XLR (R)",
+               "Es": "Snk 2 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 2 XLR (R)",
+               "Fr": "Snk 2 XLR (R)",
+               "De": "Snk 2 XLR (R)",
+               "Es": "Snk 2 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 2 Balanced XLR-M IN from Bus AB3",
+             "Fr": "Snake 2 Balanced XLR-M IN from Bus AB3",
+             "De": "Snake 2 Balanced XLR-M IN from Bus AB3",
+             "Es": "Snake 2 Balanced XLR-M IN from Bus AB3"
+            }
+           },
+           "6": {
+            "value": "736",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 4 XLR (R)",
+               "Fr": "Snk 4 XLR (R)",
+               "De": "Snk 4 XLR (R)",
+               "Es": "Snk 4 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 4 XLR (R)",
+               "Fr": "Snk 4 XLR (R)",
+               "De": "Snk 4 XLR (R)",
+               "Es": "Snk 4 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 4 Balanced XLR-M IN from Bus AB3",
+             "Fr": "Snake 4 Balanced XLR-M IN from Bus AB3",
+             "De": "Snake 4 Balanced XLR-M IN from Bus AB3",
+             "Es": "Snake 4 Balanced XLR-M IN from Bus AB3"
+            }
+           },
+           "7": {
+            "value": "737",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 6 XLR (R)",
+               "Fr": "Snk 6 XLR (R)",
+               "De": "Snk 6 XLR (R)",
+               "Es": "Snk 6 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 6 XLR (R)",
+               "Fr": "Snk 6 XLR (R)",
+               "De": "Snk 6 XLR (R)",
+               "Es": "Snk 6 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 6 Balanced XLR-M IN from Bus AB3",
+             "Fr": "Snake 6 Balanced XLR-M IN from Bus AB3",
+             "De": "Snake 6 Balanced XLR-M IN from Bus AB3",
+             "Es": "Snake 6 Balanced XLR-M IN from Bus AB3"
+            }
+           },
+           "8": {
+            "value": "738",
+            "label": {
+             "active": {
+              "text": {
+               "En": "Snk 8 XLR (R)",
+               "Fr": "Snk 8 XLR (R)",
+               "De": "Snk 8 XLR (R)",
+               "Es": "Snk 8 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             },
+             "inactive": {
+              "text": {
+               "En": "Snk 8 XLR (R)",
+               "Fr": "Snk 8 XLR (R)",
+               "De": "Snk 8 XLR (R)",
+               "Es": "Snk 8 XLR (R)"
+              },
+              "text_size": 12,
+              "text_color": "#cccccc"
+             }
+            },
+            "description": {
+             "En": "Snake 8 Balanced XLR-M IN from Bus AB3",
+             "Fr": "Snake 8 Balanced XLR-M IN from Bus AB3",
+             "De": "Snake 8 Balanced XLR-M IN from Bus AB3",
+             "Es": "Snake 8 Balanced XLR-M IN from Bus AB3"
+            }
+           }
+          },
+          "selection_mode": "radio",
+          "domain": {
+           "Allow_Null": true,
+           "Allow_Multi_Alt_Select": true
+          },
+          "komand_handler": {
+           "enable": true,
+           "komand_type": "set",
+           "sub_path": "Routing",
+           "command": "Close_Channels",
+           "input_name": "channel_list",
+           "converter": ""
+          },
+          "geometry": {
+           "width": 100
+          },
+          "komand_seed": false
+         }
+        }
+       }
+      }
+     }
+    },
+    "Setup": {
+     "type": "OcaBin",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "blocks": {
+      "Status": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Status",
+        "Fr": "Status",
+        "De": "Status",
+        "Es": "Status",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "notes": "Owner, 2026-11-04: the router is assumed always on (3235.gui `declared.always_on`) and chak-chucks at exactly the top of every hour (`declared.on_the_hour`: Close_All then Open_All). Both are said here, read off the device's own document, which the VISA plugin writes.",
+       "fields": {
+        "connection_status": {
+         "type": "_SmartLight",
+         "label": {
+          "En": "Reachable",
+          "Fr": "Reachable",
+          "De": "Reachable",
+          "Es": "Reachable"
+         },
+         "value_default": "unknown",
+         "device_state": "status",
+         "layout": {
+          "width": "100%"
+         }
+        },
+        "always_on": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Always on",
+          "Fr": "Always on",
+          "De": "Always on",
+          "Es": "Always on"
+         },
+         "value_default": "---",
+         "device_state": "always_on",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         },
+         "notes": "\"1\" while the sheet declares it always on: never asked, never demoted, never decayed."
+        },
+        "evidence": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Why present",
+          "Fr": "Why present",
+          "De": "Why present",
+          "Es": "Why present"
+         },
+         "value_default": "---",
+         "device_state": "evidence",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "resource": {
+         "type": "_TextInput",
+         "label": {
+          "En": "VISA resource",
+          "Fr": "VISA resource",
+          "De": "VISA resource",
+          "Es": "VISA resource"
+         },
+         "value_default": "---",
+         "device_state": "resource",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "last_chime": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Last hour chime",
+          "Fr": "Last hour chime",
+          "De": "Last hour chime",
+          "Es": "Last hour chime"
+         },
+         "value_default": "---",
+         "device_state": "last_chime",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         },
+         "notes": "What went out at hh:00:00 — each command, ✗ on one that failed."
+        },
+        "last_chime_at": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Chimed at (unix s)",
+          "Fr": "Chimed at (unix s)",
+          "De": "Chimed at (unix s)",
+          "Es": "Chimed at (unix s)"
+         },
+         "value_default": "---",
+         "device_state": "last_chime_at",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "last_chime_ok": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Chime OK",
+          "Fr": "Chime OK",
+          "De": "Chime OK",
+          "Es": "Chime OK"
+         },
+         "value_default": "---",
+         "device_state": "last_chime_ok",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         },
+         "notes": "\"1\" when every step of the chime went; \"0\" when one failed."
+        }
+       }
+      },
+      "Instrument_Setup": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Reset, identity and calibration",
+        "Fr": "Réinitialisation, identité et étalonnage",
+        "De": "Zurücksetzen, Identität und Kalibrierung",
+        "Es": "Reinicio, identidad y calibración"
+       },
+       "fields": {
+        "Open_All": {
+         "type": "_GuiActuator",
+         "AES70": "OcaBooleanActuator",
+         "label": {
+          "inactive": {
+           "text": {
+            "En": "ALL OPEN  —  OPEN 000-999",
+            "Fr": "ALL OPEN  —  OPEN 000-999",
+            "De": "ALL OPEN  —  OPEN 000-999",
+            "Es": "ALL OPEN  —  OPEN 000-999"
+           },
+           "text_size": 13,
+           "text_color": "#FFD400"
+          }
+         },
+         "layout": {
+          "height": 44,
+          "width": "100%",
+          "stretch": "width",
+          "font": 13,
+          "padx": 4,
+          "pady": 6
+         },
+         "style": {
+          "active": {
+           "font_style": "bold",
+           "font_size": null,
+           "text_color": "#FFD400",
+           "bg_color": "#000000",
+           "border_color": "#FFD400",
+           "border_thickness": 2,
+           "glow_intensity": 1.944
+          },
+          "inactive": {
+           "font_style": "normal",
+           "font_size": null,
+           "text_color": "#888888",
+           "bg_color": "#2b2b2b",
+           "border_color": "#555555",
+           "border_thickness": 2,
+           "glow_intensity": 0
+          }
+         },
+         "description": {
+          "En": "Every relay open — nothing connected to anything. The 3235 has no clear-all; this is it.",
+          "Fr": "Every relay open — nothing connected to anything. The 3235 has no clear-all; this is it.",
+          "De": "Every relay open — nothing connected to anything. The 3235 has no clear-all; this is it.",
+          "Es": "Every relay open — nothing connected to anything. The 3235 has no clear-all; this is it."
+         },
+         "komand_handler": {
+          "enable": true,
+          "komand_type": "do",
+          "sub_path": "Router",
+          "command": "Open_All",
+          "input_name": "",
+          "converter": ""
+         }
+        },
+        "Reset_Device": {
+         "type": "_GuiActuator",
+         "label": {
+          "inactive": {
+           "text": {
+            "En": "RESET INSTRUMENT (*RST)",
+            "Fr": "RÉINITIALISER (*RST)",
+            "De": "ZURÜCKSETZEN (*RST)",
+            "Es": "REINICIAR (*RST)"
+           },
+           "text_size": 12,
+           "text_color": "#FF6B6B"
+          }
+         },
+         "AES70": "OcaBooleanActuator",
+         "style": {
+          "active": {
+           "font_style": "bold",
+           "font_size": null,
+           "text_color": "#FF6B6B",
+           "bg_color": "#000000",
+           "border_color": "#FF3B30",
+           "border_thickness": 2,
+           "glow_intensity": 1.944
+          },
+          "inactive": {
+           "font_style": "normal",
+           "font_size": null,
+           "text_color": "#888888",
+           "bg_color": "#2b2b2b",
+           "border_color": "#555555",
+           "border_thickness": 2,
+           "glow_intensity": 0
+          }
+         },
+         "komand_handler": {
+          "enable": true,
+          "komand_type": "do",
+          "sub_path": "Router",
+          "command": "Reset_Device"
+         }
+        },
+        "Setup_Break": {
+         "type": "OcaSeparator",
+         "description": "------------------------------------------------"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "descriptor": {
+   "model": "3235",
+   "manufacturer": "HP / Agilent / Keysight",
+   "type": "Router",
+   "notes": "High-perf Switching Matrix",
+   "declared": {
+    "where": "Not here. WHICH box is a 3235 is an installation fact, declared by a person in INSTRUMENTS/_komand/declared.json (the Rosetta Stone override, owner 2026-11-05) — on this bench TCPIP::44.44.44.222::gpib7,10::INSTR. This block says how ANY declared 3235 behaves.",
+    "listen_only": true,
+    "why": "The 3235 takes commands and answers none of them, so `*IDN?` returns nothing and no scan can find it. Declared here instead: the orchestrator adds it to the write map from this sheet, and the heartbeat leaves it alone rather than marking a working matrix unreachable once a minute. Verified 2026-08-08 — this resource accepts `OPEN 000-999` and replies with nothing, which is correct.",
+    "on_connect": [
+     "Open_All"
+    ],
+    "always_on": true,
+    "always_on_why": "Owner, 2026-11-04: assume the router is always on. It answers nothing, so the only evidence there ever was is its gateway's word — asking for that every sweep and every heartbeat made it slow and made it flap stale/declared. With always_on it is published present on this sheet's word: never asked, never demoted by a sweep, never decayed by the five-minute trust window.",
+    "on_the_hour": [
+     "Close_All",
+     "Open_All"
+    ],
+    "on_the_hour_gap_ms": 300,
+    "on_the_hour_why": "Owner, 2026-11-04: a chak-chuck at EXACTLY the top of the hour, as part of the hour's reset — every relay closes, then every relay opens, so you hear the frame work and it ends in its known state (nothing connected). Sent at hh:00:00 by the VISA plugin's own clock, past the hour's write hold; gap_ms is the pause between the two so the two clacks are heard apart."
+   },
+   "channel_format": {
+    "pattern": "SCC",
+    "description": "One digit of slot then two of channel, so 705 is slot 7 channel 05. `OPEN`/`CLOSE` take a list or a range over the same numbering, which is what makes `OPEN 000-999` mean every relay in the frame."
+   },
+   "slots": {
+    "4": {
+     "channels": 24
+    },
+    "5": {
+     "channels": 24
+    },
+    "6": {
+     "channels": 24
+    },
+    "7": {
+     "channels": 32
+    },
+    "8": {
+     "channels": 20
+    },
+    "9": {
+     "channels": 12
+    }
+   },
+   "connections": [
+    {
+     "channel": "401",
+     "slot": 4,
+     "label": "Ch 1 (L)"
+    },
+    {
+     "channel": "402",
+     "slot": 4,
+     "label": "Ch 3 (L)"
+    },
+    {
+     "channel": "403",
+     "slot": 4,
+     "label": "Ch 5 (L)"
+    },
+    {
+     "channel": "404",
+     "slot": 4,
+     "label": "Ch 7 (L)"
+    },
+    {
+     "channel": "405",
+     "slot": 4,
+     "label": "Ch 9 (L)"
+    },
+    {
+     "channel": "406",
+     "slot": 4,
+     "label": "Ch 11 (L)"
+    },
+    {
+     "channel": "411",
+     "slot": 4,
+     "label": "Ch 13 (L)"
+    },
+    {
+     "channel": "412",
+     "slot": 4,
+     "label": "Ch 15 (L)"
+    },
+    {
+     "channel": "413",
+     "slot": 4,
+     "label": "Ch 17 (L)"
+    },
+    {
+     "channel": "414",
+     "slot": 4,
+     "label": "Ch 19 (L)"
+    },
+    {
+     "channel": "415",
+     "slot": 4,
+     "label": "Ch 21 (L)"
+    },
+    {
+     "channel": "416",
+     "slot": 4,
+     "label": "Ch 23 (L)"
+    },
+    {
+     "channel": "421",
+     "slot": 4,
+     "label": "Ch 2 (R)"
+    },
+    {
+     "channel": "422",
+     "slot": 4,
+     "label": "Ch 4 (R)"
+    },
+    {
+     "channel": "423",
+     "slot": 4,
+     "label": "Ch 6 (R)"
+    },
+    {
+     "channel": "424",
+     "slot": 4,
+     "label": "Ch 8 (R)"
+    },
+    {
+     "channel": "425",
+     "slot": 4,
+     "label": "Ch 10 (R)"
+    },
+    {
+     "channel": "426",
+     "slot": 4,
+     "label": "Ch 12 (R)"
+    },
+    {
+     "channel": "431",
+     "slot": 4,
+     "label": "Ch 14 (R)"
+    },
+    {
+     "channel": "432",
+     "slot": 4,
+     "label": "Ch 16 (R)"
+    },
+    {
+     "channel": "433",
+     "slot": 4,
+     "label": "Ch 18 (R)"
+    },
+    {
+     "channel": "434",
+     "slot": 4,
+     "label": "Ch 20 (R)"
+    },
+    {
+     "channel": "435",
+     "slot": 4,
+     "label": "Ch 22 (R)"
+    },
+    {
+     "channel": "436",
+     "slot": 4,
+     "label": "Ch 24 (R)"
+    },
+    {
+     "channel": "501",
+     "slot": 5,
+     "label": "Ch 1 (L)"
+    },
+    {
+     "channel": "502",
+     "slot": 5,
+     "label": "Ch 3 (L)"
+    },
+    {
+     "channel": "503",
+     "slot": 5,
+     "label": "Ch 5 (L)"
+    },
+    {
+     "channel": "504",
+     "slot": 5,
+     "label": "Ch 7 (L)"
+    },
+    {
+     "channel": "505",
+     "slot": 5,
+     "label": "Ch 9 (L)"
+    },
+    {
+     "channel": "506",
+     "slot": 5,
+     "label": "Ch 11 (L)"
+    },
+    {
+     "channel": "511",
+     "slot": 5,
+     "label": "Ch 13 (L)"
+    },
+    {
+     "channel": "512",
+     "slot": 5,
+     "label": "Ch 15 (L)"
+    },
+    {
+     "channel": "513",
+     "slot": 5,
+     "label": "Ch 17 (L)"
+    },
+    {
+     "channel": "514",
+     "slot": 5,
+     "label": "Ch 19 (L)"
+    },
+    {
+     "channel": "515",
+     "slot": 5,
+     "label": "Ch 21 (L)"
+    },
+    {
+     "channel": "516",
+     "slot": 5,
+     "label": "Ch 23 (L)"
+    },
+    {
+     "channel": "521",
+     "slot": 5,
+     "label": "Ch 2 (R)"
+    },
+    {
+     "channel": "522",
+     "slot": 5,
+     "label": "Ch 4 (R)"
+    },
+    {
+     "channel": "523",
+     "slot": 5,
+     "label": "Ch 6 (R)"
+    },
+    {
+     "channel": "524",
+     "slot": 5,
+     "label": "Ch 8 (R)"
+    },
+    {
+     "channel": "525",
+     "slot": 5,
+     "label": "Ch 10 (R)"
+    },
+    {
+     "channel": "526",
+     "slot": 5,
+     "label": "Ch 12 (R)"
+    },
+    {
+     "channel": "531",
+     "slot": 5,
+     "label": "Ch 14 (R)"
+    },
+    {
+     "channel": "532",
+     "slot": 5,
+     "label": "Ch 16 (R)"
+    },
+    {
+     "channel": "533",
+     "slot": 5,
+     "label": "Ch 18 (R)"
+    },
+    {
+     "channel": "534",
+     "slot": 5,
+     "label": "Ch 20 (R)"
+    },
+    {
+     "channel": "535",
+     "slot": 5,
+     "label": "Ch 22 (R)"
+    },
+    {
+     "channel": "536",
+     "slot": 5,
+     "label": "Ch 24 (R)"
+    },
+    {
+     "channel": "601",
+     "slot": 6,
+     "label": "Ch 1 (L)"
+    },
+    {
+     "channel": "602",
+     "slot": 6,
+     "label": "Ch 3 (L)"
+    },
+    {
+     "channel": "603",
+     "slot": 6,
+     "label": "Ch 5 (L)"
+    },
+    {
+     "channel": "604",
+     "slot": 6,
+     "label": "Ch 7 (L)"
+    },
+    {
+     "channel": "605",
+     "slot": 6,
+     "label": "Ch 9 (L)"
+    },
+    {
+     "channel": "606",
+     "slot": 6,
+     "label": "Ch 11 (L)"
+    },
+    {
+     "channel": "611",
+     "slot": 6,
+     "label": "Ch 13 (L)"
+    },
+    {
+     "channel": "612",
+     "slot": 6,
+     "label": "Ch 15 (L)"
+    },
+    {
+     "channel": "613",
+     "slot": 6,
+     "label": "Ch 17 (L)"
+    },
+    {
+     "channel": "614",
+     "slot": 6,
+     "label": "Ch 19 (L)"
+    },
+    {
+     "channel": "615",
+     "slot": 6,
+     "label": "Ch 21 (L)"
+    },
+    {
+     "channel": "616",
+     "slot": 6,
+     "label": "Ch 23 (L)"
+    },
+    {
+     "channel": "621",
+     "slot": 6,
+     "label": "Ch 2 (R)"
+    },
+    {
+     "channel": "622",
+     "slot": 6,
+     "label": "Ch 4 (R)"
+    },
+    {
+     "channel": "623",
+     "slot": 6,
+     "label": "Ch 6 (R)"
+    },
+    {
+     "channel": "624",
+     "slot": 6,
+     "label": "Ch 8 (R)"
+    },
+    {
+     "channel": "625",
+     "slot": 6,
+     "label": "Ch 10 (R)"
+    },
+    {
+     "channel": "626",
+     "slot": 6,
+     "label": "Ch 12 (R)"
+    },
+    {
+     "channel": "631",
+     "slot": 6,
+     "label": "Ch 14 (R)"
+    },
+    {
+     "channel": "632",
+     "slot": 6,
+     "label": "Ch 16 (R)"
+    },
+    {
+     "channel": "633",
+     "slot": 6,
+     "label": "Ch 18 (R)"
+    },
+    {
+     "channel": "634",
+     "slot": 6,
+     "label": "Ch 20 (R)"
+    },
+    {
+     "channel": "635",
+     "slot": 6,
+     "label": "Ch 22 (R)"
+    },
+    {
+     "channel": "636",
+     "slot": 6,
+     "label": "Ch 24 (R)"
+    },
+    {
+     "channel": "701",
+     "slot": 7,
+     "label": "Test Patch (L)"
+    },
+    {
+     "channel": "702",
+     "slot": 7,
+     "label": "Bench AP (L)"
+    },
+    {
+     "channel": "703",
+     "slot": 7,
+     "label": "Bench Neutrik (L)"
+    },
+    {
+     "channel": "704",
+     "slot": 7,
+     "label": "Music Src (L)"
+    },
+    {
+     "channel": "705",
+     "slot": 7,
+     "label": "Snk 1 XLR (L)"
+    },
+    {
+     "channel": "706",
+     "slot": 7,
+     "label": "Snk 3 XLR (L)"
+    },
+    {
+     "channel": "707",
+     "slot": 7,
+     "label": "Snk 5 XLR (L)"
+    },
+    {
+     "channel": "708",
+     "slot": 7,
+     "label": "Snk 7 XLR (L)"
+    },
+    {
+     "channel": "711",
+     "slot": 7,
+     "label": "Test Patch (L)"
+    },
+    {
+     "channel": "712",
+     "slot": 7,
+     "label": "Bench AP (L)"
+    },
+    {
+     "channel": "713",
+     "slot": 7,
+     "label": "Bench Neutrik (L)"
+    },
+    {
+     "channel": "714",
+     "slot": 7,
+     "label": "Speakers (L)"
+    },
+    {
+     "channel": "715",
+     "slot": 7,
+     "label": "Snk 1 XLR (L)"
+    },
+    {
+     "channel": "716",
+     "slot": 7,
+     "label": "Snk 3 XLR (L)"
+    },
+    {
+     "channel": "717",
+     "slot": 7,
+     "label": "Snk 5 XLR (L)"
+    },
+    {
+     "channel": "718",
+     "slot": 7,
+     "label": "Snk 7 XLR (L)"
+    },
+    {
+     "channel": "721",
+     "slot": 7,
+     "label": "Test Patch (R)"
+    },
+    {
+     "channel": "722",
+     "slot": 7,
+     "label": "Bench AP (R)"
+    },
+    {
+     "channel": "723",
+     "slot": 7,
+     "label": "Bench Neutrik (R)"
+    },
+    {
+     "channel": "724",
+     "slot": 7,
+     "label": "Music Src (R)"
+    },
+    {
+     "channel": "725",
+     "slot": 7,
+     "label": "Snk 2 XLR (R)"
+    },
+    {
+     "channel": "726",
+     "slot": 7,
+     "label": "Snk 4 XLR (R)"
+    },
+    {
+     "channel": "727",
+     "slot": 7,
+     "label": "Snk 6 XLR (R)"
+    },
+    {
+     "channel": "728",
+     "slot": 7,
+     "label": "Snk 8 XLR (R)"
+    },
+    {
+     "channel": "731",
+     "slot": 7,
+     "label": "Test Patch (R)"
+    },
+    {
+     "channel": "732",
+     "slot": 7,
+     "label": "Bench AP (R)"
+    },
+    {
+     "channel": "733",
+     "slot": 7,
+     "label": "Bench Neutrik (R)"
+    },
+    {
+     "channel": "734",
+     "slot": 7,
+     "label": "Speakers (R)"
+    },
+    {
+     "channel": "735",
+     "slot": 7,
+     "label": "Snk 2 XLR (R)"
+    },
+    {
+     "channel": "736",
+     "slot": 7,
+     "label": "Snk 4 XLR (R)"
+    },
+    {
+     "channel": "737",
+     "slot": 7,
+     "label": "Snk 6 XLR (R)"
+    },
+    {
+     "channel": "738",
+     "slot": 7,
+     "label": "Snk 8 XLR (R)"
+    },
+    {
+     "channel": "801",
+     "slot": 8,
+     "label": "Comp DAC L"
+    },
+    {
+     "channel": "802",
+     "slot": 8,
+     "label": "Sig Gen L"
+    },
+    {
+     "channel": "803",
+     "slot": 8,
+     "label": "Distortion L"
+    },
+    {
+     "channel": "804",
+     "slot": 8,
+     "label": "Aux IN L"
+    },
+    {
+     "channel": "805",
+     "slot": 8,
+     "label": "DUT OUT L"
+    },
+    {
+     "channel": "811",
+     "slot": 8,
+     "label": "DUT In L"
+    },
+    {
+     "channel": "812",
+     "slot": 8,
+     "label": "DAC IN L"
+    },
+    {
+     "channel": "813",
+     "slot": 8,
+     "label": "Monitor 1 L"
+    },
+    {
+     "channel": "814",
+     "slot": 8,
+     "label": "Monitor 2 L"
+    },
+    {
+     "channel": "815",
+     "slot": 8,
+     "label": "Monitor 3 L"
+    },
+    {
+     "channel": "821",
+     "slot": 8,
+     "label": "Comp DAC R"
+    },
+    {
+     "channel": "822",
+     "slot": 8,
+     "label": "Sig Gen R"
+    },
+    {
+     "channel": "823",
+     "slot": 8,
+     "label": "Distortion R"
+    },
+    {
+     "channel": "824",
+     "slot": 8,
+     "label": "Aux IN R"
+    },
+    {
+     "channel": "825",
+     "slot": 8,
+     "label": "DUT OUT R"
+    },
+    {
+     "channel": "831",
+     "slot": 8,
+     "label": "DUT In R"
+    },
+    {
+     "channel": "832",
+     "slot": 8,
+     "label": "DAC IN R"
+    },
+    {
+     "channel": "833",
+     "slot": 8,
+     "label": "Monitor 1 R"
+    },
+    {
+     "channel": "834",
+     "slot": 8,
+     "label": "Monitor 2 R"
+    },
+    {
+     "channel": "835",
+     "slot": 8,
+     "label": "Monitor 3 R"
+    },
+    {
+     "channel": "901",
+     "slot": 9,
+     "label": "Patch Panel OUT"
+    },
+    {
+     "channel": "902",
+     "slot": 9,
+     "label": "Patch Panel IN"
+    },
+    {
+     "channel": "903",
+     "slot": 9,
+     "label": "HP-xformer 1 IN"
+    },
+    {
+     "channel": "904",
+     "slot": 9,
+     "label": "HP-xformer 2 IN"
+    },
+    {
+     "channel": "905",
+     "slot": 9,
+     "label": "TO AMPLIFIER L"
+    },
+    {
+     "channel": "906",
+     "slot": 9,
+     "label": "TO AMPLIFIER R"
+    },
+    {
+     "channel": "907",
+     "slot": 9,
+     "label": "From Signal Gen"
+    },
+    {
+     "channel": "908",
+     "slot": 9,
+     "label": "From Signal Gen"
+    },
+    {
+     "channel": "910",
+     "slot": 9,
+     "label": "SCOPE IN 1"
+    },
+    {
+     "channel": "920",
+     "slot": 9,
+     "label": "SCOPE IN 2"
+    },
+    {
+     "channel": "930",
+     "slot": 9,
+     "label": "SCOPE IN 3"
+    },
+    {
+     "channel": "940",
+     "slot": 9,
+     "label": "SCOPE IN 4"
+    }
+   ],
+   "connection_conflicts": {
+    "note": "Channel numbers claimed by more than one place in Router.json. A channel IS a relay, so these cannot all be right — the Coax tab gives Card 000 and Card 001 the same 9xx numbers, which means both cards' buttons throw the same relays. Recorded, not guessed at.",
+    "channels": {
+     "901": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "902": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "903": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "904": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "905": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "906": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "907": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "908": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "910": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "920": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "930": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ],
+     "940": [
+      "Coax/Right/Card_001_Coax_Routing",
+      "Coax/left/Card_000_Coax_Routing"
+     ]
+    }
+   }
+  },
+  "origin": {
+   "Router.json": "INSTRUMENTS/INSTRUMENT.Router/gui/Router.json",
+   "descriptor": "INSTRUMENTS/INSTRUMENT.Router/3235/3235.gui"
+  },
+  "hash": "d28fffaac3e640126d4669c8f63cf42b741f7ecaca38f38d30d0acf20abe3171",
+  "variants": {
+   "3235A": {
+    "descriptor": {
+     "model": "3235A",
+     "manufacturer": "HP / Agilent / Keysight",
+     "type": "Router",
+     "notes": "High-perf Switching Matrix",
+     "vocabulary": "none"
+    },
+    "origin": "INSTRUMENTS/INSTRUMENT.Router/3235A/3235A.gui"
+   }
+  }
+ },
  "aka": [
   "AGILENT TECHNOLOGIES",
   "HEWLETT-PACKARD",
   "Keysight"
  ],
+ "model_aka": [
+  "3235A"
+ ],
  "sources": [
   "os-bim"
  ],
- "note": "3235 mainframe manual — declared, not measured. The slot count and the card panels are NOT stated here: what a slot exposes is the card's, and no card has been declared yet.",
- "model_aka": [
-  "3235A"
- ]
+ "note": "3235 mainframe manual — declared, not measured. The slot count and the card panels are NOT stated here: what a slot exposes is the card's, and no card has been declared yet."
 }
