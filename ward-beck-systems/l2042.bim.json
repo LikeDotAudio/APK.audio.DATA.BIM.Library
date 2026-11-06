@@ -1,0 +1,645 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ward-beck-systems/l2042",
+ "manufacturer": "Ward-Beck Systems",
+ "maker": "ward-beck-systems",
+ "model": "L2042",
+ "name": "Ward-Beck Systems L2042 Audio Console",
+ "description": "Broadcast production audio console: 20 inputs (2 MIC + 1 LINE each), 4 submasters, 2 masters, 2 aux, PFL and SOLO buses, 3 monitors, talkback/slate, oscillator, 100-jack integral jackfield; 470 Series modules; balanced throughout; redundant M625A supply changeover.",
+ "category": "Audio",
+ "class": "Mixing Console",
+ "symbol": "🎚️",
+ "stage": "declared",
+ "physical": {
+  "width_mm": 1445.3,
+  "depth_mm": 1130.3,
+  "height_mm": 1054.1,
+  "mount": "floor"
+ },
+ "ports": [
+  {
+   "group": "MIC A",
+   "side": "input",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 20,
+   "labels": [
+    "CH1 MIC A",
+    "CH2 MIC A",
+    "CH3 MIC A",
+    "CH4 MIC A",
+    "CH5 MIC A",
+    "CH6 MIC A",
+    "CH7 MIC A",
+    "CH8 MIC A",
+    "CH9 MIC A",
+    "CH10 MIC A",
+    "CH11 MIC A",
+    "CH12 MIC A",
+    "CH13 MIC A",
+    "CH14 MIC A",
+    "CH15 MIC A",
+    "CH16 MIC A",
+    "CH17 MIC A",
+    "CH18 MIC A",
+    "CH19 MIC A",
+    "CH20 MIC A"
+   ],
+   "signal": "microphone, -60 to -10 dBm, 150 ohm source, balanced and floating (input impedance 10x source)",
+   "face": "rear",
+   "card": "M470"
+  },
+  {
+   "group": "MIC B",
+   "side": "input",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 20,
+   "labels": [
+    "CH1 MIC B",
+    "CH2 MIC B",
+    "CH3 MIC B",
+    "CH4 MIC B",
+    "CH5 MIC B",
+    "CH6 MIC B",
+    "CH7 MIC B",
+    "CH8 MIC B",
+    "CH9 MIC B",
+    "CH10 MIC B",
+    "CH11 MIC B",
+    "CH12 MIC B",
+    "CH13 MIC B",
+    "CH14 MIC B",
+    "CH15 MIC B",
+    "CH16 MIC B",
+    "CH17 MIC B",
+    "CH18 MIC B",
+    "CH19 MIC B",
+    "CH20 MIC B"
+   ],
+   "signal": "second microphone source, selected on the M470 input selector",
+   "face": "rear",
+   "card": "M470"
+  },
+  {
+   "group": "LINE IN",
+   "side": "input",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 20,
+   "labels": [
+    "CH1 LINE",
+    "CH2 LINE",
+    "CH3 LINE",
+    "CH4 LINE",
+    "CH5 LINE",
+    "CH6 LINE",
+    "CH7 LINE",
+    "CH8 LINE",
+    "CH9 LINE",
+    "CH10 LINE",
+    "CH11 LINE",
+    "CH12 LINE",
+    "CH13 LINE",
+    "CH14 LINE",
+    "CH15 LINE",
+    "CH16 LINE",
+    "CH17 LINE",
+    "CH18 LINE",
+    "CH19 LINE",
+    "CH20 LINE"
+   ],
+   "signal": "high-level input, -10 to +20 dBm, 600 ohm source, 30k ohm input, balanced and floating",
+   "face": "rear",
+   "card": "M470"
+  },
+  {
+   "group": "SUB OUT",
+   "side": "output",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 4,
+   "labels": [
+    "SUB 1 OUT",
+    "SUB 2 OUT",
+    "SUB 3 OUT",
+    "SUB 4 OUT"
+   ],
+   "signal": "submaster direct output, +8 dBm nominal, 600 ohm (also on the jackfield)",
+   "face": "rear",
+   "card": "M473"
+  },
+  {
+   "group": "MASTER OUT",
+   "side": "output",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 2,
+   "labels": [
+    "M1 OUTPUT",
+    "M2 OUTPUT"
+   ],
+   "signal": "master program output, +8 dBm, 600 ohm, isolated (first output of each M477)",
+   "face": "rear",
+   "card": "M477"
+  },
+  {
+   "group": "LINE OUTPUT",
+   "side": "output",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 1,
+   "signal": "line output from the LINE key selector (M1 / M2 second outputs), +8 dBm, 600 ohm",
+   "face": "rear"
+  },
+  {
+   "group": "AUX OUT",
+   "side": "output",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 2,
+   "labels": [
+    "AUX 1 OUTPUT",
+    "AUX 2 OUTPUT"
+   ],
+   "signal": "auxiliary output, +8 dBm, 600 ohm, normalled jack pair in circuit",
+   "face": "rear",
+   "card": "M479"
+  },
+  {
+   "group": "MON OUT",
+   "side": "output",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 3,
+   "labels": [
+    "MON 1 OUT",
+    "MON 2 OUT",
+    "MON 3 OUT"
+   ],
+   "signal": "monitor output, +8 dBm, 600 ohm (MON 1 carries SOLO)",
+   "face": "rear",
+   "card": "M475"
+  },
+  {
+   "group": "MON MUTE",
+   "side": "input",
+   "domain": "control",
+   "connector": "terminal block",
+   "count": 3,
+   "labels": [
+    "MON 1 MUTE",
+    "MON 2 MUTE",
+    "MON 3 MUTE"
+   ],
+   "signal": "external closure mutes the monitor (intercom, line key)",
+   "face": "rear",
+   "card": "M475"
+  },
+  {
+   "group": "EXT MON IN",
+   "side": "input",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 2,
+   "labels": [
+    "EXT MON 1",
+    "EXT MON 2"
+   ],
+   "signal": "external monitor input, +8 dBm, 600 ohm (normalled jacks C19/D19, C20/D20)",
+   "face": "rear",
+   "card": "M475"
+  },
+  {
+   "group": "EXT CUE IN",
+   "side": "input",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 1,
+   "signal": "external cue input to the M453 cue amplifier, +8 dBm, 600 ohm",
+   "face": "rear",
+   "card": "M453"
+  },
+  {
+   "group": "EXT TB MIC IN",
+   "side": "input",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 1,
+   "signal": "external talkback microphone input, -60 dBm",
+   "face": "rear",
+   "card": "M451"
+  },
+  {
+   "group": "TB DIRECT OUT",
+   "side": "output",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 1,
+   "signal": "full-time talkback mic output, +8 dBm, intercom feed",
+   "face": "rear",
+   "card": "M451"
+  },
+  {
+   "group": "OSC OUT -60",
+   "side": "output",
+   "domain": "audio",
+   "connector": "terminal block",
+   "count": 1,
+   "signal": "oscillator output -60 dBm, 150 ohm (0 dBm and +8 dBm outputs are on the jackfield)",
+   "face": "rear",
+   "card": "M452"
+  },
+  {
+   "group": "LINE TALLY",
+   "side": "output",
+   "domain": "control",
+   "connector": "terminal block",
+   "count": 1,
+   "labels": [
+    "M1",
+    "OFF",
+    "M2",
+    "COMMON"
+   ],
+   "signal": "line-key tally/control contacts with +24 V lamp supply and control ground",
+   "face": "rear"
+  },
+  {
+   "group": "JACKFIELD",
+   "side": "connection",
+   "domain": "audio",
+   "connector": "ADC PJ339 jack",
+   "count": 100,
+   "signal": "integral jackfield, 5 rows x 20: every input and bus insertion point and every console output, normalled pairs",
+   "face": "front"
+  },
+  {
+   "group": "AC MAINS",
+   "side": "supply",
+   "domain": "power",
+   "count": 1,
+   "signal": "105-125 V ac, 50-60 Hz, 300 VA",
+   "face": "rear"
+  }
+ ],
+ "slots": [
+  {
+   "slot": "IN 1",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 2",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 3",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 4",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 5",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 6",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 7",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 8",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 9",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 10",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 11",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 12",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 13",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 14",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 15",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 16",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 17",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 18",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 19",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "IN 20",
+   "card": "M470 Input Module + Penny & Giles conductive plastic fader"
+  },
+  {
+   "slot": "EQ 1",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 2",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 3",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 4",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 5",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 6",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 7",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 8",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 9",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 10",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 11",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 12",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 13",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 14",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 15",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 16",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 17",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 18",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 19",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "EQ 20",
+   "card": "M472 State Variable Equalizer"
+  },
+  {
+   "slot": "SUB 1",
+   "card": "M473 Submaster Module + Penny & Giles fader"
+  },
+  {
+   "slot": "SUB 2",
+   "card": "M473 Submaster Module + Penny & Giles fader"
+  },
+  {
+   "slot": "SUB 3",
+   "card": "M473 Submaster Module + Penny & Giles fader"
+  },
+  {
+   "slot": "SUB 4",
+   "card": "M473 Submaster Module + Penny & Giles fader"
+  },
+  {
+   "slot": "MASTER 1",
+   "card": "M477 Master Module"
+  },
+  {
+   "slot": "MASTER 2",
+   "card": "M477 Master Module"
+  },
+  {
+   "slot": "AUX",
+   "card": "M479 Dual Auxiliary Module"
+  },
+  {
+   "slot": "MON 1",
+   "card": "M475 Monitor Module"
+  },
+  {
+   "slot": "MON 2",
+   "card": "M475 Monitor Module"
+  },
+  {
+   "slot": "MON 3",
+   "card": "M475 Monitor Module"
+  },
+  {
+   "slot": "SEL",
+   "card": "M478A 8x1 Selector"
+  },
+  {
+   "slot": "TB",
+   "card": "M451 Talkback Module"
+  },
+  {
+   "slot": "OSC",
+   "card": "M452 Oscillator"
+  },
+  {
+   "slot": "CUE",
+   "card": "M453 Cue Amplifier"
+  },
+  {
+   "slot": "PS 1",
+   "card": "M625A Bipolar Power Supply"
+  },
+  {
+   "slot": "PS 2",
+   "card": "M625A Bipolar Power Supply"
+  },
+  {
+   "slot": "PS 3",
+   "card": "M624 Power Supply (lamps, relays, tally)"
+  },
+  {
+   "slot": "LINE SEL A"
+  },
+  {
+   "slot": "LINE SEL B"
+  },
+  {
+   "slot": "LINE SEL C"
+  },
+  {
+   "slot": "LINE SEL D"
+  },
+  {
+   "slot": "ANCILLARY 1"
+  },
+  {
+   "slot": "ANCILLARY 2"
+  },
+  {
+   "slot": "ANCILLARY 3"
+  },
+  {
+   "slot": "ANCILLARY 4"
+  },
+  {
+   "slot": "ANCILLARY 5"
+  },
+  {
+   "slot": "ANCILLARY 6"
+  },
+  {
+   "slot": "ANCILLARY 7"
+  },
+  {
+   "slot": "ANCILLARY 8"
+  },
+  {
+   "slot": "ANCILLARY 9"
+  },
+  {
+   "slot": "ANCILLARY 10"
+  }
+ ],
+ "media": {
+  "manuals": [
+   {
+    "type": "spec sheet",
+    "url": "file:L2042 Console.pdf (Ward-Beck Systems Ltd., 21 pp., drawings 77012-04-002 iss.3, 77012-04-001 iss.2, 77012-01-001 iss.4)"
+   }
+  ]
+ },
+ "ext": {
+  "ifc": {
+   "entity": "IfcAudioVisualAppliance",
+   "predefined_type": "USERDEFINED",
+   "element_type": "Mixing Console",
+   "Pset_ElectricalDeviceCommon": {
+    "RatedVoltage": [
+     105,
+     125
+    ],
+    "NominalFrequencyRange": [
+     50,
+     60
+    ]
+   },
+   "APK_AVDevice": {
+    "ApparentPowerVA": 300
+   },
+   "assembly": "IfcElementAssembly of module occurrences (M470 x20, M472 x20, M473 x4, M477 x2, M479, M475 x3, M478A, M451, M452, M453, M625A x2, M624)"
+  },
+  "console": {
+   "height_less_base_mm": 723.9,
+   "base_removable": true,
+   "fits_door_mm": 762.0,
+   "headroom_db": {
+    "input": 27,
+    "buses": 27,
+    "outputs": 16
+   },
+   "output_max_dbm": 24,
+   "output_nominal_dbm": 8,
+   "frequency_response": "+/-1 dB 20 Hz-20 kHz; +/-0.5 dB 50 Hz-15 kHz",
+   "thd": "<0.25% at +18 dBm, 50 Hz-15 kHz (program); <0.5% monitor/aux",
+   "noise": "high level better than 80 dB below +18 dBm; EIN better than -125 dBm, 20 Hz-20 kHz",
+   "crosstalk": ">75 dB 30 Hz-10 kHz; >70 dB 30 Hz-15 kHz",
+   "ambient_c": [
+    0,
+    50
+   ],
+   "vu_meters": [
+    "SUB 1",
+    "SUB 2",
+    "SUB 3",
+    "SUB 4",
+    "MASTER 1",
+    "MASTER 2",
+    "AUX (switchable)"
+   ],
+   "optional_modules": [
+    "M457 4x2 Premix",
+    "M462",
+    "M462A",
+    "M462B State Variable EQ",
+    "M464 HP/LP Filter",
+    "M466 Limiter/Compressor",
+    "M467 Noise Gate",
+    "M478A 8x1 Selector",
+    "M605",
+    "M612 Distribution Amplifier",
+    "M621 Monitor Amplifier",
+    "Microphone tally and MUTE interlock"
+   ],
+   "m472_eq": {
+    "hf": "shelf, +/-15 dB, 10 kHz knee",
+    "mf": "peak, +/-15 dB, 400-6400 Hz, Q 4/2 (HIGH/LOW)",
+    "lf": "shelf, +/-15 dB, knee 50-200 Hz (text p.5; response chart p.14 shows 55 & 220 Hz)"
+   }
+  }
+ },
+ "aka": [
+  "WBS L2042",
+  "Ward-Beck L2042",
+  "Type L2042"
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "Declared from the Ward-Beck Systems Ltd. L2042 Audio Console document (owner's copy, 'L2042 Console.pdf', 21 pages): facilities p.2-3, operation p.4-10, specifications p.11-12 (105-125 V ac, 50-60 Hz, 300 VA; 56.9 x 44.5 in, 41.5 in on base / 28.5 in less base), M472 response p.14, layout 77012-04-002, outline 77012-04-001, functional diagram 77012-01-001. Port connectors follow the diagram's terminal-block symbol; jack count from p.9 (5 rows of 20). Weight not stated.",
+ "updated_at": "2026-11-06T09:56:17-0500"
+}
