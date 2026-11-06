@@ -8,7 +8,7 @@
  "description": "Single-link HDMI and USB extender over IP with Power over Ethernet (PoE). Can be configured as a computer (TX) or user (RX) endpoint on a 1GbE network. No PSU included with this POE variant.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -76,6 +76,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

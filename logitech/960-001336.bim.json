@@ -8,7 +8,7 @@
  "description": "All-in-one video conferencing bar for small rooms with integrated camera, microphones, and speakers. Graphite color variant.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 719,
   "height_mm": 91.4,
@@ -95,6 +95,15 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

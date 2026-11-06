@@ -8,7 +8,7 @@
  "description": "15A 2 OUT Series Surge Compact power distribution unit with Middle Atlantic Series Protection technology.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -32,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

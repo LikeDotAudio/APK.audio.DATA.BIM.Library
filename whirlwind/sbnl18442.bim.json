@@ -8,7 +8,7 @@
  "description": "Splitter - Speakon stagebox with 1 NL8 and 4 NL4 connections labeled 1(+/-).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NL8",
@@ -34,6 +34,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "20FT Black CAT6 250MHz Patch Cable F/UTP CM Locking Snagless",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45 PLUG A",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

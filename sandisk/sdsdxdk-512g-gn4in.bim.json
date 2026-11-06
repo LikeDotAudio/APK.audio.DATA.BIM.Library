@@ -8,7 +8,7 @@
  "description": "SanDisk Extreme PRO SDXC UHS-II memory card with 512GB capacity. UHS-II bus; designed for high-speed photo and video workflows. Up to 300MB/s read and up to 260MB/s write. Video Speed Class V90, UHS Speed Class U3, Speed Class 10.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 24,
   "height_mm": 32,
@@ -19,6 +19,14 @@
   "product_page": "https://www.westerndigital.com/products/memory-cards/sandisk-extreme-pro-sd-uhs-ii"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

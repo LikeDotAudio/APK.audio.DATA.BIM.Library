@@ -8,7 +8,7 @@
  "description": "10-inch high-performance in-ceiling subwoofer with integrated can enclosure, tile rails, and mounting ring; supports 70V/100V distributed audio or 8-ohm operation. Transformer taps selectable at 60, 30, 15, 7.5, and 3.75 watts.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SPEAKER INPUT",
@@ -23,6 +23,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

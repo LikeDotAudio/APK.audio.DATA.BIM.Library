@@ -8,7 +8,7 @@
  "description": "Extron Architectural Adapter Plate (AAP) module featuring two cable pass-through openings. Single-space AAP size. Black finish. Designed for cable management and routing in Extron AAP plates and enclosures; no active electronics or connectors.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "2 Cable Pass-Through",
@@ -27,6 +27,14 @@
   "product_page": "https://www.extron.com/product/70-636-02"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "2 M/E 3G‑SDI live production switcher for HD workflows up to 1080p with extensive SDI I/O, dedicated multiview, genlock reference, and network control.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -124,6 +124,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

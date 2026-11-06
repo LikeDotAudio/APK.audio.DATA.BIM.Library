@@ -8,7 +8,7 @@
  "description": "2-way passive coaxial loudspeaker enclosure: 8\" LF + 1.5\" HF diaphragm.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NL4 SPEAKON",
@@ -34,6 +34,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

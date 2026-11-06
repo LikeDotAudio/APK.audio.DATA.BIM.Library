@@ -8,7 +8,7 @@
  "description": "Industrial pallet jack with narrow fork, 48 x 21 inches, red finish.",
  "category": "Infrastructure",
  "class": "Infrastructure (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 533,
   "depth_mm": 1219
@@ -17,6 +17,14 @@
   "product_page": "https://www.uline.com/Product/Detail/H-6710/Pallet-Jacks/Pallet-Jack-Narrow-Fork-21-x-48-Red"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

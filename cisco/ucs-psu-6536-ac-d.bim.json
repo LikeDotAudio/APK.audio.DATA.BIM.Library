@@ -8,7 +8,7 @@
  "description": "Cisco UCS 6536 AC 1100W Power Supply Unit with port-side exhaust airflow; modular PSU for UCS 6536 Fabric Interconnect.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -32,6 +32,14 @@
   "product_page": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-6536-fabric-interconnect/index.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

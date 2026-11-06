@@ -8,7 +8,7 @@
  "description": "Snap-In Filler Panel; 1U x 19\"W (482.6 mm); Glacier White; Pack of 6. Tool-less snap-in blank panels used to cover unused rack spaces and improve airflow and aesthetics.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45,
@@ -16,6 +16,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

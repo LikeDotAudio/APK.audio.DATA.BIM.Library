@@ -8,7 +8,7 @@
  "description": "ListenIR infrared radiator, white finish. Used with the LT-84 Transmitter/Processor to extend IR coverage for assistive listening systems.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "UPLINK",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

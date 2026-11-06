@@ -8,7 +8,7 @@
  "description": "DLC-250.4d 4-Channel Network Amplified Loudspeaker Controller with Dante/AES67 Network Audio. Rack mount kit included.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE / AES67",
@@ -45,6 +45,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

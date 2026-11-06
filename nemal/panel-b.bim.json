@@ -8,7 +8,7 @@
  "description": "6 x 8 inch I/O panel with 2x MTP-12 (12-fiber MPO) connectors for optical fiber patching/termination.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 203.2,
   "height_mm": 152.4
@@ -29,6 +29,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "ATEM 1 M/E Constellation UHD 4K live production switcher featuring 12G‑SDI video I/O, multiview, reference input, Ethernet control, and USB‑C for setup.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -101,6 +101,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/atem-1me-constellation-4k"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

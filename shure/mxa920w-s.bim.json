@@ -8,7 +8,7 @@
  "description": "Square (24\") Ceiling Array Microphone with digitally steerable coverage, white finish, Dante/AES67 networked audio via RJ45 (PoE).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 609.6,
   "height_mm": 609.6
@@ -34,6 +34,15 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

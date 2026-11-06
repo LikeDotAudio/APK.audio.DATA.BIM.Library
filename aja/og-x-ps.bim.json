@@ -8,7 +8,7 @@
  "description": "Additional power supply module for AJA OG‑X‑FR openGear frame providing redundant, hot‑swappable AC power.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

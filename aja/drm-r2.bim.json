@@ -8,7 +8,7 @@
  "description": "Mini-Converter rack frame, RoHS compliant; mounts two AJA Mini-Converters side-by-side in 1RU.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/131002-REG/AJA_DRM_R2_DRM_R2_Universal_Mount_2.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

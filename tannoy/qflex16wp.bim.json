@@ -8,7 +8,7 @@
  "description": "Digitally steerable powered column array loudspeaker with 16 independently controlled drivers, integrated DSP and BeamEngine GUI control for installation applications (Weather Protected).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "VNET IN",
@@ -49,6 +49,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

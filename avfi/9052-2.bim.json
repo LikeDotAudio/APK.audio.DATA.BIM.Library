@@ -8,7 +8,7 @@
  "description": "Sliding metal rack shelf, 2U height, black finish; rack accessory for standard 19-inch racks and AVFI lecterns.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 483,
   "height_mm": 88.9,
@@ -16,6 +16,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

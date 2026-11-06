@@ -8,7 +8,7 @@
  "description": "HDMI DVI-D/6, HDMI To DVI Standard Speed Cable - 6' (1.8 M)",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

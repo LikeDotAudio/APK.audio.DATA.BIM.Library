@@ -8,7 +8,7 @@
  "description": "Four-input HDMI switcher supporting 4K/60 (4:4:4), HDCP 2.2, auto-switching, and audio de-embedding with analog stereo and S/PDIF digital outputs. Part number: 60-1604-01.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RS-232",
@@ -83,6 +83,14 @@
   "product_page": "https://www.extron.com/product/sw4hd4kplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

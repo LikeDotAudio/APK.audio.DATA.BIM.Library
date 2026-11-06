@@ -8,7 +8,7 @@
  "description": "5V 10W USB‑C AC power supply for Blackmagic Micro Converter series. Provides regulated 5V DC via USB‑C to power compatible Micro Converters.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 5,
   "current_a": 2
@@ -44,6 +44,15 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1525397-REG/blackmagic_design_psupply_5v10wusbc_power_supply_for_micro.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports",
+   "power"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Eight-input 4K/60 (4:4:4) presentation switcher/scaler with HDMI and DTP2 inputs and mirrored HDMI/DTP2 outputs.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -104,6 +104,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

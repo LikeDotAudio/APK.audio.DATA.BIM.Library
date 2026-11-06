@@ -8,7 +8,7 @@
  "description": "Thunderbolt 3 capture and playback interface with 12G‑SDI, HDMI 2.0, analog video I/O, AES/EBU audio, analog audio (DB25), timecode, reference, RS‑422 deck control, and optional optical fiber.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -262,6 +262,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Dante audio network option card for TASCAM SS-R250N and CD-R250N recorders, enabling 2-channel Dante audio I/O over Ethernet.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -33,6 +33,14 @@
   "product_page": "https://www.fullcompass.com/prod/521298-tascam-if-da2-dante-interface-for-ss-r250n-cd-r250n"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

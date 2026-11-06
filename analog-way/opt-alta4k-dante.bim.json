@@ -8,7 +8,7 @@
  "description": "Optional 32x32 Dante audio networking card for Alta 4K series presentation switchers. Provides redundant Dante Primary/Secondary network ports and integrates 32x32 audio channels with the Alta 4K internal audio mixer.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

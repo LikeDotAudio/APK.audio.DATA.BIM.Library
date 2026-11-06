@@ -8,7 +8,7 @@
  "description": "Saros 6.5\" 2-way pendant speaker, white textured finish, single unit. Supports 70/100V distributed audio or 8Ω low-impedance connection.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT (70/100V & 8Ω)",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

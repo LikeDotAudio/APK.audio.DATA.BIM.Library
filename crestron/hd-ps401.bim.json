@@ -8,7 +8,7 @@
  "description": "4x1 4K60 4:4:4 HDR Presentation System",
  "category": "Video",
  "class": "Conferencing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -34,6 +34,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

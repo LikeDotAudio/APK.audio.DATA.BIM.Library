@@ -8,7 +8,7 @@
  "description": "XLR to Phoenix style connector cable, 1 meter length, 5.5mm Phoenix connector for use with Atlas Sound/AtlasIED AA Series amplifiers.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

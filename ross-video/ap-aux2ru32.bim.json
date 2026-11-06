@@ -8,7 +8,7 @@
  "description": "Auxiliary Control Panel 2RU with Source Mnemonics for Ross Video production switcher systems. 32 backlit source selection buttons with mnemonic displays, designed to control Aux outputs.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

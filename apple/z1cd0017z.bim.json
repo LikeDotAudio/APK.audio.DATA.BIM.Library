@@ -8,7 +8,7 @@
  "description": "Apple Mac Studio configured with M4 Max (16‑Core CPU, 40‑Core GPU, 16‑Core Neural Engine), 64GB unified memory, 1TB SSD.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 95,
@@ -109,6 +109,15 @@
   "product_page": "https://www.apple.com/mac-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

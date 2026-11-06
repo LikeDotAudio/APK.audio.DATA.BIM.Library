@@ -8,7 +8,7 @@
  "description": "8-inch coaxial, flush-mount ceiling loudspeaker using Meyer Sound IntelligentDC technology (external DC power and balanced audio over single 5-pin connector). Configuration: white, no attenuator. Meyer Sound part number: 09.260.001.01.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -37,6 +37,14 @@
   "product_page": "https://meyersound.com/product/ashby-8c/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

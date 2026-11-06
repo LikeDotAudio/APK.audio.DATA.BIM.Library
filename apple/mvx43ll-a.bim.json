@@ -8,7 +8,7 @@
  "description": "Apple iPad Pro 13-inch (M4) Wi‑Fi, 512GB, Space Black, Standard Glass. Features an M4 chip, USB‑C (Thunderbolt/USB 4) port, and Smart Connector for accessories.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

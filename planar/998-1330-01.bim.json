@@ -8,7 +8,7 @@
  "description": "24-inch Full HD LED LCD desktop monitor with narrow bezels, HDMI and VGA inputs, IEC C14 AC inlet. No VGA cable included.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

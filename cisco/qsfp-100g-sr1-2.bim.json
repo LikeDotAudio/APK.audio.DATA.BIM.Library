@@ -8,7 +8,7 @@
  "description": "Cisco QSFP28 100GBASE-SR1.2 multimode fiber transceiver module with duplex LC interface for 100 Gigabit Ethernet; OM4 up to 100 m, OM3 up to 70 m.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "100GBASE-SR1.2",
@@ -47,6 +47,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

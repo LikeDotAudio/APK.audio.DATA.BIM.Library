@@ -8,7 +8,7 @@
  "description": "86-inch UHD commercial display, landscape-only, 18/7 operation, 450 nits brightness, OPS slot. Security-focused panel with no Wi‑Fi, Bluetooth, NFC, or onboard storage.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OPS",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Rackmount LCD monitor drawer: 17-inch 4K (3840x2160) display, 1U, integrated 104-key keyboard, DisplayPort video input, built-in speakers, front USB port, short-depth chassis.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -34,6 +34,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "Cool Shield Double Sliding Door Kit, 54 in W x 86 in H, self-closing, magnetic hold open, includes mounting hardware, black frame with clear transparent viewing window.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1371.6,
   "height_mm": 2184.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

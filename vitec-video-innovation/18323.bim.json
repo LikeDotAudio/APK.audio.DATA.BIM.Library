@@ -8,7 +8,7 @@
  "description": "IR accessory kit for VITEC media player: 28-button IR receiver remote control and standard 38 kHz IR extender (IR eye) for remote control extension.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IR EXTENDER",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "10-inch tabletop TouchLink Pro touchpanel (white) with capacitive touchscreen and Power over Ethernet (PoE).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -30,6 +30,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

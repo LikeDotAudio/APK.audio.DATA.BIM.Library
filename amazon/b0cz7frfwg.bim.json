@@ -8,7 +8,7 @@
  "description": "40W mountable under-desk power strip with 5 AC outlets, 2 USB-C, 2 USB-A, flat 5-15P plug, 1200J surge protection, and 10 ft extension cord. USB-C up to 20W fast charging.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -64,6 +64,14 @@
   "product_page": "https://www.amazon.com/dp/B0CZ7FRFWG"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "12x8 ProDSP digital matrix processor with AEC and VoIP. Twelve mic/line inputs and eight line outputs on captive screw, built‑in Acoustic Echo Cancellation on input channels, VoIP interface, Ethernet control, and USB CONFIG.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -110,6 +110,14 @@
   "product_page": "https://www.extron.com/product/dmp128pluscv"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

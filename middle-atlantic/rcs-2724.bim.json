@@ -8,13 +8,20 @@
  "description": "Configured Rack System cabinet, 27 rack units, 24-inch deep.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 27,
   "mount": "rack",
   "height_mm": 1200.15
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

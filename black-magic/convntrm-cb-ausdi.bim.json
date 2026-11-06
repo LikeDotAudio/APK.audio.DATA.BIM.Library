@@ -8,7 +8,7 @@
  "description": "12G-SDI audio embedder that embeds balanced analog, AES/EBU (AES-3id), or HiFi (RCA) audio into SDI video.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -97,6 +97,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1172670-REG/blackmagic_design_convntrm_cb_ausdi_teranex_mini_audio_to.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

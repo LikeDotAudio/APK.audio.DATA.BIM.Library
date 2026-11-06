@@ -8,7 +8,7 @@
  "description": "Shure UA8 1/2 Wave omnidirectional antenna (470–542 MHz) with BNC male plug for compatible Shure wireless systems. Designed for ULXD4 receivers and P10T transmitters, providing improved reception in the specified band.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BNC PLUG",
@@ -29,6 +29,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/ua8"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

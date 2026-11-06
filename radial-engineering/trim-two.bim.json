@@ -8,7 +8,7 @@
  "description": "Passive 2-channel AV DI with level control and mono merge; interfaces consumer stereo sources (3.5mm TRS, RCA) to balanced mic-level XLR outputs.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3.5MM INPUT",
@@ -53,6 +53,14 @@
   "product_page": "https://radialeng.com/product/trim-two"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

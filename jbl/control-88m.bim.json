@@ -8,7 +8,7 @@
  "description": "High-power 8\" mushroom-style landscape loudspeaker for outdoor distributed audio systems. Rated 100W; includes 70V/100V transformer taps and low-impedance bypass.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -33,6 +33,14 @@
   "product_page": "https://jblpro.com/en/products/control-88m"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

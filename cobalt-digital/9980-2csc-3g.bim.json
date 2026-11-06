@@ -8,7 +8,7 @@
  "description": "Dual 3G-SDI color corrector openGear card for broadcast video processing. Provides two independent color correction paths for 3G/HD/SD-SDI video.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

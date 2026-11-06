@@ -8,7 +8,7 @@
  "description": "Self-powered low-frequency loudspeaker (subwoofer) with balanced XLR audio input and loop output, universal 100–240VAC power via PowerCON 20A connectors. UL-listed variant indicated by part number 09.271.001.04.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

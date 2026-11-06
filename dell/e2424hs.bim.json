@@ -8,7 +8,7 @@
  "description": "Dell 23.8-inch FHD monitor (1920 x 1080), TFT active matrix with LED backlight, 250 nits brightness, height-adjustable stand.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -52,6 +52,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

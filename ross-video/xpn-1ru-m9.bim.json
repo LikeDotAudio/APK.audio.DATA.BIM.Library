@@ -8,7 +8,7 @@
  "description": "Ross Video XPression 1RU HD-SDI graphics engine chassis for real-time broadcast graphics with HD-SDI I/O.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -73,6 +73,14 @@
   "product_page": "https://www.rossvideo.com/products-services/graphics/xpression/xpression-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

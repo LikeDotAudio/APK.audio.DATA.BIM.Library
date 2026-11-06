@@ -8,7 +8,7 @@
  "description": "Dry contact closure control interface for Auton lift/control systems; provides contact-closure inputs to trigger device actions (e.g., up/down/stop).",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DRY CONTACT INPUTS",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

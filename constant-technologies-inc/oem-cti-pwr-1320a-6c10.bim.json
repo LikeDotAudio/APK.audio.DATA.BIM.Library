@@ -8,7 +8,7 @@
  "description": "Power Strip for upper wire trays: 13\" length, 20A, 6 outlets, 10' cord with molded plug.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

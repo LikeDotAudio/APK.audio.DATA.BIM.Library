@@ -8,7 +8,7 @@
  "description": "Compact HDMI-to-SDI converter that takes an HDMI input and provides two mirrored 3G-SDI outputs up to 1080p60 with embedded audio. USB‑C power/firmware. Includes 5V PSU (WPSU variant).",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -62,6 +62,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1629475-REG/blackmagic_design_convcmic_hs03g_wpsu_micro_converter_hdmi_to.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

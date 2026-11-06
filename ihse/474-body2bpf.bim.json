@@ -8,7 +8,7 @@
  "description": "Empty 2-bay Draco vario chassis with internal backplane and internal power. Provides option connection for a redundant power supply. External I/O depends on installed Draco vario modules.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

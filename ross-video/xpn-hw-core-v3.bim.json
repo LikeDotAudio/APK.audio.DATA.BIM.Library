@@ -8,7 +8,7 @@
  "description": "XPression 1 RU Workflow Tools Core Hardware Version 3",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

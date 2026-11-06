@@ -8,7 +8,7 @@
  "description": "UBX16-WT column loudspeaker with asymmetrical 15° vertical coverage (+5°/-10°) and ~4° average down-tilt; white finish. Passive beam-shaped array designed for installed sound reinforcement.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

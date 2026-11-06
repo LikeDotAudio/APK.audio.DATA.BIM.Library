@@ -8,7 +8,7 @@
  "description": "Rack-mount 15.6-inch Ultra HD broadcast monitor with dual 12G‑SDI inputs and loop outputs, Ethernet control, and USB setup.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -59,6 +59,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

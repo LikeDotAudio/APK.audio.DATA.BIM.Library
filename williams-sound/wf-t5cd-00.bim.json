@@ -8,7 +8,7 @@
  "description": "WaveCAST single-channel audio streaming over Wi‑Fi transmitter with pro audio DSP architecture, Dante audio input option, and support for unicast or multicast audio delivery.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -42,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

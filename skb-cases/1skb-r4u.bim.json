@@ -8,7 +8,7 @@
  "description": "4U space roto molded rack case with front and rear rack rails and removable lids, designed for portable rackmount equipment protection.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 4,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/167727-REG/SKB_1SKB_R4U_4U_Roto_Molded_Rack.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

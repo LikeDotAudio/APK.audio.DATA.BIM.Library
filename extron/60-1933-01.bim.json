@@ -8,7 +8,7 @@
  "description": "Compact tabletop cable access enclosure with one US AC power outlet and cable pass-through openings; black finish.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "US AC OUTLET",
@@ -37,6 +37,14 @@
   "product_page": "https://www.extron.com/product/cablecubby100"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

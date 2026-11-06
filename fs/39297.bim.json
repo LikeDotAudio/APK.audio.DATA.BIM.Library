@@ -8,7 +8,7 @@
  "description": "Cisco GLC-TE-I compatible 1000BASE-T SFP copper RJ-45 transceiver module, industrial temperature (-40 to 85°C), up to 100 m over Cat5e/6.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45 1000BASE-T",
@@ -37,6 +37,14 @@
   "product_page": "https://www.fs.com/products/39297.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

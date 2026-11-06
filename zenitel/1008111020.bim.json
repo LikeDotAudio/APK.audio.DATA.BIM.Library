@@ -8,7 +8,7 @@
  "description": "Zenitel Turbine Compact IP intercom station with two call buttons, PoE Ethernet, integrated microphone and 10W speaker; supports SIP and Zenitel ICX/AlphaCom platforms.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -29,6 +29,14 @@
   "product_page": "https://www.zenitel.com/product/tcis-2"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

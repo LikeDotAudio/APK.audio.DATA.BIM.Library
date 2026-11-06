@@ -8,7 +8,7 @@
  "description": "2 x 8\" 3G-SDI Full HD dual rack LCD monitor for broadcast applications",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3G/HD/SD-SDI IN",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

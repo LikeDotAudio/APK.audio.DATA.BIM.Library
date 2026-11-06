@@ -8,7 +8,7 @@
  "description": "Connect Trio -- 1/2 19\" 1HE unit for interfacing of Artist with 2 x PSTN lines, 1 x ISDN line; allows intelligent remoting of Artist panels over ISDN; features 1xS0 with dual codec)",
  "category": "Audio",
  "class": "Communications",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ISDN S0",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "Freestanding rack turret, 4RU, black finish. Desktop rack accessory for mounting standard 19-inch rack equipment.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 4,
   "mount": "rack",
   "height_mm": 177.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

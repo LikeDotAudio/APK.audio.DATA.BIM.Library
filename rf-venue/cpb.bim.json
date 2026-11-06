@@ -8,7 +8,7 @@
  "description": "Collapsible circularly polarized helical beam antenna designed to improve UHF wireless IEM/IFB transmission reliability by providing directional gain and circular polarization.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF",
@@ -29,6 +29,14 @@
   "product_page": "https://www.rfvenue.com/products/cp-beam-antenna"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "Standard (21.25\"D) Deep, 30\"H Tall, 4 Bays Wide, Dual Display, Black Oak Doors, Black Oak End Panels, Black Top",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "height_mm": 762.0,
   "depth_mm": 539.75
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

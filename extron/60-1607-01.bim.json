@@ -8,7 +8,7 @@
  "description": "Two Output 4K/60 HDMI Distribution Amplifier. Extron part number 60-1607-01.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -43,6 +43,14 @@
   "product_page": "https://www.extron.com/product/da2hd4kplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

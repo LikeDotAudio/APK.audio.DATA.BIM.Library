@@ -8,7 +8,7 @@
  "description": "Compact 4K (UHD60) camera with NDI HX3, SRT streaming and HDMI output.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

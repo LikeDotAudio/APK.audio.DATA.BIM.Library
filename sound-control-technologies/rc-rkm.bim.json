@@ -8,13 +8,20 @@
  "description": "2RU universal rack shelf designed to mount Poly Codec Plus and G7500 codecs alongside Sound Control Technologies RC4/RC5/RC6/RC7/RC8 modules.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
   "height_mm": 88.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

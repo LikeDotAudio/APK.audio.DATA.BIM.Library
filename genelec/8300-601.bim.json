@@ -8,7 +8,7 @@
  "description": "GLM Genelec Loudspeaker Manager User Kit for SAM series monitors/subwoofers. Supports GLM V2 and V3 software, providing a USB-to-Genelec control network adapter and measurement microphone for system setup, calibration, and control.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

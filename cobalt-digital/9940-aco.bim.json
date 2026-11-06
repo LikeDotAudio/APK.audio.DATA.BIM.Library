@@ -8,7 +8,7 @@
  "description": "Cobalt Digital openGear 4x1 Intelligent Changeover module for broadcast SDI signal auto-switching with health/quality monitoring. Typically used to automatically select the best source among four SDI inputs to a single SDI program output.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -42,6 +42,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

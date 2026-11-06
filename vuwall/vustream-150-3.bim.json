@@ -8,7 +8,7 @@
  "description": "Single Channel H.264 Encoder with UHD60 Input and Encodes with Zero-Latency Pass-Through. Supports Dual Streaming and up to 3840x2160@60Hz Resolution Encoding with 4:2:2. PoE Support.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

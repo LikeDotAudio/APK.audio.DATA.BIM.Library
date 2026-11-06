@@ -8,7 +8,7 @@
  "description": "Dual 1x4 12G-SDI distribution amplifier openGear card with two inputs and four reclocked 12G-SDI outputs per input. DashBoard support via openGear frame.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN 1",
@@ -69,6 +69,14 @@
   "product_page": "https://www.aja.com/products/og-12gda-2x4"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

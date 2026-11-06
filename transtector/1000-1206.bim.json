@@ -8,13 +8,20 @@
  "description": "Transtector DPR Rack Mount Chassis 1 RU, 19\" Rack mount chassis, holds up to 16 DPR modules",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

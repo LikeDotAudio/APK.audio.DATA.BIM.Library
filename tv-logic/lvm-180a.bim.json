@@ -8,7 +8,7 @@
  "description": "18.5\" 1920x1080 (true 8-bit) wide-viewing LCD monitor, 500 cd/m² brightness. Inputs: 2x 3G/HD/SD-SDI with one loop out, DVI-I and HDMI. Composite In/Out. Features waveform and vector scope. Includes table stand.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3G/HD/SD-SDI IN",
@@ -71,6 +71,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

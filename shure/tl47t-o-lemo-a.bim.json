@@ -8,7 +8,7 @@
  "description": "Shure TwinPlex TL47 omnidirectional lavalier microphone, low sensitivity variant, tan color, terminated with LEMO 3-pin connector, supplied with accessories.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LEMO",
@@ -33,6 +33,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/tl47"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

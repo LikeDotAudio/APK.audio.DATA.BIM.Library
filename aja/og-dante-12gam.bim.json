@@ -8,7 +8,7 @@
  "description": "Dual 12G-SDI/Dante 64-channel embedder/disembedder openGear card with DashBoard support.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -57,6 +57,14 @@
   "product_page": "https://www.aja.com/products/og-dante-12gam"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

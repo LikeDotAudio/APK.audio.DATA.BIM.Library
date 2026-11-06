@@ -8,7 +8,7 @@
  "description": "NewTek Remote Storage powered by SNS. 16-bay shared storage server with 160TB HDD capacity and four 10 GbE network interfaces for high-performance production workflows. Must purchase NRS-RCI with this item.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10 GbE",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

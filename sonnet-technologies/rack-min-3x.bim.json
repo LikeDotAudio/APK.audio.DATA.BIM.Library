@@ -8,7 +8,7 @@
  "description": "2U rackmount kit/enclosure for installing three Apple Mac mini computers (2024 M4 and later) in a standard 19-inch rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 88.9,
@@ -16,6 +16,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

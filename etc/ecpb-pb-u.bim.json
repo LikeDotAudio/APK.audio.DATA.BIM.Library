@@ -8,13 +8,20 @@
  "description": "U-bolt mounting kit for 1- and 2-gang ETC ECPB Plug-in Station; includes hanger bracket and two U-bolts. Back box is required but not included.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
   "height_mm": 88.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

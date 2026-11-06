@@ -8,7 +8,7 @@
  "description": "Rear I/O module for OG-4607 2 x 2 transceiver cards for openGear frame; provides two LC fiber connectors, one designated common and one for daisy-chain loop.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC CONNECTORS",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Mac mini (M2 Pro) CTO configuration: 16‑core GPU, 16‑core Neural Engine; 32GB unified memory; 2TB SSD.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 35.8,
@@ -106,6 +106,15 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

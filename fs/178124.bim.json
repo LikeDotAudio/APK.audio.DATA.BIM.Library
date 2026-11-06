@@ -8,7 +8,7 @@
  "description": "FHD Fiber Splice Cassette with 24 fibers OM4 multimode via 12 x LC duplex (Aqua) adapters, insertion loss ≤0.3 dB (max). Compatible with FS FHD series patch panels. SKU: 178124.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC DUPLEX OM4 (AQUA)",
@@ -38,6 +38,14 @@
   "product_page": "https://www.fs.com/products/178124.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

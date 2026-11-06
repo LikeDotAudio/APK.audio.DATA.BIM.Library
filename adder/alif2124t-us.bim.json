@@ -8,7 +8,7 @@
  "description": "AdderLink Infinity 2124 Transmitter: Dual-head HDMI KVM over IP endpoint with dual SFP network interfaces, USB 2.0 (upstream to host), RS-232 serial, and analog audio.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LINK A",
@@ -86,6 +86,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

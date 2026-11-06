@@ -8,7 +8,7 @@
  "description": "Behind-the-head stereo headphones with 3.5 mm plug, designed for use with Listen Technologies assistive listening receivers.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3.5 mm Stereo Plug",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

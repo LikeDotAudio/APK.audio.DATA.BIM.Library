@@ -8,7 +8,7 @@
  "description": "UHF wideband RF amplifier with integrated filter for wireless microphone antenna systems; coverage 470–614 MHz (Bands A1+B1).",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF IN",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

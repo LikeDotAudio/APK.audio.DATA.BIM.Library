@@ -8,7 +8,7 @@
  "description": "HD/SD sync generator providing simultaneous black burst and HD tri-level sync; outputs assignable via DIP switches.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TRI-LEVEL OUT",
@@ -49,6 +49,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Neat Bar Pro collaborative video conferencing bar, SE bundle, includes bar with integrated camera array, microphones, and wall, table, and display mounts. Certified for Zoom Rooms and Microsoft Teams Rooms.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -69,6 +69,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

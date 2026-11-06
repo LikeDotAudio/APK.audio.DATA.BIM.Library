@@ -8,13 +8,20 @@
  "description": "Spartanburg Podcast table with laminated top approx 48\" x 102\", table legs with casters, integrated 3 RU under-counter rack.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
   "height_mm": 133.35
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

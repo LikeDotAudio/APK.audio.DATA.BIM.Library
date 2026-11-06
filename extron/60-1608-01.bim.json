@@ -8,7 +8,7 @@
  "description": "Extron four-output 4K/60 (4:4:4) HDMI distribution amplifier with HDCP 2.2/2.3 support and EDID Minder. Part number 60-1608-01.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -42,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

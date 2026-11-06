@@ -8,7 +8,7 @@
  "description": "Advanced neck loop accessory for assisted listening. Provides inductive audio to hearing aids with T-coil when connected to Listen receivers via 3.5 mm stereo plug. Adult size.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3.5 mm Stereo Plug",
@@ -29,6 +29,14 @@
   "product_page": "https://www.listentechnologies.com/product/la-438-advanced-neck-loop-adult/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

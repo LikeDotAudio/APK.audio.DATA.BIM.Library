@@ -8,7 +8,7 @@
  "description": "Allen & Heath AB168 remote AudioRack stage box providing 16 mic/line XLR inputs and 8 XLR line outputs for compatible mixers via dSNAKE. Portable stagebox for Qu, SQ, and dLive systems with EtherCon connections.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "dSNAKE",
@@ -80,6 +80,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

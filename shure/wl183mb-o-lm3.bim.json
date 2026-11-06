@@ -8,7 +8,7 @@
  "description": "WL183 lavalier electret condenser microphone, omnidirectional, black finish, terminated with Lemo 3-pin (LM3) plug for compatible bodypack transmitters.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LM3 (Lemo 3-pin)",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

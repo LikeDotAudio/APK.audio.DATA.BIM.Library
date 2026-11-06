@@ -8,7 +8,7 @@
  "description": "Low-profile Beamtracking tabletop microphone expansion (white) for Biamp Tesira Parlé systems; connects to a TTM‑X host via Parlé link.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PARLÉ",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

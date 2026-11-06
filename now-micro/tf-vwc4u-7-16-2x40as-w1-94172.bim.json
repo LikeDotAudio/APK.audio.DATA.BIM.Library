@@ -8,7 +8,7 @@
  "description": "VWC 4U, Core i7, 16GB RAM, 500GB SSD, 2x RTX 4000 Ada with Sync, Windows 11 IoT, 3-Year Depot Warranty",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DISPLAYPORT",
@@ -42,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Open-Access horizontal dual-sided cable manager for 19-inch racks, 1RU height, 8.6-inch depth. Provides finger ducts and covers to route and protect patch cords and cables.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45,
@@ -25,6 +25,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

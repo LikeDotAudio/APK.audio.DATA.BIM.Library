@@ -8,7 +8,7 @@
  "description": "Optical transceiver module associated with Open Drives FD8 systems. CI9363-OPD indicates an optical transceiver part used as a pluggable interface.",
  "category": "Network",
  "class": "Transceiver",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OPTICAL TRANSCEIVER",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

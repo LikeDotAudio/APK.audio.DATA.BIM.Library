@@ -8,7 +8,7 @@
  "description": "Four-output HDMI board for Extron XTP II CrossPoint systems supporting 4K/60 4:4:4 (XTP 4K PLUS). Provides four HDMI outputs with audio de‑embedding to balanced analog line level and Dante network audio (Primary/Secondary). Installs in XTP II CrossPoint output slots.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -52,6 +52,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

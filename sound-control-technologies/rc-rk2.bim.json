@@ -8,7 +8,7 @@
  "description": "1RU rack kit for mounting two Sound Control Technologies head-end modules side-by-side in a 19-inch rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -16,6 +16,13 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "AJA openGear in-line HDR/SDR algorithmic and LUT color transform processor card.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -48,6 +48,14 @@
   "product_page": "https://www.aja.com/products/og-colorbox"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

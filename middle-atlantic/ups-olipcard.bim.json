@@ -8,7 +8,7 @@
  "description": "Online UPS Series Select Network Interface Card for Middle Atlantic UPS-OL series, providing network-based monitoring and management (SNMP/HTTP) when installed in compatible UPS units.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

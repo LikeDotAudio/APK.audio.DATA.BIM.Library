@@ -8,7 +8,7 @@
  "description": "Motorized height-adjustable lectern for AV furniture integration. Provides mounting and storage for equipment; does not itself offer AV signal I/O.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

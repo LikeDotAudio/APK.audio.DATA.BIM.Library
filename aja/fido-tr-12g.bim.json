@@ -8,7 +8,7 @@
  "description": "1-Channel 12G-SDI to Single-Mode LC Fiber and LC Fiber to 12G-SDI transceiver (bidirectional SDI over fiber).",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI IN",
@@ -64,6 +64,14 @@
   "product_page": "https://www.aja.com/products/fido-tr-12g"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

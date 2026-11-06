@@ -8,7 +8,7 @@
  "description": "Rack-mount studio camera converter providing single-cable 10G Ethernet link with power, 12G‑SDI camera/program I/O, analog audio breakout, talkback and tally integration for Blackmagic Studio Camera systems.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10G ETHERNET",
@@ -94,6 +94,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/blackmagicstudio/blackmagicstudioconverter"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

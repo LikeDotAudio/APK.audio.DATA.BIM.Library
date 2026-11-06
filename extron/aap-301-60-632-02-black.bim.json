@@ -8,7 +8,7 @@
  "description": "1RU 19-inch rack panel with three AAP openings for mounting Extron Architectural Adapter Plates (AAP). Color: Black. Passive rack accessory; no native connectors unless populated with AAP modules.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -23,6 +23,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

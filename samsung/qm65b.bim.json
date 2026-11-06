@@ -8,7 +8,7 @@
  "description": "Samsung QMB Series 65-inch 4K UHD commercial signage display with built-in Tizen SoC, multiple HDMI, DisplayPort in/out, LAN, RS232C control, and audio out.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -98,6 +98,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

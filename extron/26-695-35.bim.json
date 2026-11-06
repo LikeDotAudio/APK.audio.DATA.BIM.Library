@@ -8,7 +8,7 @@
  "description": "35' (10.6 m) XTP DTP 24 Plenum shielded twisted-pair patch cable for Extron XTP and DTP systems.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

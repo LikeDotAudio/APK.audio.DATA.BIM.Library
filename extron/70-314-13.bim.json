@@ -8,7 +8,7 @@
  "description": "Single-space MAAP plate with one RJ-45 female-to-female Cat 5e barrel coupler, black finish. Passive pass-through; no electronics.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

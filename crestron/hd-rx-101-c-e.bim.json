@@ -8,7 +8,7 @@
  "description": "DM Lite – HDMI over CATx receiver, surface-mount form factor. Pairs with compatible Crestron DM Lite transmitters to extend HDMI over a single CATx cable. Provides HDMI output and analog audio de-embed.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DM LITE IN",
@@ -58,6 +58,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

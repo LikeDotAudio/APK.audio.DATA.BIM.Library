@@ -8,7 +8,7 @@
  "description": "8-Channel tally box system with six tally lights. Network-controlled tally interface for broadcast workflows.",
  "category": "Video",
  "class": "Video (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -48,6 +48,14 @@
   "product_page": "https://www.skaarhoj.com/products/eth-tally-link-v2"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

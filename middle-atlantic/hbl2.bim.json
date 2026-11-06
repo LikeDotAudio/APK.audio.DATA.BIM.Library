@@ -8,7 +8,7 @@
  "description": "2RU flat blank panel for 19-inch racks, black brushed and anodized aluminum.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 88.9,
@@ -31,6 +31,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/blank-panels/hbl.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

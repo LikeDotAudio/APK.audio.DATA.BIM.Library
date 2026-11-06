@@ -8,7 +8,7 @@
  "description": "Analog Video Looping 1x8 Distribution Amplifier. Provides one 75Ω BNC analog video input with a passive/active loop-through and eight 75Ω BNC analog video outputs. openGear-format module.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN",
@@ -46,6 +46,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

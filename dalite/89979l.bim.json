@@ -8,7 +8,7 @@
  "description": "Da-Lite Tensioned Contour Electrol motorized projection screen, 159-inch diagonal, HD Progressive 1.1 Contrast (HDC1.1) surface.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -28,6 +28,14 @@
   "product_page": "https://www.legrandav.com/products/dalite/projection_screens/tensioned_contour_electrol"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

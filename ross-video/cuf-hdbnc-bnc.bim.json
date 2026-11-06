@@ -8,7 +8,7 @@
  "description": "HDBNC to BNC kit with 8 cables; 75Ω HD‑BNC male to standard BNC male fanout harness for video coax interconnection.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDBNC PLUGS",
@@ -48,6 +48,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

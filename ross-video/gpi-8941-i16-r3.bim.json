@@ -8,7 +8,7 @@
  "description": "GPI I/O card providing 16 GPI inputs with rear module R3 for the Ross 8900 series frame.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GPI IN",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

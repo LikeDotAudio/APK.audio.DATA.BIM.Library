@@ -8,7 +8,7 @@
  "description": "32-inch UHD 4K (3840×2160) VA panel monitor supporting 1.07 billion colors with DisplayPort and dual HDMI inputs; tilt stand.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -57,6 +57,14 @@
   "product_page": "https://www.samsung.com/us/computing/monitors/uhd-and-wqhd/32-inch-uhd-monitor-lu32j590uqnxza/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

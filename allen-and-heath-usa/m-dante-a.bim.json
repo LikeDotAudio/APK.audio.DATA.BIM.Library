@@ -8,7 +8,7 @@
  "description": "I/O Port option card providing 64×64 Dante audio at 48 kHz for Allen & Heath consoles with I/O Port. Features redundant Dante Primary/Secondary RJ45 ports and a separate Control Network RJ45 port.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONTROL NETWORK",
@@ -32,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

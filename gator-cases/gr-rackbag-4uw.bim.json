@@ -8,13 +8,20 @@
  "description": "4U lightweight rolling rack bag for 19-inch equipment with retractable tow handle, aluminum frame, and PE reinforcement; designed to transport and protect rack-mounted gear without providing electrical I/O.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 4,
   "mount": "rack",
   "height_mm": 177.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

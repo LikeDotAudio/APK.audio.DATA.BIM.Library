@@ -8,7 +8,7 @@
  "description": "DigitalMedia Ultra Patch Cable, 3 ft (0.9 m). Factory-terminated shielded Cat cable with RJ45 plugs for Crestron DM/DM NVX and 10GBASE‑T applications.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45 PLUG A",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

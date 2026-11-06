@@ -8,7 +8,7 @@
  "description": "4 x power-relay AC/DC output card rated 5A at 130V AC for control and automation systems.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RELAY OUTPUTS",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Uncompressed 4K/60 (4:4:4) fiber optic transmitter, multimode variant of the FOX3 301 series for long-distance 18 Gbps HDMI transport with audio, control, and Ethernet over fiber.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -68,6 +68,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

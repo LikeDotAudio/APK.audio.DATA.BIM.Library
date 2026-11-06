@@ -8,13 +8,20 @@
  "description": "2U Sierra 25-48-120 rack hardware accessory/shelf-compatible module carrier. Capacity 4 modules per shelf. Output capability per module: 2.75 kVA / 2.25 kW at 0.8 power factor (inductive). Efficiency: >94.5% (AC-AC) or 92.5% (DC-AC).",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
   "height_mm": 88.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

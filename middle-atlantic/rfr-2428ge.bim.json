@@ -8,13 +8,20 @@
  "description": "RFR Series Reference Furniture Rack, 24 RU, 28-inch depth, Grained Ebony finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 24,
   "mount": "rack",
   "height_mm": 1066.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

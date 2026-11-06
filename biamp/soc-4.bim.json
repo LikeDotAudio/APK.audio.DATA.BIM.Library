@@ -8,7 +8,7 @@
  "description": "Tesira 4-channel analog line output card for Biamp SERVER/IO systems. Provides four balanced line-level outputs on pluggable terminal (Euroblock) connectors.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OUT",
@@ -39,6 +39,14 @@
   "product_page": "https://www.biamp.com/products/tesira/soc-4"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

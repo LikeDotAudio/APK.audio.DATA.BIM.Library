@@ -8,7 +8,7 @@
  "description": "Cardioid lavalier electret condenser microphone with TQG (TA4F) connector for Shure bodypack transmitters, black finish.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TQG",
@@ -28,6 +28,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/wl185"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

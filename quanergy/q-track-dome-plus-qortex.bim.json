@@ -8,7 +8,7 @@
  "description": "Quanergy Q-Track Dome solution bundle with QORTEX perception software for people tracking and occupancy analytics using 3D LiDAR. This SKU denotes a software-enabled tracking solution rather than a single standardized hardware model.",
  "category": "Computing",
  "class": "Software",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -48,6 +48,14 @@
   "product_page": "https://quanergy.com/solutions/qtrack/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Apple iPad 7th Generation 10.2-inch tablet (2019), Wi‑Fi model with 128GB storage in Space Gray. A10 Fusion, Lightning connector, 3.5 mm headphone jack, Smart Connector, Apple Pencil (1st gen) support.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Headphone Jack",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

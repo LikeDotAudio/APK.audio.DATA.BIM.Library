@@ -8,7 +8,7 @@
  "description": "Handheld digital audio analyzer for professional digital audio interfaces. Measures and displays AES/EBU and S/PDIF parameters including sample rate, validity/status bits, channel data and signal integrity.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AES/EBU",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

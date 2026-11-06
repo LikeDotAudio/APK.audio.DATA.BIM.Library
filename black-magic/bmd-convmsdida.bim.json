@@ -8,7 +8,7 @@
  "description": "Compact 1x8 SDI distribution amplifier with auto-switching SD/HD/3G‑SDI input and eight reclocked SDI outputs. USB for updates and 12V DC power.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -81,6 +81,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

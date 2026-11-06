@@ -8,7 +8,7 @@
  "description": "Compact 4-source 6G‑SDI multiviewer with simultaneous SDI and HDMI outputs; supports HD and Ultra HD sources with reference input.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -75,6 +75,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/multiview"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

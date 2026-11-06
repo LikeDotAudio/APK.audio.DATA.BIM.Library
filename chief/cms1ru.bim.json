@@ -8,7 +8,7 @@
  "description": "Pair of 1RU rack-mount brackets for Chief CMS column/ceiling mount systems; used to attach a 1RU rack component to CMS infrastructure.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.legrandav.com/products/chief/accessories/cms1ru"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

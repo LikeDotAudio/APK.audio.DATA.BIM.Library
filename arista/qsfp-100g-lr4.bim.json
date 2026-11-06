@@ -8,7 +8,7 @@
  "description": "100GBASE-LR4 QSFP28 optical transceiver for up to 10 km over single-mode fiber using duplex LC; 4x25G WDM around 1310 nm; IEEE 802.3ba compliant.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "100GBASE-LR4",
@@ -37,6 +37,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

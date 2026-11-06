@@ -8,7 +8,7 @@
  "description": "eConnect Horizontal 1U PDU, Switched Pro, L21-30, 10ft (3m) 120/208V Three Phase Input, 30A, (9) C19 Outlets, 208V Output",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT L21-30 120/208V 3PH 30A 10ft (3m)",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

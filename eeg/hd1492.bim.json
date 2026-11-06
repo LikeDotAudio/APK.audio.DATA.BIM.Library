@@ -8,7 +8,7 @@
  "description": "HD/SDI closed caption encoder card for openGear frames, intended to embed CEA-608/708 captions into SDI video (HD/SD).",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

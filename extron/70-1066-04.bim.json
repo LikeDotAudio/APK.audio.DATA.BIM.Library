@@ -8,7 +8,7 @@
  "description": "Retractor Xl HDMI, Extended Length Cable Retraction System For Cable Cubby® Enclosures - HDMI Male To Male",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

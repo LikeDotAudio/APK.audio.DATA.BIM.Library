@@ -8,7 +8,7 @@
  "description": "Regional power accessory kit for HP Poly Studio E60 camera (United States/Canada, English). Provides external power for the E60 when required.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

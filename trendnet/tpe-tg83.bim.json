@@ -8,7 +8,7 @@
  "description": "8-Port Gigabit PoE+ compliant unmanaged network switch with a 65W PoE power budget across RJ45 ports.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PORTS",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

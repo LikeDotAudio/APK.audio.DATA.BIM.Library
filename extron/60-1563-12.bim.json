@@ -8,7 +8,7 @@
  "description": "7-inch Wall Mount TouchLink Pro Touchpanel - Black",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -31,6 +31,14 @@
   "product_page": "https://www.extron.com/product/tlppro725m"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

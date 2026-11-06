@@ -8,7 +8,7 @@
  "description": "4RU locking rack drawer for 19-inch equipment racks; steel construction with black powder coat; includes keyed lock and ball-bearing slides.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 4,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/539901-REG/Middle_Atlantic_D4LK_D4LK_4_Space_Locking.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

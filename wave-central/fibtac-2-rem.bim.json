@@ -8,7 +8,7 @@
  "description": "DBS Branded RF over Fiber Remote Units - Supports 2 Antennas (Fiber Base Unit Not Included)",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANTENNA",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

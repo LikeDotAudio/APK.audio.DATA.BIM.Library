@@ -8,7 +8,7 @@
  "description": "Apple 13-inch iPad Pro (M4) Wi‑Fi, 256GB, Silver, Standard Glass.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 215.5,
   "height_mm": 281.6,
@@ -48,6 +48,15 @@
   "product_page": "https://www.apple.com/ipad-pro/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

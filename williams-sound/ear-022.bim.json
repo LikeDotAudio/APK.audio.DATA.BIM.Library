@@ -8,7 +8,7 @@
  "description": "Surround earphone that hangs on the outside of the ear; single-ear listening accessory for assistive listening receivers.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3.5MM PLUG",
@@ -23,6 +23,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/364475-REG/Williams_Sound_EAR_022_EAR_022_Surround_Earphone.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

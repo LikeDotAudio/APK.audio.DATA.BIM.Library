@@ -8,7 +8,7 @@
  "description": "SDVoE-compatible HDMI 2.0 AV-over-IP receiver endpoint.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDVoE NETWORK",
@@ -30,6 +30,14 @@
   "product_page": "https://lightware.com/hdmi-tpn-rx107"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

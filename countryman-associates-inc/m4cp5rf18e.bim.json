@@ -8,7 +8,7 @@
  "description": "Countryman cardioid podium microphone with RF-resistant design, flexible gooseneck (18-inch) in black finish; terminated with 3-pin XLR male.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR BASE",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

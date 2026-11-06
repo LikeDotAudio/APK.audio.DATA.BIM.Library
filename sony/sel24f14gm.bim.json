@@ -8,7 +8,7 @@
  "description": "Sony G Master full-frame E-mount 24mm F1.4 wide-angle prime lens with 11-blade circular aperture, two XA elements, ED glass, Nano AR coating, de-clickable aperture ring, AF/MF switch, and focus hold button. Minimum focus distance 0.24 m; max magnification 0.17×; 67 mm filter thread.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 75.4,
   "depth_mm": 92.4,
@@ -28,6 +28,14 @@
   "product_page": "https://www.sony.com/electronics/camera-lenses/sel24f14gm"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

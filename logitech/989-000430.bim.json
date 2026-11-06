@@ -8,7 +8,7 @@
  "description": "Table microphone pod for Logitech Rally systems with integrated mute button and LED status ring; supports daisy-chain connectivity via proprietary mic pod ports.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MIC POD PORTS",
@@ -24,6 +24,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

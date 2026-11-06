@@ -8,7 +8,7 @@
  "description": "3U Shallow Roto Rack case with steel rails for 19-inch equipment; protective rack enclosure.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1014518-REG/skb_1skb_r3s_shallow_roto_rack_3u.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

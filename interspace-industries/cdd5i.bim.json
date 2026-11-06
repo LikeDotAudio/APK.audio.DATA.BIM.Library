@@ -8,7 +8,7 @@
  "description": "CountDown Maxi Display with 5-inch digits for CD Touch and FiliBuster timing systems. Remote numeric display module for stage/presentation timing.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "COMMS IN",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

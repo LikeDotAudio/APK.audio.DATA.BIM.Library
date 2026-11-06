@@ -8,7 +8,7 @@
  "description": "Thunderbolt 3 capture and playback interface with 3G‑SDI I/O, analog component/composite video input, balanced analog audio I/O, RS‑422 deck control, and reference input.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Thunderbolt 3",
@@ -103,6 +103,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

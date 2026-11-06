@@ -8,7 +8,7 @@
  "description": "2RU rack shelf for mounting two AJA Ki Pro Ultra family units side-by-side in a 19-inch rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1249589-REG/aja_kpu_shelf_dual_slot_2ru_rackmount.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

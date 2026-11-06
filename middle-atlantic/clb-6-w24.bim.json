@@ -8,12 +8,19 @@
  "description": "Cable ladder section for overhead cable management, 6 ft length x 24 in width, black finish.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 609.6,
   "depth_mm": 1828.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

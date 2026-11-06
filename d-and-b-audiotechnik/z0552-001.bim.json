@@ -8,7 +8,7 @@
  "description": "Passive point source loudspeaker from the d&b Ti-Series with NL4 SpeakON connectivity.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NL4 SPEAKON",
@@ -46,6 +46,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

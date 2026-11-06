@@ -8,7 +8,7 @@
  "description": "1RU D-Ring Horizontal Cable Manager for 19-inch racks; provides organized cable routing on rack front.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45,
@@ -19,6 +19,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/cable-managers/hcm.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

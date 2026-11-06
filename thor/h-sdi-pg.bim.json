@@ -8,7 +8,7 @@
  "description": "Portable SD/HD/3G-SDI  Pattern Generator",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SD/HD/3G-SDI OUT",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

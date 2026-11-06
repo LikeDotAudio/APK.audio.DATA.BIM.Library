@@ -8,7 +8,7 @@
  "description": "Aluminum Table Array Microphone with Shure IntelliMix DSP; Dante networked audio microphone powered via PoE.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -37,6 +37,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/mxa310"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

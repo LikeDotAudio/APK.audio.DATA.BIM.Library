@@ -8,7 +8,7 @@
  "description": "Single-head DisplayPort IP KVM receiver with USB 2.0 peripheral support, analog audio, and Gigabit Ethernet/SFP network connectivity.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -76,6 +76,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

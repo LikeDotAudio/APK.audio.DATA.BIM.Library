@@ -8,7 +8,7 @@
  "description": "Wired USB keyboard and mouse combo (English keyboard). Plug-and-play via USB; includes Logitech K200 media keyboard and USB optical mouse.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 5
  },
@@ -51,6 +51,15 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports",
+   "power"
+  ]
+ }
 }

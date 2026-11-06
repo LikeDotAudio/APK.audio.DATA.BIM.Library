@@ -8,13 +8,20 @@
  "description": "FPS rack mount bracket vertical 3RU for Salamander Designs FPS racks. Rack hardware accessory for vertical mounting of equipment; contains no signal connectors or power.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
   "height_mm": 133.35
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

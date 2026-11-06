@@ -8,7 +8,7 @@
  "description": "HDMI to 3G-SDI mini-converter with DSLR format support; includes 1-meter HDMI cable.",
  "category": "Test & Measurement",
  "class": "Instrument",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

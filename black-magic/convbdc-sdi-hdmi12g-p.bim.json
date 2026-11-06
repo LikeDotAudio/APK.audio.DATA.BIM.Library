@@ -8,7 +8,7 @@
  "description": "Compact bidirectional 12G SDI/HDMI converter that performs simultaneous SDI-to-HDMI and HDMI-to-SDI conversion up to 2160p60. Includes 5V PSU and USB-C for power/configuration.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -52,6 +52,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

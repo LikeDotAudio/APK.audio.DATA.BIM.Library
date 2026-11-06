@@ -8,7 +8,7 @@
  "description": "3 ft UL-listed NEMA 5-15P to IEC 60320 C13 power cord, 18 AWG SJT, rated 10A at 125V.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NEMA 5-15P",
@@ -42,6 +42,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

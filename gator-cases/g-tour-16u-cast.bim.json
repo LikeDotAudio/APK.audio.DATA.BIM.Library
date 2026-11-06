@@ -8,7 +8,7 @@
  "description": "ATA wood flight rack case with heavy-duty casters, front and rear rack rails; 16U 19-inch rack height; 17-inch rackable depth.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 16,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.gatorcases.com/products/racks/g-tour-series-standard-wood-rack-cases/g-tour-16u-cast/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Extron MGP 641 xi is a 4K/60 HDMI multi-window processor with four HDMI inputs and a 4K/60 HDMI output, capable of compositing up to four windows on a single display. It supports Ethernet and RS‑232 control, HDMI audio de‑embedding to analog stereo, and external genlock/reference.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -104,6 +104,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

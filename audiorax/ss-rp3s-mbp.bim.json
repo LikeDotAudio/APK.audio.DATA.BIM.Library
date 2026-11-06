@@ -8,13 +8,20 @@
  "description": "Desktop 3U shallow turret studio equipment audio rack in matte black powder coat.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
   "height_mm": 133.35
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

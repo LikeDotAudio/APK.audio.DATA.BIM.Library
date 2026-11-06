@@ -8,7 +8,7 @@
  "description": "Apple iPhone 16 Pro Max, 256 GB, Black Titanium. Smartphone with USB‑C connector and eSIM (US variant).",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB‑C",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

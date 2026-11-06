@@ -8,7 +8,7 @@
  "description": "Mac Mini - M4 Chip with 10-Core CPU, 10-Core GPU, 16-Core Neural Engine, 16GB RAM, 256GB SSD, Gigabit Ethernet.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 36,
@@ -90,6 +90,15 @@
   "product_page": "https://www.apple.com/mac-mini/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

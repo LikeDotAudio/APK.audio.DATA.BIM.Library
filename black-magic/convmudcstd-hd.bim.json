@@ -8,7 +8,7 @@
  "description": "Compact broadcast-grade up/down/cross converter supporting SD and HD formats with simultaneous 3G‑SDI and HDMI I/O and external reference (black burst/tri‑level) input. Designed for professional AV workflows.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -85,6 +85,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1316889-REG/blackmagic_design_convmudcstd_hd_mini_converter_updowncross_hd.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

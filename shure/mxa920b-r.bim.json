@@ -8,7 +8,7 @@
  "description": "Ceiling Array Microphone, Round, Black finish. Networked array microphone with Autofocus technology and Dante/AES67 audio over Ethernet (PoE) for conferencing and AV installations.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -34,6 +34,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

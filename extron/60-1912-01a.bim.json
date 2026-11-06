@@ -8,7 +8,7 @@
  "description": "IP Link Pro xi control processor with LinkLicense for User Interfaces upgrade. Provides LAN, serial, IR/serial, relays, and Flex I/O for AV system control.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -99,6 +99,14 @@
   "product_page": "https://www.extron.com/product/ipcppro350xi"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

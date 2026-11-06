@@ -8,7 +8,7 @@
  "description": "DB25 male to DB25 male 8-channel analog snake cable, Tascam/Avid analog pinout, 10 ft length, constructed with Canare MR202-8AT 8-pair cable.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DB25 MALE END A (Tascam/Avid Analog Pinout)",
@@ -48,6 +48,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

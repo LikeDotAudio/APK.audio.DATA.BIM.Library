@@ -8,7 +8,7 @@
  "description": "AdderLink Infinity 101T-DVI IP KVM transmitter for DVI video, USB, audio, and RS-232 over Gigabit Ethernet with redundant network and PoE support.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK A",
@@ -84,6 +84,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Rugged USB to Ethernet adapter compatible with Windows, Windows CE, Windows Mobile, Embedded and others.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

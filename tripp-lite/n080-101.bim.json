@@ -8,7 +8,7 @@
  "description": "Single-Gang 1-Port Keystone Wall Plate (white) for standard keystone modules such as Cat5/6, USB, HDMI, DisplayPort, and RCA.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "1-PORT KEYSTONE OPENING",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

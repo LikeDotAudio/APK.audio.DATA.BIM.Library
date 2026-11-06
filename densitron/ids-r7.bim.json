@@ -8,7 +8,7 @@
  "description": "REMORA 7: Enhanced graphics display processor unit c/w IDS client software, external DC PSU and mounting plate.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "ARRI Multicam Monitor bundle including the VMM-1 professional monitor and MYS-1 yoke/mount for live production and multicamera workflows.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -48,6 +48,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

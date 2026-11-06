@@ -8,7 +8,7 @@
  "description": "Da-Lite Contour Tensioned Electrol motorized projection screen with Da-Mat surface, 133-inch diagonal (16:9).",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -28,6 +28,14 @@
   "product_page": "https://www.legrandav.com/products/da-lite/projection_screens/large_venue_screens/contour_tensioned_electrol"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

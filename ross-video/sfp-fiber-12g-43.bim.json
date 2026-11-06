@@ -8,7 +8,7 @@
  "description": "SFP Tx/Rx optical transceiver for 12G-SDI over single-mode fiber, CWDM 1430 nm channel, standard sensitivity receiver.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G SDI FIBER OUT (1430nm CWDM)",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

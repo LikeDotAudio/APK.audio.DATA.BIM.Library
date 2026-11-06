@@ -8,7 +8,7 @@
  "description": "70W AC adapter desktop power supply with dual 4-pin XLR DC outputs (14.5V), universal 100–240VAC input.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -45,6 +45,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1171118-REG/idx_ia_70a_ac_power_adaptor.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

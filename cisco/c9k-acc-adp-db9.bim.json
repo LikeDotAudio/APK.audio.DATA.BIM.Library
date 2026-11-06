@@ -8,7 +8,7 @@
  "description": "Adapter for DB9 female to RJ45 used for Cisco Catalyst 9400 Series console (RS-232). Passive adapter enabling connection between a DB9F serial interface and an RJ45 console port.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

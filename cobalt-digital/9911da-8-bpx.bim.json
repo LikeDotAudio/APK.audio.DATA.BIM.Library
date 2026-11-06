@@ -8,7 +8,7 @@
  "description": "OpenGear 3G/HD/SD-SDI 1x8 distribution amplifier with automatic protection switching between primary and backup inputs.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT A",
@@ -54,6 +54,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

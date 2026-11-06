@@ -8,7 +8,7 @@
  "description": "H.264 encoder with 2x HDMI inputs (2x HD channels); does not accept HDCP-protected sources.",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

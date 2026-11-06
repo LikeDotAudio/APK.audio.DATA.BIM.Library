@@ -8,7 +8,7 @@
  "description": "10G 10 km single-mode BiDi SFP+ transceiver module with 1330 nm TX and 1270 nm RX for network switch input",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10G SFP+ 1330nm TX / 1270nm RX",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

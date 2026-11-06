@@ -8,7 +8,7 @@
  "description": "Lightweight infrared wireless hands-free microphone with electret condenser element, 2-channel selection, external microphone input, and optional panic button. Operates with IR-200BT rechargeable battery or one AA cell.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MIC INPUT",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

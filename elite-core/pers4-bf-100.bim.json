@@ -8,7 +8,7 @@
  "description": "Box-to-Fan Snake, 4-channel, 100 ft analog audio snake. Stage box end with 4 XLR female sockets to 4 XLR male fan-tail plugs.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "STAGE BOX XLR (F)",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

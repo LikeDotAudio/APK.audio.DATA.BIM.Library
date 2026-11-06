@@ -8,13 +8,20 @@
  "description": "Vent Block Kit for WRK-SA 32RU racks; used to block ventilation openings to improve directed airflow within the rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 32,
   "mount": "rack",
   "height_mm": 1422.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

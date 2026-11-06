@@ -8,7 +8,7 @@
  "description": "HDMI to HD/SD-SDI mini-converter with dual SDI outputs and embedded audio. Includes 1 m HDMI cable.",
  "category": "Test & Measurement",
  "class": "Instrument",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -61,6 +61,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/557747-REG/AJA_HA5_HA5_HDMI_to_SD_SDI.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

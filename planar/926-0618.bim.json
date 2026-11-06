@@ -8,12 +8,19 @@
  "description": "Leyard VDS Series indoor LED module, 1.2 mm pitch, 150 x 168.75 mm module size, 160 x 180 pixel resolution.",
  "category": "Video",
  "class": "Video (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 150,
   "height_mm": 168.75
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

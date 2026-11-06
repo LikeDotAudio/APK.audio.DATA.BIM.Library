@@ -8,7 +8,7 @@
  "description": "24 PORT FLAT DP6 10GIG DATAPATCH PANEL",
  "category": "Infrastructure",
  "class": "Infrastructure (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PORTS 1–24",
@@ -83,6 +83,14 @@
   "product_page": "https://www.anixter.com/en_us/products/DP246X88TGY/PANDUIT/Patch-Panels/p/606969"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

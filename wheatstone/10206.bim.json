@@ -8,7 +8,7 @@
  "description": "Talent Station with lighted mic ON/OFF switches, built-in headphone amplifier, headphone level control, headphone source selector with OLED source display, and mic talkback switch. Horizontal mount variant.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADPHONES",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "SFP transceiver module for MADI over coax with HD-BNC connectors; kit includes 2 x ADAP adapter cables for interfacing HD-BNC to standard BNC.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

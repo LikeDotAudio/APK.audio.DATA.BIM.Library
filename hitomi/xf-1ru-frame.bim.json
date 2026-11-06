@@ -8,7 +8,7 @@
  "description": "MatchBox 1RU X-Frame Chassis with Dual Power Supplies",
  "category": "Infrastructure",
  "class": "Frame / Chassis",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "POWER SUPPLY A",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

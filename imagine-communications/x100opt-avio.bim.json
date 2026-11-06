@@ -8,7 +8,7 @@
  "description": "Plug-in dual-channel analog video input and output module option for the Imagine Communications Selenio X100 platform.",
  "category": "Network",
  "class": "Network (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANALOG VIDEO IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

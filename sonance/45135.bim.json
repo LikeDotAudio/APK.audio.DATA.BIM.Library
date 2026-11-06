@@ -8,7 +8,7 @@
  "description": "Passive two-way pendant loudspeaker with integrated 70V/100V transformer, designed for commercial/background audio installations. White finish. SKU 45135.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT / THRU",
@@ -35,6 +35,14 @@
   "product_page": "https://www.fullcompass.com/prod/516509-sonance-ps-p63t-pendant-speaker-6-5-2-way-70v-100v-white"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

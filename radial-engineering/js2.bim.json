@@ -8,7 +8,7 @@
  "description": "Passive microphone splitter with 1 XLR input, 2 direct XLR outs, and 1 Jensen transformer-isolated XLR output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MIC INPUT",
@@ -43,6 +43,14 @@
   "product_page": "https://radialeng.com/product/js2"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

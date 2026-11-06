@@ -8,7 +8,7 @@
  "description": "Standalone WheatNet-IP BLADE router with 8 mono microphone inputs and 4 stereo analog outputs (8 mono). Includes internal audio clip player and internal DSP audio processing channel. Audio I/O interfaces via DB25 or RJ-45 connections; dual RJ45 WheatNet-IP network ports.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "WheatNet-IP",
@@ -104,6 +104,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

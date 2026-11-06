@@ -8,7 +8,7 @@
  "description": "8-inch, 150 W SAM DSP active subwoofer designed for use with Genelec 8320/8330 systems. Features stereo analog XLR inputs/outputs for bass management and GLM control network connectivity.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GLM NETWORK",
@@ -65,6 +65,14 @@
   "product_page": "https://www.genelec.com/7350a"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

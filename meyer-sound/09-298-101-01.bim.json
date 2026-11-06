@@ -8,7 +8,7 @@
  "description": "Meyer Sound compact 12-inch IntelligentDC subwoofer, external DC powered (XP variant), standard finish with Phoenix/Euroblock connectors.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -45,6 +45,14 @@
   "product_page": "https://meyersound.com/product/usw-112xp/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

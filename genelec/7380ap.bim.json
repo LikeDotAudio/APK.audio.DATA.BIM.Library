@@ -8,7 +8,7 @@
  "description": "15\" Smart Active Subwoofer with 800 W amplifier, 7.1 analog XLR inputs/outputs and stereo AES/EBU in/out.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -84,6 +84,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

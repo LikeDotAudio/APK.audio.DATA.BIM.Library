@@ -8,7 +8,7 @@
  "description": "DirecTV Slim Line satellite dish antenna assembly for Ka/Ku band reception. Typical installation uses an LNB with F-type coax output feeding a receiver or multiswitch.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LNB OUT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

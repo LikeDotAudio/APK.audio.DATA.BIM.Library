@@ -8,7 +8,7 @@
  "description": "PureMedia 4-port HDMI output board with per-output scaling for Ultra HD signals; designed for use in PureLink PM-series modular matrix switchers.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI OUT",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

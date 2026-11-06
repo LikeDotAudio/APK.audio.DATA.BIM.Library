@@ -8,7 +8,7 @@
  "description": "Directive wide-band antenna for UHF wireless systems: 470–960 MHz (active) / 420–1300 MHz (passive). Selectable active/passive log-periodic design.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "External portable solid-state drive with USB 3.1 Gen 2 Type‑C interface; bus-powered.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 57.3,
   "height_mm": 10.5,
@@ -53,6 +53,15 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "19\" rackmount kit for a single AdderLink 199mm wide 1U product.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45,
@@ -25,6 +25,14 @@
   "product_page": "https://www.adder.com/en/products/rmk4s"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

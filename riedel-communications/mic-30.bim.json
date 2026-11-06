@@ -8,7 +8,7 @@
  "description": "Gooseneck electret microphone accessory compatible with Riedel intercom/smartpanel devices.",
  "category": "Audio",
  "class": "Communications",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MIC",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

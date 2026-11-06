@@ -8,7 +8,7 @@
  "description": "System manager appliance for Extron NAV Pro AV over IP systems. Entry Level license supports management of up to 16 NAV endpoints with centralized configuration, monitoring, and control via web UI.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -29,6 +29,14 @@
   "product_page": "https://www.extron.com/product/navigator"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

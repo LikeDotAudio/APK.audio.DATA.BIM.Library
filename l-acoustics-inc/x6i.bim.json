@@ -8,7 +8,7 @@
  "description": "2-way passive coaxial installation loudspeaker: 6.5\" LF + 1.5\" HF diaphragm driver (installation version).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -45,6 +45,14 @@
   "product_page": "https://www.l-acoustics.com/en/product/x6i/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

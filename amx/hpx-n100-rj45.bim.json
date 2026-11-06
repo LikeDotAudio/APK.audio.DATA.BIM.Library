@@ -8,7 +8,7 @@
  "description": "Single Ethernet module for AMX HydraPort touch panel connectivity. Passive RJ-45 feed-through with front and rear RJ45 sockets.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

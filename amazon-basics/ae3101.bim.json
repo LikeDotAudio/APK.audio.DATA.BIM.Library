@@ -8,7 +8,7 @@
  "description": "USB 3.0 to 10/100/1000 Gigabit Ethernet Internet Adapter, 10-Pack. Single-port USB-A to RJ45 Gigabit Ethernet adapter.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0",
@@ -31,6 +31,14 @@
   "product_page": "https://www.amazon.com/AmazonBasics-USB-Gigabit-Ethernet-Adapter/dp/B00M7P3I60"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

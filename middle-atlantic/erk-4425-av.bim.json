@@ -8,13 +8,20 @@
  "description": "ERK Series 44RU pre-configured AV rack enclosure with 25-inch depth. 19-inch EIA mounting rack configured for AV installations.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 44,
   "mount": "rack",
   "height_mm": 1955.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "19-inch rackmount adjustable sliding shelf, 1U height and 26-inch depth for EIA 19\" racks.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45,
@@ -17,6 +17,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

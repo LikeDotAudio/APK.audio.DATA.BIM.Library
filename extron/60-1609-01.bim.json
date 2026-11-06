@@ -8,7 +8,7 @@
  "description": "Six output 4K/60 HDMI distribution amplifier (1x6). Supports 18 Gbps, 4:4:4 chroma, HDCP 2.2, and Extron EDID Minder/Key Minder.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -61,6 +61,14 @@
   "product_page": "https://www.extron.com/product/da6hd4kplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

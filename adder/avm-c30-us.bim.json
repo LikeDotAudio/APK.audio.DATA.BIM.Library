@@ -8,7 +8,7 @@
  "description": "Netgear GSM4230P 30-port Gigabit managed network switch kit for use with the AdderView Matrix product line, supplied with US power cable.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MGMT",
@@ -101,6 +101,14 @@
   "product_page": "https://www.netgear.com/business/wired/switches/m4250/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

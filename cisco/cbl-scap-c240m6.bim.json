@@ -8,7 +8,7 @@
  "description": "SuperCap cable for Cisco UCS C240 M6 2U rack server, used to connect the RAID controller cache backup supercapacitor to the controller.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.cisco.com/c/en/us/products/servers-unified-computing/ucs-c-series-rack-servers/c240-m6.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "External AC-DC power adapter, single-output 48 VDC at 5.84 A (280 W) with universal 90–264 VAC input and DOE Level VI efficiency.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN 90–264VAC",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

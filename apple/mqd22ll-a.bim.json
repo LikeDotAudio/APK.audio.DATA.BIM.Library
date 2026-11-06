@@ -8,7 +8,7 @@
  "description": "Apple TV 4K (1st generation, 32GB, model A1842, 2017). Streaming media player with HDMI video/audio output, Gigabit Ethernet, dual-band Wi‑Fi (802.11ac with MIMO), Bluetooth 5.0, IR receiver, and Siri Remote support.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

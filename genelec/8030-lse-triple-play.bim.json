@@ -8,7 +8,7 @@
  "description": "2.1 active monitoring package comprising two Genelec 8030C powered studio monitors (8030CP pair) and one Genelec 7050C LSE subwoofer (7050CPM).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -95,6 +95,14 @@
   "product_page": "https://www.genelec.com/8030c"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

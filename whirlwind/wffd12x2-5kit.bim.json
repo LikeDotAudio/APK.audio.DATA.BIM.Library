@@ -8,13 +8,20 @@
  "description": "Wall frame kit with flush door, black finish, for 12 × 12 recessed electrical box; includes WFI12X12B frame insert.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 330.2,
   "height_mm": 330.2,
   "depth_mm": 63.5
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

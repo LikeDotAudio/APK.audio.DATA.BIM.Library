@@ -8,7 +8,7 @@
  "description": "Telestream kit: ATTO FastFrame N322 dual-port 10/25GbE PCIe 3.0 SmartNIC with two SFP28 transceivers included.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10/25GbE SFP28",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

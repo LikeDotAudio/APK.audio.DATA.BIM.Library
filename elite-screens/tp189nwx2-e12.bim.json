@@ -8,13 +8,20 @@
  "description": "Tension Pro Series motorized tab-tension projection screen, 189\" diagonal, 16:10 aspect ratio. View size: 100.2\" H x 160.3\" W. Black aluminum case; overall height: 122.8\", case depth: 5.5\".",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 4071.62,
   "height_mm": 3119.12,
   "depth_mm": 139.7
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

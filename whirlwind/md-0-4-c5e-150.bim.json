@@ -8,7 +8,7 @@
  "description": "Medusa stage box to fan snake with 4 Cat5e EtherCon lines, 150 ft length, constructed with Whirlwind WCAT5E4 cable and Snakeskin jacket.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CAT5e (BOX END)",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

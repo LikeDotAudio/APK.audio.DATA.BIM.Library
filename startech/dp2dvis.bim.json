@@ -8,7 +8,7 @@
  "description": "Active DisplayPort to DVI adapter (DP male plug to DVI-D female socket), converts DP video to single-link DVI up to 1920×1200/1080p.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DISPLAYPORT",
@@ -45,6 +45,14 @@
   "product_page": "https://www.amazon.com/StarTech-com-DisplayPort-Adapter-Active-DP2DVIS/dp/B0037AUS4S"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

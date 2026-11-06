@@ -8,7 +8,7 @@
  "description": "USB fingerprint enrollment scanner (MorphoSmart 300 Series) used for finger scan enrollment.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 5
  },
@@ -23,6 +23,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports",
+   "power"
+  ]
+ }
 }

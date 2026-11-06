@@ -8,7 +8,7 @@
  "description": "Mono omnidirectional lavalier microphone for smartphones using Primo EM272Z1 capsule. Terminated with 3.5mm TRRS (CTIA) plug for direct connection to mobile devices with plug-in power.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SMART CLIPPY MONO TRRS",
@@ -29,6 +29,14 @@
   "product_page": "https://micbooster.com/microphones/194-smart-clippy-mono-em272z1-omni-microphone.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

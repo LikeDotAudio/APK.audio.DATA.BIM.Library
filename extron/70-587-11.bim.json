@@ -8,7 +8,7 @@
  "description": "Single-space Extron Architectural Adapter Plate (AAP) module featuring one 3.5 mm stereo mini jack on the front; black finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3.5 mm Stereo Mini Jack",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

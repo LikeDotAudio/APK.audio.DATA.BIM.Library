@@ -8,12 +8,19 @@
  "description": "Flexible LED video wall module (CLI0.9, FLEX) with 0.9 mm pixel pitch. 250 x 125 mm flexible module designed for convex/concave curves. No cabinet or structure included.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 250,
   "height_mm": 125
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

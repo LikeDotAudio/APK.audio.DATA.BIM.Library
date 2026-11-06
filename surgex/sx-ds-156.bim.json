@@ -8,7 +8,7 @@
  "description": "Surge suppressor and power filter for commercial AV/display applications, 120V/15A with six NEMA 5-15R receptacles. Provides SurgeX Advanced Series Mode surge elimination and EMI/RFI filtering.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT 120V~ 15A",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

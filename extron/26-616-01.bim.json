@@ -8,7 +8,7 @@
  "description": "HDMI Female to DVI-D Male passive adapter with gold-plated contacts for connecting HDMI cables to DVI-D equipment.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DVI-D",
@@ -31,6 +31,14 @@
   "product_page": "https://www.extron.com/product/hdmif-dvidm"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

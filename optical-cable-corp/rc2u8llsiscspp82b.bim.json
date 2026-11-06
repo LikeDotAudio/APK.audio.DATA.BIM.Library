@@ -8,7 +8,7 @@
  "description": "Angled bulkhead patch panel, 2RU, populated with eight EDW sockets. Passive rack I/O panel for fiber or data terminations.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -35,6 +35,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Fan kit for Middle Atlantic DWR Series wall-mount racks, 32\" depth. Installs on the enclosure to provide active cooling.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC POWER",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "220V/110V 3 Phase Electrical Power Splitter",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT 3 PHASE",
@@ -33,6 +33,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Four-input HDMI 8K board for Extron XTP II CrossPoint matrix switchers, providing four 8K HDMI inputs with associated balanced/unbalanced stereo audio inputs for embedding and routing within the XTP system.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS",
@@ -49,6 +49,14 @@
   "product_page": "https://www.extron.com/product/xtpiicp4ihd8k"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

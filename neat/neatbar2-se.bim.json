@@ -8,7 +8,7 @@
  "description": "Generation 2 collaboration bar with integrated camera, microphone array, and speakers for Zoom Rooms/Microsoft Teams Rooms.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -46,6 +46,14 @@
   "product_page": "https://neat.no/products/neat-bar"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

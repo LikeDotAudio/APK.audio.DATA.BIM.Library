@@ -8,7 +8,7 @@
  "description": "Passive mechanical footswitch with 2m attached cable. Switch can be configured as normally-open (NO) or normally-closed (NC). Intended for triggering or control inputs.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "FOOTSWITCH (NO/NC)",
@@ -32,6 +32,14 @@
   "product_page": "https://www.adafruit.com/product/423"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

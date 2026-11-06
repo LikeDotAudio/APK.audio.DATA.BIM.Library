@@ -8,7 +8,7 @@
  "description": "Dual-Technology ceiling-mount occupancy sensor with Ethernet communication and PoE power; combines passive infrared and ultrasonic detection for reliable presence sensing.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -29,6 +29,14 @@
   "product_page": "https://www.crestron.com/Products/Lighting-Environment/Sensors/Occupancy-Sensors/CEN-ODT-C-POE"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

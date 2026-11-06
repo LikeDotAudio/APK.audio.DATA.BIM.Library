@@ -8,7 +8,7 @@
  "description": "4-bay networked docking station for Shure ULXD6 boundary (BN) and ULXD8 gooseneck (GN) transmitters; charges SB900-series batteries in-transmitter and supports network monitoring/control via Shure software.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -37,6 +37,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/sbc450"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

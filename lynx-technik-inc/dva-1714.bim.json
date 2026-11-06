@@ -8,7 +8,7 @@
  "description": "Wideband 1x4 analog video/sync distribution amplifier card for Series 5000 frames. 75Ω BNC I/O for composite video and analog reference sync distribution.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN",
@@ -34,6 +34,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

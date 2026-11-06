@@ -8,7 +8,7 @@
  "description": "Atlas Sound (AtlasIED) Strategically Hidden Speaker, black trim. 3-inch full-range ceiling speaker with integrated 70V/100V transformer for distributed audio and paging applications.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SPEAKER INPUT",
@@ -26,6 +26,14 @@
   "product_page": "https://www.atlasied.com/shs-3t2-b"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

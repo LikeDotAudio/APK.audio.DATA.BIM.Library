@@ -8,7 +8,7 @@
  "description": "16-inch MacBook Pro configured with Apple M4 Max (16-core CPU, 40-core GPU, 16-core Neural Engine), 64GB unified memory, 1TB SSD, Space Black finish. Integrated display, keyboard, trackpad. Physical I/O includes three Thunderbolt 4 (USB‑C) ports, HDMI output, SDXC card slot, 3.5 mm headphone jack, and MagSafe 3 power.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 28,
   "current_a": 5
@@ -68,6 +68,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

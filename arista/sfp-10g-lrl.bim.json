@@ -8,7 +8,7 @@
  "description": "Arista 10GBASE-LRL SFP+ optical transceiver for singlemode fiber, 1310 nm long-reach lite, LC duplex interface (typically up to ~2 km depending on fiber and link budget).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TX 1310 nm",
@@ -41,6 +41,14 @@
   "product_page": "https://www.arista.com/en/products/transceivers"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

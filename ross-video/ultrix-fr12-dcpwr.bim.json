@@ -8,7 +8,7 @@
  "description": "DC Power Module for the Ultrix FR12 routing frame.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DC IN",
@@ -22,6 +22,14 @@
   "product_page": "https://www.rossvideo.com/products-services/routers/ultrix/ultrix-fr12-frame/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

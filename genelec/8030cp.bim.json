@@ -8,7 +8,7 @@
  "description": "Genelec 8030CP two-way active studio monitor with 5-inch LF (50 W) and 3/4-inch HF (50 W) Class D amplification, ISS (Intelligent Signal Sensing) power management, Producer Finish.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Cisco Nexus AC PoE 1900W power supply module with Port Side Intake airflow for compatible Nexus 9000 Series PoE-capable switches. Provides AC mains input to chassis power bus; airflow direction must match chassis configuration.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -37,6 +37,14 @@
   "product_page": "https://www.router-switch.com/nxa-pac-1900w-pi-p-10634.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

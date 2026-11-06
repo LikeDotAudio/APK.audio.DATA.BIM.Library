@@ -8,7 +8,7 @@
  "description": "RP-MPA8-I rack panel loaded with 2 Triax inserts, engraved.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TRIAX",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

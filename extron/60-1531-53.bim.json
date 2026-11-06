@@ -8,7 +8,7 @@
  "description": "Long distance DTP receiver for HDMI – decorator-style wallplate, white; up to 330 feet (100 m) over shielded twisted pair.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI OUTPUT",
@@ -62,6 +62,14 @@
   "product_page": "https://www.extron.com/product/dtprhwp4k331d"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

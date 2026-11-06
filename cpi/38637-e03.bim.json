@@ -8,7 +8,7 @@
  "description": "Full Height Single PDU Bracket for ZetaFrame Cabinet; for 45U cabinet; supports 2.2\" (56 mm) width PDUs; finish: Glacier White.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 56,
   "rack_units": 45,
@@ -16,6 +16,13 @@
   "height_mm": 2000.25
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

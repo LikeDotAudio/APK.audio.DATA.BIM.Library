@@ -8,13 +8,20 @@
  "description": "2U Wall Mount Network Rack - 14In. Deep (Low Profile) - 19\" Patch Panel Bracket - 77lbs/35kg Weight Capacity, Black",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
   "height_mm": 88.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

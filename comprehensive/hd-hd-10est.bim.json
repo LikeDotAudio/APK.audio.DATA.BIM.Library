@@ -8,7 +8,7 @@
  "description": "10ft Standard Series High Speed HDMI cable with Ethernet (10.2Gbps), Type A male to Type A male.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI TYPE A END",
@@ -31,6 +31,14 @@
   "product_page": "https://www.fullcompass.com/prod/231404-comprehensive-hd-hd-10est-10-foot-standard-series-high-speed-hdmi-cable-with-ethernet"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Shure Microflex MXA710 linear array microphone, white, 2 ft. Networked Dante/AES67 microphone with steerable coverage and PoE power.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -33,6 +33,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/mxa710"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

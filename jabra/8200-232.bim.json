@@ -8,7 +8,7 @@
  "description": "180° panoramic 4K UHD video conferencing bar with integrated triple-camera array, beamforming microphones, and stereo speakers (Black).",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -44,6 +44,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

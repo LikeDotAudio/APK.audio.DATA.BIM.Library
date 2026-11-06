@@ -8,7 +8,7 @@
  "description": "Single-channel SMPTE ST 2110 video/audio IP decoder with dual 10GbE inputs (ST 2022-7 hitless switching) to 3G-SDI outputs.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -86,6 +86,14 @@
   "product_page": "https://www.aja.com/products/ipr-10g2-sdi"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

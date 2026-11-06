@@ -8,7 +8,7 @@
  "description": "Wohler option enabling monitoring of 8 analog channels via DB-25, one MADI64 input via BNC, and an optical TOSLINK input.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANALOG IN",
@@ -46,6 +46,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

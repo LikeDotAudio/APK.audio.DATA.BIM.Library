@@ -8,7 +8,7 @@
  "description": "48-space, 36-inch deep GRK series side panel pair (PR) for Middle Atlantic GRK gangable racks; used to cover and finish rack sides.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 914.4,
   "rack_units": 48,
@@ -16,6 +16,13 @@
   "height_mm": 2133.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

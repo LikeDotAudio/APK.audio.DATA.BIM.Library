@@ -8,7 +8,7 @@
  "description": "27\" (S40GD) borderless business monitor with IPS panel, 100 Hz refresh, integrated speakers, height-adjustable stand (HAS), and USB hub. EPEAT and ENERGY STAR certified.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -55,6 +55,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

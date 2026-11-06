@@ -8,7 +8,7 @@
  "description": "Rear module for SHC-8932-F single-height openGear card.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI OUT",
@@ -75,6 +75,14 @@
   "product_page": "https://www.rossvideo.com/products-services/opengear/rear-modules/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

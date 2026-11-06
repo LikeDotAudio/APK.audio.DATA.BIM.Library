@@ -8,7 +8,7 @@
  "description": "7-inch HDR on-camera monitor/recorder with 12G-SDI and HDMI I/O, dual SD card slots, USB‑C external recording, and 12V DC power.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -122,6 +122,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1518844-REG/blackmagic_design_hyperd_avida12_7hdr_blackmagic_video_assist_7_12g.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

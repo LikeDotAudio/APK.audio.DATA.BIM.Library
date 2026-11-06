@@ -8,7 +8,7 @@
  "description": "DesignMax DM3SE surface-mount loudspeakers (pair), black. Passive 3.5-inch 2-way loudspeakers for commercial installations.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

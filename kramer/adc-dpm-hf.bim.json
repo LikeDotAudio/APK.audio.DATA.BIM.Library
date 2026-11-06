@@ -8,7 +8,7 @@
  "description": "DisplayPort (Male) to HDMI (Female) adapter cable, 1 ft (0.3 m).",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DisplayPort (M)",
@@ -36,6 +36,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

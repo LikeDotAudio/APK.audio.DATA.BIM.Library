@@ -8,7 +8,7 @@
  "description": "Four-circuit 20A sequential power distribution unit intended for behind-rack installation. Provides four independently sequenced 20A circuits for staged power-up/down of connected equipment.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -47,6 +47,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "3 ft Cat6 Gigabit Right-Angle Down-to-Straight Patch Cable (RJ45 M/M), Blue",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45 RIGHT-ANGLE DOWN",
@@ -41,6 +41,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Digital Temperature & Air Flow Sensor with 25' (7.62 m) RJ-11 sensor cable for AVTECH Room Alert monitors. Measures ambient temperature and airflow at HVAC vents; connects to the Digital Sensor port on Room Alert.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-11 SENSOR PORT",
@@ -29,6 +29,14 @@
   "product_page": "https://roomalert.com/product/digital-temperature-air-flow-sensor/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

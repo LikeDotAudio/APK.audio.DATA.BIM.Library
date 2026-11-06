@@ -8,7 +8,7 @@
  "description": "PTP slave referenced sync generator module integrated in a 3RU 7800 series frame. Receives network-based PTP timing and generates baseband reference signals for broadcast infrastructure.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PTP",
@@ -41,6 +41,14 @@
   "product_page": "https://evertz.com/products/7800FR"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

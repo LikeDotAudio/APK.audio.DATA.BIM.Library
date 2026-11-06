@@ -8,7 +8,7 @@
  "description": "3U lockable rackmount drawer for standard 19-inch racks. Provides secure storage with a key-locking front panel. Rack accessory hardware with no I/O connectors.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.racksolutions.com/3u-lockable-rackmount-drawer.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

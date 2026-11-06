@@ -8,7 +8,7 @@
  "description": "Dual-port 10GbE SFP+ PCIe interface for DL380 Tripleplay Combi Server (TPS_TPS0750). SFP+ modules not included.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10GbE SFP+",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

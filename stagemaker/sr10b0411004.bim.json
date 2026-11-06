@@ -8,7 +8,7 @@
  "description": "Stagemaker SR 1 TON electric chain hoist, 15 ft lift, 3-phase, with ATG breakout box.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS 3PH",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "1RU 19-inch rack I/O panel with 16 XLR male (XLRM) connectors.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45,
@@ -45,6 +45,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

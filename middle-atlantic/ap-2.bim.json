@@ -8,7 +8,7 @@
  "description": "2-space access panel for 19-inch racks; removable cover provides quick service access while maintaining rack aesthetics. Steel construction with black powder coat finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 88.9
@@ -23,6 +23,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/546238-REG/Middle_Atlantic_AP2_AP_2_Access_Panel.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

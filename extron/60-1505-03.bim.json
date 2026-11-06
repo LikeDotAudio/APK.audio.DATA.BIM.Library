@@ -8,7 +8,7 @@
  "description": "Extron CS 26T Plus SpeedMount two-way ceiling speakers with 6.5-inch woofer, sold as a pair. Passive ceiling speakers with 70/100 V transformer and 8 Ω bypass for distributed audio installations.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT / THRU",
@@ -29,6 +29,14 @@
   "product_page": "https://www.extron.com/product/cs26tplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

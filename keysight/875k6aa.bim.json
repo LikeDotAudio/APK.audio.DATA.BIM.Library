@@ -8,7 +8,7 @@
  "description": "External AC-to-DC power supply for Poly Studio E70 camera, Poly Group 310/500, and Trio VisualPro systems. HP part 875K6AA. Ships without region-specific AC power cord.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

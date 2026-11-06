@@ -8,7 +8,7 @@
  "description": "Cisco QSFP-100G-DR-S compatible 100GBASE-DR QSFP28 single-lambda 1310 nm 500 m DOM transceiver with Duplex LC/UPC SMF optical interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP28 Host Interface",
@@ -37,6 +37,14 @@
   "product_page": "https://www.fs.com/products/143516.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

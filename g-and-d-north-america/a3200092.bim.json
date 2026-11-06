@@ -8,7 +8,7 @@
  "description": "Keyboard/monitor rack console drawer for 19\" racks with 17\" widescreen LCD, compact 105-key US keyboard with integrated touchpad; USB HID interface to KVM/system.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DVI IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "External dual cellular antenna accessory for LiveU units, supports 3G/4G/5G bands to improve transmission performance.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "EXTERNAL 3G/4G/5G DUAL ANTENNA",
@@ -23,6 +23,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

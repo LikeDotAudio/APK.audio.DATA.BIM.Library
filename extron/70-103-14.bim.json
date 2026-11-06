@@ -8,7 +8,7 @@
  "description": "Double-space Extron AAP plate with two XLR 3-pin female connectors to solder cups; black finish.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR 3-Pin Female to Solder Cups",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

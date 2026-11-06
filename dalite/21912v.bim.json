@@ -8,12 +8,19 @@
  "description": "Da-Lite Da-Snap fixed-frame projection screen with HD 1.1 surface; 87 x 139 inch view area; 164-inch diagonal.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 3530.6,
   "height_mm": 2209.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "12U 19-inch floor equipment rack with steel construction and casters.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 12,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.bhphotovideo.com/c/search?Ntt=Auray%20ERS-12U"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "iCap Caption Encoder Pro for Live Broadcasting; embeds CEA-608/708 closed captions into SDI video and connects to iCap network for live captioning.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

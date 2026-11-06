@@ -8,7 +8,7 @@
  "description": "DWR Series 18RU Pivoting Wall Rack, 26-inch deep pivoting center section; wall-mount enclosure for 19-inch rack equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 18,
   "mount": "rack",
@@ -28,6 +28,14 @@
   "product_page": "https://www.middleatlantic.com/products/enclosures/wall-mount-racks/dwr-series.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

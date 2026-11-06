@@ -8,7 +8,7 @@
  "description": "Framelock and Genlock option for PIXERA servers, providing house sync (genlock) and multi-GPU framelock connectivity.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GENLOCK IN",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

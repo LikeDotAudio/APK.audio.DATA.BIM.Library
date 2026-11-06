@@ -8,13 +8,20 @@
  "description": "12RU rackrail kit for Middle Atlantic MFR Series racks; provides threaded mounting rails for installing 19-inch equipment within MFR furniture racks.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 12,
   "mount": "rack",
   "height_mm": 533.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

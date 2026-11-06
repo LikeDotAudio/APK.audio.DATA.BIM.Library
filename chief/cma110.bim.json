@@ -8,7 +8,7 @@
  "description": "Flat ceiling mounting plate that provides a secure attachment point for 1.5\" NPT extension columns for projector and display mounts.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 152.4,
   "height_mm": 6.35,
@@ -38,6 +38,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

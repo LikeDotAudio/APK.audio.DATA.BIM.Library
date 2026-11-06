@@ -8,7 +8,7 @@
  "description": "HPX-N100-RJ45 -- The HPX-N100-RJ45, Single Ethernet Module, provides a single RJ-45 connection to the Hydraport HPX-600,900,1200 and 1600 Connection Ports",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

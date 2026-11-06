@@ -8,7 +8,7 @@
  "description": "32-position OMNEO IP intercom keypanel with menus and programming keypad, extended DSP functions, dual full-HD color displays, and 2-channel OMNEO via RJ45 and fiber connection",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -45,6 +45,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

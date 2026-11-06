@@ -8,7 +8,7 @@
  "description": "4RU flanged blank panel for 19-inch equipment racks; steel construction with black powder coat finish; used to cover unused rack spaces for airflow management and aesthetics.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 177.8,
@@ -16,6 +16,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

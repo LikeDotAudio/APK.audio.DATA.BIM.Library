@@ -8,7 +8,7 @@
  "description": "MPR JBOX 8\" x 6\" x 3\" junction box accessory for Middle Atlantic MPR modular power raceway system; enclosure with cover used to terminate and transition circuits.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 152.4,
   "height_mm": 203.2,
@@ -18,6 +18,14 @@
   "product_page": "https://www.markertek.com/product/mpr-jb863a/middle-atlantic-mpr-jb863a-junction-box-8x6x3"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

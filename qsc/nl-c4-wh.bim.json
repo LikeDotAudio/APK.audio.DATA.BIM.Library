@@ -8,7 +8,7 @@
  "description": "4\" full-range, low-profile ceiling-mount network loudspeaker for Q-SYS. PoE/PoE+ powered via Ethernet. Includes C-ring and tile rails. Color: White.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN (PoE)",
@@ -33,6 +33,14 @@
   "product_page": "https://www.qsys.com/products/loudspeakers/nl-series/nl-c4/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

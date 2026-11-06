@@ -8,7 +8,7 @@
  "description": "HighSpec 3U long rackmount media server chassis with filtered front panel; configured with 2 GPUs providing 2 × 4 × DisplayPort 1.4 outputs (8 total).",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -52,6 +52,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

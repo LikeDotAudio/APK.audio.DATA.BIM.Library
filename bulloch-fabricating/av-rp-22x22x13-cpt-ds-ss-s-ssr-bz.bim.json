@@ -8,13 +8,20 @@
  "description": "Stainless Steel Audio Visual Enclosure, 22x22x13, Surface Mount with Cable Pass Through, Drip Shield, Stainless Steel Rails, Bezel.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 558.8,
   "height_mm": 558.8,
   "depth_mm": 330.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "USB 2.0/UVC camera extension kit with Ethernet control loop, 5/12V/POC++ camera power, and bi-directional analog audio over a single CAT link.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 2.0 TO PC",
@@ -103,6 +103,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

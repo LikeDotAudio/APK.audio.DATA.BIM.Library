@@ -8,7 +8,7 @@
  "description": "50 ft Cat6 550MHz Snagless Patch Cable (Black). RJ45 male to RJ45 male, unshielded twisted pair (UTP) Ethernet patch cable, straight-through, suitable for Gigabit Ethernet.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45 PLUG",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

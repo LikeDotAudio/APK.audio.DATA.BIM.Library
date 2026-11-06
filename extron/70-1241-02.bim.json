@@ -8,7 +8,7 @@
  "description": "Single-space black Extron Architectural Adapter Plate (AAP) with USB-C pass-through: front USB-C female and rear USB-C male on integrated pigtail. Passive feed-through for USB-C signal connectivity.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -33,6 +33,14 @@
   "product_page": "https://www.extron.com/category/aap-plates"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

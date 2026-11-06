@@ -8,7 +8,7 @@
  "description": "17\" ScopeView production monitor with 3G-SDI and HDMI inputs. It has built-in vectorscope and waveform monitor. (7U Rack Mount with adjustable vertical tilt)",
  "category": "Test & Measurement",
  "class": "Instrument",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 7,
   "mount": "rack",
@@ -36,6 +36,15 @@
   "product_page": "https://www.datavideo.com/product/TLM-170VR"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

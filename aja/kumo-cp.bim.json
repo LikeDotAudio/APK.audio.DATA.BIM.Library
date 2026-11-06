@@ -8,7 +8,7 @@
  "description": "1RU hardware control panel for AJA KUMO SDI routers. Provides Ethernet-based control of routing destinations and sources with TAKE, CLEAR, and LOCK functions.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -30,6 +30,14 @@
   "product_page": "https://www.aja.com/products/kumo-cp"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

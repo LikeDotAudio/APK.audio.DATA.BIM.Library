@@ -8,12 +8,19 @@
  "description": "Removable acoustic panel designed for the Sightline wall-mounted structure. Finish: Asphalt Grey. Maximum panel size up to 46 in x 84 in.",
  "category": "Infrastructure",
  "class": "Furniture",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1168.4,
   "height_mm": 2133.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

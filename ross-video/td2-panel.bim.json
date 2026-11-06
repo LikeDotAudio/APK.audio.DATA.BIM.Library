@@ -8,7 +8,7 @@
  "description": "TouchDrive 2 M/E control panel for Ross Video Carbonite and Graphite production switcher systems. Panel provides tactile and touchscreen control for live production switching.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

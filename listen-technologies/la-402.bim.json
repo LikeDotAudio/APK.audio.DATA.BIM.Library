@@ -8,7 +8,7 @@
  "description": "Universal stereo over-the-head headphones with 3.5 mm TRS plug; compatible with Listen Technologies receivers and standard headphone jacks.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3.5 mm Stereo Plug",
@@ -23,6 +23,14 @@
   "product_page": "https://www.listentechnologies.com/product/la-402-universal-stereo-headphones/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

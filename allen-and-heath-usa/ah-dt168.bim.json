@@ -8,7 +8,7 @@
  "description": "16 x 8 Dante audio expander with dLive 96kHz mic preamps; operates at 96kHz or 48kHz sample rates. Provides 16 mic/line inputs and 8 line outputs over Dante with redundant Primary/Secondary ports.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS 1–16",
@@ -91,6 +91,14 @@
   "product_page": "https://www.allen-heath.com/io/dt168/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

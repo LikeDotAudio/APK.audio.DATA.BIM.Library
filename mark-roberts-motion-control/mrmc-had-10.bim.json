@@ -8,7 +8,7 @@
  "description": "Slidekamera by MRMC dual footswitch controller accessory for motion-control systems. Provides foot-operated control via a single cable terminated with a 3.5mm TRS male plug for connection to compatible Slidekamera/MRMC controllers.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "FOOT CONTROLLER",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

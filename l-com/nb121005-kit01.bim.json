@@ -8,13 +8,20 @@
  "description": "12x10x5 Inch Weatherproof NEMA 4X Enclosure with Blank, Non-Metallic Mounting Plate",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 254.0,
   "height_mm": 304.8,
   "depth_mm": 127.0
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

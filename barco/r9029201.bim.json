@@ -8,7 +8,7 @@
  "description": "Barco Event Master E2 screen management system chassis (Build-to-Order). Modular video processor with swappable input/output cards. Configuration code provided: E2_LLAAAAAAAAPPPQ81.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

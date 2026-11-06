@@ -8,7 +8,7 @@
  "description": "15A power distribution strip with 12 NEMA 5-15R outlets and 12 ft cord.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 125,
   "current_a": 15
@@ -46,6 +46,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports",
+   "power"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "ZeroU IP KVM transmitter with DisplayPort video, USB connection to host computer, and Gigabit Ethernet (PoE) for the AdderLink Infinity 100 series.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -45,6 +45,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

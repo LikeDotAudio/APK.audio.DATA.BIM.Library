@@ -8,7 +8,7 @@
  "description": "Cisco CVR-QSFP28-SFP25G compatible QSFP28 100G to SFP28 25G adapter converter module with DDMI. Enables insertion of an SFP28 25G transceiver into a QSFP28 100G host port.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP28 100G PLUG",
@@ -39,6 +39,14 @@
   "product_page": "https://www.fs.com/products/178074.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

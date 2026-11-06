@@ -8,7 +8,7 @@
  "description": "Eight Zone, 5 Digit User Changeable Multi-Color Bar Segment LED Time Displays with 10 Character Dot Matrix LED Zone Labels and 20 Character Date - with Ethernet Interface",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

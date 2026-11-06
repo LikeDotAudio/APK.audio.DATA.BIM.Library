@@ -8,7 +8,7 @@
  "description": "Captivate Series 135'' Diagonal All-In-One LED Display, 1920x1080 resolution, 1.5mm pixel pitch.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -28,6 +28,14 @@
   "product_page": "https://www.nanolumens.com/products/captivate-series/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

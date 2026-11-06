@@ -8,7 +8,7 @@
  "description": "Broadcast Lens Drive Combo for Canon and Fujinon broadcast lenses. Includes focus and iris motors with 32-pitch gears, and adapter cables terminating in Canon 20-pin and Fujinon 12-pin lens connectors.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CANON 20 PIN",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

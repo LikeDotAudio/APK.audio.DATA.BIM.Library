@@ -8,13 +8,20 @@
  "description": "Pair of black side panels for 40RU racks with 36\" depth (PR BLK 40SP/36D SIDE PNLS). Non-powered rack accessory; no I/O.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 40,
   "mount": "rack",
   "height_mm": 1778.0
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

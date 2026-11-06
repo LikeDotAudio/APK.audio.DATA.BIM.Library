@@ -8,7 +8,7 @@
  "description": "External camera accessory for select Epson large‑venue laser projectors. Enables automated screen alignment, stacking and edge‑blend calibration, color/brightness calibration, and continuous self‑calibration via Epson Projector Professional Tool and supported built‑in camera features. Magnetic mounting; single USB connection to host projector.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -34,6 +34,14 @@
   "product_page": "https://epson.com/For-Work/Projectors/Large-Venue/ELPEC01-External-Camera/p/V12HA46010"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

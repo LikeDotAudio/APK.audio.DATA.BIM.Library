@@ -8,7 +8,7 @@
  "description": "Arista 7358X-16C line card module providing 16 x 100GbE QSFP ports; compatible with Arista 7358X, 7368X and 7289R Series systems. Spare/field-replaceable module.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP 100G",
@@ -39,6 +39,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

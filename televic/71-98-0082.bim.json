@@ -8,7 +8,7 @@
  "description": "Wireless tabletop conference unit from the Confidea FLEX G4 series.",
  "category": "Audio",
  "class": "Communications",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADPHONES",
@@ -33,6 +33,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

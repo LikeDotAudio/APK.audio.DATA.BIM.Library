@@ -8,7 +8,7 @@
  "description": "400GBASE-SR8 and 8x 50G-SR / 25G-SR QSFP-DD transceiver, up to 100 m over parallel multi-mode fiber",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "400GBASE-SR8",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

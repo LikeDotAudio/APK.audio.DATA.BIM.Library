@@ -8,7 +8,7 @@
  "description": "40GBASE-SR4 QSFP+ optical transceiver for parallel multimode fiber (MPO-12), 850 nm; reach up to 100 m on OM3 and 150 m on OM4.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MPO-12",
@@ -32,6 +32,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

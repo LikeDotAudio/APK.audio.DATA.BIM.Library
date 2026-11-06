@@ -8,7 +8,7 @@
  "description": "12G‑SDI distribution amplifier with 1x SDI input and 8x reclocked SDI outputs. Supports SD, HD, 3G, 6G, and 12G‑SDI video standards; part of the Teranex Mini series.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -57,6 +57,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1205438-REG/blackmagic_design_convntrm_ea_da_teranex_mini_sdi_distribution.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

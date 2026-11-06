@@ -8,7 +8,7 @@
  "description": "Sennheiser MobileConnect Station for assistive listening/audio streaming with dual Dante interfaces and PoE power.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN (PoE)",
@@ -32,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

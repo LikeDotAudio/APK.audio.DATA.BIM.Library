@@ -8,7 +8,7 @@
  "description": "Ultra-compact self-powered loudspeaker using Meyer Sound IntelligentDC external supply; Outdoor Protection (OP) variant in black finish.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

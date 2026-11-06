@@ -8,7 +8,7 @@
  "description": "Customized IR Remote Control for use with BrightSign, SP1, P1 and P2 players. Includes 3.5mm IR sensor for BrightSign/SP1.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IR SENSOR",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

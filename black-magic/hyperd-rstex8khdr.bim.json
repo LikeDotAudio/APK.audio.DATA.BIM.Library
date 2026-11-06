@@ -8,7 +8,7 @@
  "description": "Rackmount broadcast recorder/player supporting 8K HDR ProRes and H.265 with quad link 12G‑SDI I/O, HDMI monitor output, analog audio I/O, timecode and reference, RS‑422 and Ethernet control, and USB‑C external disk support.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -157,6 +157,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/hyperdeckextreme/gallery"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

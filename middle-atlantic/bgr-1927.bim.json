@@ -8,7 +8,7 @@
  "description": "19SP27D MULTIBAY BGR RACK; Breakthrough Generation Rack, 19RU, 27-inch depth multibay enclosure.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 685.8,
   "rack_units": 19,
@@ -25,6 +25,14 @@
   "product_page": "https://www.middleatlantic.com/products/racks-enclosures/standalone-racks/bgr-series.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

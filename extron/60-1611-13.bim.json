@@ -8,7 +8,7 @@
  "description": "Decorator-style wallplate HDMI transmitter for Extron XTP Systems, 4K-capable, color: white.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -46,6 +46,14 @@
   "product_page": "https://www.extron.com/product/xtpthwp1014k"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Apple wireless Bluetooth keyboard with Touch ID and numeric keypad. Features a USB-C port for charging and optional wired use; Touch ID compatible with Apple silicon Macs.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -38,6 +38,14 @@
   "product_page": "https://www.apple.com/shop/product/MXK73LL/A"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

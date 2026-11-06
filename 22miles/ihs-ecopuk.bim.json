@@ -8,12 +8,19 @@
  "description": "150mm x 150mm In-Room Help Sign with QR code for 22Miles Interactive Help System. Passive signage puck; no electronics or I/O.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 150,
   "height_mm": 150
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

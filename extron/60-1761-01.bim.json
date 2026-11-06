@@ -8,7 +8,7 @@
  "description": "Two-channel power amplifier delivering 2 x 100 W into 8 Ω or 4 Ω. Balanced/unbalanced line-level inputs on captive screw, speaker outputs on captive screw, remote volume/mute control port, universal AC input.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT 1",
@@ -82,6 +82,14 @@
   "product_page": "https://www.extron.com/product/xpau1002"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

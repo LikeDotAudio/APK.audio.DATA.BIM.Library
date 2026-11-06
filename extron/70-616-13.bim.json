@@ -8,7 +8,7 @@
  "description": "Single-space Extron AAP module with one HDMI female on the front and one HDMI female on a 10 inch pigtail at the rear; passive HDMI passthrough.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

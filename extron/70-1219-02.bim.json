@@ -8,7 +8,7 @@
  "description": "Extron Architectural Adapter Plate (AAP) module featuring two HDMI female-to-female pass-through connectors mounted on a single-space AAP, with 10-inch pigtails on the rear. Black finish.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

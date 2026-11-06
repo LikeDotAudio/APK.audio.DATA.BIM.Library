@@ -8,7 +8,7 @@
  "description": "3U 19-inch rack mount kit to mount HyperDeck Extreme 8K HDR and HyperDeck Extreme Control side-by-side in a standard rack. No electronics or I/O connectors.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/hyperdeckextreme"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

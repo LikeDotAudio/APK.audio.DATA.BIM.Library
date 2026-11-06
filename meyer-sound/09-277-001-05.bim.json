@@ -8,7 +8,7 @@
  "description": "Self-powered compact subwoofer with dual 10-inch drivers for musical low-frequency reproduction in installations and portable systems.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -53,6 +53,14 @@
   "product_page": "https://meyersound.com/product/usw-210p/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

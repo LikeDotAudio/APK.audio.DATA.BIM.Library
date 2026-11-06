@@ -8,7 +8,7 @@
  "description": "Barco Event Master 4K output board providing tri-format 4K60 outputs via DisplayPort 1.2, HDMI 2.0, and 12G-SDI BNC. Designed for use with Barco Event Master processors.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DP 1.2 OUT",
@@ -48,6 +48,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

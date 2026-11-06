@@ -8,7 +8,7 @@
  "description": "Single 12\" direct radiating self-powered subwoofer with SA2000-RD amplifier, RHAON II control, and Dante redundant network audio.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE PRIMARY",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Four input board for Extron XTP CrossPoint switchers; accepts four XTP twisted pair inputs with 4K support, IR/RS-232 insertion capability, and 26 W remote power.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XTP IN",
@@ -34,6 +34,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

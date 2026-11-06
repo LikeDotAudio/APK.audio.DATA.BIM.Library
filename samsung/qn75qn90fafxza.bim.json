@@ -8,7 +8,7 @@
  "description": "75-inch NeoQLED 4K display (3840x2160) with 120Hz panel, Wi‑Fi, LAN, HDMI inputs, optical audio output, and RS‑232C control via EX‑LINK.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -85,6 +85,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

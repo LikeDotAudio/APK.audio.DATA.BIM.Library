@@ -8,7 +8,7 @@
  "description": "1-channel 12G-SDI single-mode LC fiber transmitter SFP module for AJA FS4 and FS-HDR frame synchronizers.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC SINGLE MODE TX",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Control system power expansion interface with eight individually switchable AC outlets and Ethernet control. Extron part number 60-1928-01.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -56,6 +56,14 @@
   "product_page": "https://www.extron.com/product/ipl-exp-pdu8l"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

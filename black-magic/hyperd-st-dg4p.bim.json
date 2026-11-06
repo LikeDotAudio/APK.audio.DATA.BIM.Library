@@ -8,7 +8,7 @@
  "description": "Rackmount 4K broadcast deck for recording/playback with 12G-SDI and HDMI I/O, RS-422 remote control, reference and timecode, USB-C external disk support, Ethernet control, and internal AC power.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -162,6 +162,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/hyperdeckstudio"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

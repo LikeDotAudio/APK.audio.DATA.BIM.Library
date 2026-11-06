@@ -8,7 +8,7 @@
  "description": "DreamCatcher remote control panel with LCD screen, jog/shuttle knob, and fader bar for live replay/control workflows.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -23,6 +23,14 @@
   "product_page": "https://www.evertz.com/products/DC-RCP-10"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

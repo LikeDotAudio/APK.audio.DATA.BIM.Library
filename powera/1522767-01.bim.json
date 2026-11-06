@@ -8,7 +8,7 @@
  "description": "Charging station accessory for Xbox Wireless Controllers (Black finish).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "POWER INPUT",
@@ -22,6 +22,14 @@
   "product_page": "https://www.powera.com/products/xbox/charging-station-for-xbox-series-x-s/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

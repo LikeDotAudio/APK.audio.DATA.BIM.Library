@@ -8,7 +8,7 @@
  "description": "64-channel coaxial MADI auxiliary card for Appsys Flexiverter converters, providing MADI I/O over 75 Ω BNC.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MADI COAX IN",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

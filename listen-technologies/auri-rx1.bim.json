@@ -8,7 +8,7 @@
  "description": "Auracast Bluetooth LE Audio assistive listening receiver with 3.5 mm headphone output and USB-C charging.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADPHONE",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Molded polyethylene 6U 19-inch rack case with front and rear rack rails, removable covers, recessed twist latches, and heavy-duty carry handles for protecting and transporting rackmount equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 6,
   "mount": "rack",
@@ -32,6 +32,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/355931-REG/Gator_Cases_G_PRO_6U_19_Pro_Audio_Rack.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

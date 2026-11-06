@@ -8,7 +8,7 @@
  "description": "Hand unit component of the Tilta Nucleus-M wireless lens control system (Partial Kit V) for focus/iris/zoom control. Provides wireless control and onboard interface; uses external antennas and a Micro-USB port for firmware/service.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -33,6 +33,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

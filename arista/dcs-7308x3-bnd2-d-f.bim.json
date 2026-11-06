@@ -8,7 +8,7 @@
  "description": "Arista 7308X3 chassis bundle including 7308X3 chassis, 4x 3kW power supplies, 4x 7300X3 fabric/fan modules, and 1x Supervisor2 with SSD; airflow Front-to-Rear (F-R).",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MGMT",
@@ -69,6 +69,14 @@
   "product_page": "https://www.arista.com/en/products/7300x3-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

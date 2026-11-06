@@ -8,13 +8,20 @@
  "description": "Rackmount shelf (6RU) for up to 10 CAT-Linx 2 encoder/decoder units; 19-inch rack accessory with no signal I/O.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 6,
   "mount": "rack",
   "height_mm": 266.7
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

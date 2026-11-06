@@ -8,7 +8,7 @@
  "description": "8-bay Shure rechargeable battery charger for SB900-series batteries (US variant).",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CHARGE BAY",
@@ -46,6 +46,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/sbc800"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

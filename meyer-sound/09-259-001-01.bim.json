@@ -8,7 +8,7 @@
  "description": "Self-powered compact stage monitor with balanced XLR 3-pin audio input and loop output, dual PowerCON 20 AC connectors (input and loop output), and RMS remote monitoring connectivity.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RMS IN",
@@ -69,6 +69,14 @@
   "product_page": "https://meyersound.com/product/mjf-208/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

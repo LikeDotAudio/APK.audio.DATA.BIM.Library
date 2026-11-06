@@ -8,7 +8,7 @@
  "description": "Wireless backlit keyboard for business with Logi Bolt receiver and USB-C charging port.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 430.2,
   "height_mm": 131.63,
@@ -26,6 +26,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

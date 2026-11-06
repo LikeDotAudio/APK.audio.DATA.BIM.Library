@@ -8,7 +8,7 @@
  "description": "19-pin Socapex lighting power breakout cable: Socapex 19-pin to Edison (NEMA 5-15R) female outlets staggered every 5 feet; includes Phase 3 spider connector.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "19-PIN SOCO",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

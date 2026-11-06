@@ -8,7 +8,7 @@
  "description": "Theatrical pump-less haze machine in Antari's Classic Hazer line. DMX-controllable haze generation for stage and theatrical applications.",
  "category": "Video",
  "class": "Lighting",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DMX IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

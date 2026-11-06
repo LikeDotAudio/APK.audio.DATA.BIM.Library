@@ -8,7 +8,7 @@
  "description": "Compact SAM reference controller for Genelec UNIO/GLM systems providing monitor control, reference level management, GLM network integration, AES/EBU digital I/O, USB connectivity, and headphone monitoring.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -59,6 +59,14 @@
   "product_page": "https://www.genelec.com/9320a-sam-reference-controller"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

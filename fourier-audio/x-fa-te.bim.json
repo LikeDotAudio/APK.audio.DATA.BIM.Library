@@ -8,7 +8,7 @@
  "description": "Networked audio plug-in processing engine for live sound workflows with Dante I/O.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -35,6 +35,14 @@
   "product_page": "https://fourieraudio.com/transform-engine"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

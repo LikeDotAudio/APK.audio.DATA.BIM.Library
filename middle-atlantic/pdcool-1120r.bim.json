@@ -8,7 +8,7 @@
  "description": "PowerCool Series rackmounted power and cooling system with integrated power distribution and thermostatically controlled cooling, rated 20A with 50 CFM fan capacity.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -52,6 +52,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/332144-REG/Middle_Atlantic_PDCOOL_1120R_PDCOOL_1120R_Power_Cool.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

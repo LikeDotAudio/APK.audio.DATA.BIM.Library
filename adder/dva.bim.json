@@ -8,7 +8,7 @@
  "description": "Adder DVA is a VGA to DVI-D video converter that converts analog VGA sources to digital DVI-D outputs for connection to DVI displays or DVI-based KVM extenders. USB-powered with EDID management to improve source-display compatibility.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "VGA IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

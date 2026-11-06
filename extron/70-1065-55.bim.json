@@ -8,7 +8,7 @@
  "description": "Retractor USB-C Pro cable retraction module for AVEdge, Cable Cubby, select TouchLink enclosures, and TMK 120 R Kit. Integrated USB‑C male-to-male cable.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

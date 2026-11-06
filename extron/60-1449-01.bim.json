@@ -8,7 +8,7 @@
  "description": "One-channel 70 V distributed audio power amplifier rated at 60 W RMS.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -49,6 +49,14 @@
   "product_page": "https://www.extron.com/product/mpa601-70v"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

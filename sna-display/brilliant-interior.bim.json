@@ -8,7 +8,7 @@
  "description": "Interior direct-view LED video display series by SNA Displays, comprising modular LED cabinets for indoor installations.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DATA IN",
@@ -47,6 +47,14 @@
   "product_page": "https://snadisplays.com/products/brilliant/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

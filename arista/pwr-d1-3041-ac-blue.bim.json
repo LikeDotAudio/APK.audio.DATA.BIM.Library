@@ -8,7 +8,7 @@
  "description": "Arista PSU, ATS, 1RU, AC, 3KW, BLUE (ships in chassis). Color-coded blue handle module; intended as a chassis-installed AC power supply.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Passive audio summing adapter with captive screw plug input and balanced XLR output. Part number 60-740-01.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -31,6 +31,14 @@
   "product_page": "https://www.extron.com/product/asa131"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

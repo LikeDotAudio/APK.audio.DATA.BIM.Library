@@ -8,7 +8,7 @@
  "description": "6 ft IEC 60320 C19 to IEC 60320 C20 high-voltage power cord, 12 AWG, 20A, 250V, UL listed.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IEC 60320 C19",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

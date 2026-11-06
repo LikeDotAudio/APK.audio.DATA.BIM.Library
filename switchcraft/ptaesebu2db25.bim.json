@@ -8,7 +8,7 @@
  "description": "Rack-mounted AES/EBU I/O breakout panel featuring 8 male XLR and 8 female XLR on the front, with dual DB25 on the rear for multi-channel AES/EBU connectivity.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AES/EBU XLR MALE",
@@ -60,6 +60,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

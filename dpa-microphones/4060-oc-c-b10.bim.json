@@ -8,7 +8,7 @@
  "description": "Omnidirectional lavalier microphone, CORE series, Normal SPL, black finish, terminated with TA4F (Mini‑XLR) for compatible beltpack transmitters.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TA4F MINI-XLR",
@@ -23,6 +23,14 @@
   "product_page": "https://www.dpamicrophones.com/lavalier/4060-core-omni-microphone-normal-spl"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

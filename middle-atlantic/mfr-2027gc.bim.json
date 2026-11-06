@@ -8,7 +8,7 @@
  "description": "Mobile Five Series 19-inch equipment rack, 20 space (20RU), 27-inch deep, gangable with casters (GC).",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 685.8,
   "rack_units": 20,
@@ -16,6 +16,13 @@
   "height_mm": 889.0
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

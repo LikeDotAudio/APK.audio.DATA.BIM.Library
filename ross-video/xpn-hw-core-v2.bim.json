@@ -8,7 +8,7 @@
  "description": "Hardware chassis for XPression Core Workflow Tools (hardware-only SKU). Provides the physical platform for Ross XPression Core workflow software and services; software licensing sold separately.",
  "category": "Computing",
  "class": "Software",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

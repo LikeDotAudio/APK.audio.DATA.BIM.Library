@@ -8,7 +8,7 @@
  "description": "4x1 stereo analog audio monitoring system with four selectable stereo inputs, rackmount loudspeakers, front-panel headphone monitoring, and level metering.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -47,6 +47,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

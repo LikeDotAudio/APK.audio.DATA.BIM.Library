@@ -8,7 +8,7 @@
  "description": "SoundField 6.5\" two-way pendant loudspeaker, pair - Black. Designed for open-ceiling installations and compatible with 8Ω and 70/100V distributed audio systems.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT / THRU",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

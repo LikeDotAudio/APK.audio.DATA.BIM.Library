@@ -8,13 +8,20 @@
  "description": "Universal 1RU rack mount kit for installing up to four MultiDyne VB4 throw-down units side-by-side in a single rack space. Mechanical accessory only; no electrical I/O.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

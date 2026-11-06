@@ -8,7 +8,7 @@
  "description": "Dual-Band Multi-GNSS Active Antenna supporting GPS L1 & L5, Galileo E1 & E5, BeiDou B1 & B2C, GLONASS G1 and IRNSS bands with built-in lightning protection.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF PORT",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

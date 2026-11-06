@@ -8,7 +8,7 @@
  "description": "SFP-10GLR-31, Cisco SFP-10G-LR Compatible 10GBASE-LR SFP+ 1310nm 10km Duplex LC SMF DOM Optical Transceiver Module",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TX",
@@ -37,6 +37,14 @@
   "product_page": "https://www.fs.com/products/11555.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

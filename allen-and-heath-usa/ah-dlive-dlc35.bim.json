@@ -8,7 +8,7 @@
  "description": "Allen & Heath dLive C3500 control surface featuring 24 motorized faders, dual 12-inch capacitive touchscreens, local analog and AES3 I/O, GigaACE MixRack link, dual control network ports, and dual modular I/O Port slots.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -179,6 +179,14 @@
   "product_page": "https://www.allen-heath.com/dlive/c3500/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

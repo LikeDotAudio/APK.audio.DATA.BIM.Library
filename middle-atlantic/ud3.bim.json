@@ -8,7 +8,7 @@
  "description": "3RU rack-mount utility drawer for 19-inch racks with lock and full-extension slides; steel construction with black powder coat finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -30,6 +30,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/541979-REG/Middle_Atlantic_UD3_Utility_Drawer_3.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "64x64 Waves SoundGrid audio networking card for Allen & Heath SQ series mixers. Switchable 48 kHz / 96 kHz operation for recording, plugin processing, and networked audio integration.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SOUNDGRID",
@@ -29,6 +29,14 @@
   "product_page": "https://www.allen-heath.com/ahproducts/sq-waves/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

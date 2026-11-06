@@ -8,7 +8,7 @@
  "description": "AC Power Outlet Module for FT2 Series, Single, US NEMA 5, Type B",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC OUTLET (US NEMA 5 Type B)",
@@ -37,6 +37,14 @@
   "product_page": "https://www.crestron.com/Products/Workspace-Solutions/Connectivity/FT2-Accessories/FT2A-PWR-US-1"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

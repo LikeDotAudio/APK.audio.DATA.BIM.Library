@@ -8,7 +8,7 @@
  "description": "Arista 7280R2A series 1RU data center Ethernet switch with 30x 100GbE QSFP ports, AlgoMatch ACLs, expandable memory, front-to-rear airflow, and dual AC power supplies.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP100 PORTS",
@@ -101,6 +101,14 @@
   "product_page": "https://www.arista.com/en/products/7280r-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

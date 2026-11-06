@@ -8,7 +8,7 @@
  "description": "128-channel RAVENNA/AES67/SMPTE ST 2110-30/31 audio-over-IP option board for compatible DirectOut devices.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RAVENNA/AES67",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

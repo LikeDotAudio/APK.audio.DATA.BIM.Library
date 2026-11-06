@@ -8,7 +8,7 @@
  "description": "8 meter flat grey Ethernet cable with RJ45 male connectors at both ends.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45 PLUG",
@@ -27,6 +27,13 @@
   "CAB-DV10-8M+"
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

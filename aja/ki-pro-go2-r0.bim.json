@@ -8,7 +8,7 @@
  "description": "Multi-Channel HD H.264 AVC / H.265 HEVC Recorder/Player (Storage not included)",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -115,6 +115,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

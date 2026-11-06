@@ -8,7 +8,7 @@
  "description": "Microphone tally interface device used in broadcast applications to provide a visual tally/on-air indication associated with a mic channel.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MIC IN",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

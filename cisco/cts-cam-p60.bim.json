@@ -8,7 +8,7 @@
  "description": "Cisco TelePresence Precision 60 pan-tilt-zoom camera (1080p60) for conferencing endpoints. Provides HDMI video output, VISCA control, and 12V DC power input.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "VISCA IN",
@@ -57,6 +57,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

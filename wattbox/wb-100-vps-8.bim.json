@@ -8,7 +8,7 @@
  "description": "Vertical Rack Mount Power Strip - 8 Outlet - 15 AMP - 6ft Cord (Black)",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "POWER CORD",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

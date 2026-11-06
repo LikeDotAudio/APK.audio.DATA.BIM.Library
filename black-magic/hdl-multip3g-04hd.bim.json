@@ -8,7 +8,7 @@
  "description": "Compact 4-input 3G‑SDI multiviewer with simultaneous SDI and HDMI outputs. Supports HD/SD formats up to 1080p60, with reference input and Ethernet control.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 12
  },
@@ -74,6 +74,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

@@ -8,7 +8,7 @@
  "description": "QuadView IPX multi‐window system with 4 baseband inputs and up to 8 IP stream decodes with display of up to four windows in any configuration on a single output up to 4kp60",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -42,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

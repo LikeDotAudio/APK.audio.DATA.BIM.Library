@@ -8,7 +8,7 @@
  "description": "3G-SDI to HDMI 1.4 mini-converter with PsF-to-P conversion support; embeds SDI audio to HDMI. Includes 1-meter HDMI cable and USB configuration via AJA Mini-Config.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -60,6 +60,14 @@
   "product_page": "https://www.aja.com/products/hi5-plus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

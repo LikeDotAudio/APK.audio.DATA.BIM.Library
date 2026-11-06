@@ -8,7 +8,7 @@
  "description": "FUJINON UA107x8.4 BESM-T45 is a 2/3\" 4K broadcast ultra-telephoto box lens with 107x zoom, 8.4–900mm focal length (16.8–1800mm with 2x extender), optical image stabilization, and servo control system for zoom/focus/iris.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ZOOM",
@@ -70,6 +70,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

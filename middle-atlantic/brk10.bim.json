@@ -8,13 +8,20 @@
  "description": "BRK Series 10RU black laminate furniture rack with 17.9-inch depth and 19-inch equipment mounting rails; knock-down construction.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 10,
   "mount": "rack",
   "height_mm": 444.5
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Two-channel 48 V DC external power supply for Meyer Sound loudspeakers. Provides two Phoenix 5-pin female speaker outputs and per-channel balanced audio input with loop output. Universal AC mains input.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -56,6 +56,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "T10-SL-C5G-US, Fiber to CAT transceiver. 1x10Gb Single Mode Fiber to 4x5Gb CAT out. Slim, fits behind video wall. For CL processor.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10G FIBER IN",
@@ -34,6 +34,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

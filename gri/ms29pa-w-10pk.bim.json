@@ -8,7 +8,7 @@
  "description": "Magnasphere recessed door contact switch set, 29 series, white, supplied with MSM-8-W magnet; pack of 10 sets. Intended for intrusion/security door monitoring.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SWITCH LEADS",
@@ -23,6 +23,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

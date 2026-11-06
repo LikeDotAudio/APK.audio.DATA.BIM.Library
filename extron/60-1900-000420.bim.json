@@ -8,7 +8,7 @@
  "description": "Quantum Ultra II 6U 4K/60 video wall processor configured with 12 HDMI inputs and 16 DTP outputs.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -120,6 +120,14 @@
   "product_page": "https://www.extron.com/product/quantumultraii"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

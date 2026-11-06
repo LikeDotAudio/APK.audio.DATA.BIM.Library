@@ -8,7 +8,7 @@
  "description": "ENTASYS 200 Column, 2-Way 3 LF Drivers, White",
  "category": "Audio",
  "class": "Audio (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

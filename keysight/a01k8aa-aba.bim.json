@@ -8,7 +8,7 @@
  "description": "HP Studio G62 Video Conferencing System with Mounting Plate Kit PoE+ (No Radio, TAA Compliant).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN (PoE+)",
@@ -33,6 +33,14 @@
   "product_page": "https://www.poly.com/us/en/products/video-conferencing/studio/studio-g62"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

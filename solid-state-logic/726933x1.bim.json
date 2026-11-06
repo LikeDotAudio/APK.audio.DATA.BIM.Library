@@ -8,7 +8,7 @@
  "description": "High-capacity Dante-to-Dante bridge with asynchronous sample rate conversion, providing 256 bidirectional audio channels to link two independent Gigabit Dante networks.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK A",
@@ -47,6 +47,14 @@
   "product_page": "https://www.solidstatelogic.com/products/hc-bridge-src"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

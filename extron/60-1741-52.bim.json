@@ -8,7 +8,7 @@
  "description": "Decorator-style wallplate HDMI transmitter for Extron DTP2 systems. Sends 4K/60 (4:4:4) HDMI with HDCP 2.3 and HDR over a single shielded CATx cable to DTP2-enabled receivers.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -38,6 +38,14 @@
   "product_page": "https://www.extron.com/product/dtp2t201d"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

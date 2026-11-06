@@ -8,7 +8,7 @@
  "description": "All-Weather Full-HD miniature camera with 3G-SDI output in an IP67 weatherproof housing.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3G-SDI OUT",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

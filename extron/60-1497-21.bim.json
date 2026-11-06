@@ -8,7 +8,7 @@
  "description": "16x16 4K/60 HDMI matrix switcher (HDCP 2.2) with de-embedded balanced stereo analog audio outputs on four HDMI outputs (1–4).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -128,6 +128,14 @@
   "product_page": "https://www.extron.com/product/dxp1616hd4kplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

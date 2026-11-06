@@ -8,7 +8,7 @@
  "description": "2 RU 4K/12G-SDI video and audio monitor with on-screen monitoring and metering. Includes 2 x 12G-SDI inputs on BNC.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI IN",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Desktop live production SDI switcher in the ATEM SDI family, providing multiple 3G‑SDI inputs and assignable 3G‑SDI outputs, dual USB‑C for webcam/recording, Ethernet for control/streaming, two analog 3.5mm audio inputs, and 12V DC power.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Ethernet",
@@ -97,6 +97,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/atem-sdi"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

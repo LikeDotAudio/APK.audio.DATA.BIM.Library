@@ -8,7 +8,7 @@
  "description": "PCIe capture card with 6G‑SDI and HDMI 2.0 inputs for video and embedded audio, supporting formats up to 2160p30 for ingest into a host computer via Blackmagic Desktop Video.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -41,6 +41,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1322515-REG/blackmagic_design_bdlkminirec4k_decklink_mini_recorder_4k.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "USB conferencing camera kit (Huddly IQ) intended for laptop use, supplied with a 0.6 m cable.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -30,6 +30,14 @@
   "product_page": "https://www.huddly.com/products/huddly-iq/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

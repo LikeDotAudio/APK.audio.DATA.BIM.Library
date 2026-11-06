@@ -8,7 +8,7 @@
  "description": "Blackmagic Design ATEM Mini Pro: 4-input HDMI live production switcher with program HDMI out, USB‑C for webcam/recording, built-in hardware streaming via Ethernet, and integrated audio mixer.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 237.5,
   "height_mm": 38.6,
@@ -100,6 +100,16 @@
   "product_page": "https://www.blackmagicdesign.com/products/atemmini"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports",
+   "power"
+  ]
+ }
 }

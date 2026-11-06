@@ -8,12 +8,19 @@
  "description": "Double Sliding Door Kit, 66\" w x 88\" h, Self-Closing, Magnetic Hold Open, Includes Mounting Hardware, Black Frame w/ Clear Transparent Viewing Window",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1676.4,
   "height_mm": 2235.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Passive DP++ to HDMI adapter with 8-inch pigtail. Connects a dual-mode DisplayPort source to an HDMI display, supporting up to 4K at 30Hz video and audio pass-through. No external power required.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DISPLAYPORT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

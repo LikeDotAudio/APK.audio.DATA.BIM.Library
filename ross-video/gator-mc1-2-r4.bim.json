@@ -8,7 +8,7 @@
  "description": "MC1 Mixer/Keyer module on Ross Video Gator platform with R4 rear module providing SDI 6 inputs and 6 outputs on BNC.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -57,6 +57,14 @@
   "product_page": "https://www.rossvideo.com/products-services/signal-processing/gator/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

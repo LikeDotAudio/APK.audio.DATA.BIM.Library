@@ -8,7 +8,7 @@
  "description": "Ross Video XPression rackmount graphics platform configured as a 2RU single-channel 12G SDI chassis.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.rossvideo.com/products-services/graphics/xpression/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

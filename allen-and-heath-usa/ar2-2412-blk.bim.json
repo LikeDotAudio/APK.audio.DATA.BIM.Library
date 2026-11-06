@@ -8,7 +8,7 @@
  "description": "24 x 12 remote AudioRack stagebox for Allen & Heath Qu/GLD systems using dSNAKE at 48 kHz. 3 RU rackmount with 24 XLR mic/line inputs and 12 XLR line outputs, plus dSNAKE and Expander network ports.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -107,6 +107,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

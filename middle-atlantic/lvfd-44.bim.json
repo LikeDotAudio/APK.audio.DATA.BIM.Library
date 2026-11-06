@@ -8,13 +8,20 @@
  "description": "44RU vented front door for Middle Atlantic ERK, MRK, and WRK racks with 64% open area for enhanced airflow; reversible swing; keyed lock; black powder coat steel construction.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 44,
   "mount": "rack",
   "height_mm": 1955.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

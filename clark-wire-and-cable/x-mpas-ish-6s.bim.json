@@ -8,7 +8,7 @@
  "description": "2RU modular panel assembly with 6 positions SMPTE sockets and splice enclosure (SMPTE SKT SPL ENC).",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SMPTE SKT",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

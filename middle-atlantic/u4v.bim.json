@@ -8,7 +8,7 @@
  "description": "4RU vented utility rackshelf, 15.5 in deep, flanged steel, black powder coat; fits standard 19-inch EIA racks.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 177.8,
@@ -34,6 +34,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/536197-REG/Middle_Atlantic_U4V_U4V_Vented_Utility_Shelf.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

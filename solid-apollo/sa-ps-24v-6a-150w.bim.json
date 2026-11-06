@@ -8,7 +8,7 @@
  "description": "Solid Apollo 24V DC constant-voltage LED power supply rated 150W. Converts AC mains to 24V DC for LED lighting loads.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -46,6 +46,14 @@
   "product_page": "https://www.solidapollo.com/24V-150W-LED-Power-Supply.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

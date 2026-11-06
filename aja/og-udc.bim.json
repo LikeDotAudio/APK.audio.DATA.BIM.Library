@@ -8,7 +8,7 @@
  "description": "AJA openGear 3G-SDI up/down/cross converter card with 2-channel unbalanced analog audio output and DashBoard support.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3G-SDI IN",
@@ -69,6 +69,14 @@
   "product_page": "https://www.aja.com/products/og-udc"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

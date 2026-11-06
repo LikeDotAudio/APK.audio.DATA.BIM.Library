@@ -8,7 +8,7 @@
  "description": "Three-way coaxial SAM studio monitor (The Ones) in Producer Finish with internal amplification: LF 250 W, MF 150 W, HF 150 W. Analog XLR and AES/EBU digital XLR I/O with GLM control network.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONTROL NETWORK",
@@ -59,6 +59,14 @@
   "product_page": "https://www.genelec.com/8341"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

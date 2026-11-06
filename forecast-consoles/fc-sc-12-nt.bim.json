@@ -8,13 +8,20 @@
  "description": "12 RU rolling sidecar rack cabinet without top; 19-inch rack accessory for broadcast consoles and equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 12,
   "mount": "rack",
   "height_mm": 533.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

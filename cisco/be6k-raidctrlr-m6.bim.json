@@ -8,7 +8,7 @@
  "description": "Cisco 12G SAS RAID Controller with 4GB flash-backed write cache, supports up to 16 drives, includes 1U bracket. Intended for Cisco Business Edition 6000/UCS C-Series M6 rack servers.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -27,6 +27,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

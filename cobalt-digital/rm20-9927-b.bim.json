@@ -8,7 +8,7 @@
  "description": "OpenGear 20-slot standard-width rear I/O module for Cobalt 9927 series card. Provides SDI inputs and HDMI outputs on the frame rear. Designed to mate with the corresponding 9927 front card.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

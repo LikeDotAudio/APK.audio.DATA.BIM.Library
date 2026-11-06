@@ -8,7 +8,7 @@
  "description": "Master Setup Unit for Panasonic studio camera systems (AK-HC5000/AK-UC3000), providing centralized camera and CCU configuration and control.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Automated studio camera tracking system kit comprising four MRMC robotic pan/tilt heads and a control server running Polymotion Chat Studio. Provides AI-driven presenter tracking, shot framing, and studio integration.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

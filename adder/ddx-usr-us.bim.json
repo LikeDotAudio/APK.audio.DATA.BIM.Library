@@ -8,7 +8,7 @@
  "description": "User console station for AdderView DDX matrix KVM systems, providing DVI video, USB HID/peripheral and analog audio over a single CATx link to a DDX switch.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -82,6 +82,14 @@
   "product_page": "https://www.adder.com/en/products/adderview-ddx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

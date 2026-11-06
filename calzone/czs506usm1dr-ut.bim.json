@@ -8,13 +8,20 @@
  "description": "E STYLE removable front & rear lids, 1/2\" plywood with black ABS, 6U shockmount rack shell, 24\" deep chassis, 22\" front rail to rear rail spacing, recessed latches & handles, flat corners.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 6,
   "mount": "rack",
   "height_mm": 266.7
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

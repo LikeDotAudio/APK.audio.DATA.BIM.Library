@@ -8,7 +8,7 @@
  "description": "Ultra HD live streaming encoder with 12G-SDI and HDMI inputs, USB‑C webcam/tether, Gigabit Ethernet streaming, and dedicated monitoring output.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -75,6 +75,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1661301-REG/blackmagic_design_bdlkwebptr4k_web_presenter_4k.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

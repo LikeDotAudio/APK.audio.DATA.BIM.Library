@@ -8,7 +8,7 @@
  "description": "Dual-head, USB 2.0 IP KVM receiver for the AdderLink INFINITY platform; provides high-performance video, USB HID/peripheral connectivity, audio and serial over standard 1GbE networks.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 2.0",
@@ -101,6 +101,14 @@
   "product_page": "https://www.adder.com/en/products/adderlink-infinity-3000"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

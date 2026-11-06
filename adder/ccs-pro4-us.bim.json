@@ -8,7 +8,7 @@
  "description": "Adder Command & Control Switch Pro (4-port). Seamless Free-Flow keyboard/mouse switching between up to four computers, with management Ethernet and RS-232 control.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -65,6 +65,14 @@
   "product_page": "https://www.adder.com/en/products/ccs-pro4"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

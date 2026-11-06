@@ -8,7 +8,7 @@
  "description": "InVue IR4 Batch Data Key used for batch data collection/programming with OneKEY/Access Manager retail security systems.",
  "category": "Computing",
  "class": "Computing (by ports)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

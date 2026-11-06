@@ -8,7 +8,7 @@
  "description": "10-port KVM matrix switch for AdderView DDX systems. Dynamically assign User stations to Computer endpoints over CATx via proprietary DDX links. Supports DVI video, USB HID, audio, and control via connected DDX endpoints.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -61,6 +61,14 @@
   "product_page": "https://www.adder.com/en/products/adderview-ddx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

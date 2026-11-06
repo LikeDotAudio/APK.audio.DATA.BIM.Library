@@ -8,7 +8,7 @@
  "description": "Apple iPad Air 13-inch, Wi‑Fi only, 512GB, Space Gray. USB‑C port for charging and data.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 214.9,
   "height_mm": 280.6,
@@ -52,6 +52,15 @@
   "product_page": "https://www.apple.com/ipad-air/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

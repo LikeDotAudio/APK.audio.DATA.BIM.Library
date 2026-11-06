@@ -8,7 +8,7 @@
  "description": "6.5-inch coaxial pendant loudspeaker with BroadBeam tweeter system, 70V/100V transformer taps and 8-ohm bypass. Color: White.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT / THRU",
@@ -29,6 +29,14 @@
   "product_page": "https://www.soundtube.com/products/rs600i"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

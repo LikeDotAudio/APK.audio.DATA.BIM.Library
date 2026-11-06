@@ -8,7 +8,7 @@
  "description": "SYSTIMAX 360G2 fiber cassette, OM4 multimode, 12 LC ports (aqua), with pigtails, iPatch Ready. Designed for installation into 360G2 fiber panels for patching and intelligent connectivity management.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC OM4 (AQUA)",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Single Device Unit for Ethernet over Coax (EoC). Axis part number 5027-421; used to deliver Ethernet connectivity and PoE to an IP camera over existing coax cabling when paired with a compatible Axis PoE/EoC unit.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CAMERA",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

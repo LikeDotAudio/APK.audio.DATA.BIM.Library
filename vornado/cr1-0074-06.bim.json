@@ -8,7 +8,7 @@
  "description": "Mid-size air circulator fan with Vornado Vortex action and 3-speed control.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "POWER CORD",
@@ -22,6 +22,14 @@
   "product_page": "https://www.amazon.com/Vornado-630-Mid-Size-Circulator/dp/B000E5Z5OK"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "FluxLight Brand Arista compatible 10GBASE-BX SFP+ BiDi transceiver, 1330 nm, single-mode fiber, 20 km reach, single LC connector, Digital Optical Monitoring (DOM), commercial temperature.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

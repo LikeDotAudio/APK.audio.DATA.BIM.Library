@@ -8,13 +8,20 @@
  "description": "1RU, 1x16 metal universal rack panel with D-size cutouts; black finish; designed to mount D-series connectors (e.g., Neutrik, Switchcraft). No electronics, power, or built-in connectors.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

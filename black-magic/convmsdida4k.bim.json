@@ -8,7 +8,7 @@
  "description": "Compact 1x8 SD/HD/3G/6G‑SDI distribution amplifier with automatic re-clocking, supporting formats up to 4K30 over 6G‑SDI.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -72,6 +72,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/miniconverters"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

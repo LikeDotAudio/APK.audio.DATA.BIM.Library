@@ -8,7 +8,7 @@
  "description": "IO Module with 2 ports of 100GbE supporting iWARP RDMA (-C variant).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "2PT 100GbE iWARP",
@@ -23,6 +23,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

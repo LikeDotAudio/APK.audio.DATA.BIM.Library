@@ -8,7 +8,7 @@
  "description": "Balanced +4 dBu to -10 dBV passive stereo converter with transformer isolation; converts professional balanced line-level signals to consumer unbalanced level.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -47,6 +47,14 @@
   "product_page": "https://radialeng.com/product/j-iso"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Option BG for the Tektronix SPG8000A Master Sync/Clock Reference: adds two analog black burst or tri-level sync outputs plus two additional analog black burst or composite analog test signal outputs.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BLACK BURST / TRI-LEVEL SYNC OUT",
@@ -51,6 +51,14 @@
   "product_page": "https://www.tek.com/en/products/video-test/spg8000a-master-sync-clock-reference"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

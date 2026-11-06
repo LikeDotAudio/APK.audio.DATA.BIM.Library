@@ -8,7 +8,7 @@
  "description": "Dual channel LC optical fiber to 3G-SDI receiver/converter. Two optical inputs feed mirrored 3G-SDI outputs per channel for SDI distribution up to 3G (1080p).",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OPTICAL IN",
@@ -63,6 +63,14 @@
   "product_page": "https://www.aja.com/products/fido-2r"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

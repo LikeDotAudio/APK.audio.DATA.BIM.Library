@@ -8,7 +8,7 @@
  "description": "USB Rapid Charging Module for Crestron FT2 ELEC Series FlipTops providing one USB‑A and one USB‑C charging port.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-A",
@@ -33,6 +33,14 @@
   "product_page": "https://www.crestron.com/en-US/Products/Workspace-Technology/Connectivity/FT2-FlipTops/FT2A-CHGR-USBA-C"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

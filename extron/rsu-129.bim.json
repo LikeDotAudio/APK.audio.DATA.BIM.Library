@@ -8,7 +8,7 @@
  "description": "1U universal rack shelf for Extron devices; 19-inch rack width, approximately 9.5-inch shelf depth. Used to mount one or more Extron quarter-, half-, or full-rack width products in a standard equipment rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45,
@@ -17,6 +17,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

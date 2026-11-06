@@ -8,7 +8,7 @@
  "description": "Board with 4 SFP+ module slots for optical links in STAGETEC NEXUS systems. Modules have to be ordered separately (refer to SFP table). Part no. 120087.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP+",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

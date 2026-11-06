@@ -8,13 +8,20 @@
  "description": "4 RU turret, black powder coat rack accessory for TBC Consoles SmartTrac systems.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 4,
   "mount": "rack",
   "height_mm": 177.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "Monoprice 1U wall mount bracket for 19-inch rack equipment, 1.75\" (height) x 19\" (width) x 4\" (depth).",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

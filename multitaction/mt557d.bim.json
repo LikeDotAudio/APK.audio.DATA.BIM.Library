@@ -8,7 +8,7 @@
  "description": "55-inch 7th Generation Extreme Narrow Bezel optical touch display (MultiTaction Cell). Camera-based optical touch tracking for interactive video walls; requires external video source and host system software.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -103,6 +103,14 @@
   "product_page": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=multitaction&product=mt557d"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

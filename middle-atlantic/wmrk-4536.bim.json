@@ -8,7 +8,7 @@
  "description": "45RU, 36-inch depth, WMRK Series wide rack enclosure frame-only.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "height_mm": 2000.25,
   "depth_mm": 914.4,
@@ -34,6 +34,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

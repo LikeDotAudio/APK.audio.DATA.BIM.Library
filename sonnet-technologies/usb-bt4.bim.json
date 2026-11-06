@@ -8,7 +8,7 @@
  "description": "Long-Range USB Bluetooth 4.0 Micro Adapter adds Bluetooth 4.0 (including BLE) connectivity to computers; Class 1 long-range operation.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

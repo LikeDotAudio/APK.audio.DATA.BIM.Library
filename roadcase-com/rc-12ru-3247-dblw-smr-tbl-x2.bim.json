@@ -8,13 +8,20 @@
  "description": "12RU Double Wide Shock Mount Rack with table legs, 3/8\" black construction. Roadcase-style rack enclosure for equipment mounting; no electronic I/O.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 12,
   "mount": "rack",
   "height_mm": 533.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

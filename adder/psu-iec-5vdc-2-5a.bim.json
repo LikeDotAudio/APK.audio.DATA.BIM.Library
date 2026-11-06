@@ -8,7 +8,7 @@
  "description": "External 5V DC 2.5A power supply with IEC mains input (100–240V~) for Adder KVM and AV accessories.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 5,
   "current_a": 2.5
@@ -38,6 +38,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

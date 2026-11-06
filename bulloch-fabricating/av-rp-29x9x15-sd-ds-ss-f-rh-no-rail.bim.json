@@ -8,13 +8,20 @@
  "description": "Stainless steel audio visual enclosure, 29x9x15, fully recessed with split door, drip shield, right hinge, no rails.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 228.6,
   "height_mm": 736.6,
   "depth_mm": 381.0
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

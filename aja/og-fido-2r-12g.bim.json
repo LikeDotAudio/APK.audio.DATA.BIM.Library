@@ -8,7 +8,7 @@
  "description": "OpenGear 2-channel single-mode LC fiber to 12G-SDI receiver card with DashBoard support. Converts two independent 12G/6G/3G/HD-SDI optical inputs to SDI on BNC, typically providing dual reclocked SDI outputs per channel via the openGear rear module.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OPTICAL IN",
@@ -47,6 +47,14 @@
   "product_page": "https://www.aja.com/products/og-fido-2r-12g"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "15A vertical 8-outlet power distribution strip with NEMA 5-15R receptacles and attached NEMA 5-15P line cord for 120VAC racks.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -57,6 +57,14 @@
   "product_page": "https://www.fullcompass.com/prod/261815-middle-atlantic-pwr-8-v-8-outlet-15a-vertical-outlet-strip"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "Panel, 12 Gauge, Steel, White, for Concept Wall-Mount Enclosures; 869 mm x 869 mm.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 869,
   "height_mm": 869
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

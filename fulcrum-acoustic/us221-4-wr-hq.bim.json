@@ -8,7 +8,7 @@
  "description": "Dual 21 inch direct radiating subwoofer, 2 x 8 ohm drivers; Weather Resistant (WR) variant.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -28,6 +28,14 @@
   "product_page": "https://fulcrum-acoustic.com/product/us221/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

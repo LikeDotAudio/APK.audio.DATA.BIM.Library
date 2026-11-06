@@ -8,7 +8,7 @@
  "description": "Network Button Panel with 10 backlit buttons, US 2‑gang form factor. Connects over Ethernet and powered via PoE.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -23,6 +23,14 @@
   "product_page": "https://www.extron.com/product/nbp200"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

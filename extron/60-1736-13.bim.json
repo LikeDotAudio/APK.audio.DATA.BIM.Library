@@ -8,7 +8,7 @@
  "description": "SoundField 3-inch full-range pendant speaker with 70/100 V transformer and removable grille. Passive loudspeaker, selectable transformer taps, and captive-screw input/through terminals.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT/THRU",
@@ -43,6 +43,14 @@
   "product_page": "https://www.extron.com/product/sf3pt"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

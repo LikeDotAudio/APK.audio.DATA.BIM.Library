@@ -8,13 +8,20 @@
  "description": "CFR Series open frame rack with 10 rack units of mounting space and 16-inch depth. 19-inch EIA-310 compliant rack rails for AV equipment mounting.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 10,
   "mount": "rack",
   "height_mm": 444.5
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

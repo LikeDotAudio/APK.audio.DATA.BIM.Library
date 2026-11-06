@@ -8,13 +8,20 @@
  "description": "Non-penetrating ballasted roof mount with 34\" x 40\" base and 2.37\" OD mast, 60\" height. Includes roof pad.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1016.0,
   "height_mm": 1524.0,
   "depth_mm": 863.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

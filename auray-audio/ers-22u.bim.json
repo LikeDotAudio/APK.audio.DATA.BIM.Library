@@ -8,13 +8,20 @@
  "description": "Steel equipment rack with 3\" casters, 22 rack units (22 RU) of 19-inch EIA-standard mounting space.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 22,
   "mount": "rack",
   "height_mm": 977.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

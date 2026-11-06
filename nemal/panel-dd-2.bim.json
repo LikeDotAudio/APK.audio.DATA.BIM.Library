@@ -8,7 +8,7 @@
  "description": "7in x 2in vertical panel with 3 BNC connectors.",
  "category": "Infrastructure",
  "class": "Infrastructure (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 50.8,
   "height_mm": 177.8
@@ -29,6 +29,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

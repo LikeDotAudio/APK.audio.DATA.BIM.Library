@@ -8,12 +8,19 @@
  "description": "FiberRunner 12x4 horizontal tee fitting for Panduit fiber/cable routing systems, color Yellow (LYL). Accessory component used to branch a 12\" x 4\" channel horizontally.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 304.8,
   "height_mm": 101.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

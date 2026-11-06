@@ -8,7 +8,7 @@
  "description": "HDMI to 3G-SDI openGear scan converter with Region of Interest scaling and DashBoard support.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -57,6 +57,14 @@
   "product_page": "https://www.aja.com/products/og-roi-hdmi"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

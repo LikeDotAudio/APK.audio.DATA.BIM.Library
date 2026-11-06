@@ -8,7 +8,7 @@
  "description": "12RU pivoting wall cabinet rack with vented front door and 22-inch usable depth for 19-inch equipment mounting.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 12,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.legrandav.com/products/middle_atlantic_products/racks_enclosures/wall_mount/cwr_series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

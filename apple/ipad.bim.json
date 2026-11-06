@@ -8,7 +8,7 @@
  "description": "Apple iPad (4th generation) Wi‑Fi model with 9.7-inch Retina display and Lightning connector. No cellular/SIM slot.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 185.7,
   "height_mm": 241.2,
@@ -52,6 +52,15 @@
   "product_page": "https://everymac.com/systems/apple/ipad/specs/apple-ipad-4th-gen-a1458.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

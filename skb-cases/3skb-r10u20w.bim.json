@@ -8,7 +8,7 @@
  "description": "20\" deep 10U roto-molded shockmount rolling rack case with front and rear rack rails, shock-isolated inner frame, built-in wheels, and pull handle.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 483,
   "depth_mm": 508,
@@ -17,6 +17,13 @@
   "height_mm": 444.5
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

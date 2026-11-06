@@ -8,7 +8,7 @@
  "description": "PRISM A 25G Ethernet Long Range transceiver module (SFP28) for Telestream PRISM IP monitoring platforms; single-mode LC duplex optical interface for 25GbE media networks.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "25G ETHERNET LR",
@@ -27,6 +27,14 @@
   "product_page": "https://www.telestream.net/prism/overview.htm"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

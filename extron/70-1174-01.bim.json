@@ -8,7 +8,7 @@
  "description": "12 VDC, 1.5 A external power supply with captive screw (Euroblock) output for Extron devices.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 12,
   "current_a": 1.5
@@ -35,6 +35,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports",
+   "power"
+  ]
+ }
 }

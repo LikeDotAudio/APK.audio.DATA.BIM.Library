@@ -8,7 +8,7 @@
  "description": "SFP+ optical transceiver for NetApp UTA/UTA2 ports; 10GbE long reach (10GBASE-LR, 1310 nm singlemode, up to 10 km); LC duplex optical interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP+ OPTICAL 10GBE LONGREACH (10GBASE-LR)",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

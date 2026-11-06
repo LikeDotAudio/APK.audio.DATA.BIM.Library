@@ -8,7 +8,7 @@
  "description": "HUT - CCU Side, Portable, Hybrid cable SMPTE-304M socket connector, 2 singlemode fibers (ST connectors). For Sony HDC series, Panasonic, Ikegami, and Hitachi cameras only.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SMPTE-304M HYBRID CABLE",
@@ -41,6 +41,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

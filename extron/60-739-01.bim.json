@@ -8,7 +8,7 @@
  "description": "Passive Audio Summing Adapter with RCA stereo inputs and single unbalanced mono output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RCA INPUTS",
@@ -45,6 +45,14 @@
   "product_page": "https://www.extron.com/product/asa121"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

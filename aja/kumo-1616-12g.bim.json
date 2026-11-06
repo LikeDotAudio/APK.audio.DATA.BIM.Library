@@ -8,7 +8,7 @@
  "description": "KUMO 16x16 Compact 12G-SDI Router with 16 inputs and 16 outputs, network control, and 12G-SDI signal support for 4K/UltraHD workflows.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -80,6 +80,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

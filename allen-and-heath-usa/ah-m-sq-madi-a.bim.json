@@ -8,7 +8,7 @@
  "description": "64 x 64 MADI option card for Allen & Heath SQ Series digital mixers. Supports 48 kHz (64x64) and 96 kHz (32x32) operation, with coaxial (BNC) and optical (SFP) MADI connectivity and Word Clock I/O for sync.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MADI IN A",
@@ -89,6 +89,14 @@
   "product_page": "https://www.allen-heath.com/ahproducts/sq-madi/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

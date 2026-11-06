@@ -8,7 +8,7 @@
  "description": "Genelec The Ones 8331A SAM 3-way coaxial active studio monitor with two Acoustically Concealed Woofers (LF amps 2 × 72 W), 3.5\" MDC coaxial midrange (36 W), and 0.75\" HF (36 W). Black finish.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -56,6 +56,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

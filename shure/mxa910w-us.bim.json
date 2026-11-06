@@ -8,7 +8,7 @@
  "description": "New Version Microflex Advance Ceiling Array Microphone (24\" US ceiling tile) with IntelliMix DSP, Dante/AES67 networked audio, white finish.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK AUDIO",
@@ -34,6 +34,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

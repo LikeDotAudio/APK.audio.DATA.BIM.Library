@@ -8,7 +8,7 @@
  "description": "4K60 4:4:4 HDMI Encoder for in-wall applications, interoperable with NV-32-H and NV-21-HU. 1 HDMI 2.0 input, PoE+ powered, White finish.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

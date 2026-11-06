@@ -8,7 +8,7 @@
  "description": "ERK Series 21RU stand-alone 19-inch equipment rack, 25-inch depth, black finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 635,
   "rack_units": 21,
@@ -25,6 +25,14 @@
   "product_page": "https://www.middleatlantic.com/products/enclosures/rack-systems/stand-alone-racks/erk.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

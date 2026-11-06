@@ -8,13 +8,20 @@
  "description": "Elevated 4U desktop rack enclosure (P variant) designed to house standard 19-inch rack equipment on a desktop. Passive mechanical enclosure with no integrated I/O connectors.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 4,
   "mount": "rack",
   "height_mm": 177.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "16-input 6G‑SDI multiviewer with simultaneous HDMI and SDI multiview outputs, per-input reclocked loop outputs, tri‑level/black burst reference input, and Ethernet/USB control.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -133,6 +133,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/multiview"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

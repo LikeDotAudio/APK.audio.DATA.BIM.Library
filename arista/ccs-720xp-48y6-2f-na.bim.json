@@ -8,7 +8,7 @@
  "description": "Arista 720XP Cognitive Campus PoE access switch with 48x 10/100/1000BASE-T PoE access ports and 6x 1/10/25G SFP28 uplinks, front-to-rear airflow, dual AC PSUs, NA power cords.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MGMT",
@@ -135,6 +135,14 @@
   "product_page": "https://www.arista.com/en/products/720xp-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

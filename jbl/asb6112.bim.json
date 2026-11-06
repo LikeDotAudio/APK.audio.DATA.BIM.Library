@@ -8,7 +8,7 @@
  "description": "Ultra compact high-power 12-inch subwoofer system using the JBL 2263H Differential Drive woofer (3-inch dual voice coil, dual-gap neodymium magnet). Multiplex hardwood enclosure with DuraFlex finish and 14-gauge steel grille.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NL4 SPEAKON",
@@ -45,6 +45,14 @@
   "product_page": "https://jblpro.com/en/products/asb6112"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

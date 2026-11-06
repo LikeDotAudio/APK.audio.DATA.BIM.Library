@@ -8,7 +8,7 @@
  "description": "HDMI 2.0 to 12G-SDI mini-converter providing up to 4K/UltraHD 60p conversion with dual 12G-SDI outputs and embedded audio.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -72,7 +72,8 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
-   "media"
+   "media",
+   "ports"
   ]
  }
 }

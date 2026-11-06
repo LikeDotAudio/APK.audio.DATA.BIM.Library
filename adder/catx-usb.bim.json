@@ -8,7 +8,7 @@
  "description": "USB and VGA Computer Access Module for Adder CATx KVM systems. Connects a computer's VGA video and USB keyboard/mouse to an RJ45 CATx link for use with AdderView CATx switches and compatible extenders. USB-powered; no external PSU.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "VGA",
@@ -49,6 +49,14 @@
   "product_page": "https://www.adder.com/en/products/catx-usb"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

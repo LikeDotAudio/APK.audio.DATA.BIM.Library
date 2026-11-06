@@ -8,7 +8,7 @@
  "description": "15 inch Direct- Radiating Subwoofer",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -37,6 +37,14 @@
   "product_page": "https://www.fulcrum-acoustic.com/products/sub115/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

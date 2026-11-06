@@ -8,7 +8,7 @@
  "description": "4in x 7in vertical modular panel from Nemal EE1 series, supplied with two blank fillers installed (positions 6 and 7). No I/O connectors.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 101.6,
   "height_mm": 177.8
@@ -22,6 +22,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

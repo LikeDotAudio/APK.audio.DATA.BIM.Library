@@ -8,7 +8,7 @@
  "description": "Blackmagic Design URSA Broadcast G2 2/3\" B4‑mount broadcast camera bundled with Fujinon XA20x8.5BERM-K3 servo zoom lens and MS‑01 semi‑servo rear control accessory kit. Camera provides 12G‑SDI video I/O, genlock/reference, timecode, balanced audio inputs, 12V DC XLR power, front 12‑pin Hirose lens remote, and headphone monitoring.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LENS REMOTE 12-PIN",
@@ -95,6 +95,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "Replacement projection screen fabric assembly, 68 in x 119 in, Da-Lite Da-Snap (DS) with HD Progressive 1.0 surface (gain 1.0).",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 3022.6,
   "height_mm": 1727.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

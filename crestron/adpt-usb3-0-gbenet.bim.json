@@ -8,7 +8,7 @@
  "description": "USB 3.0 to Gigabit Ethernet adapter providing 10/100/1000BASE‑T network connectivity via a USB Type‑A interface. Bus‑powered, used to add Ethernet to systems or isolate audio/control networks.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "SMPTE to Single Mode conversion unit option for Sony camera control systems. Intended to interface SMPTE 311M hybrid fiber camera connections with single-mode optical fiber infrastructure.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SMPTE HYBRID FIBER",
@@ -34,6 +34,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

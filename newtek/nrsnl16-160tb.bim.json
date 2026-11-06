@@ -8,7 +8,7 @@
  "description": "NewTek Remote Storage NRS16 Nearline, powered by Studio Network Solutions (SNS). 16-bay, 160TB nearline shared storage system with 2 x 10 GbE connectivity.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10 GbE",
@@ -34,6 +34,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

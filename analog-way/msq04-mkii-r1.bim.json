@@ -8,7 +8,7 @@
  "description": "Picturall Quad Mark II - Heavy-duty quad-output 8K media server - 4RU chassis - Base configuration including Picturall server software license and 4x DP1.2 outputs",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DP 1.2 OUT",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

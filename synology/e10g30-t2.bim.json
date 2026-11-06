@@ -8,7 +8,7 @@
  "description": "Dual-port 10GBASE-T RJ45 PCIe 3.0 network adapter card providing two 10‑gigabit Ethernet interfaces for Synology NAS systems.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10G RJ45",
@@ -32,6 +32,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

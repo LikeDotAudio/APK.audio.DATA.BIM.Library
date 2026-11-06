@@ -8,7 +8,7 @@
  "description": "5 in. Wall Mount Touch Screen (White Smooth) from Crestron 70 Series, PoE-powered networked control touch panel for Crestron systems.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN PoE",
@@ -37,6 +37,14 @@
   "product_page": "https://www.crestron.com/Products/Control-Hardware-Software/Touch-Screens/Wall-Mount-Touch-Screens/TSW-570-W-S"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

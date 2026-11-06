@@ -8,7 +8,7 @@
  "description": "North America power cord option (A0) for Tektronix ECO8000. Accessory cable with NEMA 5-15P to IEC C13 for powering the instrument.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NORTH AMERICA PLUG (A0)",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

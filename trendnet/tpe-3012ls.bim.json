@@ -8,7 +8,7 @@
  "description": "12-Port Gigabit PoE+ Smart Surveillance Switch with 24Gbps switching capacity, designed for IP camera and surveillance network deployments.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PORTS 1–12",
@@ -44,6 +44,14 @@
   "product_page": "https://www.trendnet.com/products/switches/12-port-gigabit-poe-smart-surveillance-switch-tpe-3012ls"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

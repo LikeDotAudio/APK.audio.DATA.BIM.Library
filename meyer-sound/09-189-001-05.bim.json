@@ -8,7 +8,7 @@
  "description": "Self-powered cinema screen channel loudspeaker variant: UL-listed, auto-ranging 95–125/208–235 VAC. US cord with NEMA L6-20 plug. Balanced analog audio 3-pin XLR input with loop output. RMS remote monitoring connectors.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RMS IN",
@@ -61,6 +61,14 @@
   "product_page": "https://meyersound.com/product/acheron-100/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

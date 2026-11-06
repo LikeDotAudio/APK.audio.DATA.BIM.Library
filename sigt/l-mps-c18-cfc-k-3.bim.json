@@ -8,7 +8,7 @@
  "description": "Modular plate assembly with three 75 Ω 12G BNC panel jacks and three dust covers.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BNC 75 Ω 12G",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

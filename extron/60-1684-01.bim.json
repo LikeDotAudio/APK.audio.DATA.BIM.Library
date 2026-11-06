@@ -8,7 +8,7 @@
  "description": "Eight Input HDMI & DisplayPort 4K/60 Seamless Switcher (Extron P/N 60-1684-01).",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS 1–4",
@@ -81,6 +81,14 @@
   "product_page": "https://www.extron.com/product/iss608"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

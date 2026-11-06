@@ -8,7 +8,7 @@
  "description": "Metal power strip with six NEMA 5-15R outlets, 120V, 15 ft cord with NEMA 5-15P plug.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Power Cord 15 ft (NEMA 5-15P)",
@@ -45,6 +45,14 @@
   "product_page": "https://www.tripplite.com/6-outlet-power-strip-15-ft-cord-5-15p-120v~TLM615NC"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

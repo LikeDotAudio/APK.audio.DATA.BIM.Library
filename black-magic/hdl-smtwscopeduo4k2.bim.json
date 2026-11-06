@@ -8,7 +8,7 @@
  "description": "Rack-mounted dual 8-inch 6G-SDI/HDMI professional monitors with selectable broadcast scopes.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -89,6 +89,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1046539-REG/blackmagic_design_hdl_smtwscopeduo4k_smartscope_duo_4k.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

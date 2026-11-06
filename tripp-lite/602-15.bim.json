@@ -8,7 +8,7 @@
  "description": "Relocatable power tap with metal housing, 5 NEMA 5-15R outlets and a 15-foot NEMA 5-15P input cord. UL-listed for general-purpose power distribution.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "POWER CORD",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

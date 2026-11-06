@@ -8,7 +8,7 @@
  "description": "Dual Docking Station for SLX-D transmitters and SB903 rechargeable batteries (US kit variant). Charges up to two SB903 packs, either standalone or while installed in SLX-D handheld/bodypack transmitters.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DC IN",
@@ -28,6 +28,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/sbc203"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

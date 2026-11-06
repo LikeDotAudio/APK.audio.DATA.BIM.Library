@@ -8,7 +8,7 @@
  "description": "Four-channel compact power amplifier delivering 100 W per channel into 8 Ω (200 W per channel into 4 Ω). XTRA Series energy-efficient, convection-cooled Class D design.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS",
@@ -51,6 +51,14 @@
   "product_page": "https://www.extron.com/product/xpa2004"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

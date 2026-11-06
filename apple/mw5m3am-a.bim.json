@@ -8,7 +8,7 @@
  "description": "Apple USB-C Digital AV Multiport Adapter with USB-C (PD pass-through), USB-A, and HDMI ports. Supports up to 4K60 (HDMI 2.0), HDR, and HDCP 2.2 on compatible hosts.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C (to host)",
@@ -48,6 +48,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

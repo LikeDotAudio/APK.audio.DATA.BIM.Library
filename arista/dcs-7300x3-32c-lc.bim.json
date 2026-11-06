@@ -8,7 +8,7 @@
  "description": "Arista 7300X3 Series 32-port 100GbE QSFP line card (ships installed in chassis). Provides 32 x 100G QSFP28 ports for Arista 7300X3 modular chassis.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP 100G",
@@ -67,6 +67,14 @@
   "product_page": "https://www.arista.com/en/products/7300x3-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

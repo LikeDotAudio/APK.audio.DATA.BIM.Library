@@ -8,7 +8,7 @@
  "description": "AdderLink INFINITY 2122 Transmitter: Dual-head DisplayPort IP KVM TX with dual SFP network interfaces, USB 2.0 for host connection, analog audio and RS-232.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -80,6 +80,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

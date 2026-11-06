@@ -8,7 +8,7 @@
  "description": "AMX MUSE Automation Controller with PoE power and dedicated ICSLan port for network-isolated control of AMX AV devices.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN (PoE)",
@@ -41,6 +41,14 @@
   "product_page": "https://www.amx.com/en/products/mu-1000"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

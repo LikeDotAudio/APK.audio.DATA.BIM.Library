@@ -8,7 +8,7 @@
  "description": "External AC-DC power supply unit for Triple Play TPS Signage Player (SP1-4). For TPS Signage player only.",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Apple iPad Air (5th gen) with M1 chip, 10.9-inch Liquid Retina display, Wi‑Fi only (no cellular/SIM), 64GB, Space Gray.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 178.5,
   "height_mm": 247.6,
@@ -48,6 +48,15 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1694096-REG/apple_mm9c3ll_a_10_9_ipad_air_m1.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "36 x 30 x 8 back panel/backplane for Hoffman enclosure; mechanical mounting panel with no I/O connectors.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 762,
   "height_mm": 914.4,
   "depth_mm": 203.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

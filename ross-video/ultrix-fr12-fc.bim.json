@@ -8,7 +8,7 @@
  "description": "Frame Controller module for the Ultrix FR12 routing frame. Provides system control, management networking, and status/housekeeping functions; does not provide AV I/O.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET A",
@@ -36,6 +36,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

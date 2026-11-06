@@ -8,12 +8,19 @@
  "description": "Absen KLCOB1.2 V2 LED display cabinet (Channel Package), 600 mm x 337 mm, pixel pitch 1.25 mm.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 600,
   "height_mm": 337
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

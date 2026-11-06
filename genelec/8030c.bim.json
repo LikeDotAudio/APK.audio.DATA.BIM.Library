@@ -8,7 +8,7 @@
  "description": "Two-way active studio monitor loudspeaker for professional audio monitoring.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANALOG IN",
@@ -41,6 +41,14 @@
   "product_page": "https://www.genelec.com/8030"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

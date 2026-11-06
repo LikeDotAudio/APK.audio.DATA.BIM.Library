@@ -8,7 +8,7 @@
  "description": "1000BASE-LX 1G SFP optical transceiver, 1310 nm long wavelength, up to 10 km over single-mode fiber (SMF), LC duplex interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RX",
@@ -46,6 +46,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

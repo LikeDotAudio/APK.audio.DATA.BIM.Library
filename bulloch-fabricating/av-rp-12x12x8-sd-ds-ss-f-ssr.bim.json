@@ -8,13 +8,20 @@
  "description": "Stainless steel Audio Visual wall enclosure, 12x12x8, fully recessed with split door, drip shield, and stainless steel rails.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 304.8,
   "height_mm": 304.8,
   "depth_mm": 203.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

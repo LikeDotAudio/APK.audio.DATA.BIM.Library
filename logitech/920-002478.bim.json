@@ -8,7 +8,7 @@
  "description": "Wired USB keyboard; plug-and-play over USB for desktop and laptop computers.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -23,6 +23,14 @@
   "product_page": "https://www.logitech.com/en-us/products/keyboards/k120.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

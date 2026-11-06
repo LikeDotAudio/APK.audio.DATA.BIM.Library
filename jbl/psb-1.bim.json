@@ -8,7 +8,7 @@
  "description": "2.0-channel commercial-grade powered soundbar designed for hospitality and commercial TV installations, providing multiple audio input options with robust, tamper-resistant features.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AUX IN",
@@ -46,6 +46,14 @@
   "product_page": "https://jblpro.com/en/products/psb-1"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

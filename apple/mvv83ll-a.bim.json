@@ -8,7 +8,7 @@
  "description": "Apple 11-inch iPad Pro (M4) Wi‑Fi-only tablet, Space Black, 256GB, standard glass. Includes USB‑C (Thunderbolt/USB 4) data/charging port and Smart Connector for compatible accessories.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 177.5,
   "height_mm": 249.7,
@@ -48,6 +48,15 @@
   "product_page": "https://www.apple.com/ipad-pro/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

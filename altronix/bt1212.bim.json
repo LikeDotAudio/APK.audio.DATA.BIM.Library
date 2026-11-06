@@ -8,7 +8,7 @@
  "description": "12 V DC 12Ah sealed lead-acid (SLA) rechargeable battery for security/access systems and power equipment. Two 0.250\" spade/tab terminals (+ / -). Dimensions: 3.5 in H x 5.94 in W x 3.75 in D.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 150.88,
   "height_mm": 88.9,
@@ -42,6 +42,15 @@
   "product_page": "https://www.altronix.com/products/BT1212"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

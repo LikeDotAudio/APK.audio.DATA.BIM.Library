@@ -8,7 +8,7 @@
  "description": "24\" DCI‑UHD professional monitor (3840×2160) with 10‑bit IPS LCD, 1200:1 contrast ratio, 98% DCI color space, 500 cd/m², 12‑bit processing. Video I/O: 2×12G‑SDI, 2×6G‑SDI, 4×3G‑SDI (In/Out), and 1× HDMI 2.0 input (4K60).",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI IN",
@@ -103,6 +103,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

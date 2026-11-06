@@ -8,7 +8,7 @@
  "description": "Wireless performance mouse with Logi Bolt receiver and Bluetooth LE. Darkfield high-precision tracking, USB-C charging, ergonomic design, and multi-device Easy-Switch for business environments.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 84.3,
   "height_mm": 124.9,
@@ -30,6 +30,15 @@
   "product_page": "https://www.logitech.com/en-us/products/business/mice/mx-master-3s-business.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

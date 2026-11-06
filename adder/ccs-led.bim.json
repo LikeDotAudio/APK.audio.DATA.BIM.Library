@@ -8,7 +8,7 @@
  "description": "Monitor indicator LED accessory for Adder CCS/Free-Flow KVM systems. USB-powered LED module with a 3-meter captive cable that provides a visual cue of the active screen/computer.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

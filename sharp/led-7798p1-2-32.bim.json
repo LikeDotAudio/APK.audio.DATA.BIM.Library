@@ -8,7 +8,7 @@
  "description": "32:9 FE 1.2mm direct-view LED wall with overall dimensions (with trim) of 16 ft x 4.5 ft, native resolution 3840 x 1080. Includes controller with 1x HDMI 2.0 input and integrated scaler.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 4876.8,
   "height_mm": 1371.6
@@ -24,6 +24,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

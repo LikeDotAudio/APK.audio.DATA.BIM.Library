@@ -8,7 +8,7 @@
  "description": "Apple 10.9-inch iPad (11th generation), Wi‑Fi only model with 128GB storage in Blue. Features USB‑C connector and Smart Connector for compatible accessories.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -47,6 +47,14 @@
   "product_page": "https://www.apple.com/ipad-10.9/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

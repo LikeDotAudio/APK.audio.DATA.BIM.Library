@@ -8,7 +8,7 @@
  "description": "Canon 4K UHDgc 2/3-inch zoom lens with digital drive, without 2x extender. 18x zoom (7.6–137 mm).",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12-PIN LENS CABLE",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

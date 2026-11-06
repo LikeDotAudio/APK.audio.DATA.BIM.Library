@@ -8,7 +8,7 @@
  "description": "Middle Atlantic WM Series open-frame wall-mounted rack, 15 rack units, 19-inch EIA width, 18-inch depth for mounting AV/IT equipment to walls.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 666.75,
@@ -29,6 +29,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

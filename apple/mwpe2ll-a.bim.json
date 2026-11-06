@@ -8,7 +8,7 @@
  "description": "32-inch Retina 6K display with Extreme Dynamic Range (XDR), standard textured glass, superwide viewing angle, and high color accuracy.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 718,
   "height_mm": 412,
@@ -64,6 +64,15 @@
   "product_page": "https://www.apple.com/pro-display-xdr/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

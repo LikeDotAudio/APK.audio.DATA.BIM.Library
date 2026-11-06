@@ -8,7 +8,7 @@
  "description": "Single-port Thunderbolt 3 to 10GBASE-T Ethernet adapter (RJ45). Bus-powered via Thunderbolt 3; supports 10G/5G/2.5G/1G/100M NBASE-T operation.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "THUNDERBOLT 3",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Avigilon Alta A2100 video storage appliance with 80TB net storage, two 10Gb Base-T network ports, supports up to 100 cameras; includes 5-year warranty and power cables.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10Gb BASE-T",
@@ -31,6 +31,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

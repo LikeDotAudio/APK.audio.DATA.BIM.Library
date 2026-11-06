@@ -8,7 +8,7 @@
  "description": "Scaling receiver for Extron HC Collaboration Systems. Receives AV over a proprietary link from the transmitter and outputs scaled HDMI to the display, with control and audio break-out.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RS-232",
@@ -75,6 +75,14 @@
   "product_page": "https://www.extron.com/product/hcr102"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

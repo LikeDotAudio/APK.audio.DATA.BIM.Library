@@ -8,7 +8,7 @@
  "description": "Apple Mac mini with M1 chip, 8GB unified memory, 256GB SSD, Wi‑Fi 6 and Bluetooth 5.0. Rear I/O includes Gigabit Ethernet, HDMI, 2× Thunderbolt/USB 4 (USB‑C), 2× USB‑A, and 3.5 mm headphone output.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 36,
@@ -86,6 +86,15 @@
   "product_page": "https://www.apple.com/mac-mini/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

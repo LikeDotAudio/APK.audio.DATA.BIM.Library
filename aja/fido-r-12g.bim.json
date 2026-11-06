@@ -8,7 +8,7 @@
  "description": "1-Channel Single-Mode LC Fiber to 12G-SDI Receiver. Converts single-mode LC optical SDI to dual 12G-SDI coax outputs; supports up to 12G-SDI (4K/UltraHD up to 60p).",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "FIBER IN (LC, Single-Mode)",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

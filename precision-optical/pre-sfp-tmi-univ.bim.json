@@ -8,7 +8,7 @@
  "description": "SFP copper transceiver module with RJ45 interface supporting 10/100/1000M Ethernet up to 100m over Cat5e or better; industrial temperature; MSA compliant.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

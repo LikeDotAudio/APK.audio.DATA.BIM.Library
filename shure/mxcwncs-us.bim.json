@@ -8,7 +8,7 @@
  "description": "Networked Charging Station for Shure Microflex Complete Wireless systems. Provides Ethernet connectivity for remote monitoring and management and charges multiple SB930 batteries simultaneously.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -45,6 +45,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/mxcwncs"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "1.5RU empty jackfield panel, 1×16 positions, MIS color-code designation strip, JIS 17.5-inch (445 mm) designations.",
  "category": "Infrastructure",
  "class": "Patch Panel",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 445,
   "height_mm": 66.67
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

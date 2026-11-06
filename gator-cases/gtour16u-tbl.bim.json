@@ -8,7 +8,7 @@
  "description": "16U Tour Style ATA Road Rack Case with dual fold-out side tables and casters.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 16,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://gatorco.com/product/g-tour-16u-tbl/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "HANABI 12G production switcher: configurable as 2 M/E (1 Full + 1 MELite) in 12G, or 3G mode as 6 M/E (2 Full + 2 MELite). Provides 10x 12G-SDI inputs (or up to 40 HD/SD-SDI via quad mapping) and 10x 12G-SDI outputs (or 10 HD/SD-SDI). Compatible with HVS-492OU 18-button control panel.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -73,6 +73,14 @@
   "product_page": "https://www.for-a.com/products/hvs-1200/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

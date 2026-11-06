@@ -8,7 +8,7 @@
  "description": "Apple 24-inch iMac with M4 chip (10-core CPU, 10-core GPU, 16-core Neural Engine), 24 GB unified memory, 512 GB SSD. Two Thunderbolt 4 (USB‑C) and two USB 3 (USB‑C) ports, 3.5 mm headphone jack, magnetic DC power connector.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 547,
   "height_mm": 461,
@@ -76,6 +76,15 @@
   "product_page": "https://www.apple.com/imac-24/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "2RU foam drawer insert for Middle Atlantic rack drawers. Customizable pick-and-pluck foam to organize tools, accessories, and equipment within a 2-space drawer.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
   "height_mm": 88.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

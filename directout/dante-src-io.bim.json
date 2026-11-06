@@ -8,7 +8,7 @@
  "description": "Dante audio-over-IP module with integrated sample rate conversion (SRC). Provides redundant Dante network connectivity (Primary/Secondary) for integration into DirectOut modular platforms.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -33,6 +33,14 @@
   "product_page": "https://www.directout.eu/en/products/dante-src-io"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

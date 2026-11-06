@@ -8,7 +8,7 @@
  "description": "98-inch 4K UHD (3840 x 2160) public display monitor, 24/7 operation, high haze anti-reflective panel, 500 cd/m², landscape/portrait capable, metal chassis.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -119,6 +119,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

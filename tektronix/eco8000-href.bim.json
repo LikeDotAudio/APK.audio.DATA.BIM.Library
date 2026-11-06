@@ -8,7 +8,7 @@
  "description": "Tektronix ECO8000 with HREF module adding 3 high-bandwidth BNC channels that accept 3G-SDI, HD-SDI, SD-SDI, black burst, HD tri-level sync, AES/DARS, and word clock reference signals.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HREF",
@@ -33,6 +33,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

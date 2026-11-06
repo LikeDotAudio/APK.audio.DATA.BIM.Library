@@ -8,7 +8,7 @@
  "description": "1U rackmount enclosure for installing one or two Apple Mac mini computers in a standard 19-inch rack. Provides front access and robust mounting; accessory chassis with no active signal I/O.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1328819-REG/sonnet_rack_min_2xa_rackmac_mini.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

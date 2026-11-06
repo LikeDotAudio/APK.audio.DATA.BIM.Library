@@ -8,7 +8,7 @@
  "description": "Timecode, tally and camera number display for Autoscript Intelligent Prompting monitors; receives data over IP within the Intelligent Prompting ecosystem.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET (PoE)",
@@ -29,6 +29,14 @@
   "product_page": "https://www.autoscript.tv/products/clockplus-ip/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

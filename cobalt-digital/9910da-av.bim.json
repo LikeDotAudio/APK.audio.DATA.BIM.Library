@@ -8,7 +8,7 @@
  "description": "openGear analog composite video looping 1x8 distribution amplifier card with one 75Ω BNC input, passive loop-through, and eight 75Ω BNC outputs.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "VIDEO IN",
@@ -55,6 +55,14 @@
   "product_page": "https://cobaltdigital.com/products/9910da-av/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

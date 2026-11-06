@@ -8,7 +8,7 @@
  "description": "Lawo mc²36 MKII 32‑fader xp studio console surface (control surface variant). Designed for broadcast audio mixing with IP workflows; xp surface operates with external core and does not provide onboard audio I/O.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -62,6 +62,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

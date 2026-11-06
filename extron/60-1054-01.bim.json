@@ -8,7 +8,7 @@
  "description": "6x4 ProDSP digital matrix audio processor with six balanced mic/line inputs and four balanced line outputs, network/serial control, and USB configuration.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -75,6 +75,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

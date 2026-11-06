@@ -8,7 +8,7 @@
  "description": "Multi-function Strategically Hidden Speaker (White) for ceiling applications; transformer-tapped 70V/100V and 8Ω input.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -39,6 +39,14 @@
   "product_page": "https://atlasied.com/shs-3t2-w"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

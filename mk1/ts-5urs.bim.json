@@ -8,13 +8,20 @@
  "description": "Standard Depth 5U Rack Mount Kit for up to 8 Lenovo ThinkStation Tiny Workstations",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 5,
   "mount": "rack",
   "height_mm": 222.25
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

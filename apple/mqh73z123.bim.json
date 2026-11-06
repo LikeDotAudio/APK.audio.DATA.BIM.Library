@@ -8,7 +8,7 @@
  "description": "Apple Mac Studio desktop computer (CTO Z17Z) configured with 64GB unified memory and 2TB SSD. Front: USB‑C (2), SDXC card slot. Rear: Thunderbolt 4 (4), HDMI, 10Gb Ethernet (RJ45), USB‑A (2), 3.5 mm headphone output, AC power inlet.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 95,
@@ -112,6 +112,15 @@
   "product_page": "https://www.apple.com/mac-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

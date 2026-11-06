@@ -8,7 +8,7 @@
  "description": "Barcode Scanner Wireless and Wired with Battery Level Indicator 1D 2D QR Digital Printed Bar Code Reader",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C CHARGE/DATA",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

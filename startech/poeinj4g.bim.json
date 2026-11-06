@@ -8,7 +8,7 @@
  "description": "4-port Gigabit PoE midspan injector that adds IEEE 802.3af/at power to four non-PoE Ethernet links.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -51,6 +51,14 @@
   "product_page": "https://www.startech.com/en-us/networking-poe/poeinj4g"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

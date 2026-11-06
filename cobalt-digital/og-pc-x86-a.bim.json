@@ -8,7 +8,7 @@
  "description": "Cobalt Digital openGear x86 PC card providing embedded compute within an openGear frame. Designed for broadcast applications and DashBoard integration.",
  "category": "Computing",
  "class": "Computer",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -48,6 +48,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

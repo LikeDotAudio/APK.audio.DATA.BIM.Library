@@ -8,7 +8,7 @@
  "description": "SFP+ Direct Attach Copper (DAC) cable, 10Gbps, 1 meter, twinax passive with SFP+ male connectors at both ends for 10G Ethernet links.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP+ DAC",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

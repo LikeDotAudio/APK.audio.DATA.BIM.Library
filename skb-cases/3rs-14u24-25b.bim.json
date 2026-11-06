@@ -8,13 +8,20 @@
  "description": "14U 24-inch deep RS Series shock rack case with 19-inch rack rails, rotomolded outer shell, shock-absorbing inner rack, and removable front/rear lids.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 14,
   "mount": "rack",
   "height_mm": 622.3
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

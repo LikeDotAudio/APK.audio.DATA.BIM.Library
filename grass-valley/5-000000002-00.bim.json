@@ -8,7 +8,7 @@
  "description": "12G-SDI baseband output module for Grass Valley XCU UNIVERSE and ENTERPRISE UXF camera base stations, providing single-link UHD/4K SDI outputs.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI OUT",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

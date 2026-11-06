@@ -8,7 +8,7 @@
  "description": "Bulkhead BNC plug, front mount, using Trompeter TV7511DP for 75-ohm video applications.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BULKHD PLG FRNT MT/TV7511DP",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

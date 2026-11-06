@@ -8,7 +8,7 @@
  "description": "Arista 7280R3 fixed switch/router with 48x 25GbE SFP28 and 8x 100GbE QSFP28, front-to-rear airflow (F), dual hot-swappable AC power supplies.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -138,6 +138,14 @@
   "product_page": "https://www.arista.com/en/products/7280r3-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

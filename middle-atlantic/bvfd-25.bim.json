@@ -8,7 +8,7 @@
  "description": "25-space vented front door for Middle Atlantic racks; steel perforated door with black powder coat finish and keyed lock, used to cover and ventilate the front of a 25RU enclosure.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 25,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/doors/bvfd.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

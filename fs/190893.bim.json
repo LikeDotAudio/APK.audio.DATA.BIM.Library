@@ -8,7 +8,7 @@
  "description": "SFP1G-SX-31, Netgear Compatible SFP 1000BASE-SX 1310nm 2km DOM Duplex LC/UPC SMF/MMF Optical Transceiver Module",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DUPLEX LC/UPC",
@@ -29,6 +29,14 @@
   "product_page": "https://www.fs.com/products/190893.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Telos VX Prime+ VoIP 1RU talkshow system with 8 VoIP hybrids. SIP-based call handling with Livewire+ AES67 AoIP integration, ideal for 2–4 studios.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -32,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

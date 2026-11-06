@@ -8,7 +8,7 @@
  "description": "Ultrix IPX I/O module for Ross Ultrix routing platform, providing IP video/audio connectivity (SMPTE ST 2110) as a plug-in card within Ultrix frames.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IP IO PORTS",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "19\" 1HE DeviceCarrier VXS-T 3x tubus devices 109mm, Device Carrier for rackmounting up to 3 devices in tubus housing of the VisionXS-IP series on 1U/19\"",
  "category": "Computing",
  "class": "Computing (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

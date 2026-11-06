@@ -8,7 +8,7 @@
  "description": "Intelligent Control Panel16 BPS style1RU unit w/16 buttons featuring LCD in key cap for instant updating of source or ident labelsCan be completely configured for any use XY BPS Multimode Breakawa",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -31,6 +31,14 @@
   "product_page": "https://evertz.com/products/CP-1000E"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

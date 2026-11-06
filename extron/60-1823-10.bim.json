@@ -8,7 +8,7 @@
  "description": "6x4 digital matrix processor with AEC, Dante network audio, and VoIP for conferencing applications.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -118,6 +118,14 @@
   "product_page": "https://www.extron.com/product/dmp64pluscat"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

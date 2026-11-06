@@ -8,7 +8,7 @@
  "description": "Arista 7504R chassis bundle. Includes 7504N chassis, 4x 3kW AC power supplies, 6x FM-R3 fabric modules, and 2x Supervisor Module 2.",
  "category": "Infrastructure",
  "class": "Frame / Chassis",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MGMT",
@@ -119,6 +119,14 @@
   "product_page": "https://www.arista.com/en/products/7500-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

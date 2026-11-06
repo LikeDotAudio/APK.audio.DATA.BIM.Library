@@ -8,7 +8,7 @@
  "description": "Adder Command and Control Switch PRO 4-port. Enables control of up to four computers using a single keyboard and mouse with Free-Flow switching. Designed for command-and-control and multi-screen operator workflows.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADPHONES",
@@ -60,6 +60,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

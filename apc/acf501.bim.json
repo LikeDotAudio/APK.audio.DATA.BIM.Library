@@ -8,7 +8,7 @@
  "description": "APC NetShelter SX roof-mounted fan tray for enclosure cooling, 115 VAC input.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -28,6 +28,14 @@
   "product_page": "https://www.apc.com/us/en/product/ACF501/netshelter-sx-roof-fan-tray-115-vac/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

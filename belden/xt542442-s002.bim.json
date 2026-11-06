@@ -8,7 +8,7 @@
  "description": "Belden XT Style Frame, 54RU open-frame rack, 99.75\" H x 24\" W x 42\" D, 14-gauge cold-rolled steel, welded construction.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 609.6,
   "height_mm": 2533.65,
@@ -17,6 +17,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Ceiling‑mount occupancy sensor for integration with Extron control systems. 360° coverage ceiling sensor with low-voltage power and dry contact relay output.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RELAY",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

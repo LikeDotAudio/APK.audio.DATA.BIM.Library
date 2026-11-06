@@ -8,7 +8,7 @@
  "description": "Micro Four Thirds-mount professional zoom lens with a constant f/2.8 aperture, 12–40 mm focal length (24–80 mm 35mm equivalent), weather-sealed PRO II design, and 62 mm front filter thread.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 69.9,
   "height_mm": 69.9,
@@ -29,6 +29,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1685488-REG/om_system_v335030bw000_m_zuiko_digital_ed_12_40mm.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

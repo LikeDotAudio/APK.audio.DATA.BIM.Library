@@ -8,7 +8,7 @@
  "description": "3U 19-inch steel vertical wall mount equipment rack bracket for mounting standard EIA-310 19-inch rack equipment vertically on a wall.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.startech.com/en-us/server-management/rk319wallv"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

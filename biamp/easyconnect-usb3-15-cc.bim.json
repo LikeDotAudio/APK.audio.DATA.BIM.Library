@@ -8,7 +8,7 @@
  "description": "Active USB-C to USB-C cable, USB 3.2 Gen 2x1, 10 Gbps data, Power Delivery up to 100 W, length 15 ft (5 m).",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

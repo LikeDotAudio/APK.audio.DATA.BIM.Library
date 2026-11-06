@@ -8,7 +8,7 @@
  "description": "Shure Axient Antenna Distribution System (US version). Diversity wideband antenna distribution for UHF wireless microphone receivers, providing two antenna inputs and multiple distributed outputs with cascade.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANTENNA A IN",
@@ -93,6 +93,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/axt630"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Intelligent Control Panel, 2RU with 48 BPS-style buttons arranged in 3 rows of 16. Each key features an LCD in the key cap for instant updating of source or ident labels. Panel can be fully configured for XY, BPS, Multimo and other router control functions.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET A",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "Material handling panel truck with carpeted 27 x 30 inch deck for transporting panels, sheet goods, and equipment. No electrical or signal I/O.",
  "category": "Infrastructure",
  "class": "Infrastructure (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 762.0,
   "depth_mm": 685.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Helium 24in wide black HID-compliant projected capacitive multi-touch FHD IPS edge-lit LED LCD with USB touch controller, VGA, HDMI, USB 3.0 hub, integrated speakers, and dual-hinge stand.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0",
@@ -77,6 +77,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

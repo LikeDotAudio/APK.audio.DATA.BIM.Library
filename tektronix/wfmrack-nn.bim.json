@@ -8,13 +8,20 @@
  "description": "19 inch, 3RU, full-depth, Dual Rack Cabinet that accommodates a combination of one or two WFM4xxx, WFM5xxx, WFM6xxx, WFM7xxx, or WFM8xxx Series products",
  "category": "Test & Measurement",
  "class": "Instrument",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
   "height_mm": 133.35
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

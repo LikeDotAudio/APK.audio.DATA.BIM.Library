@@ -8,7 +8,7 @@
  "description": "55-inch commercial 4K UHD LED LCD signage display (QMR-B series), 500 nit, Tizen-based smart signage with HDMI and DisplayPort I/O, USB media, LAN, RS232C control, and 3.5mm audio out.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -103,6 +103,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

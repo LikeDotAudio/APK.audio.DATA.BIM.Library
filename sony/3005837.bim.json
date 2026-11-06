@@ -8,7 +8,7 @@
  "description": "Charging dock accessory for PS5 DualSense wireless controllers; charges two controllers simultaneously via click-in dock; external AC adapter included.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONTROLLER DOCKS",
@@ -41,6 +41,14 @@
   "product_page": "https://www.playstation.com/en-us/accessories/dualsense-charging-station/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

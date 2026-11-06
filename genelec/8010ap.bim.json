@@ -8,7 +8,7 @@
  "description": "Compact active 2-way studio monitor with 3\" LF driver (12 W) and 0.75\" HF driver (12 W), featuring Genelec Intelligent Signal Sensing (ISS) power management and Producer Finish.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANALOG INPUT",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

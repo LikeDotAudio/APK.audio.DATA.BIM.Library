@@ -8,7 +8,7 @@
  "description": "Power drop box with PowerCON In/Through and six PowerCON Outs. Features a PowerCON A (blue) input, a PowerCON B (grey) through, and six PowerCON B (grey) output connectors for distributed AC power on stage.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "POWERCON IN",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

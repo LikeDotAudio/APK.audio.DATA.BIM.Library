@@ -8,7 +8,7 @@
  "description": "Dual battery harness for DMP panels with standard push-on battery leads. Splits a single red/black battery lead pair to connect two 12V standby batteries in parallel.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "STD BATTERY LEADS",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

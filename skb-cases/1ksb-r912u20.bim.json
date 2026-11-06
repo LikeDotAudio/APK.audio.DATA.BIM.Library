@@ -8,13 +8,20 @@
  "description": "Shock-mounted 12U 19\" rack case with 20\" rack depth. Rotationally molded outer shell with internal suspended rack frame for equipment protection.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 12,
   "mount": "rack",
   "height_mm": 533.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Extron DTP receiver for DisplayPort with EDID Minder, extends video/audio and control up to 230 feet (70 m) over a single shielded twisted pair cable; DisplayPort output with analog audio de-embed and RS-232/IR pass-through.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -70,6 +70,14 @@
   "product_page": "https://www.extron.com/product/dtprdp4k230"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Sony G Master ultra‑wide prime lens for full‑frame E‑mount cameras; 14mm focal length, F1.8 maximum aperture, internal focus, rear filter holder, dust and moisture resistant.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 83,
   "height_mm": 83,
@@ -33,6 +33,14 @@
   "product_page": "https://electronics.sony.com/cameras/lenses/all/p/sel14f18gm"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

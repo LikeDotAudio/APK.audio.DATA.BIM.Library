@@ -8,7 +8,7 @@
  "description": "Variable RF amplifier with tunable F2 tracking filter covering 470–1300 MHz, intended for wireless audio antenna systems to improve reception and reduce interference.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF IN",
@@ -33,6 +33,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

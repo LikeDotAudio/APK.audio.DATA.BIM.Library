@@ -8,7 +8,7 @@
  "description": "Compact color grading control surface for DaVinci Resolve featuring three trackballs with rings, dedicated parameter knobs and transport controls, Bluetooth connectivity for iPad, and USB‑C for computer/iPad connection and power.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -29,6 +29,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/davinciresolve/microcolorpanel"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

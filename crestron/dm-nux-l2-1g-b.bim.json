@@ -8,7 +8,7 @@
  "description": "DM NUX USB over Network Wall Plate with Routing, Local, Black; 1-gang wall plate with two local USB device ports and 1GbE network connectivity for USB-over-IP routing.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -33,6 +33,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

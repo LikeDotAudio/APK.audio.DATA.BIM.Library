@@ -8,7 +8,7 @@
  "description": "Full Range, 2-Way Invisible In-Wall or In-Ceiling Speaker (White)",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -33,6 +33,14 @@
   "product_page": "https://stealthacoustics.com/products/invisible-speakers/lr6g"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

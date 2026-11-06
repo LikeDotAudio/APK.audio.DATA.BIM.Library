@@ -8,7 +8,7 @@
  "description": "Christie Spyder X80 video processor chassis configured with 12 inputs and 4 outputs.",
  "category": "Infrastructure",
  "class": "Frame / Chassis",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS",
@@ -53,6 +53,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

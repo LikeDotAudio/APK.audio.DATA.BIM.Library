@@ -8,7 +8,7 @@
  "description": "14-inch MacBook Pro (Space Black) with Nano-Texture Display, Apple M4 Pro 12-core CPU, 16-core GPU, 16-core Neural Engine, 24GB unified memory, 1TB SSD. Includes 96W USB‑C Power Adapter.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 312.6,
   "height_mm": 15.5,
@@ -85,6 +85,15 @@
   "product_page": "https://www.apple.com/macbook-pro-14-and-16/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

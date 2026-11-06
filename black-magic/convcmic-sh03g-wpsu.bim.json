@@ -8,7 +8,7 @@
  "description": "Ultra-compact SDI to HDMI 3G converter with 3G‑SDI input and loop out, HDMI output, and USB‑C power/configuration. Supports 3G‑SDI Level A and B up to 1080p60. Includes locking power supply (WPSU).",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -53,6 +53,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1535588-REG/blackmagic_design_convcmi_sh03g_wpsu_micro_converter_sdi_to.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "All-Weather Compact 2-Way Coaxial Loudspeaker with 15-inch LF",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -33,6 +33,14 @@
   "product_page": "https://jblpro.com/en/products/awc159"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

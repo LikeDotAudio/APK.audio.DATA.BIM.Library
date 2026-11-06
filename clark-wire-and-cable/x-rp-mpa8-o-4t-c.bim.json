@@ -8,7 +8,7 @@
  "description": "Clark Wire & Cable modular 8-position open rack panel (RP-MPA8-O) factory-loaded with 4 Triax receptacle inserts.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TRIAX INSERTS",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

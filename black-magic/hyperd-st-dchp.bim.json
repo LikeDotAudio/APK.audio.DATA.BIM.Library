@@ -8,7 +8,7 @@
  "description": "Compact broadcast deck with dual SD card recording, 3G‑SDI and HDMI video I/O, reference and timecode, RS‑422 remote, USB‑C external disk support, Ethernet control, and built‑in AC power.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADPHONES",
@@ -126,6 +126,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1648164-REG/blackmagic_design_hyperdeck_studio_hd_plus.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

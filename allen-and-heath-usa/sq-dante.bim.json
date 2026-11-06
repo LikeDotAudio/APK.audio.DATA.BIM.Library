@@ -8,7 +8,7 @@
  "description": "64x64 Dante audio networking option card for Allen & Heath SQ series mixers. Operates at 96kHz and supports sample rate conversion for 48kHz Dante networks. Dante Domain Manager ready; Primary/Secondary ports configurable for redundant or switched mode.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -50,6 +50,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Six-pin Phoenix terminal block plug accessory for BrightSign Series Three HD, XD, and XT player GPIO interface.",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GPIO TB-6",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

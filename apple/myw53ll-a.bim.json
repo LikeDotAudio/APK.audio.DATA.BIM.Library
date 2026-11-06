@@ -8,7 +8,7 @@
  "description": "Apple iPhone 16 Pro Max, 256 GB storage, Desert Titanium finish. USB‑C connector for charging and data. US variant (LL/A) with eSIM.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB‑C",
@@ -37,6 +37,14 @@
   "product_page": "https://www.apple.com/iphone-16-pro/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

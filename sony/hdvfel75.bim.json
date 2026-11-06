@@ -8,7 +8,7 @@
  "description": "7-inch OLED HD electronic viewfinder for Sony system/broadcast cameras.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -31,6 +31,14 @@
   "product_page": "https://pro.sony/en_US/products/viewfinders/hdvf-el75"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "openGear OGX 2RU frame with high-capacity cooling and Advanced Networking Controller for DashBoard/SNMP management. Supports up to 20 openGear cards with redundant power.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -63,6 +63,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

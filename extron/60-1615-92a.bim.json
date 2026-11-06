@@ -8,7 +8,7 @@
  "description": "8-input 4K/60 (4:4:4) scaling presentation switcher with seamless switching (Q), integrated IPCP control processor, and stereo power amplifier (SA). Includes LinkLicense User Interface Upgrade.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -180,6 +180,14 @@
   "product_page": "https://www.extron.com/product/in1808"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

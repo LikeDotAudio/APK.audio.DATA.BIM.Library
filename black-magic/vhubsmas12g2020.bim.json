@@ -8,7 +8,7 @@
  "description": "12G‑SDI 20×20 video router with built-in front panel control, Ethernet/USB‑C configuration, and reference video I/O.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -125,6 +125,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/blackmagicvideohub"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

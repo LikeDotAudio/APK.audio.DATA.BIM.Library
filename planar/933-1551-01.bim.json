@@ -8,7 +8,7 @@
  "description": "Direct-view LED video wall cabinet chassis for the Planar TVF Series, including an integrated 1Gb Ethernet LED receiver card and dual power supplies for redundancy.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DATA IN",
@@ -45,6 +45,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

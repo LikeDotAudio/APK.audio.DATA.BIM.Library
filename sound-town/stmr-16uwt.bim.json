@@ -8,13 +8,20 @@
  "description": "16U PA/DJ rack/road ATA case with upgraded 1/2\" (12 mm) plywood, 11U slant mixer top, 20.2\" rackable depth, fold-out DJ work table, and casters.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 16,
   "mount": "rack",
   "height_mm": 711.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

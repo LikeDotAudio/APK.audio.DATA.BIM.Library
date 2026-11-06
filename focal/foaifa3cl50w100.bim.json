@@ -8,7 +8,7 @@
  "description": "3-way in-ceiling LCR loudspeaker with integrated back-box (Focal 300 Series). Passive speaker requiring external amplification.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -33,6 +33,14 @@
   "product_page": "https://www.crutchfield.com/p_091ICLCR5/Focal-300-ICLCR-5.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

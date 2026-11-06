@@ -8,7 +8,7 @@
  "description": "128GB Class 10 microSD memory card accessory for BrightSign players, used for content storage.",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 15,
   "height_mm": 11,
@@ -18,6 +18,14 @@
   "product_page": "https://store.brightsign.biz/products/microsd-class-10-128gb"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Interface protector for Trimble Acutime GPS smart antenna cabling to protect connected equipment from electrical surges and lightning transients.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ACUTIME GPS ANTENNA INTERFACE",
@@ -31,6 +31,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

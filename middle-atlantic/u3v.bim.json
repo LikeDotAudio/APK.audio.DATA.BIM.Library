@@ -8,7 +8,7 @@
  "description": "3RU Vented Utility Rackshelf - 14.75 in Depth",
  "category": "Infrastructure",
  "class": "Infrastructure (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 374.65,
   "rack_units": 3,
@@ -16,6 +16,13 @@
   "height_mm": 133.35
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

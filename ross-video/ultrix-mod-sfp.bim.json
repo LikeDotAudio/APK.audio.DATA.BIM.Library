@@ -8,7 +8,7 @@
  "description": "SFP I/O sub-module for the ULTRIX-MODX-IO card family in Ross Video Ultrix routers, providing SFP cages for optical/copper SDI or data I/O depending on installed SFPs.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP",
@@ -40,6 +40,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

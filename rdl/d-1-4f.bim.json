@@ -8,7 +8,7 @@
  "description": "RDL D-Series Decora-style wall plate with 1/4-inch phone jack (female), white.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONE JACK",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

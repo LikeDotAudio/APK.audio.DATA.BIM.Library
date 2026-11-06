@@ -8,7 +8,7 @@
  "description": "HD Pro P/75, HDMI Premium High Speed Optical Cable 75' - Plenum. Directional active optical HDMI cable supporting HDMI 2.0 (18 Gbps), 4K/60 4:4:4, HDR, and plenum-rated jacket.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI SOURCE",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

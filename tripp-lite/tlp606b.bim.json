@@ -8,7 +8,7 @@
  "description": "Protect It! 6-outlet surge suppressor (black) with 6 ft cord, 790 J surge energy absorption, 120 V/15 A rating, NEMA 5-15P input plug and six NEMA 5-15R outlets; EMI/RFI filtering; LED indicators for protection and ground.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 120,
   "current_a": 15
@@ -49,6 +49,15 @@
   "product_page": "https://www.tripplite.com/protect-it-6-outlet-surge-suppressor-black~TLP606B"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports",
+   "power"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Power supply accessory for Q-SYS QIO series. Provides external power for up to four QIO units.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 24
  },
@@ -42,6 +42,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

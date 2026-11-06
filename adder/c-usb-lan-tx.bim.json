@@ -8,7 +8,7 @@
  "description": "C-USB LAN USB2.0 extender over Gigabit Ethernet LAN (Transmitter). Host-side unit providing USB 2.0 connection to a computer and Ethernet LAN connectivity for extension to a receiver.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HOST",
@@ -42,6 +42,14 @@
   "product_page": "https://www.adder.com/en/products/adderlink-c-usb-lan"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

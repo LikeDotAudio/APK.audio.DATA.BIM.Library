@@ -8,7 +8,7 @@
  "description": "Compact 12G-SDI to HDMI converter with SDI loop out and USB‑C power input. Includes external PSU.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 5
  },
@@ -74,7 +74,9 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
-   "media"
+   "media",
+   "ports",
+   "power"
   ]
  }
 }

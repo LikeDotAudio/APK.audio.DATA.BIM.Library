@@ -8,12 +8,19 @@
  "description": "Softbox for the Aputure Nova P600c RGBWW LED panel; 24 x 36 inch rectangular light modifier providing diffusion; mounts to the fixture’s accessory frame; no electronic I/O.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 914.4,
   "height_mm": 609.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

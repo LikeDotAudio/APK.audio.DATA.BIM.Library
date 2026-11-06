@@ -8,7 +8,7 @@
  "description": "Flush-mount 6-fader radio mixing console surface (dark finish) for Lawo crystal systems; control surface connects via Ethernet to an external Lawo mixing engine.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -35,6 +35,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Arista 7808R3 chassis bundle including 7808 chassis, eight 3kW AC power supplies, six FM-R3 fan modules, and two 7800-Sup supervisor modules.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MGMT",
@@ -84,6 +84,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

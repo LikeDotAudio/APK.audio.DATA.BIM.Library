@@ -8,13 +8,20 @@
  "description": "18RU rackrail kit for Middle Atlantic DWR & EWR Series wall-mount racks; pair of 10-32 tapped rails with rack screws.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 18,
   "mount": "rack",
   "height_mm": 800.1
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

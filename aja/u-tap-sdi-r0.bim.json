@@ -8,7 +8,7 @@
  "description": "Simple USB 3.0 powered 3G-SDI capture device for macOS/Windows/Linux. Captures up to 1080p60 with embedded SDI audio over USB.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0",
@@ -38,6 +38,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1187269-REG/aja_utap_sdi_u_tap_sdi_usb_3_0.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

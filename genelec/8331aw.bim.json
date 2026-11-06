@@ -8,7 +8,7 @@
  "description": "Active 3‑way coaxial studio monitor from Genelec 'The Ones' series in white finish. Features dual Acoustic Woofers (LF amplifiers 72 W total), MDC coaxial driver with 3.5\" midrange (36 W) and 0.75\" HF (36 W). SAM-compatible with GLM control network.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 189,
   "height_mm": 299,
@@ -88,6 +88,15 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

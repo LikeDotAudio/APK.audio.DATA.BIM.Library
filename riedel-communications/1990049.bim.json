@@ -8,7 +8,7 @@
  "description": "MN-Z-SFP-MADI-BNC-125Mbps -- SFP Module BNC; Coaxial MADI module for MediorNet with 2 75Ohm HD- BNC connectors for input and output.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MADI IN",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

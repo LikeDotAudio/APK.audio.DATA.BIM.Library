@@ -8,7 +8,7 @@
  "description": "Connector plate for Crestron FT2 ELEC Series providing a single RJ45 feed-through in an FT2 FlipTop assembly.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

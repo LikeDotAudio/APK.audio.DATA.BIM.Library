@@ -8,7 +8,7 @@
  "description": "2-way passive constant curvature WST 30-degree enclosure with 30° coverage, featuring 15\" LF and 3\" HF diaphragm, installation version.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN",
@@ -37,6 +37,14 @@
   "product_page": "https://www.l-acoustics.com/products/a15i/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

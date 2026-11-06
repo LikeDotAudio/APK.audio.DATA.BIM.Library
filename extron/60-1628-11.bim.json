@@ -8,7 +8,7 @@
  "description": "4 in / 4 out Dante audio interface with DDM and AES67 support.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -91,6 +91,14 @@
   "product_page": "https://www.extron.com/product/axi44at"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

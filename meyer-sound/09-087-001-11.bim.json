@@ -8,7 +8,7 @@
  "description": "Self-powered cinema subwoofer variant with 3-pin XLR audio input and loop output; auto-ranging AC 95–125/208–235 VAC; NEMA L6-20 US cord.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -44,6 +44,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

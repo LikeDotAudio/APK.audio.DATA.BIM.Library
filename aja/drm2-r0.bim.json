@@ -8,7 +8,7 @@
  "description": "3RU Mini-Converter Rackmount Frame with integrated 200W power supply and passive faceplate for mounting AJA Mini-Converters.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -28,6 +28,15 @@
   "product_page": "https://www.videoguys.com/products/aja-drm2-r0-3ru-mini-converter-rackmount-frame-with-200w-power-supply-passive-faceplate"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

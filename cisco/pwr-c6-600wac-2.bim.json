@@ -8,7 +8,7 @@
  "description": "600W AC Config 6 Power Supply module (secondary) for Cisco Catalyst 6000/6500 series chassis.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -33,6 +33,14 @@
   "product_page": "https://www.router-switch.com/pwr-c6-600wac-2-p-4129.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

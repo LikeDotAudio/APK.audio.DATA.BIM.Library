@@ -8,7 +8,7 @@
  "description": "Compact high‑power 15\" subwoofer system featuring the JBL 2265H1 Differential Drive woofer with 3\" dual voice coil and dual‑gap neodymium magnet. Multiplex hardwood enclosure with DuraFlex finish and 14‑gauge steel grille. Sixteen M10 suspension points for installation.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

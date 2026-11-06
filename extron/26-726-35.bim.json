@@ -8,7 +8,7 @@
  "description": "HD Pro P/35 HDMI Premium High Speed active optical cable, 35 ft (Plenum-rated CMP). Directional hybrid fiber HDMI Type A plug to HDMI Type A plug; supports 18 Gbps (4K/60 4:4:4), HDCP 2.2, HDR, EDID, and CEC; powered via HDMI 5V (no external PSU).",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI (Directional)",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

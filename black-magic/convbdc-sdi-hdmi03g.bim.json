@@ -8,7 +8,7 @@
  "description": "Compact bidirectional converter providing simultaneous SDI↔HDMI conversion up to 3G-SDI (1080p60), with support for camera control conversion for Blackmagic ATEM workflows. Features dedicated SDI IN/OUT and HDMI IN/OUT plus USB‑C for power and setup.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -70,6 +70,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1672212-REG/blackmagic_design_convbdc_sdi_hdmi03g_micro_converter_bidirectional.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

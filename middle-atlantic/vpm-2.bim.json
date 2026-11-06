@@ -8,7 +8,7 @@
  "description": "VPM Series 2RU Vertical Panel Mount for 19-inch racks; allows vertical mounting of standard rack panels to conserve rack space.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -28,6 +28,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/vertical-panel-mounts/vpm.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

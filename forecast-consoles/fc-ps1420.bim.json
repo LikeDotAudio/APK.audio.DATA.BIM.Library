@@ -8,7 +8,7 @@
  "description": "Standard PDU, 36\" length, with fourteen NEMA 5-15/20R (120V) outlets and a 15' NEMA L5-20P input cord; includes adapter to 20A receptacle.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 120,
   "current_a": 20
@@ -55,6 +55,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

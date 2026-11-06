@@ -8,7 +8,7 @@
  "description": "HDBNC/SDI I/O sub-module for the Ross Ultrix ULTRIX-MODX-IO host module, providing compact HD-BNC SDI connectors for router I/O within Ultrix frames.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI I/O",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

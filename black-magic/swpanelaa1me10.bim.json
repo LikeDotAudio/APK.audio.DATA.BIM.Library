@@ -8,7 +8,7 @@
  "description": "Hardware control surface for ATEM live production switchers with 1 M/E and 10 source buttons, integrated 4‑port Ethernet switch for network/control connectivity, USB‑C for setup/updates, and IEC AC mains power input.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -42,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

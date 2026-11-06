@@ -8,7 +8,7 @@
  "description": "Self-powered compact point-source loudspeaker, US standard variant with 3-pin XLR audio connectors.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -57,6 +57,14 @@
   "product_page": "https://meyersound.com/product/ultra-x20/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

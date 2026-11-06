@@ -8,7 +8,7 @@
  "description": "HDMI twisted pair transmitter with HDMI input loop-through and DTP (shielded CATx) output up to 230 feet (70 m) for 4K/60 (4:2:0) signals. Supports RS‑232 and IR insertion for transmission to a compatible DTP receiver.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -76,6 +76,14 @@
   "product_page": "https://www.extron.com/product/dtpthd24k230"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "Portable folding stage platform on wheels with carpet finish. 4 ft x 8 ft deck selectable at 8\", 16\", or 24\" height.",
  "category": "Infrastructure",
  "class": "Staging & Truss",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1219.2,
   "depth_mm": 2438.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

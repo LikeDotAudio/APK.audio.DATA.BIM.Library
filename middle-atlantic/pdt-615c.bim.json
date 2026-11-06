@@ -8,7 +8,7 @@
  "description": "Slim vertical rack power distribution strip with 6 NEMA 5-15R outlets, 15A rating, corded input with surge protection.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -45,6 +45,14 @@
   "product_page": "https://www.middleatlantic.com/products/power/power-distribution/vertical-power-distribution/pdt.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

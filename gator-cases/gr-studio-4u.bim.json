@@ -8,7 +8,7 @@
  "description": "Studio rack cabinet; 4U; 15.5\" deep; 19-inch rack width wood rack with rack rails.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 393.7,
   "rack_units": 4,
@@ -19,6 +19,14 @@
   "product_page": "https://gatorco.com/product/gr-studio-4u/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

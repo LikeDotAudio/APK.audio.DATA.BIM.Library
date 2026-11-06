@@ -8,7 +8,7 @@
  "description": "Extron travelers bundle including Cable Cubby 1202 tabletop enclosure, AC 104 US Cord power module, AAP Blank Plate (Black), and two Cable Pass-Through AAPS plates for large conference room table connectivity.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC 104 US",
@@ -45,6 +45,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

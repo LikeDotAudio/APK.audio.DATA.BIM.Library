@@ -8,7 +8,7 @@
  "description": "Hardware/software option for the Evertz DreamCatcher platform adding nine AVC‑I Ultra Class 100 encoder channels.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AVC-I Ultra Class 100 Encoder Outputs",
@@ -31,6 +31,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

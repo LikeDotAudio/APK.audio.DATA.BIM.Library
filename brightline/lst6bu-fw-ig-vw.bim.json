@@ -8,7 +8,7 @@
  "description": "LED Stealth-T 6 Board Fixture, Low Voltage Dim, 24\" x 24\", Forward Throw, Inch Grid, Variable White, For Use With Brightline Low Voltage Box White, For Use With Brightline Low Voltage Box",
  "category": "Video",
  "class": "Lighting",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LOW VOLTAGE DIM INPUT",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

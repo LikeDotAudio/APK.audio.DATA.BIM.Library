@@ -8,7 +8,7 @@
  "description": "2-channel 12G-SDI copper video card for the MultiDyne VF-9000 modular fiber transport frame; provides up to two 12G video connections on BNC connectors.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI",
@@ -33,6 +33,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Ultra-compact bidirectional 3G‑SDI/HDMI converter that performs simultaneous SDI↔HDMI conversion, supports 3G‑SDI Level A/B, and camera control conversion. Includes 5V power supply (PSU).",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -69,6 +69,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1577590-REG/blackmagic_design_convbdc_sdi_hdmi03g_ps_micro_converter.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

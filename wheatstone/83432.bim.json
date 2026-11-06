@@ -8,7 +8,7 @@
  "description": "Wheatstone LXE Digital Audio Console Surface, 8-fader tabletop with meterbridge. Includes external power supply and WheatNet-IP ip88-4lxe Mix Engine.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "WHEATNET-IP",
@@ -37,6 +37,14 @@
   "product_page": "https://wheatstone.com/products/radio/radio-consoles/lxe"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

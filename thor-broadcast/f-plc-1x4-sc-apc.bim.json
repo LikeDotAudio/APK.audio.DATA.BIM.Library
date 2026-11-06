@@ -8,7 +8,7 @@
  "description": "1x4 fiber optic PLC splitter (coupler) with SC/APC singlemode connectors; typical insertion loss ~7.4 dB per output; passive optical distribution for fiber transport.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN",
@@ -34,6 +34,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

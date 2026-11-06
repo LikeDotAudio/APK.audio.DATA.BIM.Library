@@ -8,7 +8,7 @@
  "description": "Six-output reference sync generator providing tri-level HD sync or SD black burst on BNC connectors.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HD TRI-SYNC / BLACK BURST",
@@ -44,6 +44,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/734128-REG/Blackmagic_Design_CONVMSYNC_Mini_Converter_Sync_Generator.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

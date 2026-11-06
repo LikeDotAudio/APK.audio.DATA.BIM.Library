@@ -8,7 +8,7 @@
  "description": "Video Processing Card Upgrade Kit for Aquilon systems; increases per-card mixing capacity up to 4x 4K60p layers or 8x Dual/2K60p layers.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MIXING LAYERS 4K60p",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

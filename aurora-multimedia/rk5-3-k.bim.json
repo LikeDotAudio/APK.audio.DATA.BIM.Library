@@ -8,7 +8,7 @@
  "description": "19-inch 3RU rack-mount kit supporting two 2-gang openings and one single-device opening for Aurora Multimedia wall plates/endpoints. Hardware accessory with no I/O connectors.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 133.35,
@@ -19,6 +19,14 @@
   "product_page": "https://auroramultimedia.com/product/rk5-3-k/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

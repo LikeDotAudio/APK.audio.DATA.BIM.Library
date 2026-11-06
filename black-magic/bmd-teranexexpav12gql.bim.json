@@ -8,7 +8,7 @@
  "description": "12G-SDI/HDMI 2.0 standards converter for live AV and broadcast with low-latency processing, reference and timecode I/O, AES/EBU, balanced and HiFi analog audio, RS-422 control, and Ethernet/USB management.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -185,6 +185,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/teranexav"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

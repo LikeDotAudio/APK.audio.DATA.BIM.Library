@@ -8,7 +8,7 @@
  "description": "Amplified controller for installations, 4 x 640 W at 4 Ω, bridgeable. AVB network audio capable.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -51,6 +51,14 @@
   "product_page": "https://www.l-acoustics.com/products/la2xi/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "PCIe capture/playback card with 4 bidirectional 12G‑SDI connections for SD/HD/2K/4K/8K video, HDR support, and up to 8K workflows.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G‑SDI IN/OUT",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

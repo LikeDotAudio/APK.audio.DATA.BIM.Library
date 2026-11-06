@@ -8,7 +8,7 @@
  "description": "FS QSFP28 100GBASE-SR4 transceiver for multimode fiber. 850 nm VCSEL, MTP/MPO-12 interface, 4×25G lanes, up to 70 m on OM3 and 100 m on OM4. Compliant with IEEE 802.3bm and SFF-8636; DOM/DDM supported.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "100GBASE-SR4",
@@ -29,6 +29,14 @@
   "product_page": "https://www.fs.com/products/48354.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

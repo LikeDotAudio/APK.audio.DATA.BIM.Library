@@ -8,7 +8,7 @@
  "description": "ADDERView CCS-MV 4224 4-port DP/HDMI to HDMI multi-viewer KVM switch enabling simultaneous viewing of up to four sources on one or more HDMI displays and seamless control via a single keyboard/mouse.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DISPLAYPORT IN",
@@ -85,6 +85,14 @@
   "product_page": "https://www.adder.com/en/products/ccs-mv-4224"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

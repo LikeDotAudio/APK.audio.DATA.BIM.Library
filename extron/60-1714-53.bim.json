@@ -8,7 +8,7 @@
  "description": "DTP3 T 212 D, Two Input 4K/60 DTP3 Transmitter for USB-C & HDMI with Audio Embedding – Decorator-Style Wallplate, White",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -72,6 +72,14 @@
   "product_page": "https://www.extron.com/product/dtp3t212d"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

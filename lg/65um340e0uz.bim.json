@@ -8,7 +8,7 @@
  "description": "65-inch UHD display with ATSC TV tuner, three HDMI inputs, one USB port, RJ45 LAN, Wi‑Fi, Android 11.0 (AOSP), and built-in speakers.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -57,6 +57,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

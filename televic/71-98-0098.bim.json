@@ -8,7 +8,7 @@
  "description": "GSM-immune double flex gooseneck microphone of 40 cm with Push & Lock mechanism for Televic conference units.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PUSH & LOCK MICROPHONE CONNECTOR",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

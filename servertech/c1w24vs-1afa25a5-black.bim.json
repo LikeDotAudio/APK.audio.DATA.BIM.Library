@@ -8,7 +8,7 @@
  "description": "Sentry PRO1 Switched 0U vertical PDU with PIPS (Per Input Power Sensing), 24 x NEMA 5-20R outlets, 100–120V 20A IEC C20 inlet, bottom/front cord entry, black finish. Includes an input LED amp meter at the middle.",
  "category": "Test & Measurement",
  "class": "Instrument",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IEC C20 INLET",
@@ -54,6 +54,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

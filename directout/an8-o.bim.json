@@ -8,7 +8,7 @@
  "description": "Analog audio converter I/O module providing 8 balanced line outputs on D-Sub 25 (TASCAM pinout) for DirectOut modular systems (e.g., PRODIGY.MP/PRODIGY.MC).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LINE OUTPUTS",
@@ -43,6 +43,14 @@
   "product_page": "https://directout.eu/products/io-modules/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

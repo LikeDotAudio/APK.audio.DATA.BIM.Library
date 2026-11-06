@@ -8,13 +8,20 @@
  "description": "9.4\"H x 23.6\"W x 41.3\"D (2017 mm x 600 mm x 1050 mm); 42U; Perf Front Door; Double Perf Rear Door",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 42,
   "mount": "rack",
   "height_mm": 1866.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

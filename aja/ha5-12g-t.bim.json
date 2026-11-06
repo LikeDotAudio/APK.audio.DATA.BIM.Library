@@ -8,7 +8,7 @@
  "description": "HDMI 2.0 to 12G‑SDI mini‑converter with dual 12G‑SDI BNC outputs and integrated single 12G‑SDI fiber transmitter SFP. Supports up to 4K/UltraHD 60p, HDMI audio embedding, and USB configuration via AJA Mini-Config.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -81,6 +81,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1429536-REG/aja_ha5_12g_t_hdmi_2_0_to_12g_sdi.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

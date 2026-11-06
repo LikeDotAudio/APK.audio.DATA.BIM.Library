@@ -8,7 +8,7 @@
  "description": "Stereo package including two Genelec 8320A SAM compact active studio monitors and the GLM 2.0 User Kit with Volume Control.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONTROL NETWORK",
@@ -111,6 +111,14 @@
   "product_page": "https://www.genelec.com/8320a"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

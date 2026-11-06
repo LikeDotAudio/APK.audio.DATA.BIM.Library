@@ -8,7 +8,7 @@
  "description": "CFR Series 16RU Cabinet Frame - Open Frame Rack - 18in Depth - Flat Black Powder Coat",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 483,
   "height_mm": 711.2,
@@ -17,6 +17,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

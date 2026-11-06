@@ -8,12 +8,19 @@
  "description": "L2 LECTERN,28W25D,CF,GE",
  "category": "Infrastructure",
  "class": "Furniture",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 711.2,
   "depth_mm": 635.0
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

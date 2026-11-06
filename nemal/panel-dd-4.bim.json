@@ -8,7 +8,7 @@
  "description": "7in x 2in vertical panel module with 2 × 4 XLR male connectors (positions 6 and 7). Passive audio I/O panel.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 50.8,
   "height_mm": 177.8
@@ -46,6 +46,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "RJ45 female-to-female etherCON feedthrough coupler; passive inline adapter for Ethernet cabling.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45 COUPLER",
@@ -37,6 +37,14 @@
   "product_page": "https://www.neutrik.com/en/product/ne8ff"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

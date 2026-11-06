@@ -8,7 +8,7 @@
  "description": "USB Dongle (Requires Physical Shipment - Shipping Included) This Dongle Is Not Programmed, You Will Need To Contact Softron With Your Original Serial Number(s) So You Can Have Them Transferred",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

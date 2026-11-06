@@ -8,7 +8,7 @@
  "description": "Middle Atlantic PTRK-21 Porta-Rack, 21U mobile rack enclosure with plexi front door and top panel.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 21,
   "mount": "rack",
@@ -28,6 +28,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/692673-REG/Middle_Atlantic_PTRK_21MDK_Portable_Rack_21_Space.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

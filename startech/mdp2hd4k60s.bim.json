@@ -8,7 +8,7 @@
  "description": "Active Mini DisplayPort 1.2 (male) to HDMI 2.0 (female) video adapter supporting up to 4K 60Hz (3840x2160), HDCP 2.2/1.4, and multi-channel audio passthrough. Bus-powered via Mini DisplayPort; no external power required.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Mini DisplayPort",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

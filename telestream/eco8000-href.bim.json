@@ -8,7 +8,7 @@
  "description": "High-bandwidth reference input card for the Telestream (Tektronix Video) ECO8000 automatic changeover system. Adds three 75Ω BNC channels supporting 3G-SDI, HD-SDI, SD-SDI, black burst, HD tri-level sync, AES/DARS, and word clock reference monitoring.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HREF INPUTS",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

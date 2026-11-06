@@ -8,7 +8,7 @@
  "description": "14-inch MacBook Pro with Apple M4 Pro (12-core CPU, 16-core GPU, 16-core Neural Engine), 24GB unified memory, 512GB SSD, Space Black finish. Ports include MagSafe 3 power, three Thunderbolt 4 (USB-C), HDMI, SDXC card slot, and 3.5 mm headphone jack.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 312.6,
   "height_mm": 15.5,
@@ -82,6 +82,15 @@
   "product_page": "https://www.apple.com/macbook-pro-14-and-16/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

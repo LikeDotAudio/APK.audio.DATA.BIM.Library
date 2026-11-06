@@ -8,7 +8,7 @@
  "description": "Allen & Heath dLive S-Class mixing surface with 28 faders and dual 12\" touchscreens. Provides local audio I/O, control/network ports, and two I/O Port expansion slots. Operates with a dLive MixRack via GigaACE.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -151,6 +151,14 @@
   "product_page": "https://www.allen-heath.com/dlive/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

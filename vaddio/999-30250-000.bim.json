@@ -8,7 +8,7 @@
  "description": "Vaddio EasyIP 30 ePTZ network camera (black) for EasyIP AV-over-IP ecosystems. Electronic pan/tilt/zoom with IP streaming, PoE power, and network-based control.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -33,6 +33,14 @@
   "product_page": "https://www.legrandav.com/products/vaddio/cameras/easyip-30-eptz-camera"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "2 Ports Coaxial MADI I/O Module, BNC with HD SRC. Provides two MADI inputs and two MADI outputs on 75Ω BNC with hardware sample rate conversion.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MADI IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "KUMO 1616 Compact 16x16 3G-SDI router (R2 hardware). Provides 16 SDI inputs and 16 SDI outputs with Ethernet and RS-422 control. Unit shipped/configured with 1 power supply.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -88,6 +88,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

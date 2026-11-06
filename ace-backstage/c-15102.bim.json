@@ -8,7 +8,7 @@
  "description": "Ace Backstage connector plate populated with a Neutrik NC3FD-L locking 3-pin XLR female chassis socket for stage pocket and panel installations.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Neutrik Locking 3 Socket",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

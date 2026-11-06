@@ -8,13 +8,20 @@
  "description": "64GB Class 10 microSD memory card accessory for BrightSign digital signage players; removable storage media for content and logs.",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 15,
   "height_mm": 11,
   "depth_mm": 1
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

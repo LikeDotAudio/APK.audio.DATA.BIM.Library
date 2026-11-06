@@ -8,7 +8,7 @@
  "description": "66\" diameter podcast table with integrated 3 RU below-counter rack space, mounted on caster base; delivered with Control Room.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1676.4,
   "depth_mm": 1676.4,
@@ -17,6 +17,13 @@
   "height_mm": 133.35
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

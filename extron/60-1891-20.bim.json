@@ -8,7 +8,7 @@
  "description": "In‑table AC + USB power/charging module with US (2) NEMA 5‑15 AC receptacles and (1) USB‑A, (1) USB‑C charging ports, integrated power supply, 12 A circuit breaker, and 6 ft (1.83 m) hardwired conduit whip.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC OUTLETS",
@@ -57,6 +57,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

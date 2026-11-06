@@ -8,12 +8,19 @@
  "description": "Luxus Series motorized projection screen configured at 165\" diagonal with 16:9 aspect (81\" x 144\" viewable), GrayHawk LS screen material, and 48\" blackdrop. Code elements: LUXM (Luxus Series), HGHLS (GrayHawk LS fabric), HGB (housing/finish code), -48 (blackdrop length).",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 3657.6,
   "height_mm": 2057.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

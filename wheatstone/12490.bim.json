@@ -8,7 +8,7 @@
  "description": "Stagebox One -- WheatNet-IP Stagebox with 32 Mic/Line Inputs, 16 Analog Line Outputs, 8 AES Inputs, 8 AES Outputs, 12 GPIO Ports",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MIC/LINE INPUTS",
@@ -148,6 +148,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

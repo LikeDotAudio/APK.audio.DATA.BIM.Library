@@ -8,13 +8,20 @@
  "description": "Stainless Steel Audio Visual Enclosure, 16x22x13, Pedestal Mount with Split Door, Drip Shield, Dual AC Quad Doors, Stainless Steel Rails.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 558.8,
   "height_mm": 406.4,
   "depth_mm": 330.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

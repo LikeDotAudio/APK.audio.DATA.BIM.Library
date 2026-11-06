@@ -8,7 +8,7 @@
  "description": "Compact 12G-SDI to HDMI converter with 12G-SDI input and loop out, HDMI 2.0 output, USB-C for power/configuration, supports SD/HD/2K/4K up to 2160p60 and HDR LUTs.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -80,7 +80,8 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
-   "media"
+   "media",
+   "ports"
   ]
  }
 }

@@ -8,13 +8,20 @@
  "description": "Roto-molded 6U shallow-depth rack case with front and rear rack rails, gasketed lids, and lightweight, durable construction for portable AV equipment mounting.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 6,
   "mount": "rack",
   "height_mm": 266.7
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

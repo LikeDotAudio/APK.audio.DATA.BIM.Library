@@ -8,7 +8,7 @@
  "description": "LED panel indicator, white diffused lens, 30° viewing angle, 24 VDC, 20 mA, round flat top, 10.00 mm body, wire leads 200.00 mm length.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "WIRE LEADS",
@@ -23,6 +23,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

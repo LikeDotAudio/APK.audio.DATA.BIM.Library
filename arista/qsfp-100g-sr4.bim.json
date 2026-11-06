@@ -8,7 +8,7 @@
  "description": "100GBASE-SR4 QSFP28 multimode optical transceiver module with MPO-12 interface at 850 nm; supports up to 100 m on OM4 and 70 m on OM3 multimode fiber.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MPO-12",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Active DisplayPort (DP) to HDMI dongle-style converter supporting up to 4K (3840x2160) video; connects a DP source to an HDMI display.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DISPLAYPORT",
@@ -37,6 +37,14 @@
   "product_page": "https://www.c2g.com/30036"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

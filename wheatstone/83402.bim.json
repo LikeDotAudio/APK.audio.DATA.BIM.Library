@@ -8,7 +8,7 @@
  "description": "Audioarts DMX-8 Digital Audio Console includes 8-channel console surface and DMX Mix Engine, part of Wheatstone’s Audioarts line for broadcast mixing with WheatNet-IP integration.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SURFACE",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

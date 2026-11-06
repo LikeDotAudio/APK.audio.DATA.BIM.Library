@@ -8,7 +8,7 @@
  "description": "Extron DTP twisted pair HDMI receiver in decorator-style wallplate, black finish, up to 230 feet (70 m) over CATx for 1080p; part of the DTP 4K family.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -54,6 +54,14 @@
   "product_page": "https://www.extron.com/product/dtprhwp4k231d"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

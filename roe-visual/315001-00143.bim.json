@@ -8,13 +8,20 @@
  "description": "ROE Visual Black Marble BM4 base frame (2x1 configuration), mechanical support accessory for floor LED tiles. Dimensions 1228.8 × 619.2 × 90 mm, Version V3.0.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1228.8,
   "height_mm": 90,
   "depth_mm": 619.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

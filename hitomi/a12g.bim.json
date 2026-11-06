@@ -8,7 +8,7 @@
  "description": "MatchBox Analyser for 12G includes rear that has 8 x BNC connections. The new rear allows for any combibation or 12G and 4 x 3G inputs and outputs. GUI setup for all I/O options.",
  "category": "Test & Measurement",
  "class": "Instrument",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI I/O",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

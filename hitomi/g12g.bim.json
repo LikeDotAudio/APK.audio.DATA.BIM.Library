@@ -8,7 +8,7 @@
  "description": "12G-SDI test and alignment generator. Operates as 4 x 3G-SDI quad-link or 2Si for 4K/UHD, or single-link 12G-SDI. In 12G mode provides a second 12G-SDI output. Configuration via GUI.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -54,6 +54,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

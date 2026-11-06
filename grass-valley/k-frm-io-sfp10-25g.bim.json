@@ -8,7 +8,7 @@
  "description": "Optical transceiver module for Grass Valley K-Frame systems: 10/25GbE Ethernet SFP28 Short Range (SR) over OM3/OM4 multimode fiber, LC duplex interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC DUPLEX 10/25GbE SR",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

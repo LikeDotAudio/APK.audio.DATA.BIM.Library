@@ -8,7 +8,7 @@
  "description": "Bundle consisting of two Genelec 8330A Smart Active Monitors, one Genelec 7350A SAM subwoofer, and the GLM v2.0 User Kit with volume control.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GLM NETWORK (MONITORS)",
@@ -111,6 +111,14 @@
   "product_page": "https://www.genelec.com/8330a"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

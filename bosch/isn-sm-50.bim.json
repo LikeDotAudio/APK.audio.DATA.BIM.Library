@@ -8,7 +8,7 @@
  "description": "Seismic detector for safes, vaults, ATMs, and strong rooms; detects drilling, cutting, mechanical attacks and provides alarm and tamper relay outputs for intrusion systems.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ALARM RELAY",
@@ -52,6 +52,14 @@
   "product_page": "https://www.boschsecurity.com/xc/en/products/intrusion-detection/intrusion-detectors/special-detectors/isn-sm-seismic-detectors/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

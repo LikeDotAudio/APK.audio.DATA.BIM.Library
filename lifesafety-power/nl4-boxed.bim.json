@@ -8,7 +8,7 @@
  "description": "LifeSafety Power NetLink NL4 boxed module providing IP-based monitoring and management for up to four compatible LifeSafety Power systems.",
  "category": "Power",
  "class": "Power (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -41,6 +41,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

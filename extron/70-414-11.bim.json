@@ -8,7 +8,7 @@
  "description": "Single-space Extron AAP module with one RJ-45 female jack to rear 110 punchdown termination for Cat 6 cabling; black finish.",
  "category": "Network",
  "class": "Network (by ports)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Rackmount 1U power distribution unit with 14 NEMA outlets, integrated 6 ft input power cord, and 1050-joule surge protection.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -58,6 +58,15 @@
   "product_page": "https://www.monoprice.com/product?p_id=40002"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

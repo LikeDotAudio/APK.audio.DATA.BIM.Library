@@ -8,7 +8,7 @@
  "description": "Camera Control Interface for IP-based remote control and shading of broadcast cameras. Typically deployed near cameras to bridge camera-control protocols to a Cyanview RCP/ecosystem over Ethernet (PoE).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET (PoE)",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

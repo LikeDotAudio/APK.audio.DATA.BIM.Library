@@ -8,7 +8,7 @@
  "description": "Wireless over‑ear closed‑back headphones with USB‑C charging, Active Noise Cancellation, Transparency mode, Personalized Spatial Audio, and Bluetooth connectivity.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 168.6,
   "height_mm": 187.3,
@@ -40,6 +40,15 @@
   "product_page": "https://www.apple.com/airpods-max/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

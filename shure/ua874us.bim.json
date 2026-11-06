@@ -8,7 +8,7 @@
  "description": "Active directional UHF antenna with gain switch covering 470–698 MHz (US region). Designed for Shure wireless microphone systems; integrates an RF preamplifier for improved reception.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF OUTPUT",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

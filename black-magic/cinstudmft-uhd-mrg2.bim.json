@@ -8,7 +8,7 @@
  "description": "Ultra-compact live production camera with MFT lens mount, 4K UHD support, 12G-SDI program return and output, and HDMI output for integration with ATEM switchers and other live workflows.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -78,6 +78,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/microstudiocamera4k"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

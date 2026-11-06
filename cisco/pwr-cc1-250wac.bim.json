@@ -8,7 +8,7 @@
  "description": "Cisco C8300 1RU 250W AC field-replaceable power supply for Cisco Catalyst 8300 Series Edge Platforms.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -33,6 +33,14 @@
   "product_page": "https://www.cisco.com/c/en/us/td/docs/routers/branch/catalyst_8300/hig/b_c8300_hig.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

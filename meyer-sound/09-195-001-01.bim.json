@@ -8,7 +8,7 @@
  "description": "Self‑powered cinema loudspeaker (UL) with universal 100–240VAC powerCON connectors, US cord, balanced 3‑pin XLR input with loop output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -53,6 +53,14 @@
   "product_page": "https://meyersound.com/product/acheron-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

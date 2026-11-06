@@ -8,7 +8,7 @@
  "description": "Extron double-space MAAP insert featuring one RJ-45 female Neutrik EtherCon front jack terminated to rear 110-type punchdown, Category 5e rated.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45 (Neutrik EtherCon) CAT 5E",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

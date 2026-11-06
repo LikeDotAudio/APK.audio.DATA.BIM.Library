@@ -8,7 +8,7 @@
  "description": "Two-way bi-amplified powered studio monitor loudspeaker designed for professional audio monitoring.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -41,6 +41,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/371470-REG/Genelec_8040B_8040B_Bi_Amplified_Monitor_System.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

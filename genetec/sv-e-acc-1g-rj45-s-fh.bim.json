@@ -8,7 +8,7 @@
  "description": "Full-height 1 Gigabit RJ45 Ethernet network adapter card for Genetec Streamvault appliances. Compatible with SV-300E-T4 and SVW-300E-T2.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

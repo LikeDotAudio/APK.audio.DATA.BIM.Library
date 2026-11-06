@@ -8,7 +8,7 @@
  "description": "Chatsworth Products ZetaFrame Cabinet System, 45U, 600 mm width x 1000 mm depth enclosure.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 600,
   "depth_mm": 1000
@@ -17,6 +17,14 @@
   "product_page": "https://www.chatsworth.com/products/enclosures/zetaframe-cabinet-system"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

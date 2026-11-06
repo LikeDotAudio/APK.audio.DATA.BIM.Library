@@ -8,7 +8,7 @@
  "description": "HDMI to DisplayPort adapter (active) supporting up to 4K 30Hz, with USB power.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -49,6 +49,14 @@
   "product_page": "https://www.startech.com/en-us/audio-video-products/converters/hdmi-to-displayport/hd2dp"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "One USB A Female To One USB A , Single Space AAP - Black: One USB A Female To One USB A Female On 10” Pigtail, One RJ-45 Female To Female Barrel - Data",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB A",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

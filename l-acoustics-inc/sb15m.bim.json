@@ -8,7 +8,7 @@
  "description": "High power compact subwoofer: 1 × 15'' driver. Passive enclosure designed to complement L-Acoustics coaxial monitors and small systems.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -41,6 +41,14 @@
   "product_page": "https://www.l-acoustics.com/product/sb15m/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

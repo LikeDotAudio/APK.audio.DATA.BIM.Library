@@ -8,13 +8,20 @@
  "description": "44RU side panel kit for 36-inch depth MRK and VRK racks. Provides side enclosure and finish; no connectors or I/O.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 44,
   "mount": "rack",
   "height_mm": 1955.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Rack-mount 4-bay 2.5\" SATA SSD docking enclosure with dual 10Gb/s USB-C host interfaces and internal AC power supply for high-speed, multi-drive workflows.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C 10Gb/s",
@@ -35,6 +35,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/blackmagicmultidock"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

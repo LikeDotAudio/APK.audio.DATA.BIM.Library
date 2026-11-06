@@ -8,7 +8,7 @@
  "description": "Verkada CD42-E outdoor dome IP security camera with onboard 256GB storage. Cloud-managed, PoE-powered, weather- and vandal-resistant design.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET (PoE)",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

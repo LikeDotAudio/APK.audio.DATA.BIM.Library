@@ -8,7 +8,7 @@
  "description": "4-space universal rack shelf, 15.5\" deep, flanged steel construction with black powder coat finish; fits standard 19-inch racks.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 177.8,
@@ -28,6 +28,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/364454-REG/Middle_Atlantic_U4_U4_Universal_Rack.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

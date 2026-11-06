@@ -8,7 +8,7 @@
  "description": "HDMI, USB, and Network pass-through wallplate, Decorator-style insert; white variant (part no. 70-766-43).",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -52,6 +52,14 @@
   "product_page": "https://www.extron.com/product/wpd160"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

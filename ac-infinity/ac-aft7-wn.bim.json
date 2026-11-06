@@ -8,7 +8,7 @@
  "description": "AIRFRAME T7-N White, AV Equipment Closet and Room Fan System 17\", Intake, Dims.: 16.5 x 6.5 x 2.3 in., Airflow: 200 CFM, Noise: 26 Dba, Bearings: Dual Ball",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DC IN",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

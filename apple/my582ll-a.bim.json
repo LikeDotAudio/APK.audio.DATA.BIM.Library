@@ -8,7 +8,7 @@
  "description": "Beats by Dr. Dre Powerbeats Pro true wireless in‑ear headphones (Black) with charging case, Apple retail SKU MY582LL/A. Bluetooth wireless, sweat and water resistant, charging via Lightning connector on case.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LIGHTNING",
@@ -32,6 +32,14 @@
   "product_page": "https://www.beatsbydre.com/earbuds/powerbeats-pro"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

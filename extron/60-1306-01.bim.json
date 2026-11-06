@@ -8,7 +8,7 @@
  "description": "H.264 streaming media player and decoder with HDMI and RGB/YPbPr video outputs, balanced/unbalanced and S/PDIF audio outputs, LAN/PoE, and RS-232 control.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -109,6 +109,14 @@
   "product_page": "https://www.extron.com/product/smd202"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

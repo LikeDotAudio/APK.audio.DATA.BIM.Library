@@ -8,7 +8,7 @@
  "description": "17.3-inch professional broadcast monitor with support for 12G-SDI, Quad SDI, and HDMI signals, HDR capable; IPS panel, 330 cd/m² brightness, accepts 4K UHD sources and provides monitoring on a 1920x1080 display.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI IN",
@@ -42,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Optic|ION optical transceiver module used with Evertz MVP systems. Plug-in SFP/SFP+ form factor providing LC duplex optical interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC OPTICAL",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

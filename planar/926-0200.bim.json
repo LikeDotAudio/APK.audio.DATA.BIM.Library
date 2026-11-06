@@ -8,7 +8,7 @@
  "description": "Indoor LED video wall module for Planar CarbonLight CLI series, 2.6 mm pixel pitch. Module size 250 × 125 mm.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 250,
   "height_mm": 125
@@ -17,6 +17,14 @@
   "product_page": "https://www.planar.com/products/led-video-walls/carbonlight/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

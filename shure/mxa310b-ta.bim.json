@@ -8,7 +8,7 @@
  "description": "Black Table Array Microphone with Shure IntelliMix DSP Suite (TAA-compliant variant). Networked Dante microphone with configurable coverage lobes and onboard DSP including AEC, NR, and auto-mixing.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -33,6 +33,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/mxa310"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

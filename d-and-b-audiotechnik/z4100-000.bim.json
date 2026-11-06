@@ -8,7 +8,7 @@
  "description": "Networked audio signal processing matrix for d&b Soundscape with Dante audio networking and OCA/AES70 control.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OCA",
@@ -49,6 +49,14 @@
   "product_page": "https://www.dbaudio.com/global/en/products/soundscape/ds100-signal-engine/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

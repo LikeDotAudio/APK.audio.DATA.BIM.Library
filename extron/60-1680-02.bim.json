@@ -8,7 +8,7 @@
  "description": "Compact EDID emulator for HDMI supporting up to 4K/60. Provides stable EDID to maintain reliable HDMI handshaking between sources and displays.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -39,6 +39,14 @@
   "product_page": "https://www.extron.com/product/edid101h4k"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

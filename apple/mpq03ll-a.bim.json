@@ -8,7 +8,7 @@
  "description": "Apple 10.9-inch iPad (10th generation), Wi‑Fi only model with 64GB storage in Silver. USB‑C connector for charging/data, Smart Connector for compatible keyboards. No 3.5mm headphone jack.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 179.5,
   "height_mm": 248.6,
@@ -64,6 +64,15 @@
   "product_page": "https://www.apple.com/ipad-10.9/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

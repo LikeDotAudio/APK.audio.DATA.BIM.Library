@@ -8,7 +8,7 @@
  "description": "Laminate 19-inch equipment rack, 16U, 18-inch depth, unassembled, black finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 457.2,
   "rack_units": 16,
@@ -16,6 +16,13 @@
   "height_mm": 711.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

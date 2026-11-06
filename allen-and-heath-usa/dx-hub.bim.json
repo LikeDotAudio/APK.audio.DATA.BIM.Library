@@ -8,7 +8,7 @@
  "description": "Standalone DX expander hub for dLive systems providing trunk connections to a GigaACE card via any dLive I/O port. Operates at 96 kHz. Half-rack unit with optional rack mount kit.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TRUNK A",
@@ -68,6 +68,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

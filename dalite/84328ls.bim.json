@@ -8,7 +8,7 @@
  "description": "Da-Lite Advantage ceiling-recessed motorized projection screen, 133\" diagonal, 65\" x 116\" viewing area, Matte White surface. Part code suffixes indicate configuration: NPA and MW.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 2946.4,
   "height_mm": 1651.0
@@ -32,6 +32,15 @@
   "product_page": "https://www.dalite.com/products/projection-screens/advantage-electrol"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

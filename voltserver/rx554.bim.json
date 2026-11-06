@@ -8,7 +8,7 @@
  "description": "Up to 2000W Bridge Mode Receiver. Receives 1–4 conductor pairs from TX550 Line Cards and powers up to two connected devices (maximum 2000W aggregate).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DE INPUT (FROM TX550 LINE CARDS)",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

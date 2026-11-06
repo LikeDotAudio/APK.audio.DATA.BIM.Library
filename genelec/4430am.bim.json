@@ -8,7 +8,7 @@
  "description": "4430A Smart IP installation loudspeaker with 5-inch LF and 0.75-inch HF drivers. Single-cable PoE power, Dante/AES67 audio over IP, and network control. Finish: Mystic Black (M).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -50,6 +50,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

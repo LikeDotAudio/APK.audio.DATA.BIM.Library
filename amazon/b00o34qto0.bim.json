@@ -8,7 +8,7 @@
  "description": "19-inch 1U rack-mount silent fan panel configured for exhaust airflow. Designed for home theater AV cabinets, broadcast, network/server, and recording studio racks to improve ventilation.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "rack_units": 1,
@@ -19,6 +19,14 @@
   "product_page": "https://www.amazon.com/dp/B00O34QTO0"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

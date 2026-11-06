@@ -8,7 +8,7 @@
  "description": "SFP+ 10GBASE-LR optical transceiver, 1310 nm, single-mode fiber, 10 km reach, LC duplex, DDM, commercial temp; vendor-coded for NETGEAR (NTGR).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

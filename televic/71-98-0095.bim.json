@@ -8,7 +8,7 @@
  "description": "Mike PLM502F -- GSM Immune Double Flex Gooseneck Microphone of 50 cm with Push & Lock Mechanism",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "height_mm": 500
  },
@@ -22,6 +22,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Socapex 19-pin lighting power cable, male-to-female, 50 ft, fitted with Phase 3 connectors. Used for 6-circuit stage lighting power distribution.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SOCO MALE",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

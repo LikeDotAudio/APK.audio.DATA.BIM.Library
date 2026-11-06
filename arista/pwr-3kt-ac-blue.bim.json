@@ -8,7 +8,7 @@
  "description": "Configurable 3kW Titanium AC Power Supply for Arista 7300 series (blue handle).",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -33,6 +33,14 @@
   "product_page": "https://www.arista.com/en/products/7300-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

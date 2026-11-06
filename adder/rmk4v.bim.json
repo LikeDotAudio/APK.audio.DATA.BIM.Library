@@ -8,7 +8,7 @@
  "description": "19\" VESA rackmount kit for mounting a single AdderLink 199mm-wide 1U product into a 19-inch rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.kvm-switches-online.com/rmk4v.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

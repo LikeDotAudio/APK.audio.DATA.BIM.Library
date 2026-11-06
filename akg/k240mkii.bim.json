@@ -8,7 +8,7 @@
  "description": "Semi-open over-ear studio headphones with detachable mini-XLR cable; includes straight and coiled cables with 3.5 mm plugs and 6.3 mm adapter.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "UNKNOWN",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

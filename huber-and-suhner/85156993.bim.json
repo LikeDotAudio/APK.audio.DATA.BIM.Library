@@ -8,7 +8,7 @@
  "description": "Huber+Suhner LISA Left Side Access MTP cassette with 12 duplex LC-PC adapters (24 fibers) singlemode blue, rear 2 × MTP-12 female connectors, polarity NS.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC-PC (SM BLUE)",
@@ -47,6 +47,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

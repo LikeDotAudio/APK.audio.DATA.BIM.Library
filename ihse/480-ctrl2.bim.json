@@ -8,7 +8,7 @@
  "description": "Controller board for IHSE Draco tera Enterprise KVM matrix systems providing management Ethernet, RS-232, local HDMI for OSD, gen lock synchronization, and redundant controller support.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -48,6 +48,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

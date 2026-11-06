@@ -8,7 +8,7 @@
  "description": "Ava Aware Cloud Camera - Compact dome white. 5MP resolution. 30 days retention. AI-powered, IR and microphone, indoor only.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -29,6 +29,14 @@
   "product_page": "https://www.avasecurity.com/products/cameras/compact-dome"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

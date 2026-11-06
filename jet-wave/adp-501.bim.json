@@ -8,7 +8,7 @@
  "description": "RF Distribution Amplifier for UHF band; RF Transmit Amplifier with Dual Power Supplies, Alarm, and GPO; nominal 500 MHz operation.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF IN",
@@ -51,6 +51,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "7800R3A Series 36-port 400GbE QSFP-DD line card for Arista 7800R3A chassis.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP-DD",
@@ -71,6 +71,14 @@
   "product_page": "https://www.arista.com/en/products/7800r3-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

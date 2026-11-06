@@ -8,7 +8,7 @@
  "description": "Complete earset including RTV-04, CMT-98, ET-4; 125 Ω earphone, 5 ft (1.5 m) cord, 1/8\" plug.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "1/8\" Plug",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

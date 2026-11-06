@@ -8,7 +8,7 @@
  "description": "Multi Mount Rack, 12U x 20-inch depth rack enclosure for 19-inch AV/IT equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 508.0,
   "rack_units": 12,
@@ -25,6 +25,14 @@
   "product_page": "https://www.middleatlantic.com/products/racks-enclosures/wall-racks/mmr.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Extron PowerCage fiber optic transmitter card for HDMI, analog audio, and RS-232. Singlemode LC fiber output version (-11). Designed for installation in Extron PowerCage frames.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI INPUT",
@@ -54,6 +54,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

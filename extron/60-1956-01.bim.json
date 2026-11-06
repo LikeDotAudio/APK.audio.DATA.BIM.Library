@@ -8,7 +8,7 @@
  "description": "Control system power expansion interface with four individually controllable AC outlets. Expansion-connected to Extron IPCP Pro control processors.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "EXP",
@@ -45,6 +45,14 @@
   "product_page": "https://www.extron.com/product/iplexppdu4h"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

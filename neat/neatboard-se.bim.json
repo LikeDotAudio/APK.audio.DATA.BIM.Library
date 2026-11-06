@@ -8,7 +8,7 @@
  "description": "Neat Board with Stand: all-in-one video conferencing system for Zoom and Microsoft Teams, integrates touch display, camera, microphones, speakers, and compute.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -49,6 +49,14 @@
   "product_page": "https://neat.no/products/neat-board-se/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

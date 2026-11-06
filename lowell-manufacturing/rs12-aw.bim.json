@@ -8,12 +8,19 @@
  "description": "Round screw-mount grille for 12-inch speaker, aluminum construction, white (AW) finish, overall diameter 16.625 inches.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 422.27,
   "height_mm": 422.27
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

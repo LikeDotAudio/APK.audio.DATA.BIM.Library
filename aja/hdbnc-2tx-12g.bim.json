@@ -8,7 +8,7 @@
  "description": "Dual 12G-SDI HD-BNC Transmitter SFP module for AJA FS4. Provides two 12G-SDI outputs on HD-BNC from the FS4 SFP bay.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI OUT (HD-BNC)",
@@ -33,6 +33,14 @@
   "product_page": "https://www.aja.com/products/fs4"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

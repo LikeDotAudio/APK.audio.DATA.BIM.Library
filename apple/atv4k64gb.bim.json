@@ -8,7 +8,7 @@
  "description": "Apple TV 4K (64GB) streaming media player with HDMI video/audio output, Gigabit Ethernet (2nd gen), Wi‑Fi, and built-in IR receiver.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 98,
   "height_mm": 35,
@@ -54,6 +54,15 @@
   "product_page": "https://www.apple.com/apple-tv-4k/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

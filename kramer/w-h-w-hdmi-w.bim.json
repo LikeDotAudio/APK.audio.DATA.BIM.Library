@@ -8,7 +8,7 @@
  "description": "Wall plate insert with HDMI female-to-female feed-through coupler, white Decora-style insert for in-wall AV connectivity.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -24,6 +24,14 @@
   "product_page": "https://www.fullcompass.com/prod/264247-kramer-w-h-w-hdmi-w-wall-plate-insert-hdmi-white"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "Hex aluminum female/male threaded standoff for mechanical spacing and mounting. 1/4 inch outer diameter, 1-1/4 inch length, #6-32 threads.",
  "category": "Accessories",
  "class": "Hardware & Components",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 6.35,
   "height_mm": 31.75,
   "depth_mm": 6.35
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

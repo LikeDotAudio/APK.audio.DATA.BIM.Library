@@ -8,7 +8,7 @@
  "description": "XQD G Series 240GB memory card with up to 440 MB/s read and 400 MB/s write performance.",
  "category": "Video",
  "class": "Video (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 29.6,
   "height_mm": 38.5,
@@ -27,6 +27,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

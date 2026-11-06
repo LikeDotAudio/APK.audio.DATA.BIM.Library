@@ -8,7 +8,7 @@
  "description": "Zero-U IP KVM transmitter (computer access module) for VGA video and USB HID over 1GbE. Part of the AdderLink Infinity series. Designed to connect a VGA host computer to an ALIF receiver over a Gigabit Ethernet network.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -54,6 +54,14 @@
   "product_page": "https://www.adder.com/en/products/adderlink-infinity-100t"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "SMPTE hybrid fiber camera cable assembly using Canare FOCC24 FLEX with LEMO 3K.93C FUW (female) to PUW (male) connectors, with protective boots and caps, 30 ft length.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PUW",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

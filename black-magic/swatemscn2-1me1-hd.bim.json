@@ -8,7 +8,7 @@
  "description": "1 M/E 3G‑SDI live production switcher with 10 SDI inputs, 6 assignable SDI aux outputs, dedicated SDI multiview, reference input, and Ethernet/USB control.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -106,6 +106,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

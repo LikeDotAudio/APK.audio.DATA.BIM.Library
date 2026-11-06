@@ -8,7 +8,7 @@
  "description": "Professional Series 6.5-inch round in-ceiling background music loudspeaker with integrated 70V/100V transformer, 8Ω bypass, and removable Euroblock input/through; White grille (part no. 40131).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT/THRU",
@@ -27,6 +27,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Cisco Catalyst 9300L fixed 48-port 10/100/1000 switch with 4x 1G SFP uplinks, Network Essentials licensing.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -138,6 +138,14 @@
   "product_page": "https://www.cisco.com/c/en/us/products/switches/catalyst-9300-series-switches/index.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

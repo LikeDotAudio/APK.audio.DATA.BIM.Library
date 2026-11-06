@@ -8,7 +8,7 @@
  "description": "CCP-8002C+PSU EL; CRBM Control Panel 2RU 80 LCD buttons",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -30,6 +30,13 @@
   "CCP-8002C"
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

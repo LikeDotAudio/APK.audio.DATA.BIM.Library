@@ -8,7 +8,7 @@
  "description": "Four-channel flexible-output power amplifier delivering up to 200 W per channel; selectable low impedance or 70/100 V operation per channel pair (FX).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS",
@@ -79,6 +79,14 @@
   "product_page": "https://www.extron.com/product/xpau2004fx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

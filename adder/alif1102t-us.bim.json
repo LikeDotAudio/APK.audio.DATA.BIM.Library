@@ -8,7 +8,7 @@
  "description": "AdderLink Infinity 1000 single-head DisplayPort transmitter (IP KVM) node for transmitting DisplayPort video, USB, audio, and serial over IP.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -97,6 +97,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1419849-REG/adder_alif1102t_us_adderlink_infinity_1102_displayport.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

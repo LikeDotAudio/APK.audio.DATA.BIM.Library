@@ -8,7 +8,7 @@
  "description": "1RU Decora Device Panel for 19-inch equipment racks; provides a single Decora-style opening to mount compatible electrical/AV devices or inserts. Flanged steel construction with black powder coat finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.legrandav.com/products/middle_atlantic_products/rack_accessories/rack_panels/decp-1x1"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

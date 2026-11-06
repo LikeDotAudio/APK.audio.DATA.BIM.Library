@@ -8,7 +8,7 @@
  "description": "SFP Module (MADI) optical transceiver, 1310 nm singlemode, LC dual fibre (duplex). Used for MADI over fiber on compatible Lawo devices.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MADI OPTICAL 1310nm SM LC",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "HDMI 2.0/DVI HD/UHD single output SFP module with Type D (Micro HDMI) connector. Part No. 1913054.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI 2.0/DVI HD/UHD Single Output",
@@ -23,6 +23,14 @@
   "product_page": "https://www.riedel.net/en/products/mediornet/micron-uhd/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

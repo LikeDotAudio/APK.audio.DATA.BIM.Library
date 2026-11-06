@@ -8,7 +8,7 @@
  "description": "ATEM 2 M/E Constellation UHD 4K live production switcher with 20x 12G‑SDI inputs, 12x 12G‑SDI outputs, dual multiview 12G‑SDI outputs, reference input, MADI I/O, Ethernet control, USB‑C setup, and dual redundant AC power.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -151,6 +151,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1661231-REG/blackmagic_design_swatemscn2_2me2_4k_atem_2_m_e_constellation.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

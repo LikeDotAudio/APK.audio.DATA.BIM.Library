@@ -8,7 +8,7 @@
  "description": "FS Cisco GLC-TA compatible SFP module providing 10/100/1000BASE-T Ethernet over copper with an RJ-45 interface for up to 100m on Cat5e/6 cabling. Designed for use in network switches and routers with SFP slots.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45 10/100/1000BASE-T",
@@ -29,6 +29,14 @@
   "product_page": "https://www.fs.com/products/34976.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

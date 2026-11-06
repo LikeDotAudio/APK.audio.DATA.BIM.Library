@@ -8,7 +8,7 @@
  "description": "Low-profile Beamtracking ceiling microphone expansion unit for Biamp Tesira Parlé systems; connects to and is powered by a TCM-X or TCM-XA host via Parlé bus. White finish.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PARLÉ BUS",
@@ -29,6 +29,14 @@
   "product_page": "https://www.biamp.com/products/parle/tcm-xex"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

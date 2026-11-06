@@ -8,13 +8,20 @@
  "description": "Pivoting wall-mount 19-inch equipment rack enclosure, 18 rack units, 32-inch usable depth (DWR Series). Hinged swing-out design for rear access to equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 18,
   "mount": "rack",
   "height_mm": 800.1
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

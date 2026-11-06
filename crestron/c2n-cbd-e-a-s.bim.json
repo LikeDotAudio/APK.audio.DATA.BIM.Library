@@ -8,7 +8,7 @@
  "description": "Wired Cresnet Cameo Express keypad, standard Decora-style mount, Almond Smooth finish. Provides 2–8 programmable buttons with LED feedback; powered and controlled via Cresnet (24, Y, Z, G) through a 4-position terminal block.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NET",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

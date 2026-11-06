@@ -8,7 +8,7 @@
  "description": "Standalone 4K 12G-SDI to 10GE gateway within the Evertz MMA10G platform, providing bidirectional conversion between 12G-SDI and 10GbE IP media networks.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MGMT",
@@ -69,6 +69,14 @@
   "product_page": "https://www.evertz.com/products/MMA10G-TRS4K-12G"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

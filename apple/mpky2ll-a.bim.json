@@ -8,7 +8,7 @@
  "description": "Apple iPad Pro 12.9-inch (2nd generation), Wi‑Fi model with 512GB storage in Space Gray; Apple internal model A1670.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SMART CONNECTOR",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

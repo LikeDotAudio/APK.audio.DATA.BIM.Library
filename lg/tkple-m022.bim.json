@@ -8,7 +8,7 @@
  "description": "10G SFP+ bidirectional optical transceiver with 1330 nm transmit and 1270 nm receive wavelengths, up to 10 km reach over singlemode fiber; intended for use in switch SFP+ input cages.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10G SFP+ BiDi 1330TX/1270RX",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

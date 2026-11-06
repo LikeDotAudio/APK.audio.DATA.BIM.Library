@@ -8,7 +8,7 @@
  "description": "Double-space AAP module with one US unswitched AC outlet and one configurable phone or network connection point; includes RJ-11 and RJ-45 jacks; black finish.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "UNSWITCHED AC OUTLET (US)",
@@ -39,6 +39,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

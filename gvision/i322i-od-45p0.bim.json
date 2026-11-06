@@ -8,7 +8,7 @@
  "description": "Industrial outdoor touch screen monitor (I-Series), 32-inch class with projected-capacitive touch.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB TOUCH",
@@ -75,6 +75,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

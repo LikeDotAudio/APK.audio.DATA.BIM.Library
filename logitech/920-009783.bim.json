@@ -8,7 +8,7 @@
  "description": "Silent wireless keyboard and mouse combo with 2.4 GHz USB nano receiver. Features SilentTouch technology for reduced typing and clicking noise; off-white color variant.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB RECEIVER",
@@ -33,6 +33,14 @@
   "product_page": "https://www.logitech.com/en-us/products/keyboards/mk295-keyboard-mouse-combo.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

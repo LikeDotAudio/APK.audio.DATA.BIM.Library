@@ -8,7 +8,7 @@
  "description": "Wall-mounted wideband UHF antenna (US band variant) for Shure wireless microphone systems.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RF",
@@ -29,6 +29,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/ua864"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

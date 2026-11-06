@@ -8,7 +8,7 @@
  "description": "HD Pro Plenum Series active optical HDMI cable, 50 ft, Premium High Speed, plenum-rated (CMP/FT6), supports 18 Gbps, 4K/60 4:4:4, HDR, and HDCP 2.2.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

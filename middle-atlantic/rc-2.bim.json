@@ -8,7 +8,7 @@
  "description": "2-space clamping rack shelf for 19-inch equipment racks with adjustable clamps to secure non-rackmount gear.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 483,
   "height_mm": 88.9
@@ -23,6 +23,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/shelves/clamping-shelves/rc-series.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

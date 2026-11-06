@@ -8,7 +8,7 @@
  "description": "Single-slot MIO module to add additional SFP slots for optical/copper transceivers within compatible Evertz MIO host platforms.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP",
@@ -27,6 +27,14 @@
   "product_page": "https://evertz.com/products/MIO-SFP"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

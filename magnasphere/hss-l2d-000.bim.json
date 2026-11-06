@@ -8,7 +8,7 @@
  "description": "High Security Sensor (Level 2) dual-alarm variant providing two dry contact outputs: 1 Normally Closed (NC) and 1 Normally Open (NO); no factory end-of-line resistor.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ALARM NC",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

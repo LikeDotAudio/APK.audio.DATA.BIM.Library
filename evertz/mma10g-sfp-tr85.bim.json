@@ -8,7 +8,7 @@
  "description": "10GE multimode fiber SFP+ transceiver, 850nm, LC/LC UPC duplex, for Evertz MMA10G platform.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10GE 850 nm MMF LC/LC UPC",
@@ -28,6 +28,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

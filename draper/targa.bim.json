@@ -8,7 +8,7 @@
  "description": "Motorized projection screen for front projection; wall/ceiling mount with integrated tubular motor. Control options include 3-position wall switch and optional low-voltage control interfaces depending on configuration.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

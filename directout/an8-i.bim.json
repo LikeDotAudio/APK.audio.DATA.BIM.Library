@@ -8,7 +8,7 @@
  "description": "8-channel analog line-level input module for DirectOut modular systems (e.g., PRODIGY.MC), providing eight balanced line inputs via a single DB25 connector.",
  "category": "Audio",
  "class": "Audio (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANALOG LINE IN 1–8",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

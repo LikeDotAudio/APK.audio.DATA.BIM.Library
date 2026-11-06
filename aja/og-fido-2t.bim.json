@@ -8,7 +8,7 @@
  "description": "2-Channel 3G-SDI to Single Mode LC Fiber Transmitter openGear card with DashBoard support.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -61,6 +61,14 @@
   "product_page": "https://www.aja.com/products/og-fido-2t"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "10-bit analog video 1x6 distribution amplifier with one BNC input, passive loop-through, and six identical BNC outputs.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -65,6 +65,14 @@
   "product_page": "https://www.aja.com/products/c10da"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

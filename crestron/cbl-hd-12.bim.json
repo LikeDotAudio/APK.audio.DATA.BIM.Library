@@ -8,7 +8,7 @@
  "description": "Crestron Certified HDMI Interface Cable, 18 Gbps, 12 ft (3.6 m). High-speed HDMI 2.0 cable supporting 4K60.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI PLUGS",
@@ -33,6 +33,14 @@
   "product_page": "https://www.crestron.com/Products/Accessories/Cables/CBL-HD-12"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

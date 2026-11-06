@@ -8,7 +8,7 @@
  "description": "Two-channel digital to analog audio converter. Converts consumer/professional digital audio (optical or coaxial) to stereo analog line-level output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "COAXIAL INPUT",
@@ -51,6 +51,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

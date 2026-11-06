@@ -8,7 +8,7 @@
  "description": "19\" Rack Mount Fast Battery Charger for Sixteen AA/AAA Rechargeable Batteries",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -23,6 +23,14 @@
   "product_page": "https://www.thomann.de/gb/fischer_amps_alc_161.htm"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

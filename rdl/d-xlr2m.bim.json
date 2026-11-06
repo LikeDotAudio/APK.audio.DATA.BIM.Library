@@ -8,7 +8,7 @@
  "description": "Dual XLR 3-pin male jacks D-Series Decora-style wall plate, white (WHT). Passive audio I/O plate for wall box mounting.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR 3-PIN (M)",
@@ -28,6 +28,14 @@
   "product_page": "https://rdl.com/product/d-xlr2m/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

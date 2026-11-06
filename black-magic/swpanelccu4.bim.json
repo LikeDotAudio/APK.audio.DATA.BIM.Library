@@ -8,7 +8,7 @@
  "description": "Hardware camera control panel for Blackmagic ATEM switchers that provides CCU-style control for up to 4 cameras, including iris, gain, shutter, color adjustment and tally, with Ethernet connectivity to the ATEM system.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -39,6 +39,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1133896-REG/blackmagic_design_swpanelccu4_atem_camera_control_panel.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

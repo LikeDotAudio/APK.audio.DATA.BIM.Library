@@ -8,7 +8,7 @@
  "description": "Genelec 8020D active two-way studio monitor (dark gray). 4-inch LF driver and 3/4-inch HF driver with integrated Class D amplifiers (LF 50 W, HF 50 W). Balanced analog XLR input, rear panel room response controls (Bass Tilt, Desktop Control, Treble Tilt), Intelligent Signal Sensing (ISS) standby.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ANALOG INPUT",
@@ -37,6 +37,14 @@
   "product_page": "https://www.sweetwater.com/store/detail/8020DPM--genelec-8020dpm-4-2-way-powered-studio-monitor-dark-gray"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

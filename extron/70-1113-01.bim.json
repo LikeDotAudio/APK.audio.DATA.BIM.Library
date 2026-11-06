@@ -8,7 +8,7 @@
  "description": "Four-output HDMI 2.0 (4K/60 4:4:4) board for Extron XTP II CrossPoint frames. Provides four HDMI outputs and four balanced/unbalanced stereo analog audio outputs on 5‑pole captive screw connectors. Supports HDCP and high-bandwidth 18 Gbps signals.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OUTPUTS",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

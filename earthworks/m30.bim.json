@@ -8,7 +8,7 @@
  "description": "Omnidirectional measurement microphone (5 Hz to 30 kHz). Includes mic clip and ADP1 calibration adapter. Phantom-powered via 3-pin XLR.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

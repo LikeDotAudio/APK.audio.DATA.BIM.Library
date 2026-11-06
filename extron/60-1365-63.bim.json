@@ -8,7 +8,7 @@
  "description": "Two‑input DTP transmitter for HDMI with audio embedding in a decorator‑style wallplate; transmits HDMI with embedded audio up to 230 feet (70 m) over a single shielded twisted pair to compatible Extron DTP receivers or switchers.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -71,6 +71,14 @@
   "product_page": "https://www.extron.com/product/dtpthwp232d"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "DTP3 IN2004 DI/DO: Four-input 4K/60 (4:4:4) presentation scaler with HDMI and DTP3 I/O variants (DI or DO).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -97,6 +97,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

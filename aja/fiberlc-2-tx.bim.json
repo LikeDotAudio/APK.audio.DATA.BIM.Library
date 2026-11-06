@@ -8,7 +8,7 @@
  "description": "Dual LC 3G fiber transmitter SFP module for AJA FiDO, FS4, FS2, and FS1-X. Provides two LC singlemode optical outputs for 3G/HD/SD-SDI over fiber.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC OPTICAL OUT",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

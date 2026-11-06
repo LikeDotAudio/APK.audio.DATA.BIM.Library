@@ -8,12 +8,19 @@
  "description": "Single Sliding Door Kit - Left Opening 38\" W x 89\" H, Self-Closing, Magnetic Hold Open, Black",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 965.2,
   "height_mm": 2260.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

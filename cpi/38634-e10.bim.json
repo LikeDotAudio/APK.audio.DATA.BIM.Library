@@ -8,7 +8,7 @@
  "description": "Cable Lashing Panel accessory for CPI ZetaFrame Cabinet; designed for 52U cabinets; 2.75\" (70 mm) width; includes six cable bundle swivels; Glacier White finish.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 70,
   "rack_units": 52,
@@ -16,6 +16,13 @@
   "height_mm": 2311.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

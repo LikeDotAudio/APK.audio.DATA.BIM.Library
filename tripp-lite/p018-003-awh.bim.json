@@ -8,7 +8,7 @@
  "description": "3 ft heavy-duty power extension cord, 15A, 14 AWG, IEC 60320 C14 plug to IEC 60320 C15 socket, white.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IEC 60320 C14 PLUG",
@@ -29,6 +29,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

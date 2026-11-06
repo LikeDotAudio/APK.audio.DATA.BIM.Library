@@ -8,7 +8,7 @@
  "description": "Extron NAV SD 501 1G scaling decoder with HDMI output, 1G Ethernet (PoE), and USB for KVM/peripherals within the Extron NAV Pro AV over IP ecosystem.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -65,6 +65,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

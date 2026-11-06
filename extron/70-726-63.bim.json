@@ -8,7 +8,7 @@
  "description": "Decorator-style HDMI and stereo audio pass-through wallplate (white). Provides female-to-female feed-through for HDMI video and 3.5 mm stereo audio; no active electronics, no power.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "DM Lite 4K60 4:4:4 HDMI transmitter for signal extension over CATx cable; pairs with HD‑RX‑4KZ‑101 to extend HDMI over a single RJ45 link.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -44,6 +44,14 @@
   "product_page": "https://www.crestron.com/Products/Video/Signal-Extension/DM-Lite/HD-TX-4KZ-101"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

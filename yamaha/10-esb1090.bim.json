@@ -8,7 +8,7 @@
  "description": "Yamaha enterprise soundbar with integrated amplifier and DSP for conferencing and presentation spaces; supports digital optical and analog 3.5 mm audio inputs.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OPTICAL",
@@ -44,6 +44,14 @@
   "product_page": "https://uc.yamaha.com/products/speakers/esb-1090"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

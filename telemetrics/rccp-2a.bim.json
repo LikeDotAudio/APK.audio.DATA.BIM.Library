@@ -8,7 +8,7 @@
  "description": "Robotic Camera Control Panel with integrated touchscreen and joystick for Telemetrics camera robotics systems.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -50,6 +50,14 @@
   "product_page": "https://www.telemetricsinc.com/product/rccp-2a-robotic-camera-control-panel/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

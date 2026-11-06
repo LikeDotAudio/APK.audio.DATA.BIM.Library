@@ -8,13 +8,20 @@
  "description": "Composite iCLASS Seos contactless smart card, 25-pack. ISO/IEC 7810 ID-1 credential format; no physical I/O connectors.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 85.6,
   "height_mm": 54,
   "depth_mm": 0.76
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

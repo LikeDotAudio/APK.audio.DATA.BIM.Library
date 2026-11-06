@@ -8,7 +8,7 @@
  "description": "VistaLINK Frame Controller module for Evertz 7700FR and 7800FR frames; provides Ethernet-based control/monitoring via VistaLINK PRO (VLPRO-C software included).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

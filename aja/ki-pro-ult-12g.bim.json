@@ -8,7 +8,7 @@
  "description": "4K/UltraHD/2K/HD Recorder/Player with 12G I/O and Multi-Channel encoding Support includes: AC Adapter (AC to 4-pin XLR), handle, feet (Storage not included)",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PHONES",
@@ -140,6 +140,14 @@
   "product_page": "https://www.aja.com/products/ki-pro-ultra-12g"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

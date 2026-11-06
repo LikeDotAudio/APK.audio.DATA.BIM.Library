@@ -8,7 +8,7 @@
  "description": "Extron SoundField 6.5\" two-way pendant loudspeaker, pair - white. Passive speaker for 70/100 V distributed audio or low-impedance operation (model-dependent).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

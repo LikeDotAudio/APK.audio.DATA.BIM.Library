@@ -8,7 +8,7 @@
  "description": "Shure Microflex Wireless handheld transmitter with SM58 dynamic cardioid microphone capsule. Z10 variant for Microflex Wireless systems.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CHARGE CONTACTS",
@@ -32,6 +32,14 @@
   "product_page": "https://www.shure.com/en-US/products/wireless-systems/microflex-wireless/mxw2"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

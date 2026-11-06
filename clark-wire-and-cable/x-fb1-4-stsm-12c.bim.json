@@ -8,7 +8,7 @@
  "description": "19-inch rack fiber breakout panel with 12 ST singlemode channels; includes splice holder, splice protectors, ST pigtails, bunny clips, Romex connector, cable glands, and hole plugs.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ST SM",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

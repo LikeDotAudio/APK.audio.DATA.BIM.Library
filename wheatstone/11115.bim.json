@@ -8,7 +8,7 @@
  "description": "BLADE-4 4-channel microphone processing Blade with 4 microphone inputs, analog and AES3 digital outputs, WheatNet-IP network connectivity, and four USB audio input ports. Optional licensable codecs and clip players.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "WheatNet-IP",
@@ -101,6 +101,14 @@
   "product_page": "https://wheatstone.com/products/wheatnet-ip-blades/m4ip-4usb"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Barco remote power supply unit for TruePix TP1.2 LED tile; TAA-compliant accessory that provides remote AC-to-DC power to the LED tile.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -22,6 +22,14 @@
   "product_page": "https://www.barco.com/en/products/truepix-led-video-wall"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

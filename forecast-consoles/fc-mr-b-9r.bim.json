@@ -8,13 +8,20 @@
  "description": "MR series base cabinet providing 9 rack units of mounting capacity, with front and rear doors.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 9,
   "mount": "rack",
   "height_mm": 400.05
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

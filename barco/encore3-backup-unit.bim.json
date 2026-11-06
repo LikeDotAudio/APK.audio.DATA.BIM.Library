@@ -8,7 +8,7 @@
  "description": "Backup unit for Barco Encore3 system. Specific I/O and panel details not verified from a manual or datasheet.",
  "category": "Video",
  "class": "Video (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

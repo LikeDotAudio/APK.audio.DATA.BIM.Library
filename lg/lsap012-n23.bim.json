@@ -8,13 +8,20 @@
  "description": "TAA MAGNIT LSAP VI F.L.A.T. Series DVLED cabinet with 1.25 mm pixel pitch, 480×270 resolution per cabinet, high-performance 7,680 Hz refresh rate, signal redundancy, 1000 nit brightness, and cabinet size 600 × 337.5 × 44.9 mm. Orientation: Main Bottom.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 600,
   "height_mm": 337.5,
   "depth_mm": 44.9
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

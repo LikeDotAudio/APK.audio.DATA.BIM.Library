@@ -8,7 +8,7 @@
  "description": "Apple Mac Studio desktop computer configured with 64GB unified memory and 2TB storage.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -103,6 +103,14 @@
   "product_page": "https://www.apple.com/mac-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

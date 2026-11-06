@@ -8,7 +8,7 @@
  "description": "Extron HDMI Pro/25, 4K Premium High Speed HDMI Pro Cable, 25 ft (7.6 m). Passive copper HDMI cable certified for 18 Gbps (4K/60).",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

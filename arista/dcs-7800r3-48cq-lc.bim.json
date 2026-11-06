@@ -8,7 +8,7 @@
  "description": "7800R3 Series 48-port 100GbE QSFP wirespeed line card for Arista 7800R3 modular systems. Provides forty-eight QSFP100 cages supporting 100G/40G operation and breakout via appropriate transceivers/cables. Ships installed in compatible 7800R3 chassis.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP100",
@@ -70,6 +70,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

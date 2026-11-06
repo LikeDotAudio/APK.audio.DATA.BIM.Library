@@ -8,13 +8,20 @@
  "description": "Forward Universal Mounting Vertical lacing accessory for cable management; fits 24U–27U racks; 1 piece.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 24,
   "mount": "rack",
   "height_mm": 1066.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

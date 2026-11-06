@@ -8,7 +8,7 @@
  "description": "PRO-D1(XLR4F) -- Medium-weight headset; rotatable boom for left or right side use; comfortable; high-quality single-earpiece headset; dynamic microphone (hyper-cardioid); 4-pin XLR-female connector",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR-4F",
@@ -21,6 +21,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

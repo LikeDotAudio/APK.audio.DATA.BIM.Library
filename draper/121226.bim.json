@@ -8,7 +8,7 @@
  "description": "Wireless Radio Frequency handheld transmitter (UP/STOP/DOWN) for Draper projection screens and shades; used with Draper RF receivers (e.g., WRR).",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BUTTONS",
@@ -32,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

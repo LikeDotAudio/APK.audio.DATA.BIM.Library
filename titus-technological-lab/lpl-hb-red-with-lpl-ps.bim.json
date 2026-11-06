@@ -8,7 +8,7 @@
  "description": "Low Profile Light, 8\" x 4\", Black Trim - Horizontal, \"ON AIR\", Red LEDs with included LPL-PS power supply.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 203.2,
   "height_mm": 101.6
@@ -23,6 +23,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

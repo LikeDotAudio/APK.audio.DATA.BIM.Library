@@ -8,7 +8,7 @@
  "description": "SMPTE ST 2110-30/AES67 to Dante audio bridge. Provides translation and routing between ST 2110 IP audio streams and Dante domains.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ST 2110 NETWORK",
@@ -47,6 +47,14 @@
   "product_page": "https://studio-tech.com/products/model-5682-dante-to-st-2110-bridge/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

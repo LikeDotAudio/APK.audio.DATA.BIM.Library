@@ -8,7 +8,7 @@
  "description": "Dell Wired USB Keyboard (KB216), Black, US layout.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -30,6 +30,14 @@
   "product_page": "https://www.dell.com/en-us/shop/dell-wired-keyboard-kb216/apd/580-admt/computer-accessories"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "HDMI 1.3 to SDI converter with 2x1 auto-detect selection between HDMI and RJ45 HDMI-over-CATx inputs. Provides an active HDMI loop output and two identical SDI outputs. Supports up to 8 channels of embedded audio with minimal processing latency.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -48,6 +48,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

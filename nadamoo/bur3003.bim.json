@@ -8,7 +8,7 @@
  "description": "Wireless handheld barcode scanner supporting Bluetooth, 2.4GHz USB dongle, and USB wired operation; scans 1D and 2D codes including QR, Data Matrix, and PDF417.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 5
  },
@@ -38,6 +38,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

@@ -8,7 +8,7 @@
  "description": "Dynamic kick drum microphone from sE Electronics V series featuring a compact form factor and standard 3-pin XLR connection.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR",
@@ -29,6 +29,14 @@
   "product_page": "https://seelectronics.com/v-kick/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

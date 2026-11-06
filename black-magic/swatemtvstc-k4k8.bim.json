@@ -8,7 +8,7 @@
  "description": "8-input 12G‑SDI live production switcher with integrated control panel, multiview, streaming, USB‑C disk recording, Fairlight audio mixer, analog XLR audio I/O, and MADI I/O.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C DISK 1",
@@ -206,6 +206,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/atemtelevisionstudio4k8"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

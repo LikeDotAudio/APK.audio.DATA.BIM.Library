@@ -8,7 +8,7 @@
  "description": "IP Link Pro expansion interface providing five bidirectional serial control ports to extend Extron Pro Series control systems. Network-connected expansion, typically PoE-powered.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -44,6 +44,14 @@
   "product_page": "https://www.extron.com/product/iplexps5"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

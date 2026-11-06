@@ -8,7 +8,7 @@
  "description": "Ross Video Voyager 4RU hardware-only chassis for Unreal Engine-based AR/VS graphics rendering. I/O depends on installed options; no fixed rear-panel connectors are specified for the chassis-only configuration.",
  "category": "Infrastructure",
  "class": "Frame / Chassis",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC MAINS",
@@ -22,6 +22,14 @@
   "product_page": "https://www.rossvideo.com/products-services/graphics-production/virtual-production/voyager/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

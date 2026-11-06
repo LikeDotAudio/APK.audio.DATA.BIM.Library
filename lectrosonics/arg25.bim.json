@@ -8,7 +8,7 @@
  "description": "Coaxial RF cable assembly, BNC male to BNC male, 25 ft (7.62 m), 50 Ω; intended for wireless RF antenna and receiver/IFB connections.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BNC PLUG A",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

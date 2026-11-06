@@ -8,7 +8,7 @@
  "description": "FHD High Density 1U rack-mount blank fiber enclosure with detachable cable management lacer panel and bar; holds up to 4 x FHD cassettes or adapter panels; capacity up to 144 fibers (LC) when populated.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.fs.com/products/72910.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

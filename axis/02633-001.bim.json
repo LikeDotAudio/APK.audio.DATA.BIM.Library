@@ -8,7 +8,7 @@
  "description": "Axis P37 Series 4x 2MP AI-powered multidirectional panoramic IP camera with integrated IR and 3.2–8.1 mm varifocal lenses.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK (PoE)",
@@ -33,6 +33,14 @@
   "product_page": "https://www.axis.com/products/axis-p3735-ple"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Universal dvLED Trim Kit, 10' Vented x 5' Solid. Finish trim surrounds dvLED video walls with vented horizontal sections to promote airflow and solid vertical sections for clean edges; designed to pair with Peerless-AV Universal dvLED mounting solutions.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 3048,
   "height_mm": 1524
@@ -23,6 +23,14 @@
   "product_page": "https://www.peerless-av.com/en-us/professional/ds-ledtk"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

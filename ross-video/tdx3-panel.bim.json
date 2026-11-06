@@ -8,7 +8,7 @@
  "description": "Ross Video TouchDrive X-Series control surface with 3 M/Es and 35 crosspoint buttons, designed for production switchers.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -46,6 +46,14 @@
   "product_page": "https://www.rossvideo.com/products-services/production-switchers/touchdrive/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

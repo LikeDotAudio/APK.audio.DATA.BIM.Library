@@ -8,7 +8,7 @@
  "description": "4K/60 (4:4:4) DTP3 Transmitter for HDMI – Decorator-Style Wallplate, White (PN 60-1902-53). Extends HDMI over Extron DTP3 twisted pair to a compatible DTP3 receiver.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI INPUT",
@@ -41,6 +41,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

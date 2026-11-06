@@ -8,7 +8,7 @@
  "description": "ConferX USB-C & HDMI Single Gang, Decora Style Wall Plate HDBaseT Transmitter ONLY (100M HD, 70M 4K). Transmits video from USB-C or HDMI over HDBaseT to a compatible receiver.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

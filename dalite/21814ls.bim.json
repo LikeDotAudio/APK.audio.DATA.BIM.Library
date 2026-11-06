@@ -8,7 +8,7 @@
  "description": "Ceiling-recessed, tensioned electric projection screen (Advantage Tensioned) with HD Progressive 1.1 viewing surface; Da-Lite part number 21814LS.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC INPUT",
@@ -28,6 +28,14 @@
   "product_page": "https://www.legrandav.com/products/da-lite/projection_screens/tensioned_advantage_electrol"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Automatic changeover reference output module providing black burst, HD tri-level sync, AES/DARS, and word clock outputs.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BLACK BURST",
@@ -64,6 +64,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

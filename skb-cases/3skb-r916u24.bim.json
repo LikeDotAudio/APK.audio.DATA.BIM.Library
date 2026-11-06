@@ -8,13 +8,20 @@
  "description": "24-inch deep x 16RU roto-molded shock rack case with shock-mounted inner 19-inch rack rails for equipment protection.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 16,
   "mount": "rack",
   "height_mm": 711.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

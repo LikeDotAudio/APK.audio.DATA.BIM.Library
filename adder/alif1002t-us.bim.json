@@ -8,7 +8,7 @@
  "description": "ADDERLink INFINITY Single Transmitter for IP KVM with DVI-D video, USB 2.0 (host), analog audio, RS-232 serial, and Gigabit Ethernet via RJ45 or SFP.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RS232",
@@ -88,6 +88,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/947501-REG/Adder_ALIF1002T_ADDERLink_Infinity_Transmitter_ALIF1002T.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

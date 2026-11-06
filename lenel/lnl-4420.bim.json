@@ -8,7 +8,7 @@
  "description": "Intelligent Dual Reader Controller for electronic access control. Operates on 12 or 24 VDC at 500 mA (without reader power).",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 152,
   "height_mm": 25,
@@ -33,6 +33,15 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports",
+   "power"
+  ]
+ }
 }

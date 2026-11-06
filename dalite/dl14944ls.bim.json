@@ -8,13 +8,20 @@
  "description": "Tensioned Advantage Sightline 92D, Screen Size (L x H x W): 104X13X10, High Definition TV 16:9, Screen Dim (H x W): 45 X 80, Surface: HD Progressive 1.0",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 2641.6,
   "height_mm": 330.2,
   "depth_mm": 254.0
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

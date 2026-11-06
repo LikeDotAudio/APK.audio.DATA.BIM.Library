@@ -8,7 +8,7 @@
  "description": "SilverBullet 2 – 12G-SDI video fiber optic transmitter, 1310 nm, regular power (wide band), ST connector.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G-SDI IN",
@@ -31,6 +31,14 @@
   "product_page": "https://www.multidyne.com/product/silverbullet-2"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

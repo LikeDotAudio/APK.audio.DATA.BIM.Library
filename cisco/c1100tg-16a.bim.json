@@ -8,7 +8,7 @@
  "description": "16-port asynchronous serial module for the Cisco 1100 Terminal Gateway, providing 16 RS-232 async ports for terminal/modem connectivity.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ASYNC PORTS",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

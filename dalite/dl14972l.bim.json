@@ -8,12 +8,19 @@
  "description": "Ceiling-recessed, motorized tensioned projection screen with SightLine virtual floating header. HDTV 16:9 viewing area 65 x 116 inches, HD Progressive 1.0 surface.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 2946,
   "height_mm": 1651
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Three Serial Port IP Link Pro Control Processor (PN: 60-1413-01). Compact network-based control processor with three bidirectional serial ports for RS-232/422/485 device control, LAN/PoE networking, and a front-panel USB Config port.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -58,6 +58,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

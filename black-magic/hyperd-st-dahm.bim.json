@@ -8,7 +8,7 @@
  "description": "Compact broadcast recorder/player with dual SD card slots, 3G-SDI input/output, HDMI monitor output, reference and timecode I/O, RS-422 control, USB‑C external disk recording, and Gigabit Ethernet.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SD CARD",
@@ -121,6 +121,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1620987-REG/blackmagic_design_hyperdeck_studio_hd_mini.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

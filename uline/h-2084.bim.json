@@ -8,7 +8,7 @@
  "description": "Security Cart - 48 x 24 x 69 inches",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1219.2,
   "height_mm": 1752.6,
@@ -18,6 +18,14 @@
   "product_page": "https://www.uline.com/Product/Detail/H-2084/Wire-Shelving/Security-Cart-48-x-24-x-69"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

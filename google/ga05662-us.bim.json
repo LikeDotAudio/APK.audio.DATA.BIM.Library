@@ -8,7 +8,7 @@
  "description": "Chromecast with Google TV (4K) streaming media dongle featuring HDMI output and USB-C power; Wi‑Fi and Bluetooth are internal. Color: Porcelain.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -45,6 +45,14 @@
   "product_page": "https://store.google.com/us/product/chromecast_google_tv"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

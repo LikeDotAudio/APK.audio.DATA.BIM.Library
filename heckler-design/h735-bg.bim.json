@@ -8,13 +8,20 @@
  "description": "Wall-mounted AV credenza with 4U rack capacity in Black Grey finish. Designed to house and manage AV equipment; no signal I/O connectors present on the product.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 4,
   "mount": "rack",
   "height_mm": 177.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

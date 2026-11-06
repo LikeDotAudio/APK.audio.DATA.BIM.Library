@@ -8,7 +8,7 @@
  "description": "International 12V 10W power supply for Blackmagic Design Mini Converters.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -30,6 +30,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1278922-REG/blackmagic_design_psupply_int12v10w_power_supply_12v_10w.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

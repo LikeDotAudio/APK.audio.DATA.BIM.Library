@@ -8,7 +8,7 @@
  "description": "RL Series steel relay rack, 45-space (45RU) with 10-32 tapped rails, black finish. Open-frame 19-inch rack for mounting EIA equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 45,
   "mount": "rack",
@@ -32,6 +32,14 @@
   "product_page": "https://www.markertek.com/product/rl10-45/middle-atlantic-rl10-45-45-space-10-32-tapped-steel-relay-rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

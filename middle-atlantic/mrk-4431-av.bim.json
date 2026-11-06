@@ -8,13 +8,20 @@
  "description": "MRK Series 44RU AV rack, 31-inch depth, 23-inch width, black finish. Floor-standing enclosure for mounting 19-inch AV equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 44,
   "mount": "rack",
   "height_mm": 1955.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

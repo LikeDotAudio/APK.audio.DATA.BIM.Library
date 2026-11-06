@@ -8,7 +8,7 @@
  "description": "12x8 ProDSP digital matrix audio processor with AEC and Dante network audio. Part number 60-1512-10.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -91,6 +91,14 @@
   "product_page": "https://www.extron.com/product/dmp128pluscat"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

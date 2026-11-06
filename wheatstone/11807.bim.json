@@ -8,7 +8,7 @@
  "description": "8-button programmable OLED Smart Switch module for the Wheatstone LXE broadcast audio console surface.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OLED SMART BUTTONS",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

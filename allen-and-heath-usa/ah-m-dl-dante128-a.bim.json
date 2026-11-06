@@ -8,7 +8,7 @@
  "description": "Dante 128x128 networking card for Allen & Heath dLive I/O Port; AES67 compatible; Dante Domain Manager (DDM) ready; supports 96kHz/48kHz operation.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PRIMARY",
@@ -37,6 +37,14 @@
   "product_page": "https://www.allen-heath.com/dlive/io/m-dl-dante-128/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

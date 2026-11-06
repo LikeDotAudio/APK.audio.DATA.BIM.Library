@@ -8,7 +8,7 @@
  "description": "IP-based KVM receiver endpoint (single-head) for AdderLink Infinity systems, providing single DVI video output, USB 2.0 HID/peripheral connectivity, analog audio, RS-232 serial, and Gigabit network over copper or optional fiber (SFP) for matrix or point-to-point operation.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -81,6 +81,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

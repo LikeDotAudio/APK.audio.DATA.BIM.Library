@@ -8,7 +8,7 @@
  "description": "Blackmagic Design 4 M/E live production switcher with UHD 4K support, 12G‑SDI I/O, integrated multiview, reference input, and Ethernet control.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Ethernet",
@@ -116,6 +116,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

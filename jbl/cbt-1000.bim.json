@@ -8,7 +8,7 @@
  "description": "High-output 2-way line array column loudspeaker with adjustable vertical coverage and tapered horizontal waveguide; contains six 165 mm (6.5 in) high-excursion LF drivers and twenty-four 25 mm (1 in) extra-high-power soft-dome HF drivers.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

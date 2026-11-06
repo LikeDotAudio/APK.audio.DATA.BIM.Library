@@ -8,13 +8,20 @@
  "description": "19 RU, 27\" rolling presentation rack with black top from the Middle Atlantic BGR Series.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 19,
   "mount": "rack",
   "height_mm": 844.55
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

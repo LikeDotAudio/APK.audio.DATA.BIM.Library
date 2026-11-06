@@ -8,7 +8,7 @@
  "description": "CC 2RU Remote Control Panel for Cobalt openGear color correction and module control. Hardware control surface integrating with DashBoard over Ethernet for tactile adjustment of color corrector and related processing functions.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

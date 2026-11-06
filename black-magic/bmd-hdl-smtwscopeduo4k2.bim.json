@@ -8,7 +8,7 @@
  "description": "Dual 8-inch rackmount waveform and video monitor with 6G-SDI and HDMI inputs per screen, SDI loop-through outputs, Ethernet control, and USB configuration.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -81,6 +81,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/smartview"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

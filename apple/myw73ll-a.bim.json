@@ -8,7 +8,7 @@
  "description": "Apple iPhone 16 Pro Max, 512GB, Black Titanium (US retail SKU MYW73LL/A). Features a USB‑C connector for charging and data. US models use eSIM only (no SIM tray).",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB‑C",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

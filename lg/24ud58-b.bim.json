@@ -8,7 +8,7 @@
  "description": "LG 24UD58-B 24-inch 4K UHD IPS monitor with AMD FreeSync. Inputs: 2x HDMI, 1x DisplayPort. Audio: 3.5 mm headphone out. External DC power input.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -61,6 +61,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1267731-REG/lg_24ud58_b_24_4k_uhd_ips.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

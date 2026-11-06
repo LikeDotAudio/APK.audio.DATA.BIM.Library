@@ -8,7 +8,7 @@
  "description": "2-channel binaural (stereo) programmable partyline beltpack with call light, individual talk/listen and volume controls, 3-pin XLR male/female loop-through intercom line connectors, and headset input compatible with dynamic or carbon microphone capsules.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADSET",
@@ -40,6 +40,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/424779-REG/RTS_BP325_BP_325_Binaural_Belt_Pack.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

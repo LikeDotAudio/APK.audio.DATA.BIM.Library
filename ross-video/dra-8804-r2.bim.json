@@ -8,7 +8,7 @@
  "description": "Dual-channel 3G/HD/SD-SDI reclocking distribution amplifier openGear card with R2 rear module. Provides two SDI inputs with four reclocked outputs per input (total eight outputs) via 75Ω BNC connectors.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN A",
@@ -56,6 +56,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

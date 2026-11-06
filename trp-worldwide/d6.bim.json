@@ -8,12 +8,19 @@
  "description": "6 ft x 6 ft 'Magic Cloth' diffusion textile for film and video lighting; mounts to 6x6 frame; no electrical or signal interfaces.",
  "category": "Video",
  "class": "Lighting",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1829,
   "height_mm": 1829
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

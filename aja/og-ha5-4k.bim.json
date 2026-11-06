@@ -8,7 +8,7 @@
  "description": "openGear 4K HDMI to 4x 3G-SDI converter card. Converts HDMI up to UHD/4K to Quad 3G-SDI, supports HD HDMI to HD-SDI, embedded audio, and DashBoard control via openGear frames.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -51,6 +51,14 @@
   "product_page": "https://www.aja.com/products/og-ha5-4k"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

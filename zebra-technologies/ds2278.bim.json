@@ -8,7 +8,7 @@
  "description": "DS2200 Series 1D/2D cordless handheld barcode scanner with Bluetooth connectivity. Direct micro USB charging on the scanner, optional charging/communication cradle. Supports common retail and general-purpose symbologies.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MICRO USB",
@@ -38,6 +38,14 @@
   "product_page": "https://www.zebra.com/us/en/products/spec-sheets/scanners/general-purpose-scanners/ds2200-series.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

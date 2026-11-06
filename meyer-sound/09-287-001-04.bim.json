@@ -8,7 +8,7 @@
  "description": "Self-powered point-source loudspeaker variant UL-rated with universal 100–240VAC powerCON 20, US cord, 3-pin XLR analog input with loop output, M8 rigging points, optional RMS monitoring.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -51,6 +51,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

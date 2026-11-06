@@ -8,7 +8,7 @@
  "description": "7500R3 Series wirespeed line card with 48x 25GbE SFP28 and 4x 400GbE QSFP-DD ports. Large Routes variant; ships installed in 7500R3 chassis.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP28 25G PORTS 1–48",
@@ -84,6 +84,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "16×8 portable AudioRack stagebox for Allen & Heath Qu and GLD mixers. Provides 16 mic/line XLR inputs and 8 XLR line outputs over dSNAKE at 48 kHz.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "dSNAKE",
@@ -89,6 +89,14 @@
   "product_page": "https://www.allen-heath.com/ahproducts/ab168/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

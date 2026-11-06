@@ -8,7 +8,7 @@
  "description": "4RU flanged blank aluminum rack panel, black brushed finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 177.8,
@@ -29,6 +29,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/blank-panels/bl.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

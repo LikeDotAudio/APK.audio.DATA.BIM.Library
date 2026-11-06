@@ -8,7 +8,7 @@
  "description": "TLP Pro 300M, 3.5” Portrait Wall Mount Touchlink Pro Touchpanel – White",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -41,6 +41,14 @@
   "product_page": "https://www.extron.com/product/tlppro300m"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

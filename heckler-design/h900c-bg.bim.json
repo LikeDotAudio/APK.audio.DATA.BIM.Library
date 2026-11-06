@@ -8,13 +8,20 @@
  "description": "AV lectern providing 6 rack units (6U) of standard 19-inch rack space, color Black Grey. Furniture/mount accessory; contains no electronic I/O.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 6,
   "mount": "rack",
   "height_mm": 266.7
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

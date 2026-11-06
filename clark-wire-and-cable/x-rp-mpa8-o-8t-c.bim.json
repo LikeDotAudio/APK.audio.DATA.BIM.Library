@@ -8,7 +8,7 @@
  "description": "RP-MPA8D-O modular 19-inch rack panel loaded with 8 triax inserts, engraved. Passive breakout panel for camera triax connections.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TRIAX",
@@ -31,6 +31,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

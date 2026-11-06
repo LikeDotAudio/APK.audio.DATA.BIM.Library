@@ -8,7 +8,7 @@
  "description": "3x1 4K60 USB-C/HDMI Switcher Extender",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -49,6 +49,14 @@
   "product_page": "https://www.kramerav.com/product/SWT3-31-HU-TR"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

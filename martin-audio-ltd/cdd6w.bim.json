@@ -8,7 +8,7 @@
  "description": "Martin Audio CDD6 Speaker, WHITE; 6.5-inch coaxial differential dispersion passive two-way installation loudspeaker.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -37,6 +37,14 @@
   "product_page": "https://martin-audio.com/products/loudspeakers/cdd6"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

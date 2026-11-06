@@ -8,7 +8,7 @@
  "description": "Single channel SMPTE ST 2110 video and audio IP decoder to HDMI 1.4b (UltraHD/HD) with hitless switching.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10GbE SFP+",
@@ -56,6 +56,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

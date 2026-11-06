@@ -8,7 +8,7 @@
  "description": "Four input USB 2.0 switcher with peripheral emulation. Allows four host devices to share up to four USB peripherals with keyboard/mouse emulation for seamless switching.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS",
@@ -67,6 +67,14 @@
   "product_page": "https://www.extron.com/product/sw4usbplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "AJA KONA 5 PCIe video/audio I/O card with 12G-SDI I/O, 10-bit support, and HDMI 2.0 output with high frame rate support. Powered via PCIe bus.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI",
@@ -69,6 +69,14 @@
   "product_page": "https://www.aja.com/products/kona-5"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

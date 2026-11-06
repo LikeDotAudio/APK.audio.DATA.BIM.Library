@@ -8,7 +8,7 @@
  "description": "GPI and Tally Interface providing 8 tally relay outputs and GPI inputs for integration with ATEM and third-party control systems.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -71,6 +71,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/gpiandtallyinterface"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

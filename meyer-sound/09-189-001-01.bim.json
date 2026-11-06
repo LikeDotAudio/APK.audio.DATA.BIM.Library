@@ -8,7 +8,7 @@
  "description": "Self-powered cinema screen channel loudspeaker (UL variant) with auto-ranging 95–125/208–235 VAC mains, NEMA L6-20 US cord, 3-pin audio input and loop output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -53,6 +53,14 @@
   "product_page": "https://meyersound.com/product/acheron-100/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

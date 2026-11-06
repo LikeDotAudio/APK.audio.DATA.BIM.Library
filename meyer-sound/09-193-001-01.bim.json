@@ -8,7 +8,7 @@
  "description": "Meyer Sound Acheron LF self-powered low-frequency loudspeaker, UL variant with 95–125/208–235 VAC auto-ranging power, NEMA L6-20 US cord, 3-pin audio input with loop output, RMS remote monitoring.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RMS IN",
@@ -52,6 +52,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

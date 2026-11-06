@@ -8,7 +8,7 @@
  "description": "AC+USB 244 US power module with cord (US): (2) AC outlets and (2) USB-A charging ports accessible, integrated power supply with 12 A circuit breaker, plus (2) under-table AC convenience outlets.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC OUTLETS",
@@ -59,6 +59,13 @@
  ],
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

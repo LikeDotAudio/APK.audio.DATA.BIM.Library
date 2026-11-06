@@ -8,7 +8,7 @@
  "description": "Commercial Series TriTech motion detector with anti-mask, 50 ft x 50 ft coverage; PIR + microwave detection; supervised anti-mask and tamper outputs; low-voltage DC powered.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ALARM",
@@ -61,6 +61,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

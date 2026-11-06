@@ -8,13 +8,20 @@
  "description": "Single gang two-piece snap together outlet box with adhesive backing. 5.00in L x  3.26in W x 1.62in H (127.1mm x 82.7mm x 41.1mm). White.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 82.7,
   "height_mm": 41.1,
   "depth_mm": 127.1
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

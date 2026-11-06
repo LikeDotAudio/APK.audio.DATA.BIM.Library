@@ -8,7 +8,7 @@
  "description": "Extron AAP single-space module with two RJ-45 female jacks on the front and 110-style punchdown terminations for Cat 6 on the rear (AMP/Tyco style), black finish.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

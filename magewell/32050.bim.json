@@ -8,7 +8,7 @@
  "description": "Single-channel USB 3.0 HDMI capture device (up to 2K) for streaming/recording; UVC/UAC class-compliant for driverless operation on Windows, macOS, and Linux.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0",
@@ -46,6 +46,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1337563-REG/magewell_32050_usb_capture_hdmi_gen_2.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

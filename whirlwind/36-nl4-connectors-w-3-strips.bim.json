@@ -8,7 +8,7 @@
  "description": "Passive I/O panel featuring thirty-six NL4 (4-pole Speakon) connectors and three designation strips for labeling.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NL4",
@@ -59,6 +59,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

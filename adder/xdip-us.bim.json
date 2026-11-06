@@ -8,7 +8,7 @@
  "description": "Single-link HDMI and USB KVM extender over IP. US kit includes PSU and US power lead. Endpoint can be deployed to extend HDMI video, USB HID/USB 2.0, and analog audio over a standard 1 GbE network.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -94,6 +94,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Embeds analog or AES/EBU audio into SD/HD/3G-SDI video. Includes 1x SDI input, 2x SDI outputs, 4x 1/4\" balanced analog audio inputs, USB for setup, and 12V DC power.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -91,6 +91,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1108599-REG/blackmagic_design_convmcauds2_mini_converter_audio_to.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

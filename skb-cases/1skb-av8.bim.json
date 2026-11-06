@@ -8,7 +8,7 @@
  "description": "19\" 8 Space audio/video shelf accessory for SKB rack cases; flip-up laptop/projector platform for 8RU racks.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "rack_units": 8,
@@ -19,6 +19,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/541480-REG/SKB_1SKB_AV8_8U_A_V_Shelf.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

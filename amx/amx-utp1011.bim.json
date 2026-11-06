@@ -8,7 +8,7 @@
  "description": "VARIA-100 -- AMX Varia, 10.1\" Professional-Grade Persona-Defined Touch Panel",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -31,6 +31,14 @@
   "product_page": "https://www.amx.com/products/varia-100"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

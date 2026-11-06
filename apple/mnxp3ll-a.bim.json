@@ -8,7 +8,7 @@
  "description": "12.9-inch iPad Pro (6th gen, 2022) Wi‑Fi only, 128GB, Space Gray, Thunderbolt/USB 4 (USB‑C) port, Liquid Retina XDR display, Face ID.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

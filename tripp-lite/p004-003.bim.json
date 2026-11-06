@@ -8,7 +8,7 @@
  "description": "3' Tripplite Premium UL listed IEC 60320 C13 to IEC 60320 C14 18 AWG 10 Amp Power Cords",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IEC 60320 C14",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

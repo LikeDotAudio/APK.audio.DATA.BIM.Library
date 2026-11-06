@@ -8,7 +8,7 @@
  "description": "Component/VGA video and analog audio to HDMI converter with scaler up to 1920x1200/1080p. Embeds 2-channel analog audio into HDMI.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI OUT",
@@ -57,6 +57,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

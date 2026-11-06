@@ -8,7 +8,7 @@
  "description": "Tally/UMD controller package comprising the TSI-4000 Tally System Interface and Tally System Console 3. Provides network-based tally integration with dual NICs and redundant universal AC power supplies.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NIC",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

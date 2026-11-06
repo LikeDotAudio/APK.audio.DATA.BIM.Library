@@ -8,7 +8,7 @@
  "description": "Planar TVF Series 1.5mm fine-pitch indoor LED video wall cabinet/module; front-service design with cabinet-to-cabinet interconnects for data and power.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DATA IN",
@@ -42,6 +42,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

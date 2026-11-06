@@ -8,7 +8,7 @@
  "description": "Active two-way nearfield studio monitor loudspeaker with balanced analog XLR input and IEC mains. Features rear DIP EQ (Bass Tilt, Desktop, Treble Tilt) and Intelligent Signal Sensing (ISS) auto-standby.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -31,6 +31,14 @@
   "product_page": "https://www.genelec.com/8020d"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "PDT Series vertical rack power distribution strip with 20 NEMA 5-15R outlets, 15A rating, corded; NS indicates no switch.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -59,6 +59,14 @@
   "product_page": "https://www.legrandav.com/products/middle_atlantic_products/pdt-2015c-ns"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

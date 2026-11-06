@@ -8,7 +8,7 @@
  "description": "Digital Energy 8 Outlet Surge Protector Power Strip - 15 AMP, 1875 W, 125 V, 350 J Surge Protection, ETL Listed - Flat Plug, Black, 3 FT",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 125,
   "current_a": 15,
@@ -47,6 +47,15 @@
   "product_page": "https://www.amazon.com/dp/B098612GJF"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports",
+   "power"
+  ]
+ }
 }

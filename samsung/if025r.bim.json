@@ -8,7 +8,7 @@
  "description": "Indoor P2.5 direct-view LED signage cabinet (IF Series). Designed for modular installation and cabinet-to-cabinet daisy-chained power and signal.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SIGNAL IN",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

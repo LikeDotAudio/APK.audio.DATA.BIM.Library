@@ -8,7 +8,7 @@
  "description": "Retractor XL USB-C Pro 8K, Extended Length 8K Cable Retraction System for AVEdge, Cable Cubby, select TouchLink Enclosures, and TMK 120 R Kit - USB-C Male to Male",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

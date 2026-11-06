@@ -8,12 +8,19 @@
  "description": "1-1/2\" x 3\" extruded aluminum track sold per foot for console/TechWall applications.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 76.2,
   "height_mm": 38.1
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

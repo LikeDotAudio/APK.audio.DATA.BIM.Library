@@ -8,7 +8,7 @@
  "description": "Handheld remote for Apple TV 4K featuring aluminum body, clickpad with touch surface, Bluetooth 5.0, IR transmitter, built-in microphone for Siri, and USB-C charging.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

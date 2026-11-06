@@ -8,7 +8,7 @@
  "description": "4-Channel 12G-SDI balanced analog audio Embedder/Disembedder with optional fiber I/O, 8 XLR connectors via breakout (4 in, 4 out), and USB Mini-Config support.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB Mini-Config",
@@ -89,6 +89,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "19\" 1HE DeviceCarrier VXS-DT 2x desktop devices 170mm, Device Carrier for rackmounting up to 2 desktop devices of the VisionXS-IP series on 1U/19\"",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

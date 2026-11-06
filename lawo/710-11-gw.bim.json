@@ -8,7 +8,7 @@
  "description": "Lawo Power Core IP audio engine configured with the Gateway software package, enabling multi-MADI to RAVENNA/AES67 audio bridging and routing for broadcast applications.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RAVENNA/AES67",
@@ -54,6 +54,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

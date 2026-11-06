@@ -8,7 +8,7 @@
  "description": "Frameless white frosted tempered glass dry erase board with silver grommets; 96\" x 47\" writing surface; wall-mount accessory; includes dry erase marker; no electronic functionality.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 2438.4,
   "height_mm": 1193.8
@@ -17,6 +17,14 @@
   "product_page": "https://www.amazon.com/dp/B07JB7MLFN"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Cardioid 18-inch desktop gooseneck condenser microphone with attached desktop base, programmable mute switch, LED indicator, and logic functions. Attached 10 ft cable terminated with 5-pin XLR male carrying balanced audio and logic.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AUDIO/LOGIC (ATTACHED CABLE)",
@@ -30,6 +30,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

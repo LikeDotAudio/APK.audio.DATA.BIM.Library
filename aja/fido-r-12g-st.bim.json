@@ -8,7 +8,7 @@
  "description": "1-Channel Single Mode ST Fiber to 12G-SDI Receiver. Converts single-mode ST optical video to dual 12G-SDI outputs, supporting up to 4K/UltraHD 60p over 12G-SDI.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OPTICAL IN",
@@ -48,6 +48,14 @@
   "product_page": "https://www.aja.com/products/fido"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

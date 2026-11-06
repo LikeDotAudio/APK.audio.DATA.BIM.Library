@@ -8,7 +8,7 @@
  "description": "70.7 volt audio line transformer with taps at 15 W, 30 W, and 60 W; frequency response 50–15000 Hz ±3 dB.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "70.7V LINE TAPS",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Two-channel bridgeable power amplifier, 200 W x 2 into 8/4 Ω or 400 W bridged mono (SB). Energy-efficient, convection-cooled half-rack design.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT 1",
@@ -48,6 +48,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

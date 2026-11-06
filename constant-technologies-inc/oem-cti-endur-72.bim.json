@@ -8,7 +8,7 @@
  "description": "Command center console furniture with Beam frame and LIFT sit-stand mechanism. Single-position configuration, 72 inches wide by 34 inches deep.",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1828.8,
   "depth_mm": 863.6
@@ -17,6 +17,14 @@
   "product_page": "https://www.constanttech.com/control-room-consoles/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

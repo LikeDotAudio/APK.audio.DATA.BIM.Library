@@ -8,7 +8,7 @@
  "description": "Extended-bass full-range pendant loudspeaker for open-ceiling installations with integrated 70V/100V transformer and 8-ohm bypass.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -39,6 +39,14 @@
   "product_page": "https://jblpro.com/en/products/control-67p-t"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

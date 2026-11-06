@@ -8,7 +8,7 @@
  "description": "Videohub 80x80 12G zero‑latency SDI video router with 80 12G‑SDI inputs and 80 12G‑SDI outputs.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -193,6 +193,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/blackmagicvideohub"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

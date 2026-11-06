@@ -8,7 +8,7 @@
  "description": "8\" coaxial ceiling loudspeaker with horn-loaded titanium-coated tweeter, complete with back can enclosure, tile rails, and mounting ring; selectable 70V/100V transformer or 8-ohm operation.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT/THRU",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

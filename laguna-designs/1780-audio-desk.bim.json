@@ -8,12 +8,19 @@
  "description": "Zephyr series studio/broadcast furniture desk, 72 x 48 inches work surface. No integrated electronics or I/O.",
  "category": "Infrastructure",
  "class": "Furniture",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1828.8,
   "depth_mm": 1219.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

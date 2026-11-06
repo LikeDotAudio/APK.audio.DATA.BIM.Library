@@ -8,7 +8,7 @@
  "description": "Mini DisplayPort to HDMI Video Adapter Converter (Mini DP male to HDMI female). Passive DP++ adapter that converts Mini DisplayPort source output to HDMI display input; supports up to 1080p/1920×1200 with audio pass‑through when supported by the source.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Mini DisplayPort",
@@ -37,6 +37,14 @@
   "product_page": "https://www.startech.com/en-us/cables/mdp2hdmi"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

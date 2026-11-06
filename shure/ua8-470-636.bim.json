@@ -8,7 +8,7 @@
  "description": "Wideband 1/2-wave omnidirectional passive receiving antenna for UHF wireless systems covering 470–636 MHz. BNC 50Ω plug for direct connection to Shure receivers and antenna distribution systems.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "UA8-470-636",
@@ -29,6 +29,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/ua8"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

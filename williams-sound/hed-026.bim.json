@@ -8,7 +8,7 @@
  "description": "Rear-wear headphones for assistive listening applications. Lightweight, behind-the-head design with 3.5 mm mini TRS plug compatible with Williams Sound/Williams AV receivers and other devices with headphone outputs.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "3.5MM TRS PLUG",
@@ -23,6 +23,14 @@
   "product_page": "https://williamsav.com/product/hed-026/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

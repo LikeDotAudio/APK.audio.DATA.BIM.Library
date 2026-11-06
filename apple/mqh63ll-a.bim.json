@@ -8,7 +8,7 @@
  "description": "Mac Studio with Apple M2 Ultra (24‑core CPU, 60‑core GPU), 64GB unified memory, 1TB SSD. Ports: Front two Thunderbolt 4 (USB‑C) and SDXC; Rear four Thunderbolt 4 (USB‑C), two USB‑A, HDMI, 10Gb Ethernet (RJ45), 3.5mm headphone.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 95,
@@ -114,6 +114,15 @@
   "product_page": "https://www.apple.com/mac-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Extron discount package that includes the SF 10C SUB SoundField in‑ceiling subwoofer and the XPA U 2002 SB subwoofer amplifier.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS",
@@ -61,6 +61,14 @@
   "product_page": "https://www.extron.com/product/xpau2002sb"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

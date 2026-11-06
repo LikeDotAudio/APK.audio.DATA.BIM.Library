@@ -8,7 +8,7 @@
  "description": "NETGEAR AV Line managed switch with 8x 1G PoE+ (802.3af/at, 220W budget) and 2x 10G SFP+ uplinks, plus dedicated out-of-band MGMT and console. Optimized for Pro AV (Dante/AES67/NDI/AVB) profiles.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -97,6 +97,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

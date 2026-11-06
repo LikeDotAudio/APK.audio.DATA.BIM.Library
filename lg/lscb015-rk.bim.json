@@ -8,7 +8,7 @@
  "description": "Indoor LED signage cabinet with 1.56 mm pixel pitch and 800 nit typical brightness. Cabinet dimensions 600 × 337.5 × 35 mm.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 600,
   "height_mm": 337.5,
@@ -23,6 +23,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

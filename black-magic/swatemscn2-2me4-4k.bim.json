@@ -8,7 +8,7 @@
  "description": "4 M/E 12G‑SDI live production switcher with 40 inputs, 24 outputs, multiview, reference and timecode, Ethernet control, RS‑422, and GPI & Tally.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -240,6 +240,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

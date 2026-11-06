@@ -8,7 +8,7 @@
  "description": "HDMI twisted pair receiver for Extron DTP systems. Receives HDMI over shielded twisted pair up to 230 feet (70 m) for 1080p and up to 130 feet (40 m) for 4K signals; HDCP-compliant.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DTP IN",
@@ -53,6 +53,14 @@
   "product_page": "https://www.extron.com/product/dtphdmi4k230rx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

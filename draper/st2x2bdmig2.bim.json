@@ -8,7 +8,7 @@
  "description": "SmartTrim frame and mount interface for a 2x2 Barco UniSee video wall configuration. Generation 2 Draper Mount Interface, black finish, nominal overall size 96\" x 54\".",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 2438.4,
   "height_mm": 1371.6
@@ -17,6 +17,14 @@
   "product_page": "https://www.draperinc.com/video-solutions/smarttrim"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

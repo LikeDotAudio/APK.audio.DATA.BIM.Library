@@ -8,7 +8,7 @@
  "description": "SxS Memory Card USB 3.0 Reader/Writer. Single-slot bus-powered external reader for Sony SxS cards via SuperSpeed USB 3.0.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SxS",
@@ -37,6 +37,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1066244-REG/sony_sbac_us30_sxs_memory_card_reader.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

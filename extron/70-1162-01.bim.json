@@ -8,7 +8,7 @@
  "description": "Four-channel DTP output card for Extron Quantum Ultra videowall processors, providing four DTP twisted-pair outputs over RJ45 for long-distance extension of HDMI video, audio, and control to DTP receivers.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DTP OUT",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

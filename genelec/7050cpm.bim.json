@@ -8,7 +8,7 @@
  "description": "Genelec 7050C compact active subwoofer with 8\" driver and 130W Class D amplifier. Provides bass management with 5.1 balanced XLR inputs/outputs and dedicated LFE in/out.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN",
@@ -62,6 +62,14 @@
   "product_page": "https://www.genelec.com/7050c"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

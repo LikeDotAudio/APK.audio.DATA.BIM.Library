@@ -8,7 +8,7 @@
  "description": "Ultra-compact 2-way passive installation loudspeaker (Black) in Martin Audio's Coaxial Differential Dispersion (CDD) series.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -45,6 +45,14 @@
   "product_page": "https://martinaudio.com/products/cdd5"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

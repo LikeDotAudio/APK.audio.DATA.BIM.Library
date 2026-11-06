@@ -8,13 +8,20 @@
  "description": "45RU side panels for 27-inch deep BGR racks; solid non-vented panels designed to enclose and protect BGR rack sides.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 45,
   "mount": "rack",
   "height_mm": 2000.25
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

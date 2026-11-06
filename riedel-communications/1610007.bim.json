@@ -8,7 +8,7 @@
  "description": "PRO-D2(XLR4F) -- Medium-weight headset; rotatable boom for left or right side use; comfortable; high-quality double-earpiece headset; dynamic microphone (hyper-cardioid); 4-pin XLR-female connector",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR-4F",
@@ -23,6 +23,14 @@
   "product_page": "https://www.riedel.net/en/products-solutions/intercom/headsets/pro-series/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

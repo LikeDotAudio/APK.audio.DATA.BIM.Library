@@ -8,7 +8,7 @@
  "description": "Calrec 64-channel Dante audio networking bridge module providing redundant Primary/Secondary Ethernet connections for audio-over-IP interoperability with Dante-compatible systems.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE PRIMARY",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

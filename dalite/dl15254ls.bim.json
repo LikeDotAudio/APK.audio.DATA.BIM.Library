@@ -8,7 +8,7 @@
  "description": "Ceiling-recessed, motorized projection screen with SightLine cable-drop system, 119-inch diagonal (16:9) viewing area, High Contrast Matte White surface.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC POWER",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

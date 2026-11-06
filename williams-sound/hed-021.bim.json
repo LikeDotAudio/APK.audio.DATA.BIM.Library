@@ -8,7 +8,7 @@
  "description": "Folding headphones with 3.5 mm mono plug for assistive listening receivers.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MONO PLUG",
@@ -33,6 +33,14 @@
   "product_page": "https://williamsav.com/product/hed-021/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

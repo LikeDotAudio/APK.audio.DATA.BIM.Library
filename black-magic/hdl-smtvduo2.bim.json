@@ -8,7 +8,7 @@
  "description": "Dual 8-inch 3RU rack-mounted SDI monitors with independent 3G-SDI inputs and loop outputs per screen, plus Ethernet for remote configuration.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -60,6 +60,15 @@
   "product_page": "https://www.blackmagicdesign.com/products/smartview"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

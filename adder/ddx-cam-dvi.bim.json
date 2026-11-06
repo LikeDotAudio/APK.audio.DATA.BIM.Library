@@ -8,7 +8,7 @@
  "description": "Computer Access Module for Adder DDX KVM matrix systems. Provides DVI‑D video and USB HID connectivity from a host computer to a DDX switch over a single CATx link (RJ45). Supports single‑link DVI resolutions up to 1920×1200 at 60 Hz.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LINK",
@@ -54,6 +54,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Dynamic cardioid XLR podcast microphone (analog-only). No USB interface; single 3-pin XLR connection. Designed for speech and vocal recording with built-in yoke mount.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR",
@@ -29,6 +29,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/mv7x"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

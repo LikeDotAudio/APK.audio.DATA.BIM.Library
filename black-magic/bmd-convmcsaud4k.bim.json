@@ -8,7 +8,7 @@
  "description": "12G-SDI audio de-embedder that extracts embedded SDI audio to 4 balanced analog outputs and up to 8 channels of AES/EBU audio, with SDI loop-through and USB setup.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 12
  },
@@ -82,6 +82,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

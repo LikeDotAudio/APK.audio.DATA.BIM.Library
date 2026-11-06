@@ -8,7 +8,7 @@
  "description": "Analog Sync / Video fiber transmitter with LC optical output.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "VIDEO IN",
@@ -53,6 +53,14 @@
   "product_page": "https://www.lynx-technik.com/products/yellobrik/otx-1712/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

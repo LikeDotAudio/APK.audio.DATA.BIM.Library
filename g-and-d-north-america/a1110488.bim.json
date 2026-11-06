@@ -8,7 +8,7 @@
  "description": "G&D VisionXS-IP CPU transmitter with Type-C (USB-C) interface in Tubus/Tube housing. Ultra High Resolution KVM-over-IP CPU endpoint for connecting a host via USB-C.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TYPE-C",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

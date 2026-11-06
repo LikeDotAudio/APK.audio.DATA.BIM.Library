@@ -8,7 +8,7 @@
  "description": "7\" Wall Mount TouchLink Pro touchpanel (White). PoE-powered networked control interface for Extron control systems.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -29,6 +29,14 @@
   "product_page": "https://www.extron.com/product/tlppro725m"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

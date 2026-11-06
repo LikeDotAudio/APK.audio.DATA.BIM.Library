@@ -8,13 +8,20 @@
  "description": "RFR Series Reference Furniture Rack, 16RU, 28-inch depth, Grained Ebony finish. Free-standing furniture enclosure for 19-inch rackmount equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 16,
   "mount": "rack",
   "height_mm": 711.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

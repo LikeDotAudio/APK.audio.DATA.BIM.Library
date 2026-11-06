@@ -8,7 +8,7 @@
  "description": "openGear 12G-SDI to HDMI 2.0 converter card providing 4K/UltraHD up to 60p output over HDMI with embedded audio, HDR support, and DashBoard control via openGear frame.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -45,6 +45,14 @@
   "product_page": "https://www.aja.com/products/og-hi5-12g"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

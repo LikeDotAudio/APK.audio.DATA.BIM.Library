@@ -8,7 +8,7 @@
  "description": "Apple Mac Studio desktop computer (BTO code Z1CD) configured as: M4 Max 16‑core CPU / 40‑core GPU / 16‑core Neural Engine, 64GB unified memory, 1TB SSD.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 95,
@@ -110,6 +110,15 @@
   "product_page": "https://www.apple.com/mac-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

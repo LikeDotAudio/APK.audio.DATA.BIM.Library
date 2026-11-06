@@ -8,7 +8,7 @@
  "description": "Da 6A, Six Output Stereo Audio Distribution Amplifier",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -47,6 +47,14 @@
   "product_page": "https://www.extron.com/product/da6a"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

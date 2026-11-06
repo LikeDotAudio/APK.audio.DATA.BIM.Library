@@ -8,13 +8,20 @@
  "description": "Planar DirectLight Essential P1.2mm COB LED module, 150 x 168.75 mm, designed as a service/replacement module within Planar DirectLight Essential LED video wall cabinets.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 150,
   "height_mm": 168.75
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "24-inch 4K UHD IP broadcast monitor (3840×2160) with SFP/SFP+ 1G/10G/25G interfaces supporting SMPTE ST 2110.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP/SFP+ 25G",
@@ -32,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

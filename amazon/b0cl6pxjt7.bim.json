@@ -8,7 +8,7 @@
  "description": "YORUNOHOSH Ultra-Slim 78 Keys USB-C Mini Wired Keyboard with Media Hotkeys, with USB-C to A OTG Adapter, Black",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -24,6 +24,14 @@
   "product_page": "https://www.amazon.com/dp/B0CL6PXJT7"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

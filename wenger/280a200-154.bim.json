@@ -8,12 +8,19 @@
  "description": "Wenger StageTek modular stage deck, 4 ft x 8 ft, clear 'ICE' surface; platform hardware with no electronic I/O.",
  "category": "Infrastructure",
  "class": "Furniture",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 1219.2,
   "depth_mm": 2438.4
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

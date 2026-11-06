@@ -8,7 +8,7 @@
  "description": "Apple TV 4K (3rd generation) streaming media device with HDMI output, built‑in Wi‑Fi and Gigabit Ethernet (128GB model), tvOS, Dolby Vision/Atmos support.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 93,
   "height_mm": 31,
@@ -63,6 +63,15 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "BL-CHG-1005-R -- 5-bay tabletop or wall mount charger for BL-BPK or spare battery BL-BAT, network capable, internal universal PSU included",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "BAY",
@@ -55,6 +55,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

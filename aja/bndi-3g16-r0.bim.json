@@ -8,7 +8,7 @@
  "description": "BRIDGE NDI 3G -- High Density HD and 4K/UltraHD Conversion Gateway for SDI to NDI and NDI to SDI",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0",
@@ -95,6 +95,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

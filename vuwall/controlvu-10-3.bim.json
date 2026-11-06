@@ -8,7 +8,7 @@
  "description": "10-inch PoE touch panel running VuWall TRx Control Panel interface for AV-over-IP video wall management and control.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -23,6 +23,14 @@
   "product_page": "https://vuwall.com/products/controlvu/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

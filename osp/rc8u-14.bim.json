@@ -8,13 +8,20 @@
  "description": "8RU x 14\" deep ATA road rack case with front and rear 19-inch rack rails for standard 19-inch equipment.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 8,
   "mount": "rack",
   "height_mm": 355.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

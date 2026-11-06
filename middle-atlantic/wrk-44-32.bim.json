@@ -8,7 +8,7 @@
  "description": "Middle Atlantic WRK Series floor-standing rack enclosure, 44RU, 32-inch depth (open rack configuration).",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "height_mm": 1955.8,
   "depth_mm": 812.8,
@@ -19,6 +19,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/88778-REG/Middle_Atlantic_WRK_44_32_WRK_44_32_Rack_enclosure_44.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

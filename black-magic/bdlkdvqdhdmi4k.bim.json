@@ -8,7 +8,7 @@
  "description": "PCIe capture card with four independent HDMI inputs supporting up to 4K60 capture on each channel.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -39,6 +39,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1452862-REG/blackmagic_design_bdlkdvqdhdmi4k_decklink_quad_hdmi_recorder.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

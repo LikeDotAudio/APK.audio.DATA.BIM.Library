@@ -8,7 +8,7 @@
  "description": "Allen & Heath Qu-series digital mixer bundle described as 32-channel with 16x16 Dante connectivity. Qu-series mixers provide extensive analog I/O, USB recording (Qu-Drive), USB computer audio interface, dSNAKE stagebox networking, and ME personal monitoring output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QU-DRIVE",
@@ -237,6 +237,14 @@
   "product_page": "https://www.allen-heath.com/ahproducts/qu-32/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

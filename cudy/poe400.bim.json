@@ -8,7 +8,7 @@
  "description": "90W Gigabit PoE++ injector adapter supporting IEEE 802.3bt (PoE++ Type 4), backward compatible with 802.3af/at; 10/100/1000 Mbps data pass-through.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -35,6 +35,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

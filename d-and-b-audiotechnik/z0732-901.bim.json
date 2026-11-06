@@ -8,7 +8,7 @@
  "description": "d&b audiotechnik ALi60 installation loudspeaker (60° horizontal) in Special Color (.901). Arrayable passive loudspeaker for A-Series installations.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NL4 INPUT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

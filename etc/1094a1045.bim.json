@@ -8,7 +8,7 @@
  "description": "ETC ECPB; NET Plug-in Station: 1-gang wall station providing a network RJ45 connection point.",
  "category": "Video",
  "class": "Lighting",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NET",
@@ -21,6 +21,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

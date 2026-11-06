@@ -8,7 +8,7 @@
  "description": "16-port managed Gigabit Layer 2 PoE switch (fanless). Wheatstone part 940271; based on Cisco Catalyst 1000 16-port PoE model with 2x 1G SFP uplinks.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONSOLE",
@@ -79,6 +79,14 @@
   "product_page": "https://www.cisco.com/c/en/us/products/switches/catalyst-1000-series-switches/index.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

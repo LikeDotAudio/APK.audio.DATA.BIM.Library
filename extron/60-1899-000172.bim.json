@@ -8,7 +8,7 @@
  "description": "Extron Quantum Ultra II 3U modular videowall processor configuration. The 3U chassis supports modular input/output cards; exact rear I/O depends on installed cards for this configured part number.",
  "category": "Infrastructure",
  "class": "Frame / Chassis",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -40,6 +40,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "Framed Drop Panel, 42” Length, 19.5“ Width, 1/4” gasket on both sides, black frame. Aisle containment accessory panel.",
  "category": "Infrastructure",
  "class": "Frame / Chassis",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 495.3,
   "height_mm": 1066.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

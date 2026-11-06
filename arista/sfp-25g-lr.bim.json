@@ -8,7 +8,7 @@
  "description": "Arista 25GBASE-LR SFP28 optical transceiver module for single-mode fiber up to 10 km at 1310 nm; LC duplex fiber interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TX",
@@ -37,6 +37,14 @@
   "product_page": "https://www.arista.com/en/products/transceivers"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

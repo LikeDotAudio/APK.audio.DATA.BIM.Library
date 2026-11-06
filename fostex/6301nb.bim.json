@@ -8,7 +8,7 @@
  "description": "Compact active monitor loudspeaker with unbalanced 1/4-inch (TS) line input. Part of the 6301N series with 4-inch full-range driver and Class-D amplifier.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -41,6 +41,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1244047-REG/fostex_6301nb_4_class_d_active.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

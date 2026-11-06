@@ -8,7 +8,7 @@
  "description": "Arista 7020R Series Ethernet switch with 48x RJ45 (10/100/1000BASE-T) and 6x SFP+ (1/10GbE), front-to-rear airflow (-F), dual hot-swappable AC power supplies, hot-swappable fan modules.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -140,6 +140,14 @@
   "product_page": "https://www.arista.com/en/products/7020r-series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

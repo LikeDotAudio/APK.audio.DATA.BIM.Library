@@ -8,7 +8,7 @@
  "description": "19-inch rackmount kit for mounting one 'wide' 1U Adder unit in a standard 19-inch rack (e.g., AdderView AV4M series and other wide 1U products).",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.adder.com/en/products/rmk3"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

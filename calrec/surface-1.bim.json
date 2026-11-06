@@ -8,7 +8,7 @@
  "description": "Calrec Type R control surface (Surface One) for radio/broadcast mixing systems. Hardware mixing surface providing faders and soft controls; connects to the Type R core over Ethernet (typically PoE). The surface itself does not provide audio I/O.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET/PoE",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

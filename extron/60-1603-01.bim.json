@@ -8,7 +8,7 @@
  "description": "Two‑input HDMI switcher with 18 Gbps support for 4K/60 @ 4:4:4, HDCP 2.2 compliance, auto‑switching, and audio de‑embedding. Provides two HDMI inputs, one HDMI output, analog stereo line out on captive screw, RS‑232/IR control, contact closure (Auto‑Image) switch port, and 12 V DC power input.",
  "category": "Network",
  "class": "Switch",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 216,
   "height_mm": 44.5,
@@ -131,6 +131,15 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

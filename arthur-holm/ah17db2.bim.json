@@ -8,7 +8,7 @@
  "description": "Professional electrically retractable Full HD 17.3\" monitor with 20 degrees of adjustable inclination to be completely streamlined within the furniture (1920 x 1080).",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -37,6 +37,14 @@
   "product_page": "https://www.arthurholm.com/product/db2/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

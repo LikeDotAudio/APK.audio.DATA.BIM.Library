@@ -8,7 +8,7 @@
  "description": "XTP Systems scaling receiver that accepts XTP over twisted pair and provides an HDMI output with integrated 4K scaling, plus de-embedded audio and control breakouts.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -71,6 +71,14 @@
   "product_page": "https://www.extron.com/product/xtpsrhd4k"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

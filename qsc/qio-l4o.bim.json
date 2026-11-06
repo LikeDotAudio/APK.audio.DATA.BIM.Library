@@ -8,7 +8,7 @@
  "description": "Q-SYS peripheral providing 4 line-level analog outputs. Up to 4 devices can be daisy-chained. 1U, quarter-rack width. Powered via Ethernet (PoE) or +24 VDC. Surface-mountable; rack kit sold separately.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -54,6 +54,15 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

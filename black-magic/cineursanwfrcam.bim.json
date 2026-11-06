@@ -8,7 +8,7 @@
  "description": "SMPTE 311M hybrid fiber camera converter for URSA Broadcast/Studio cameras. Provides power, talkback, program return, tally, camera control, and B4 lens control over a single SMPTE hybrid fiber cable.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SMPTE FIBER",
@@ -73,6 +73,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/blackmagicstudiofiberconverter"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

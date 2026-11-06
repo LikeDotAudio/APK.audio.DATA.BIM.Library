@@ -8,7 +8,7 @@
  "description": "Portable USB-C/Bluetooth speakerphone certified for Microsoft Teams with full duplex audio and four beamforming microphones.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -34,6 +34,14 @@
   "product_page": "https://www.jabra.com/business/speakerphones/jabra-speak2/jabra-speak2-75"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

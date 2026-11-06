@@ -8,7 +8,7 @@
  "description": "Electret condenser omnidirectional lavalier microphone with in-line power module and 3-pin XLR male output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR-3M AUDIO",
@@ -23,6 +23,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/141523-REG/Sony_ECM55B_ECM_55B_Lavalier_Microphone.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

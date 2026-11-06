@@ -8,7 +8,7 @@
  "description": "Gravity cable retractor accessory for Crestron FT2 Series fliptops, terminated RJ-45 to RJ-45, CAT6.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45 to RJ-45 CAT6",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

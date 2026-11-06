@@ -8,7 +8,7 @@
  "description": "Extron AAP (Architectural Adapter Plate) double-space module combining a US unswitched NEMA 5-15R AC outlet with a USB 3.2 Type A female on the front and a USB Type B female on a rear pigtail; Black finish.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "UNSWITCHED",
@@ -46,6 +46,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

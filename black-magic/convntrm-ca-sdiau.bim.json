@@ -8,7 +8,7 @@
  "description": "12G-SDI to audio de-embedder that extracts embedded SDI audio and outputs balanced analog (XLR), HiFi analog (RCA), and SPDIF digital audio. Includes 12G‑SDI input with loop‑through output, Ethernet for remote management, and USB for configuration/updates.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -97,6 +97,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/teranexmini"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "2RU Utility Rack Drawer - 14.5in Depth - 15.9in Width - Black",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 403.86,
   "height_mm": 88.9,
@@ -36,6 +36,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/drawers/ud.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

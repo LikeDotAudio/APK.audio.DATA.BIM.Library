@@ -8,7 +8,7 @@
  "description": "Thin vertical rack power distribution strip with 16 NEMA 5-15R outlets, 15A, 120V, corded, no switch.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 120,
   "current_a": 15
@@ -59,6 +59,15 @@
   "product_page": "https://www.bhphotovideo.com/c/product/301773-REG/Middle_Atlantic_PDT_1615C_NS_PDT_1615C_NS_Power_Strip.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports",
+   "power"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "1U modular sliding shelf for 19-inch racks, 28-inch depth.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 711.2,
   "rack_units": 1,
@@ -25,6 +25,14 @@
   "product_page": "https://www.racksolutions.com/1u-modular-sliding-shelf.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

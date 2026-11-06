@@ -8,7 +8,7 @@
  "description": "Retractor USB-C Power, Cable Retraction System For Avedge, Cable Cubby®, Select Touchlink® Enclosures, And Tmk 120 R Kit – USB-C Male To Male",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C END A",
@@ -30,6 +30,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

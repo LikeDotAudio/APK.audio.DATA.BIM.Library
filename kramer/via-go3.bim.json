@@ -8,7 +8,7 @@
  "description": "Compact & secure 4K wireless presentation gateway for BYOD collaboration, supporting AirPlay, Miracast, and Google Cast with HDMI output to a display and LAN/USB connectivity.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -52,6 +52,14 @@
   "product_page": "https://www.kramerav.com/product/via-go3"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

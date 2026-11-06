@@ -8,7 +8,7 @@
  "description": "8-port managed Gigabit Ethernet Layer 2 switch with PoE and 2x 1G SFP uplinks; fanless. Wheatstone P/N 940268 references this Cisco Catalyst 1000 model.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -84,6 +84,14 @@
   "product_page": "https://www.cisco.com/c/en/us/products/switches/catalyst-1000-series-switches/index.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Compact 4-inch powered confidence monitor loudspeaker with Dante network audio input.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -31,6 +31,14 @@
   "product_page": "https://www.fostexinternational.com/docs/products/6301DT.shtml"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

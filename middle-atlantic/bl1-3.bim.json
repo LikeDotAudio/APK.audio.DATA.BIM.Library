@@ -8,7 +8,7 @@
  "description": "1/3SP flanged blank panel, anodized finish for 19-inch racks.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 0,
   "mount": "rack"
@@ -23,6 +23,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/blank-panels/bl.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

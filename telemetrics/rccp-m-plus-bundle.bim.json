@@ -8,7 +8,7 @@
  "description": "Telemetrics modular robotic camera control panel bundle consisting of RCCP-M control panel and RCCP-MJ joystick module with PLUS software license for advanced camera robotics and PTZ control.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -37,6 +37,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

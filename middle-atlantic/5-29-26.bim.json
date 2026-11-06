@@ -8,7 +8,7 @@
  "description": "Slim 5 Series 19-inch standalone rack frame with 29 rack units of panel space and 26-inch overall depth.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 660.4,
   "rack_units": 29,
@@ -19,6 +19,14 @@
   "product_page": "https://www.legrandav.com/products/middle_atlantic/racks_enclosures/slim_5_series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "T10-F-C1G -- Fiber to CAT Transceiver. 1x10Gb Single Mode Fiber to 10x1Gb CAT out. 1U rack mount. Manufactured in USA.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -51,6 +51,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

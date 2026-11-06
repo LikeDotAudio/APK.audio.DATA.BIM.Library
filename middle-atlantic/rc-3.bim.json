@@ -8,7 +8,7 @@
  "description": "RC Series 3RU Clamping Rackshelf, 15.1 in depth, 17.4 in width.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 441.96,
   "height_mm": 133.35,
@@ -17,6 +17,13 @@
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

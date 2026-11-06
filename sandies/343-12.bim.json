@@ -8,7 +8,7 @@
  "description": "On Air Light, 12VDC LED, 3-sided studio sign for broadcast/production environments.",
  "category": "Video",
  "class": "Lighting",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 12
  },
@@ -22,6 +22,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports",
+   "power"
+  ]
+ }
 }

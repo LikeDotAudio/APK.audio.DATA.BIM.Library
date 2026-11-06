@@ -8,7 +8,7 @@
  "description": "Retractor USB-C - HDMI, 4K Cable Retraction System For Avedge, Cable Cubby®, Select Touchlink® Enclosures, And Tmk 120 R Kit – USB-C Male To HDMI Male",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C MALE",
@@ -31,6 +31,14 @@
   "product_page": "https://www.extron.com/product/retractor"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

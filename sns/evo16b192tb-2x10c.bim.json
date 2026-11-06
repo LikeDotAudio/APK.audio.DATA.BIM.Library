@@ -8,7 +8,7 @@
  "description": "3U (16 Bay) storage server with 16 x 12TB HDDs (192TB raw capacity), on-board dual 10GBase-T Ethernet ports, spare drive included, 2-year hardware warranty, lifetime basic support.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10GBase-T",
@@ -39,6 +39,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

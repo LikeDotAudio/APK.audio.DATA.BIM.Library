@@ -8,7 +8,7 @@
  "description": "Long distance DisplayPort twisted pair transmitter that sends DisplayPort video, embedded/analog audio, and RS‑232/IR control over a single DTP cable up to 330 feet (100 meters).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -78,6 +78,14 @@
   "product_page": "https://www.extron.com/product/dtptdp4k330"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Compact SDI audio de-embedder that extracts embedded SDI audio to four 1/4\" balanced analog outputs or four 1/4\" AES/EBU digital outputs (selectable). Includes SDI input with loop-through and USB for configuration/firmware.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -84,6 +84,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/miniconverters"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Skaarhoj PTZ Extreme camera controller with Blue Pill Inside for IP-based multi-brand PTZ camera control. Features a professional joystick, knobs, OLED displays, and backlit buttons for advanced broadcast camera operations.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET (PoE)",
@@ -27,6 +27,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

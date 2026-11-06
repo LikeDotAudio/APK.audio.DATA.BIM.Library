@@ -8,13 +8,20 @@
  "description": "Recessed wall and hard-lid ceiling access point installation kit for new construction; 11 x 11 x 3 in back box with spring-attached trim compatible with Cisco CW9164 and CW9166 access points.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 279.4,
   "height_mm": 279.4,
   "depth_mm": 76.2
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

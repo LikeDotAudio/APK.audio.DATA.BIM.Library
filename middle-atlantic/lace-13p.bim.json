@@ -8,7 +8,7 @@
  "description": "13 RU lace strip set, 2 inches wide with round holes, 6-piece pack for vertical rack cable management.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 50.8,
   "height_mm": 577.85,
@@ -34,6 +34,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

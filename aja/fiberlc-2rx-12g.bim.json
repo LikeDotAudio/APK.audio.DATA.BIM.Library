@@ -8,7 +8,7 @@
  "description": "Dual-channel 12G-SDI optical receiver LC SFP option for AJA FS4. Provides two 12G-SDI inputs over single-mode fiber via LC duplex connectors.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "FIBER LC IN",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

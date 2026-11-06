@@ -8,7 +8,7 @@
  "description": "Dante 64x64 networking card for Allen & Heath dLive I/O Port. AES67 compatible and Dante Domain Manager (DDM) ready. Operates at 48kHz or 96kHz sample rates.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PRIMARY",
@@ -45,6 +45,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1451667-REG/allen_heath_m_dl_dante64_a_dlive_dante_64x64_audio.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

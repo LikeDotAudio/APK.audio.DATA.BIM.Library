@@ -8,7 +8,7 @@
  "description": "Four-channel microphone processor BLADE with precision, square, transient‑accurate microphone preamplifiers; voice phase rotator; tunable high‑pass/low‑pass filters; and variable frequency de‑esser. Networked via WheatNet‑IP.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "WheatNet-IP",
@@ -86,6 +86,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

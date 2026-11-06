@@ -8,7 +8,7 @@
  "description": "Surge Protected Power Strip with 12 outlets, 15A circuit breaker, 1500 Joules surge protection, and 15-foot power cord.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 125,
   "current_a": 15
@@ -49,6 +49,15 @@
   "product_page": "https://www.globalindustrial.com/p/surge-protected-power-strip-12-outlets-15a-1500-joules-15-cord"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports",
+   "power"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "1U vertical wall mount rack for mounting a single 19-inch 1U device vertically on a wall.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.racksolutions.com/1u-vertical-wall-mount-rack.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

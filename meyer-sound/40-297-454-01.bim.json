@@ -8,13 +8,20 @@
  "description": "U-bracket mounting kit for the Meyer Sound ULTRA-X20 loudspeaker, enabling adjustable horizontal/vertical mounting.",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 20,
   "mount": "rack",
   "height_mm": 889.0
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Indoor LED video wall panel, 500mm x 1000mm cabinet, 2.5mm pixel pitch, Gold Wire SMD2020.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 500,
   "height_mm": 1000
@@ -44,6 +44,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

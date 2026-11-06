@@ -8,7 +8,7 @@
  "description": "Handheld 3-axis camera gimbal stabilizer combo kit including hard case and side handle; part of DJI RS 4 Pro series.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -33,6 +33,14 @@
   "product_page": "https://www.dji.com/rs-4-pro"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

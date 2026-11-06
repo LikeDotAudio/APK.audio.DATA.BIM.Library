@@ -8,12 +8,19 @@
  "description": "4- 6.5” High x 62.5“ Wide flutes, horizontal framed drop panel, 42” length, 27“ width, 1/4“ gasket on both sides, black frame.",
  "category": "Infrastructure",
  "class": "Frame / Chassis",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 685.8,
   "depth_mm": 1066.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "4.5\" low-profile, high-efficiency coaxial in-ceiling loudspeaker with HF compression driver. Selectable 8Ω or 70V/100V operation. White grille.",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT / THRU",
@@ -26,6 +26,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

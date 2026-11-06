@@ -8,7 +8,7 @@
  "description": "Singleear std HS XLR4F Single enclosed ear headset w/superior audio quality and on/ off switch in gooseneck microph1 boom incl HSES ear sock and headset bagfield removable 4pin female XLR for std",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR-4F",
@@ -42,6 +42,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

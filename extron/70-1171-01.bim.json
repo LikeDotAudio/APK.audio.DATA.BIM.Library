@@ -8,7 +8,7 @@
  "description": "Four‑input 12G‑SDI XTP II input board with SDI and HDMI local outputs for Extron XTP II CrossPoint matrix switchers.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "12G‑SDI IN",
@@ -57,6 +57,14 @@
   "product_page": "https://www.extron.com/product/xtpcp4i12gsdi"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

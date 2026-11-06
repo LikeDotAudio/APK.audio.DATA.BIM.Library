@@ -8,7 +8,7 @@
  "description": "Constant-Directivity 40W paging loudspeaker with rotating bell; transformer-tapped for distributed audio systems.",
  "category": "Audio",
  "class": "Communications",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -23,6 +23,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

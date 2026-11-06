@@ -8,7 +8,7 @@
  "description": "4.5-inch AC rack cooling fan assembly with attached power cord and plug.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 120
  },
@@ -23,6 +23,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports",
+   "power"
+  ]
+ }
 }

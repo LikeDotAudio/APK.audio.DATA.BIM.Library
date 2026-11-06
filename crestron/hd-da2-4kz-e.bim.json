@@ -8,7 +8,7 @@
  "description": "1:2 HDMI distribution amplifier supporting 4K60 4:4:4 and HDR (HDCP 2.3) with EDID management, equalization, and reclocking.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -49,6 +49,14 @@
   "product_page": "https://www.crestron.com/Spec%20Sheets/HD-DA2-4KZ-E.pdf"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

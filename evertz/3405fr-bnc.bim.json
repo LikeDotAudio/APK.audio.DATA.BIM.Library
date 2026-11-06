@@ -8,7 +8,7 @@
  "description": "1RU fiber SFP host frame with BNC electrical connectors for SD/HD/3G-SDI modules. Provides up to 4 SFP-based module bays for optical transmit/receive/conversion. Frame controller and power supplies are not included in this variant.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 100,
   "current_a": 1
@@ -174,6 +174,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

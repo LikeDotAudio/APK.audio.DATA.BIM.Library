@@ -8,7 +8,7 @@
  "description": "Enclosure assembly for SMPTE broadcast: 2U rack chassis with 8 MID positions, 5 SMPTE FXW hybrid fiber camera connectors, splice tray, and two 6.35mm–12.0mm cable glands.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -63,6 +63,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

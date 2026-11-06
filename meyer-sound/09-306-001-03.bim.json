@@ -8,7 +8,7 @@
  "description": "Self-powered compact point-source loudspeaker in the ULTRA-X20 family with 80° x 50° coverage. Variant: US standard input panel with 3-pin XLR audio and powerCON 20 AC with loop output.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

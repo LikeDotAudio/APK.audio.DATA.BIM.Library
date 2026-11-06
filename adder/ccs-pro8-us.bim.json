@@ -8,7 +8,7 @@
  "description": "Adder Command and Control Switch, 8-port USB keyboard/mouse and audio switching with Free-Flow.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "KEYBOARD",
@@ -88,6 +88,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

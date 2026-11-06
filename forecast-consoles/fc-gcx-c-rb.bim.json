@@ -8,13 +8,20 @@
  "description": "13 RU Rack Base with Front and Rear Rack Rail and Front and Rear Removable Panels for GCX console furniture systems.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 13,
   "mount": "rack",
   "height_mm": 577.85
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

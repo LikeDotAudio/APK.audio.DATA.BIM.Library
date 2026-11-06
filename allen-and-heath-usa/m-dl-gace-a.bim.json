@@ -8,7 +8,7 @@
  "description": "128 x 128 channel 96 kHz GigaACE networking card for Allen & Heath dLive systems. Provides redundant GigaACE audio/control links over Cat5e and a Network bridge port for control/access.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GIGAACE",
@@ -41,6 +41,14 @@
   "product_page": "https://www.allen-heath.com/m-dl-gace-a/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

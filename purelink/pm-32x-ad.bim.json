@@ -8,7 +8,7 @@
  "description": "Internal 32x32 balanced/unbalanced analog audio matrix switcher option for the PureLink PureMedia PM-32X modular matrix chassis. Provides internal audio routing for 32 inputs to 32 outputs.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AUDIO IN",
@@ -94,6 +94,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

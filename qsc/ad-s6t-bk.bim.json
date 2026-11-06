@@ -8,7 +8,7 @@
  "description": "6.5-inch two-way surface-mount loudspeaker with 70/100 V transformer and 8 Ω bypass, 105° conical DMT coverage, includes X-Mount and weather-resistant input cup. Black.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

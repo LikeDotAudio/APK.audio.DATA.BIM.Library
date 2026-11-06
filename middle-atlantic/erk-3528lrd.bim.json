@@ -8,7 +8,7 @@
  "description": "ERK Series floor-standing equipment rack, 35 rack spaces (35RU), 28-inch depth, configuration \"Less Rear Door\".",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 35,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/423633-REG/Middle_Atlantic_ERK_3528_LRD_ERK_Series_Stand_Alone_Rack.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

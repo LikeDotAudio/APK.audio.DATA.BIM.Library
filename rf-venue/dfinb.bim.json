@@ -8,7 +8,7 @@
  "description": "Passive cross‑polarized diversity receiving antenna for UHF wireless microphone systems (black finish). Provides two separate RF outputs for diversity receiver inputs; 50 Ω BNC sockets.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "A",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

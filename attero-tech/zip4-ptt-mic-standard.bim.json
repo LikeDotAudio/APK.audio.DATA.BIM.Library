@@ -8,7 +8,7 @@
  "description": "Push-to-talk desktop microphone assembly using Astatic 611L, RJ-45 terminated cable and mechanical mic clip; accessory intended for use with Attero Tech Zip4 paging systems.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

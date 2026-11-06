@@ -8,7 +8,7 @@
  "description": "1 RU component rack tray for Shure Audio Network Interface (ANI) devices; mounts one or two ANI units in a 19-inch rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.shure.com/en-US/products/accessories/crt1"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

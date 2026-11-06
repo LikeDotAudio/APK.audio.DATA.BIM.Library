@@ -8,7 +8,7 @@
  "description": "Equalizing Analog Video Distribution Amplifier card for Evertz 7700 series frames with loop-thru input and 3RU rear module. Provides one equalized input, passive loop-thru, and six 75Ω analog video outputs.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -53,6 +53,14 @@
   "product_page": "https://www.evertz.com/products/7700ADA6-EQ"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

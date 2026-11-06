@@ -8,7 +8,7 @@
  "description": "Wireless multi-touch mouse for Mac with built-in rechargeable battery; includes USB‑C to Lightning cable for charging.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 57.1,
   "height_mm": 21.6,
@@ -42,6 +42,15 @@
   "product_page": "https://www.apple.com/magic-mouse/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

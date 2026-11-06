@@ -8,7 +8,7 @@
  "description": "Ceiling-recessed motorized projection screen with SightLine suspension and High Contrast Matte White surface. Aspect ratio 16:9 with image area 54 in (H) x 96 in (W), approximately 110-inch diagonal.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HARDWIRED AC",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

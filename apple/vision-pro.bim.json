@@ -8,7 +8,7 @@
  "description": "Spatial computing headset running visionOS with dual micro‑OLED displays, EyeSight front display, integrated spatial audio, multiple cameras and sensors, and external battery pack connected via proprietary power connector.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "Digital Crown",
@@ -61,6 +61,14 @@
   "product_page": "https://www.apple.com/apple-vision-pro/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

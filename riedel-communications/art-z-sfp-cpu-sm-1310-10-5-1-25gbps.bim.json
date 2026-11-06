@@ -8,7 +8,7 @@
  "description": "Fibre Optic SFP transceiver module: Singlemode 1310 nm, 1.25 Gbps, 10.5 km reach; intended for Artist CPU/host hardware LC-duplex optical interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "1310 nm SM LC DUPLEX",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

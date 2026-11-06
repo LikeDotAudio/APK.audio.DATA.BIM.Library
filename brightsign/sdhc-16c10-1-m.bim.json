@@ -8,7 +8,7 @@
  "description": "BrightSign-branded 16GB Class 10 microSDHC memory card for use with BrightSign players. Accessory storage media; no external I/O connectors.",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 15,
   "height_mm": 11,
@@ -18,6 +18,14 @@
   "product_page": "https://store.brightsign.biz/products/microsdhc-card-16gb-class-10"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

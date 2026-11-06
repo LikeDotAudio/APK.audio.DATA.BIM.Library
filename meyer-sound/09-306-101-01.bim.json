@@ -8,7 +8,7 @@
  "description": "Compact point-source loudspeaker variant powered via Meyer Sound IntelligentDC (XP). Standard cabinet with Phoenix terminal connections for combined audio and DC from MPS-488HP. ULTRA-X22 coverage/voicing family; Phoenix connector option.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AUDIO/POWER IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

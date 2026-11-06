@@ -8,7 +8,7 @@
  "description": "3-inch Strategy series ceiling loudspeaker (FAP33T-W) bundled with White Round Edgeless Grille Kit (WEGR). Passive 70V/100V transformer-tapped paging/VA speaker for commercial installations.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -37,6 +37,14 @@
   "product_page": "https://www.atlasied.com/fap33t"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Makito X Single SDI Encoder Appliance - H.264 High Profile SIngle Channel IP Video Encoder with SRT Ð Single 3G/HD/SD-SDI or Composite input; up to 1080p60 HD Video; 32 kbps to 25 Mbps",
  "category": "Video",
  "class": "Player / Recorder",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -52,6 +52,14 @@
   "product_page": "https://www.haivision.com/products/makito-x-encoder/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

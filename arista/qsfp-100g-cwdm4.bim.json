@@ -8,7 +8,7 @@
  "description": "100GBASE-CWDM4 QSFP28 optical transceiver module for single-mode fiber up to 2 km; LC duplex interface; 4x25G CWDM lanes aggregated to 100GbE.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "100GBASE-CWDM4 OPTICAL I/O",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Long‑range pointable PIR motion detector with up to 200 ft coverage for corridors and long‑throw applications.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ALARM RELAY",
@@ -49,6 +49,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

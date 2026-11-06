@@ -8,7 +8,7 @@
  "description": "Rackmount professional broadcast disk recorder with dual SD card and dual 2.5\" SSD media, 3G‑SDI I/O with dual A/B outputs for fill/key, HDMI monitoring output, RS‑422 deck control, LTC timecode I/O, reference input, balanced analog XLR audio I/O, 1G Ethernet and USB‑C for external disk recording.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -124,6 +124,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

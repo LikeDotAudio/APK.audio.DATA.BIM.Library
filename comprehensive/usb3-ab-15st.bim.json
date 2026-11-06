@@ -8,7 +8,7 @@
  "description": "15 ft USB 3.0 Type A male to Type B male cable (SuperSpeed 5 Gbps) for connecting USB 3.0 peripherals such as printers, audio interfaces, and hubs.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0 TYPE A",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

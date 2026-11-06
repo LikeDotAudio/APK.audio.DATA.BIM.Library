@@ -8,7 +8,7 @@
  "description": "Blackmagic Design URSA Broadcast G2 2/3\" B4-mount broadcast camera with 12G‑SDI I/O, tri‑sync reference, timecode in, dual analog audio inputs, USB‑C expansion, LANC remote and 12‑pin Hirose lens control connector.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADPHONE",
@@ -110,6 +110,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/ursabroadcast"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

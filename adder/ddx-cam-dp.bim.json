@@ -8,7 +8,7 @@
  "description": "Computer Access Module for the AdderView DDX KVM matrix system with DisplayPort video and USB HID. Connects a DisplayPort computer to a DDX switch/user station over a single CATx link. USB-powered from host.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DP IN",
@@ -44,6 +44,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

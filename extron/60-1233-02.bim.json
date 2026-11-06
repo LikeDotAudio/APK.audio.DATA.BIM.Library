@@ -8,7 +8,7 @@
  "description": "Single-port PoE power injector with RJ45 data input and RJ45 data+power output for powering compatible networked AV/control devices.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DATA IN",
@@ -45,6 +45,14 @@
   "product_page": "https://www.extron.com/product/pi-115"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

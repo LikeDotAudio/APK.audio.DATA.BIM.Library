@@ -8,7 +8,7 @@
  "description": "GPS & Time Code Option for LT4610 sync generator. Adds GPS antenna input and LTC timecode I/O functionality to the LT4610.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GPS ANT",
@@ -33,6 +33,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

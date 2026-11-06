@@ -8,7 +8,7 @@
  "description": "Dual-channel 3G-SDI to optical fiber transmitter (LC), converting two independent 3G/HD/SD-SDI inputs to fiber outputs.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN 1",
@@ -76,6 +76,14 @@
   "product_page": "https://www.aja.com/products/fido-2t"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

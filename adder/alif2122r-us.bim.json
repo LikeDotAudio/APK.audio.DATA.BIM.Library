@@ -8,7 +8,7 @@
  "description": "Dual-head DisplayPort IP KVM receiver with dual SFP network ports, USB 2.0 for keyboard/mouse and peripherals, and analog audio in/out.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -81,6 +81,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

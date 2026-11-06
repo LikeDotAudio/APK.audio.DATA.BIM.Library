@@ -8,7 +8,7 @@
  "description": "Single-link DVI and USB 2.0 KVM extender kit (Transmitter + Receiver) over CATx up to 150 m. US variant; mains lead not included.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 2.0 (HOST)",
@@ -103,6 +103,14 @@
   "product_page": "https://www.adder.com/en/products/adderlink-xd150"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

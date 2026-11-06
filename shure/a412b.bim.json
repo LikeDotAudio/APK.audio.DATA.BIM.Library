@@ -8,7 +8,7 @@
  "description": "Accessory base for Microflex Gooseneck Microphones with 10 ft attached XLR cable.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR FEMALE (TOP RECEPTACLE)",
@@ -41,6 +41,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/151917-REG/Shure_A412B_A412B_Microflex_Base.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

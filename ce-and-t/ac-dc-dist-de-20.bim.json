@@ -8,7 +8,7 @@
  "description": "AC and DC Distribution Panel; AC Bus: 120/208VAC 3PH 4W+G; Top Cable Entry, 84”H x 24”W x 31.5”D, NEMA 1 Cabinet",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 609.6,
   "height_mm": 2133.6,
@@ -46,6 +46,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

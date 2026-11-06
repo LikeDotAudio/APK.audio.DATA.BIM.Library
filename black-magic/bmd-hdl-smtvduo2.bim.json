@@ -8,7 +8,7 @@
  "description": "Dual 8-inch 3G-SDI rackmount monitors with SD/HD/3G-SDI inputs and loop outputs, Ethernet configuration/control, and USB setup.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -73,6 +73,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/smartview"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

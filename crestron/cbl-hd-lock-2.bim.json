@@ -8,7 +8,7 @@
  "description": "Locking High-Speed HDMI cable rated 10.2 Gbps, 2 ft (0.6 m). HDMI Type A male to HDMI Type A male with Crestron locking mechanism for secure connections.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI (LOCKING)",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

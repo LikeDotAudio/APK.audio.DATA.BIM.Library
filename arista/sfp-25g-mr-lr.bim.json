@@ -8,7 +8,7 @@
  "description": "10/25GBASE-LR SFP/SFP28 transceiver module, 1310 nm, duplex single-mode fiber (LC), up to 10 km reach.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "10/25GBASE-LR",
@@ -29,6 +29,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

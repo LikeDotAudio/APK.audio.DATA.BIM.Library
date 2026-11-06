@@ -8,7 +8,7 @@
  "description": "Rack recessing bracket, 3U. Pair of steel brackets used to recess rackmount components within a 19-inch rack. Black powder coat finish.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 3,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://lowellmfg.com/product/rrb-3/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

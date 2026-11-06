@@ -8,13 +8,20 @@
  "description": "Universal 1U rack shelf kit, 6-inch depth, for mounting Extron and third‑party half‑rack/small devices in 19-inch equipment racks; includes front panel pieces and mounting hardware.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

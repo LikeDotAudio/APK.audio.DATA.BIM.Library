@@ -8,7 +8,7 @@
  "description": "7-inch studio viewfinder for URSA cameras, providing high-brightness monitoring with SDI input and tally/control via SDI.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -40,6 +40,14 @@
   "product_page": "https://www.blackmagicdesign.com/products/ursastudioviewfinder"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

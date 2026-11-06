@@ -8,7 +8,7 @@
  "description": "1-space flat anodized aluminum blank panel for 19-inch equipment racks.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 482.6,
   "height_mm": 44.45
@@ -23,6 +23,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/blank-panels/hbl.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

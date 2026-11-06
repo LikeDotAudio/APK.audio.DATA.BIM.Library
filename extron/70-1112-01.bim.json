@@ -8,7 +8,7 @@
  "description": "Four Input Board, HDMI 4K/60 with Stereo Audio (PN 70-1112-01). Modular input board for Extron XTP II CrossPoint frames providing 4 HDMI inputs with 18 Gbps support and 4 stereo analog audio inputs for embedding.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI INPUTS",
@@ -45,6 +45,14 @@
   "product_page": "https://www.extron.com/product/xtpiicp4ihd4kplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

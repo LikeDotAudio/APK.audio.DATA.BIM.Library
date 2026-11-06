@@ -8,7 +8,7 @@
  "description": "Redundant hot-swappable AC power supply module for Cobalt Digital OGX openGear frames.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -23,6 +23,14 @@
   "product_page": "https://www.cobaltdigital.com/products/ogx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

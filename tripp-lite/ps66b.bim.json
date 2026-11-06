@@ -8,7 +8,7 @@
  "description": "6-outlet power strip with 6 ft cord, NEMA 5-15P input plug and six NEMA 5-15R receptacles, black housing.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -39,6 +39,14 @@
   "product_page": "https://tripplite.eaton.com/6-outlet-power-strip-nema-5-15r-6-ft-cord-5-15p-black-housing~PS66B"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

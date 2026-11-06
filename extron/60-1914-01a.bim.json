@@ -8,7 +8,7 @@
  "description": "IP Link Pro Quad Control Processor with LinkLicense for User Interfaces Upgrade. Mid-tier control processor providing LAN, bidirectional serial, IR/Serial, relays, and configurable digital I/O for AV system control.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -105,6 +105,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Extron HDMI Ultra/3 premium high speed ultra‑flexible HDMI cable, 3 ft (0.9 m). Passive, non‑directional cable with HDMI Type A male connectors on both ends. Certified Premium High Speed HDMI supporting up to 18 Gbps for 4K/60 (4:4:4) and HDR.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI TYPE A",
@@ -34,6 +34,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

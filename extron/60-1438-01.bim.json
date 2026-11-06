@@ -8,7 +8,7 @@
  "description": "HDMI to eight-output DTP twisted pair distribution amplifier that extends up to 4K video up to 230 feet (70 m) over shielded CATx.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -71,6 +71,14 @@
   "product_page": "https://www.extron.com/product/dtphdda8-4k-230"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

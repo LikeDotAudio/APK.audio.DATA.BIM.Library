@@ -8,7 +8,7 @@
  "description": "27-inch 3840x2160 IPS Black monitor with integrated USB-C hub (90W PD), DisplayPort in/out (MST), HDMI, RJ45 Ethernet, KVM support, and multiple USB downstream ports.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C DOWNSTREAM",
@@ -129,6 +129,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

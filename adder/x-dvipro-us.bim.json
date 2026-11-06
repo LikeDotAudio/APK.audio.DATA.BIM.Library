@@ -8,7 +8,7 @@
  "description": "Single-link DVI, USB (HID) and analog audio CATx KVM extender kit (US). Extends DVI video plus keyboard/mouse USB and stereo audio up to 50 meters over CATx.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 5,
   "current_a": 2
@@ -98,6 +98,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

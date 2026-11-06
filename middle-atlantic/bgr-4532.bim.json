@@ -8,7 +8,7 @@
  "description": "BGR Series standalone 19-inch equipment rack with 45 rack units and 32-inch usable depth.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 45,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.middleatlantic.com/products/racks-enclosures/standalone-racks/bgr.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

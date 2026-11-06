@@ -8,7 +8,7 @@
  "description": "Seven Output Relay Module providing seven SPDT (Form C) relay outputs with individual trigger inputs for security and access control applications.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TRIGGER INPUTS",
@@ -73,6 +73,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

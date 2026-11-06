@@ -8,7 +8,7 @@
  "description": "Passive power cord splitter cable with one NEMA 5-15P plug to two NEMA 5-15R receptacles. 16AWG conductors, 13A rated, 3-prong, black, 1.2 ft length.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NEMA 5-15P",
@@ -32,6 +32,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

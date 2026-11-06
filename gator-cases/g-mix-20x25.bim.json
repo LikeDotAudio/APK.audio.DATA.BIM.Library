@@ -8,13 +8,20 @@
  "description": "Molded polyethylene mixer/equipment case with wheels; internal dimensions 20\" x 25\" x 8\".",
  "category": "Audio",
  "class": "DSP / Mixer",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 508,
   "height_mm": 203.2,
   "depth_mm": 635
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

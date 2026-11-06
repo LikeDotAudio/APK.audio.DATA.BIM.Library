@@ -8,13 +8,20 @@
  "description": "1 RU rack shelf for mounting Biamp TesiraFORTE X, Devio SCX, and TesiraCONNECT devices in a 19-inch rack. Designed for half-rack-width Biamp endpoints; provides secure mounting in a single rack unit.",
  "category": "Infrastructure",
  "class": "Panel & Plate",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
   "height_mm": 44.45
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

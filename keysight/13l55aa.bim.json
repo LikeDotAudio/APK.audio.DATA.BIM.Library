@@ -8,7 +8,7 @@
  "description": "HP rear Flex IO v2 module providing a single HDMI port for select HP desktop platforms.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -23,6 +23,14 @@
   "product_page": "https://partsurfer.hp.com/Search.aspx?searchText=13L55AA"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

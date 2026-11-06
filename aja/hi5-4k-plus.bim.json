@@ -8,7 +8,7 @@
  "description": "4K/UltraHD 4 x 3G‑SDI to HDMI 2.0 converter with up to 60p support; also supports HD‑SDI to HD HDMI and de‑embeds to 2‑channel analog audio.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -79,6 +79,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1282482-REG/aja_hi5_4k_plus_3g_sdi_to_hdmi.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

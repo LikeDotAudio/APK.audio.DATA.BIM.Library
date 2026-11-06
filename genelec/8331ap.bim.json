@@ -8,7 +8,7 @@
  "description": "Genelec 8331A 'The Ones' compact 3-way SAM studio monitor, Producer finish. Coaxial MDC driver with 3.5\" MF (36 W) and 0.75\" HF (36 W), with dual concealed LF drivers (2 x 72 W). Balanced analog XLR input, AES/EBU digital input and thru, and dual RJ45 GLM control network. Active, powered monitor.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "GLM NETWORK",
@@ -69,6 +69,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

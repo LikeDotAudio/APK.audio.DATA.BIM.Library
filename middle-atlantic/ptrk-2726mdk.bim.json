@@ -8,7 +8,7 @@
  "description": "Portable 19-inch equipment rack, 26U, with locking plexi front door and top panel.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 26,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.middleatlantic.com/products/racks-enclosures/portable-racks/ptrk.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

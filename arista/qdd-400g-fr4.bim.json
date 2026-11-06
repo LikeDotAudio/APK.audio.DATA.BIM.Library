@@ -8,7 +8,7 @@
  "description": "400GBASE-FR4 QSFP-DD optical transceiver module for data center Ethernet; duplex single-mode fiber (SMF) LC duplex interface; 4x100G CWDM wavelengths (1271/1291/1311/1331 nm); reach up to 2 km over OS2; QSFP-DD 8-lane electrical host interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "400GBASE-FR4",
@@ -36,6 +36,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

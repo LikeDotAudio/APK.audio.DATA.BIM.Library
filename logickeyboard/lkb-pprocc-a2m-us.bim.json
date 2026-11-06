@@ -8,7 +8,7 @@
  "description": "Backlit shortcut keyboard optimized for Adobe Premiere Pro CC on macOS with US English layout. ASTRA 2 series with adjustable backlight levels, plug-and-play USB connectivity.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -24,6 +24,14 @@
   "product_page": "https://www.logickeyboard.com"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Active 2‑way installation monitor loudspeaker (black) from Genelec’s 4000 Series, intended for commercial and studio installs. Balanced line-level audio on 3‑pin Euroblock and IEC mains power input.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

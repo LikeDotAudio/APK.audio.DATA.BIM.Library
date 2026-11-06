@@ -8,7 +8,7 @@
  "description": "24C Column Loudspeaker, Black",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NL4",
@@ -27,6 +27,14 @@
   "product_page": "https://www.dbaudio.com/global/en/products/installation/24c/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

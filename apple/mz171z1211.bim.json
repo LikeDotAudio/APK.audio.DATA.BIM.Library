@@ -8,7 +8,7 @@
  "description": "Apple Mac Pro tower (2023, Apple silicon M2 Ultra) CTO: 24‑core CPU, 60‑core GPU, 32‑core Neural Engine, 128GB unified memory, 1TB SSD. Eight Thunderbolt 4 (USB‑C) ports (two front, six rear), dual 10Gb Ethernet, two USB‑A, dual HDMI, IEC C14 AC inlet.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "THUNDERBOLT 4 (USB-C)",
@@ -106,6 +106,14 @@
   "product_page": "https://www.apple.com/mac-pro/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

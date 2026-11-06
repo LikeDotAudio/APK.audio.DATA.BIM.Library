@@ -8,7 +8,7 @@
  "description": "PoE++ 1-port midspan injector supporting 10 Gbps Ethernet over Cat6a/7, 802.3at+ certified, with integrated 56 V 56 W power supply.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DATA IN",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

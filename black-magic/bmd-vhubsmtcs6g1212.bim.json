@@ -8,7 +8,7 @@
  "description": "12x12 6G-SDI video router with per-input frame synchronizers for clean switching, front-panel LCD, Ethernet/USB control, and reference input for timing.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -88,6 +88,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

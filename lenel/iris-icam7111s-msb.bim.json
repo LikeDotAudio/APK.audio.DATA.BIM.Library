@@ -8,7 +8,7 @@
  "description": "Lenel SKU: IRIS-ICAM7111S-MSB. IRIS ID iCAM7111S-H1B iris recognition reader preconfigured for Microsoft environments. Networked biometric device typically integrating with Lenel/OnGuard and Microsoft identity workflows.",
  "category": "Control",
  "class": "Control (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -46,6 +46,14 @@
   "product_page": "https://www.irisid.com/products/irisaccess-icams-series/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

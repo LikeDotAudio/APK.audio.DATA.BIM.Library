@@ -8,7 +8,7 @@
  "description": "10G BiDi SFP+ fiber transceiver module: 1270 nm TX / 1330 nm RX, up to 10 km singlemode reach; noted for use with HELIOS Output (PCB-0008).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP+ EDGE",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

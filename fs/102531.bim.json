@@ -8,7 +8,7 @@
  "description": "Cisco QSFP-100G-LR4-S compatible 100GBASE-LR4 QSFP28 optical transceiver module, 1310 nm, 10 km reach over single-mode fiber (SMF), DOM, Duplex LC interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC DUPLEX",
@@ -39,6 +39,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

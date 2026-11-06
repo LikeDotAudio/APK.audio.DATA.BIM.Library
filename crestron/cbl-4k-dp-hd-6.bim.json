@@ -8,7 +8,7 @@
  "description": "Active converter cable, DisplayPort to HDMI, 18 Gbps, 6 ft (1.8 m). One-piece cable with DP male to HDMI male for unidirectional DP→HDMI connection supporting up to 4K60.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DISPLAYPORT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

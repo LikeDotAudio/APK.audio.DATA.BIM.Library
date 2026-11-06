@@ -8,7 +8,7 @@
  "description": "1U vented rack shelf with magnetic faceplate for mounting two Apple TV units (side-by-side) in a 19-inch rack.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 1,
   "mount": "rack",
@@ -24,6 +24,14 @@
   "product_page": "https://www.pennelcomonline.com/us/penn-elcom-1u-vented-rack-shelf-magnetic-faceplate-for-2-x-apple-tv-r1498-1uk-atv2/m-11744.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Arista 710P compact switch with 12 x 1G PoE copper ports and 2 x 10G SFP+ uplink slots. Ships with 150W external power adapter and North America power cord.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "1–12",
@@ -46,6 +46,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

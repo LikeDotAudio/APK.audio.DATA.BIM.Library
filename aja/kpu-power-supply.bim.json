@@ -8,7 +8,7 @@
  "description": "Redundant external power supply accessory for AJA Ki Pro Ultra family, providing DC power redundancy.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC IN",
@@ -30,6 +30,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1294878-REG/aja_kpu_power_supply_redundant_external.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

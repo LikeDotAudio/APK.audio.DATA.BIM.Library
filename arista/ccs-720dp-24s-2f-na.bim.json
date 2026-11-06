@@ -8,7 +8,7 @@
  "description": "Arista 720DP campus switch with 24 x 1G PoE access ports and 4 x 10G SFP+ uplinks, front-to-rear airflow, dual 460W AC power supplies, NA power cord.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "1G POE PORTS",
@@ -72,6 +72,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

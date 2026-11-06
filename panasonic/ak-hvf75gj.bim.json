@@ -8,7 +8,7 @@
  "description": "Improved 7-inch studio camera LCD color viewfinder compatible with Panasonic AK-HC3800, AK-UC3000, AK-HC5000, and AK-UC4000 camera systems.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "VF",
@@ -22,6 +22,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1357973-REG/panasonic_ak_hvf75_7_lcd_color_viewfinder.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

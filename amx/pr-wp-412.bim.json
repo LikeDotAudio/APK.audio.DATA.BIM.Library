@@ -8,7 +8,7 @@
  "description": "AMX Precis 4x1:2 4K60 HDMI windowing processor providing composited output from four HDMI inputs to two HDMI outputs.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -48,6 +48,14 @@
   "product_page": "https://www.amx.com/products/PR-WP-412"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

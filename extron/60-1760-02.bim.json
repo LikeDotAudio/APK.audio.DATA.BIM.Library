@@ -8,7 +8,7 @@
  "description": "Extron XPA Ultra series four-channel power amplifier delivering 100 W per channel at 70 V.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUTS",
@@ -51,6 +51,14 @@
   "product_page": "https://www.extron.com/product/xpau1004-70v"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

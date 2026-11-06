@@ -8,7 +8,7 @@
  "description": "Arista 7368X-16S hot-swappable I/O module providing 16 SFP28 cages for 25GbE, compatible with Arista 7358X, 7368X and 7289R series. Spare/field-replaceable module.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP28 25GbE",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

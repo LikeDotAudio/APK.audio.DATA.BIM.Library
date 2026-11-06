@@ -8,7 +8,7 @@
  "description": "FHD Fiber Adapter Panel, 24 fibers OS2 single-mode via 12 x LC UPC duplex (blue) ceramic sleeve adapters; fits FS FHD series chassis.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC UPC DUPLEX (BLUE)",
@@ -38,6 +38,14 @@
   "product_page": "https://www.fs.com/products/35488.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

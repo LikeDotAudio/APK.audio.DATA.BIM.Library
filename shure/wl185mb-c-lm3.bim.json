@@ -8,7 +8,7 @@
  "description": "LM3 Lavalier Microphone, Cardioid, Black. Variant of Shure WL185 terminated with LEMO 3-pin (LM3) connector.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LM3",
@@ -33,6 +33,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/wl185"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

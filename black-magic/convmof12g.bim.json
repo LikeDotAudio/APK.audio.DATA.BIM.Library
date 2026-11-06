@@ -8,7 +8,7 @@
  "description": "Bidirectional 12G-SDI to optical fiber converter that simultaneously converts SDI to optical and optical to SDI. Supports SD, HD, 3G, 6G and 12G‑SDI formats up to 2160p60.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -78,6 +78,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1300989-REG/blackmagic_design_convmoof12g_mini_converter_optical_fiber_12g.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

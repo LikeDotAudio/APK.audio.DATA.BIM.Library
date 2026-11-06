@@ -8,12 +8,19 @@
  "description": "2' x 2' AV Component Shelf designed to fit suspended ceiling tile grids and secure small AV equipment above the ceiling.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 609.6,
   "depth_mm": 609.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

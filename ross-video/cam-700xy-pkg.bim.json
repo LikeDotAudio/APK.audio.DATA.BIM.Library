@@ -8,7 +8,7 @@
  "description": "Ross Video CamBot 700 Series XY robotic pedestal system package. Provides automated X–Y floor movement and pan/tilt control for studio cameras as part of Ross robotics and automation workflows.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -36,6 +36,14 @@
   "product_page": "https://www.rossvideo.com/products-services/robotics/cambot/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

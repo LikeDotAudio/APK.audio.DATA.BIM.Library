@@ -8,7 +8,7 @@
  "description": "ConferX HDMI single-gang Decora-style wall plate HDBaseT basic extender kit (70m at 1080p). Includes wall plate HDBaseT transmitter (HDMI in, HDBaseT out) and compact receiver (HDBaseT in, HDMI out).",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -63,6 +63,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

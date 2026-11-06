@@ -8,7 +8,7 @@
  "description": "Draco vario USB 2.0 Embedded option card for Local Unit; single-slot plug-in module that fits all Draco vario enclosures and adds high-speed USB 2.0 extension capability.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INTERNAL INTERFACE",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

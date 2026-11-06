@@ -8,12 +8,19 @@
  "description": "FiberRunner Outside Vertical Right-Angle Split Cover, Yellow, for 6 in x 4 in FiberRunner routing system.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 152.4,
   "height_mm": 101.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

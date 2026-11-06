@@ -8,13 +8,20 @@
  "description": "Metal enclosure, Type 1 screw-cover steel box, 10 in H x 10 in W x 4 in D. Used to house and protect components; no external I/O connectors.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 254,
   "height_mm": 254,
   "depth_mm": 101.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

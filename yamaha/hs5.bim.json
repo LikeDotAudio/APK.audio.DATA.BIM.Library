@@ -8,7 +8,7 @@
  "description": "5\" powered studio monitor with black cabinet, white polypropylene woofer and newly designed dome tweeter. Bi-amp power amplifiers (LF 45W / HF 25W). Balanced XLR and 1/4\" TRS inputs.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 170,
   "height_mm": 285,
@@ -51,6 +51,15 @@
   "product_page": "https://usa.yamaha.com/products/proaudio/speakers/hs_series/hs5.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

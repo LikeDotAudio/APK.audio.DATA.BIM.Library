@@ -8,7 +8,7 @@
  "description": "Wired USB desktop keyboard (US-English layout) with integrated USB-A cable.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -24,6 +24,14 @@
   "product_page": "https://www.hp.com/us-en/shop/pdp/hp-wired-desktop-320k-keyboard"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

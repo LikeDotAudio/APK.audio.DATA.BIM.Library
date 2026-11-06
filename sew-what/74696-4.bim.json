@@ -8,12 +8,19 @@
  "description": "Stage curtain, 26'0\" h x 28'6\" w, IFR 22oz Encore, black, sewn with 50% fullness, box pleated, vertical seams, unlined.",
  "category": "Infrastructure",
  "class": "Furniture",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 8686.8,
   "height_mm": 7924.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

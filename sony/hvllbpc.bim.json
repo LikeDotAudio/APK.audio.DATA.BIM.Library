@@ -8,7 +8,7 @@
  "description": "High Power LED video light for professional camcorders; supports Sony L-series battery and external DC input.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DC IN 6.6V–16.8V",
@@ -29,6 +29,14 @@
   "product_page": "https://pro.sony/en_US/products/camera-lights/hvl-lbpc"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

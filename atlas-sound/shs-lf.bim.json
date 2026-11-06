@@ -8,7 +8,7 @@
  "description": "Strategically Hidden Subwoofer for in-ceiling low-frequency reinforcement that visually blends with standard ceiling finishes; part of Atlas Sound SHS series.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -28,6 +28,14 @@
   "product_page": "https://www.atlasied.com/shs-lf"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

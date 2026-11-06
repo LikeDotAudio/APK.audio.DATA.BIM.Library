@@ -8,13 +8,20 @@
  "description": "Medium Hinged-Cover Type 1 enclosure, 30.00 x 20.00 x 8.62 inches, Gray, Steel.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 508.0,
   "height_mm": 762.0,
   "depth_mm": 218.95
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "11-inch iPad Pro (M4) Wi‑Fi-only tablet with nano‑texture glass and 1TB storage in Space Black. Features a Thunderbolt/USB 4 (USB‑C) port and Smart Connector for Magic Keyboard.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 178.5,
   "height_mm": 247.6,
@@ -60,6 +60,15 @@
   "product_page": "https://www.apple.com/ipad-pro/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

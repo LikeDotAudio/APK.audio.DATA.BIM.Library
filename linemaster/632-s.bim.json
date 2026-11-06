@@ -8,7 +8,7 @@
  "description": "Linemaster Clipper series SPDT momentary foot switch, cast iron housing, black finish, single-stage action with screw terminal connections, rated 20A at 125VAC.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SCREW TERMINALS",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

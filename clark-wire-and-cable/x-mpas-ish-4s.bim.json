@@ -8,7 +8,7 @@
  "description": "2RU modular 4-position SMPTE socket split enclosure within Clark Wire & Cable’s MPAS system. Rack-mount panel that presents four SMPTE hybrid fiber receptacles for camera/base station connectivity.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -32,6 +32,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

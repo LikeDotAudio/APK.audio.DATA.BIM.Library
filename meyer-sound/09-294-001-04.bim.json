@@ -8,7 +8,7 @@
  "description": "Self-powered point-source loudspeaker in the ULTRA series with balanced analog XLR audio I/O and AC powerCON connectivity. This variant is the US region, 70° coverage, standard hardware, 3-pin XLR audio version.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -44,6 +44,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "AdderView Pro 4-port USB 2.0, DVI and audio KVM switch for switching keyboard/mouse, DVI video and stereo audio between four computers to a single user console.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB CONSOLE",
@@ -123,6 +123,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/885337-REG/Adder_AV4PRO_DVI_US_AdderView_PRO_DVI.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

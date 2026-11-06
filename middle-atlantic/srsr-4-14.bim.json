@@ -8,7 +8,7 @@
  "description": "SRSR Series 14RU Slide Out Rotating Rack Rail System in flat black powder coat; designed for easy access to rear equipment connections within millwork, cabinets, and tight spaces.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 14,
   "mount": "rack",
@@ -28,6 +28,14 @@
   "product_page": "https://www.legrandav.com/products/middle_atlantic_products/srsr-4-14"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

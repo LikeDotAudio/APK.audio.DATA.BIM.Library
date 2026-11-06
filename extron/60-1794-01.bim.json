@@ -8,7 +8,7 @@
  "description": "Network Button Panel with six customizable, backlit buttons; US 2‑gang wallplate; Ethernet control interface; PoE powered; designed for use with Extron control processors.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -33,6 +33,14 @@
   "product_page": "https://www.extron.com/product/nbp100"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

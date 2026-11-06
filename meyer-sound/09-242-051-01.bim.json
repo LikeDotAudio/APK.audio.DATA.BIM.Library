@@ -8,7 +8,7 @@
  "description": "Meyer Sound HMS-15 cinema surround loudspeaker (without bracket), UL & CE certified, IntelligentDC operation with 48 VDC via 5-pin Phoenix audio/power connectors (Input and Loop Out).",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

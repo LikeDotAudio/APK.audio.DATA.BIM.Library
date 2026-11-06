@@ -8,7 +8,7 @@
  "description": "Two-channel Decora-style wireless RTS wall switch kit for controlling Draper projection screens or shades equipped with Somfy RTS receivers. Ivory finish. Battery-powered with no external I/O connectors.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CHANNEL 1 BUTTONS",
@@ -38,6 +38,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

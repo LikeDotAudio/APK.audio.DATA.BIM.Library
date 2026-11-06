@@ -8,12 +8,19 @@
  "description": "Cool Shield Framed Drop Panel with clear melt-away panel (melts at 135°F), 54 in length x 27 in width, 1/4 in gasket on both sides.",
  "category": "Infrastructure",
  "class": "Infrastructure (by maker)",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 685.8,
   "height_mm": 1371.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

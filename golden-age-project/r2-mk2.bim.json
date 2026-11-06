@@ -8,7 +8,7 @@
  "description": "Passive ribbon microphone with a figure-8 polar pattern. 3-pin XLR connection, suitable for vocal and instrument recording; does not require phantom power.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "XLR",
@@ -23,6 +23,14 @@
   "product_page": "https://www.thomann.de/gb/golden_age_project_r2_mk2.htm"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

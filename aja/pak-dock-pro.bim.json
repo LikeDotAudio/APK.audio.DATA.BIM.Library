@@ -8,7 +8,7 @@
  "description": "External dock for AJA PAK media modules providing a USB 3.2 Gen2 (10Gbps) USB-C connection to a host computer for fast offload and access.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PAK MEDIA SLOT",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

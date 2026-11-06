@@ -8,7 +8,7 @@
  "description": "HDMI 2.0 Type D (micro) to Type A cable adaptor with retention clip, 3 m (118 in). Riedel part number 9300184.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI TYPE D (MICRO) PLUG",
@@ -28,6 +28,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

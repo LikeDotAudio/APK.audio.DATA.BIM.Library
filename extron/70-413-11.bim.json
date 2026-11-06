@@ -8,7 +8,7 @@
  "description": "Extron AAP double-space plate with Neutrik etherCON RJ-45 (Cat 5e) front jack to 110-style punchdown rear termination; black finish. Passive connectivity module for Ethernet terminations in Extron AAP frames.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -29,6 +29,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

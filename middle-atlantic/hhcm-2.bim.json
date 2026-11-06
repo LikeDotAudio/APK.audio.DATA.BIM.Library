@@ -8,7 +8,7 @@
  "description": "2-space hinged horizontal cable manager for 19-inch equipment racks; mounts to rack rails and routes/retains patch cables with a hinged cover; black powder-coat steel construction.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 483,
   "height_mm": 88.9
@@ -23,6 +23,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/cable-managers/hhcm.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

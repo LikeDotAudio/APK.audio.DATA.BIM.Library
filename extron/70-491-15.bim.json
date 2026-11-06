@@ -7,7 +7,7 @@
  "name": "Extron 70-491-15",
  "description": "Single-space Extron AAP module featuring two RJ-45 female jacks on the front and corresponding punchdown terminations on the rear for Cat 6 cabling.",
  "category": "Other",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

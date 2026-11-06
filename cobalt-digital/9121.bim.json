@@ -8,7 +8,7 @@
  "description": "openGear 3G/HD/SD-SDI redundancy switch and changeover card. Provides automatic or manual 2x1 input changeover to a reclocked SDI output; DVB-ASI compatible. Controlled via DashBoard within an openGear frame.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT A",
@@ -36,6 +36,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

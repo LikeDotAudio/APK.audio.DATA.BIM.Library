@@ -8,7 +8,7 @@
  "description": "Extron Architectural Adapter Plate with two RJ-45 female-to-female barrel couplers in a single-space AAP, black finish. Provides pass-through Ethernet connectivity.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ-45",
@@ -25,6 +25,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

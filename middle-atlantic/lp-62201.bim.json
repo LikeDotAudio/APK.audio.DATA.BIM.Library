@@ -8,7 +8,7 @@
  "description": "Vertical 0U switched power distribution unit, 16A at 208V input via NEMA L6-20P, providing 21x IEC C13 and 3x IEC C19 output receptacles.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 208,
   "current_a": 16
@@ -74,6 +74,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

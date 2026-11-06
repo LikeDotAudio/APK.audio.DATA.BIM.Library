@@ -8,7 +8,7 @@
  "description": "Omnidirectional earset headworn microphone (Black) terminated with Shure TQG (TA4F) connector for Shure bodypack transmitters and preamps.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "TQG",
@@ -29,6 +29,14 @@
   "product_page": "https://www.shure.com/en-US/products/microphones/mx153"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

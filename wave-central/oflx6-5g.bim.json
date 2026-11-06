@@ -8,7 +8,7 @@
  "description": "Flexible omnidirectional antenna with 6 dBi gain for 5.8 GHz operation used with Wave Central wireless video systems.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "5.8GHz 6dbi Flex Omni",
@@ -19,6 +19,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

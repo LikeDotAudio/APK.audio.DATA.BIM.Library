@@ -8,7 +8,7 @@
  "description": "Hitomi MatchBox Analyser for 3G/HD/SD-SDI lip-sync and alignment analysis.",
  "category": "Video",
  "class": "Sync & Timing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -53,6 +53,14 @@
   "product_page": "https://www.hitomi-broadcast.tv/products/matchbox-analyser/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

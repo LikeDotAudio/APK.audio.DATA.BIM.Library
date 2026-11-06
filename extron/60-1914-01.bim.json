@@ -8,7 +8,7 @@
  "description": "Extron IP Link Pro quad-core control processor, part number 60-1914-01. Provides network-based AV system control with serial, IR/serial, relays, and digital I/O.",
  "category": "Control",
  "class": "Control",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -126,6 +126,14 @@
   "product_page": "https://www.extron.com/product/ipcppro255qxi"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

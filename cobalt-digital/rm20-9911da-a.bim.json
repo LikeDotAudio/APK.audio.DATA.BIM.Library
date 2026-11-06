@@ -8,7 +8,7 @@
  "description": "Rear I/O module for the Cobalt Digital openGear 9911DA-8-BPX SDI distribution amplifier. Provides 1x SDI input with loop-through and 8x SDI outputs on 75Ω BNC.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "IN",
@@ -46,6 +46,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

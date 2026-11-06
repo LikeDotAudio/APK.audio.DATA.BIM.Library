@@ -8,7 +8,7 @@
  "description": "DECT sector panel antenna for 1880–1930 MHz with 12 dBi gain and N-type female socket. Typically used with Riedel Bolero wireless intercom systems.",
  "category": "Audio",
  "class": "Communications",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "N SOCKET",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

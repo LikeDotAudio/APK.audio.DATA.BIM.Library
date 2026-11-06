@@ -8,7 +8,7 @@
  "description": "Handheld fiber endface inspection kit based on FiberInspector Micro for visual inspection of fiber optic connectors with on-device display.",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -24,6 +24,14 @@
   "product_page": "https://www.flukenetworks.com/products/fiber-inspection-cameras/fiberinspector-micro"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

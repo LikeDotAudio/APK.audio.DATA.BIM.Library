@@ -8,7 +8,7 @@
  "description": "Roto-molded compact rolling rack case with 10U top slanted mixer rack and 6U front rack space, integrated wheels and pull handle, front and rear removable doors. Designed for 19-inch rack-mount audio gear.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 10,
   "mount": "rack",
@@ -18,6 +18,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/884182-REG/SKB_1SKB_R106W_Compact_Rolling_Rig.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

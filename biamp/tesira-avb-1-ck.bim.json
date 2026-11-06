@@ -8,7 +8,7 @@
  "description": "Tesira AVB network card kit enabling AVB audio over Ethernet for Tesira server-class platforms, capable of up to 420x420 AVB audio channels depending on system configuration.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AVB",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "12-space rack rail kit for Middle Atlantic MMR series mobile racks. EIA 19-inch rails with tapped holes, providing 12U of mounting capacity inside MMR enclosures.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 12,
   "mount": "rack",
@@ -28,6 +28,14 @@
   "product_page": "https://www.middleatlantic.com/products/accessories/rack-accessories/rack-rails/rr.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

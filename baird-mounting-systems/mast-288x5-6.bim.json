@@ -8,13 +8,20 @@
  "description": "2.88\" OD x 5' steel mast with 6\" base plate for antenna/satellite mounting; compatible with Baird non-penetrating roof mounts and platforms.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 73.15,
   "height_mm": 1524,
   "depth_mm": 73.15
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

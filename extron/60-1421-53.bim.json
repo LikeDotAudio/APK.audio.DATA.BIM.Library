@@ -8,7 +8,7 @@
  "description": "Decorator-style long-distance DTP transmitter for HDMI up to 330 feet (100 m) over a single twisted pair. Finish: White. Extron part number 60-1421-53.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI IN",
@@ -55,6 +55,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

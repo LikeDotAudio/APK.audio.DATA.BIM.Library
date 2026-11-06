@@ -8,7 +8,7 @@
  "description": "SD/HD/3G-SDI to USB 3.0 video capture converter. UVC compliant, driverless operation on Windows, macOS, Linux. SDI loop-through for monitoring.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB 3.0",
@@ -46,6 +46,14 @@
   "product_page": "https://inogeni.com/products/sdi2usb3/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "SDI surge protector for 75Ω SDI video lines. Protects equipment from high voltage surges such as lightning; supports bandwidth up to 1.5 Gbps (HD-SDI). Passive inline device.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI-SP",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

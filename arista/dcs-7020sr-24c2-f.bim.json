@@ -8,7 +8,7 @@
  "description": "Arista 7020SR Series 1RU data center switch with 24x 10GbE SFP+ and 2x 100GbE QSFP ports; supports PTP Boundary Clock functionality.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "MGMT",
@@ -94,6 +94,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

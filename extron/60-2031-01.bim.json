@@ -8,7 +8,7 @@
  "description": "Modular digital matrix switcher frame for Extron XTP Systems, configurable from 4x4 up to 16x16 using XTP II I/O boards; includes control interfaces and redundant power capability. Frame only; no I/O boards installed.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN",
@@ -63,6 +63,14 @@
   "product_page": "https://www.extron.com/product/xtpiicp1600"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

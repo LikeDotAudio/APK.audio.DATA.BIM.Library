@@ -8,7 +8,7 @@
  "description": "1G Pro AV over IP Encoder with DTP3 for HDMI transport over twisted pair to a NAV 1G stream.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -74,6 +74,14 @@
   "product_page": "https://www.extron.com/product/nave111dtp3"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

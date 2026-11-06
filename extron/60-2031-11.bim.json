@@ -8,7 +8,7 @@
  "description": "Modular digital matrix switcher frame for Extron XTP Systems, configurable from 4x4 up to 16x16, featuring redundant power supply (RPS) and SpeedSwitch technology. Frame provides controller, front USB CONFIG, LAN and serial control; video/audio/control I/O provided by modular input/output boards.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "CONFIG",
@@ -53,6 +53,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

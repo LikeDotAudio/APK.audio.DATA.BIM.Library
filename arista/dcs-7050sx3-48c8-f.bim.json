@@ -8,7 +8,7 @@
  "description": "Arista 7050X3 1RU data center Ethernet switch with 48x 1/10GbE SFP+ and 8x 100GbE QSFP ports, front-to-rear airflow (-F) and dual AC power supplies.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB",
@@ -132,6 +132,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

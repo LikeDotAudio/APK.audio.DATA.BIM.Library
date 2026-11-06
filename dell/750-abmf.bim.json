@@ -8,7 +8,7 @@
  "description": "Low-profile RS-232 serial port adapter card for Dell PCs, providing one DB9 COM port.",
  "category": "Accessories",
  "class": "Accessory",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SERIAL (COM)",
@@ -23,6 +23,14 @@
   "product_page": "https://www.dell.com/en-us/shop/optional-serial-card-com-low-profile/apd/750-abmf"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

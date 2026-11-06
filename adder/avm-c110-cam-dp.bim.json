@@ -8,7 +8,7 @@
  "description": "AdderView Matrix C110 Computer Access Module for connecting a host computer to an AdderView Matrix system via DisplayPort video and USB for keyboard/mouse, with RJ45 link to the matrix.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LINK",
@@ -48,6 +48,14 @@
   ]
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

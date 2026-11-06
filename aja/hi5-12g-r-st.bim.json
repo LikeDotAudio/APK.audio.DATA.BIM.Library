@@ -8,7 +8,7 @@
  "description": "12G-SDI to HDMI 2.0 converter with integrated ST singlemode fiber SDI receiver.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "OPTICAL IN",
@@ -48,6 +48,14 @@
   "product_page": "https://www.aja.com/products/hi5-12g"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "DirecTV Slimline 5-satellite SWM LNB with integrated Single Wire Multiswitch. Receives 99°(Ka), 101°(Ku), 103°(Ka), 110°(Ku), and 119°(Ku) orbital slots and outputs a single coax feed supporting up to 8 tuners (with required 21V power inserter).",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SWM",
@@ -29,6 +29,14 @@
   "product_page": "https://www.weaknees.com/directv-slimline-swm-lnb.php"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

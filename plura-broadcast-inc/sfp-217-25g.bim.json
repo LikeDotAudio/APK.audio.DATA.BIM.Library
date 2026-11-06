@@ -8,7 +8,7 @@
  "description": "17\" 4K UHD IP Broadcast Monitor (3840 x 2160) with SFP/SFP+ 1G/10G/25G network interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SFP/SFP+ 1G/10G/25G",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "ULTRA-X20 loudspeaker, US standard variant with RMS monitoring using 5-pin XLR.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RMS IN",
@@ -69,6 +69,14 @@
   "product_page": "https://meyersound.com/product/ultra-x20/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

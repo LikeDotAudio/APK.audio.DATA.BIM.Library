@@ -8,7 +8,7 @@
  "description": "4-button remote control switch for Adder AV4PRO and CCS4-USB; connects via 8P8C (RJ45) to the host KVM to remotely select channels.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RC4 REMOTE LINK",
@@ -41,6 +41,14 @@
   "product_page": "https://www.kvm-switches-online.com/rc4-8p8c.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Active HDMI-to-DisplayPort converter for connecting an HDMI source to a DisplayPort monitor, supporting up to 4K resolution.",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HDMI",
@@ -39,6 +39,14 @@
   "product_page": "https://www.amazon.com/dp/B07G796JF8"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

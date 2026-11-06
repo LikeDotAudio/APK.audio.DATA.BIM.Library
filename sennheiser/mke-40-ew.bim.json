@@ -8,7 +8,7 @@
  "description": "Clip-on cardioid lavalier microphone variant for Sennheiser Evolution Wireless systems with locking 3.5 mm TRS plug.",
  "category": "Audio",
  "class": "Wireless",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LOCKING 3.5 mm TRS (EW)",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

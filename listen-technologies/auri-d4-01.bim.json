@@ -8,7 +8,7 @@
  "description": "Four-bay docking and charging station for Listen Technologies Auri devices (Auracast broadcast receivers/transmitters). Provides charging and storage for up to four Auri units.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DC IN 12V",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

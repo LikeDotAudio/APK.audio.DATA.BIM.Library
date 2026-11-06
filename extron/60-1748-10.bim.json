@@ -8,7 +8,7 @@
  "description": "Compact TouchLink Control Adapter that adds control ports to compatible Extron TouchLink panels. Provides LAN/PoE network connection, bidirectional RS‑232, IR/Serial, digital I/O, and relays for device control.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN/PoE",
@@ -69,6 +69,14 @@
   "product_page": "https://www.extron.com/product/tlca1"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "Storage Credenza Base w/ HPL Doors, Adj Shelf, Standard HPL Top and Cable Brush - 24\" d x 30\" w x 30\" h",
  "category": "Accessories",
  "class": "Cable",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 762,
   "height_mm": 762,
   "depth_mm": 609.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

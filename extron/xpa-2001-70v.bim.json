@@ -8,7 +8,7 @@
  "description": "200 W mono 70 V power amplifier for distributed audio systems.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -54,6 +54,14 @@
   "product_page": "https://www.extron.com/product/xpa-2001-70v"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

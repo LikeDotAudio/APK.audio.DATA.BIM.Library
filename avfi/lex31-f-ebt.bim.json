@@ -8,13 +8,20 @@
  "description": "Multimedia lectern with highly resistant ThermoWrap laminate finish, pocket door, integrated fan, 14 RU rack rail installed; rear access, MAGKEY security, four heavy-duty casters (two locking).",
  "category": "Accessories",
  "class": "Mount & Hardware",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 14,
   "mount": "rack",
   "height_mm": 622.3
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

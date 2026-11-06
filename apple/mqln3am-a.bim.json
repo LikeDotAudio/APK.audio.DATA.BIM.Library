@@ -8,7 +8,7 @@
  "description": "Apple 70W USB‑C Power Adapter for Mac notebooks and USB‑C devices. Provides up to 70W USB Power Delivery via a single USB‑C port.",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -42,6 +42,14 @@
   "product_page": "https://www.apple.com/shop/product/MQLN3AM/A/70w-usb-c-power-adapter"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

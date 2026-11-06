@@ -8,7 +8,7 @@
  "description": "Active two-way studio monitor with 3\" woofer and 3/4\" tweeter; balanced analog XLR input; integrated amplifiers; ISS auto-standby.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "INPUT",
@@ -44,6 +44,14 @@
   "product_page": "https://www.genelec.com/8010a"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "WR Series 37RU roll out rotating steel rack with 32-inch useable depth for built-in millwork installations.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "depth_mm": 812.8,
   "rack_units": 37,
@@ -29,6 +29,14 @@
   "product_page": "https://www.middleatlantic.com/products/racks-and-enclosures/wr-series.aspx"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

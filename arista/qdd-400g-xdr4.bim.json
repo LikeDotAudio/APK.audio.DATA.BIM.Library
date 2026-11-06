@@ -8,7 +8,7 @@
  "description": "Arista 400GBASE-XDR4 QSFP-DD parallel singlemode fiber transceiver. Provides 400G Ethernet over 4 optical lanes (PAM4) using MPO-12/APC interface on SMF with up to 2 km reach; QSFP-DD host electrical interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "QSFP-DD",
@@ -40,6 +40,14 @@
  },
  "sources": [
   "symbols",
-  "symbols-stub"
- ]
+  "symbols-stub",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

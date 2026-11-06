@@ -8,7 +8,7 @@
  "description": "Vertical-mount WheatNet-IP talent station with lighted MIC ON/OFF switches, built-in headphone amplifier, headphone level control, and headphone source selector with OLED source display.",
  "category": "Microphones",
  "class": "Microphone",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HEADPHONES",
@@ -31,6 +31,14 @@
   "product_page": "https://wheatstone.com/products/wheatnet-ip/interfaces-accessories/ts-4-talent-station"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "10-inch touch panel controller for Cisco Room series; table stand version; wired via Ethernet (PoE) for room control and scheduling.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -33,6 +33,14 @@
   "product_page": "https://www.cisco.com/c/en/us/products/collaboration-endpoints/webex-room-navigator/index.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "HD/SD-SDI distribution amplifier/repeater, 1 x 4, equalized/reclocked, 143 Mb to 1.5 Gb, RoHS compliant.",
  "category": "Audio",
  "class": "Amplifier",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "HD/SD-SDI IN",
@@ -50,6 +50,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/271049-REG/AJA_HD5DA_HD_SD_SDI_Distribution_Amplifier.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "TiMax TrackerD4 Shadow integration device for ArtNet and sACN lighting control and VISCA camera control; provides real-time positional tracking output for lighting and PTZ cameras.",
  "category": "Video",
  "class": "Camera",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "NETWORK",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

@@ -8,7 +8,7 @@
  "description": "Apple Mac Studio desktop computer with Apple M4 Max chip (16‑core CPU, 40‑core GPU, 16‑core Neural Engine), 64GB unified memory, and 2TB SSD. Rear I/O includes Thunderbolt 4 (USB‑C), USB‑A, HDMI, 10Gb Ethernet, 3.5 mm headphone jack, and AC power inlet. Front I/O includes USB‑C and SDXC card slot.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 197,
   "height_mm": 95,
@@ -114,6 +114,15 @@
   "product_page": "https://www.apple.com/mac-studio/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical",
+   "ports"
+  ]
+ }
 }

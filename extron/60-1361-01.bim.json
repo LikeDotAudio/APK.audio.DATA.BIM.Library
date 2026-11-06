@@ -8,7 +8,7 @@
  "description": "High power network injector designed to power Extron 12\", 15\", and 17\" TouchLink Pro touchpanels over Ethernet.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DATA IN",
@@ -39,6 +39,14 @@
   "product_page": "https://www.extron.com/product/pi140"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

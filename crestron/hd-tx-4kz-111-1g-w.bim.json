@@ -8,7 +8,7 @@
  "description": "DM Lite 4K60 4:4:4 Transmitter for USB-C DisplayPort signal extension over CATx cable, 1‑gang wall plate (white).",
  "category": "Computing",
  "class": "Peripheral",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "USB-C",
@@ -50,6 +50,14 @@
   "product_page": "https://www.crestron.com/Products/Video/DigitalMedia-Distribution/DM-Lite/HD-TX-4KZ-111-1G-W"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

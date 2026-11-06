@@ -8,7 +8,7 @@
  "description": "Tripp Lite Protect It! 4-outlet surge protector with 4-ft power cord; NEMA 5-15P input to four NEMA 5-15R surge-protected outlets.",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "AC PLUG",
@@ -37,6 +37,14 @@
   "product_page": "https://www.tripplite.com/protect-it-4-outlet-surge-protector-4-ft-cord~TLP404"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

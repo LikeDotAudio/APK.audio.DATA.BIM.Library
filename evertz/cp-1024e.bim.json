@@ -8,7 +8,7 @@
  "description": "Router control panel, shallow depth 1RU with 3 TFT LCD screens, 5 clickable rotary encoders, and 24 backlit buttons (key cap only). Connects via Ethernet and requires MAGNUM-Router control system.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "ETHERNET",
@@ -23,6 +23,14 @@
   "product_page": "https://www.evertz.com/products/CP-1024E"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

@@ -8,12 +8,19 @@
  "description": "C5 Series 2-bay credenza frame with 31-inch height and 27-inch depth for furniture-style rack installations.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "height_mm": 787.4,
   "depth_mm": 685.8
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

@@ -8,13 +8,20 @@
  "description": "Blow Molded Utility Case (7.5 x 5 x 2.69 Inches) 8 Inch Diagonal Length",
  "category": "Video",
  "class": "Display",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 127,
   "height_mm": 68.33,
   "depth_mm": 190.5
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

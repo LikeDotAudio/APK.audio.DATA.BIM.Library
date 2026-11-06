@@ -8,7 +8,7 @@
  "description": "Dual LC 3G-SDI fiber transmitter SFP set for AJA devices. Provides two singlemode LC optical outputs supporting SD/HD/3G-SDI over fiber.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LC OPTICAL TX",
@@ -24,6 +24,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

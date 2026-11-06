@@ -8,13 +8,20 @@
  "description": "3.5-inch (2U) heavy-duty rack-mount shelf for standard equipment racks. No built-in connectors or I/O.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "height_mm": 88.9,
   "rack_units": 2,
   "mount": "rack"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

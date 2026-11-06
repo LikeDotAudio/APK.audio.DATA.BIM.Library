@@ -8,7 +8,7 @@
  "description": "Extron HAI 100 4K Plus is a 4K/60 HDMI audio embedder that inserts two‑channel analog or S/PDIF digital audio onto an HDMI output while passing 4K/60 video with HDCP 2.2 support.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RS-232",
@@ -85,6 +85,14 @@
   "product_page": "https://www.extron.com/product/hai1004kplus"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

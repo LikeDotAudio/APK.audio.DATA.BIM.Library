@@ -8,7 +8,7 @@
  "description": "64x64 Dante audio networking expansion card for Allen & Heath SQ Series mixers and AHM-64, supporting 48 kHz and 96 kHz operation via the I/O Port.",
  "category": "Audio",
  "class": "Audio I/O",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE PRIMARY",
@@ -31,6 +31,14 @@
   "product_page": "https://www.allen-heath.com/ahproducts/dante-64x64/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

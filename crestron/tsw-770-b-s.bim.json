@@ -8,7 +8,7 @@
  "description": "7 in. Wall Mount Touch Screen, Black Smooth finish. PoE-powered Crestron touchscreen for control and user interface.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "LAN PoE",
@@ -33,6 +33,14 @@
   "product_page": "https://www.crestron.com/Products/Control-Surfaces/Touch-Screens/TSW-770-Series"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

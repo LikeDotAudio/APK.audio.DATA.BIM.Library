@@ -8,7 +8,7 @@
  "description": "Standard PDU 24\" Long with 8 NEMA 5-15R 120V Outlets and a 15' NEMA 5- 15P Input Cord",
  "category": "Power",
  "class": "Power",
- "stage": "declared",
+ "stage": "seeded",
  "power": {
   "voltage_v": 120,
   "current_a": 15
@@ -48,6 +48,7 @@
  "seeded": {
   "from": "symbols-seed (AI-enriched 2026-01)",
   "fields": [
+   "ports",
    "power"
   ]
  }

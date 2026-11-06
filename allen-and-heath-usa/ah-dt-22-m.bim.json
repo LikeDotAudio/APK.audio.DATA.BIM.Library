@@ -8,7 +8,7 @@
  "description": "2in x 2out Dante I/O expander with 2 dLive 96kHz mic/line inputs and 2 line outputs on Phoenix (Euroblock) connectors; supports PoE or 12V DC power; switchable 48kHz / 96kHz sample rate; includes surface-mount ears.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DANTE",
@@ -60,6 +60,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

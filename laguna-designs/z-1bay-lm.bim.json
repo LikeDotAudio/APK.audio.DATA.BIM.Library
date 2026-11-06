@@ -8,13 +8,20 @@
  "description": "Single Bay 8U rack cabinet leg mount; rack accessory for supporting a single bay cabinet with no I/O connectors.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 8,
   "mount": "rack",
   "height_mm": 355.6
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical"
+  ]
+ }
 }

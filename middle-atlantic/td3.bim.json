@@ -8,7 +8,7 @@
  "description": "3-space textured rack drawer for 19-inch equipment racks.",
  "category": "Infrastructure",
  "class": "Rack & Enclosure",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 483,
   "height_mm": 133.35
@@ -17,6 +17,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/464795-REG/Middle_Atlantic_TD3_Textured_Drawer_3_Space.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

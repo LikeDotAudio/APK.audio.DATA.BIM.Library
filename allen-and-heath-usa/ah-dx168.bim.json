@@ -8,7 +8,7 @@
  "description": "16-in/8-out portable DX expander stagebox for Allen & Heath SQ, Avantis, and dLive systems. Provides 16 remote-controlled mic/line XLR inputs and 8 XLR line outputs over DX Link at 96kHz.",
  "category": "Audio",
  "class": "Audio",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "DX IN",
@@ -80,6 +80,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

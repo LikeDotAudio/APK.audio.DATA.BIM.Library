@@ -8,7 +8,7 @@
  "description": "Canon RF‑mount 1.4× teleconverter for EOS R system lenses. Increases focal length by 1.4× while maintaining electronic communication for AF, exposure, and metadata. Compatible with select Canon RF telephoto lenses; dust- and water-resistant construction.",
  "category": "Video",
  "class": "Video Processing",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "width_mm": 71.2,
   "height_mm": 71.2,
@@ -29,6 +29,14 @@
   "product_page": "https://www.bhphotovideo.com/c/product/1581472-REG/canon_4113c002_extender_rf_1_4x.html"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "physical"
+  ]
+ }
 }

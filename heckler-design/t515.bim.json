@@ -8,7 +8,7 @@
  "description": "PoE+ to USB-C power and Ethernet adapter designed to integrate with Heckler MX Wall Mounts, providing hardwired network connectivity and power delivery to USB-C tablets.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "PoE+",
@@ -31,6 +31,14 @@
   "product_page": "https://hecklerdesign.com/products/ethernet-and-poe-usb-c-adapter-for-mx-wall-mount"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }

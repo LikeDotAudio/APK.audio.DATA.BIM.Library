@@ -8,7 +8,7 @@
  "description": "Seervision Base Processing appliance providing computer vision/AI acceleration for Q-SYS autonomous camera tracking. Includes SDI capture card. 2RU form factor. Supports one camera tracking/analysis channel.",
  "category": "Computing",
  "class": "Server & Parts",
- "stage": "declared",
+ "stage": "seeded",
  "physical": {
   "rack_units": 2,
   "mount": "rack",
@@ -25,6 +25,14 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "physical",
+   "ports"
+  ]
+ }
 }

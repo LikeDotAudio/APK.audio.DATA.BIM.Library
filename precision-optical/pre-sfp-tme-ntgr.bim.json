@@ -8,7 +8,7 @@
  "description": "Copper SFP transceiver module coded for Netgear (NTGR), supporting 10/100/1000M over RJ45 up to 100 meters, industrial temperature (I-Temp).",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "RJ45 10/100/1000M",
@@ -20,6 +20,13 @@
   }
  ],
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "ports"
+  ]
+ }
 }

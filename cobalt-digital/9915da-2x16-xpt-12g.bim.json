@@ -8,7 +8,7 @@
  "description": "12G/3G/HD/SD-SDI dual-channel multi-rate reclocking distribution amplifier openGear card with 2x16 output crosspoint (outputs assignable to either input). Optional -DA-SFP provides SFP cages for optical/SDI modules.",
  "category": "Network",
  "class": "Network",
- "stage": "declared",
+ "stage": "seeded",
  "ports": [
   {
    "group": "SDI IN",
@@ -67,6 +67,14 @@
   "product_page": "https://cobaltdigital.com/products/9915da-2x16-xpt-12g/"
  },
  "sources": [
-  "symbols"
- ]
+  "symbols",
+  "symbols-seed"
+ ],
+ "seeded": {
+  "from": "symbols-seed (AI-enriched 2026-01)",
+  "fields": [
+   "media",
+   "ports"
+  ]
+ }
 }
