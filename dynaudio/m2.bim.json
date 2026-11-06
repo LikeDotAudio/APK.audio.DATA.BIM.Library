@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/m2",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "M2",
+ "name": "Dynaudio M2",
+ "description": "Dynaudio M2 · Mid field · 45–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 680.0,
+  "height_mm": 340.0,
+  "depth_mm": 500.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 87,
+    "FrequencyLow": 45,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 1000,
+    "CentreHeight": 240.0,
+    "WooferHeight": 240.0,
+    "NearField": true,
+    "MidField": true,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1030a",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1030A",
+ "name": "Genelec 1030A",
+ "description": "Genelec 1030A · Near field · 55–18k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 200.0,
+  "height_mm": 312.0,
+  "depth_mm": 240.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 55,
+    "FrequencyHigh": 18000,
+    "CrossoverFrequency": 3500,
+    "CentreHeight": 175.0,
+    "WooferHeight": 90.0,
+    "NearField": true,
+    "MidField": false,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

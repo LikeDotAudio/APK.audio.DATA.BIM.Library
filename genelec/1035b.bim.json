@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1035b",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1035B",
+ "name": "Genelec 1035B",
+ "description": "Genelec 1035B · Main · 31–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 1105.0,
+  "height_mm": 820.0,
+  "depth_mm": 775.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 31,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 400,
+    "CentreHeight": 550.0,
+    "WooferHeight": 410.0,
+    "NearField": false,
+    "MidField": false,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

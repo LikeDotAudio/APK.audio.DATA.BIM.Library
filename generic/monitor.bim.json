@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "generic/monitor",
+ "manufacturer": "Generic",
+ "maker": "generic",
+ "model": "monitor",
+ "name": "Studio monitor",
+ "description": "Studio monitor",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "stub",
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 87,
+    "MaxSpl": 112,
+    "FrequencyLow": 45,
+    "FrequencyHigh": 22000,
+    "OmniBelow": 300,
+    "CoverageHorizontal": 90,
+    "CoverageVertical": 60,
+    "Pattern": "cardioid",
+    "EnclosureVolume": 12,
+    "FiguresTypical": true
+   }
+  }
+ },
+ "sources": [
+  "acoustic-presets"
+ ],
+ "seeded": {
+  "from": "Acoustic presets: a class's typical datasheet figures (EDITORS.Acoustic.Like.audio js/acoustics/devices.js)",
+  "fields": [
+   "ifc"
+  ]
+ }
+}

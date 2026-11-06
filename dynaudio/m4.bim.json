@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/m4",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "M4",
+ "name": "Dynaudio M4",
+ "description": "Dynaudio M4 · Main · 35–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 787.0,
+  "height_mm": 914.0,
+  "depth_mm": 700.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 35,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 250,
+    "CentreHeight": 457.0,
+    "WooferHeight": 457.0,
+    "NearField": false,
+    "MidField": false,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

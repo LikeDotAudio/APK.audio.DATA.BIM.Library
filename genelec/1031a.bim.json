@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1031a",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1031A",
+ "name": "Genelec 1031A",
+ "description": "Genelec 1031A · Near field · 48–22k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 250.0,
+  "height_mm": 393.0,
+  "depth_mm": 290.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 48,
+    "FrequencyHigh": 22000,
+    "CrossoverFrequency": 2200,
+    "CentreHeight": 240.0,
+    "WooferHeight": 120.0,
+    "NearField": true,
+    "MidField": false,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

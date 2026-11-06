@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "generic/horn-90x50",
+ "manufacturer": "Generic",
+ "maker": "generic",
+ "model": "horn-90x50",
+ "name": "Projection 90×50 horn",
+ "description": "Projection 90×50 horn",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "stub",
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 104,
+    "MaxSpl": 133,
+    "FrequencyLow": 60,
+    "FrequencyHigh": 18000,
+    "OmniBelow": 500,
+    "CoverageHorizontal": 90,
+    "CoverageVertical": 50,
+    "Pattern": "horn",
+    "EnclosureVolume": 45,
+    "FiguresTypical": true
+   }
+  }
+ },
+ "sources": [
+  "acoustic-presets"
+ ],
+ "seeded": {
+  "from": "Acoustic presets: a class's typical datasheet figures (EDITORS.Acoustic.Like.audio js/acoustics/devices.js)",
+  "fields": [
+   "ifc"
+  ]
+ }
+}

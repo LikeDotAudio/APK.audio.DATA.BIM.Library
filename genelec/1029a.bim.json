@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1029a",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1029A",
+ "name": "Genelec 1029A",
+ "description": "Genelec 1029A · Mid field · 70–18k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 151.0,
+  "height_mm": 247.0,
+  "depth_mm": 191.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 70,
+    "FrequencyHigh": 18000,
+    "CrossoverFrequency": 3300,
+    "CentreHeight": 140.0,
+    "WooferHeight": 70.0,
+    "NearField": true,
+    "MidField": true,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/bm5",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "BM5",
+ "name": "Dynaudio BM5",
+ "description": "Dynaudio BM5 · Near field · 50–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 204.0,
+  "height_mm": 310.0,
+  "depth_mm": 252.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 88,
+    "FrequencyLow": 50,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 2500,
+    "CentreHeight": 200.0,
+    "WooferHeight": 120.0,
+    "NearField": true,
+    "MidField": false,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "tannoy/dmt-8",
+ "manufacturer": "Tannoy",
+ "maker": "tannoy",
+ "model": "DMT 8",
+ "name": "Tannoy DMT 8",
+ "description": "Tannoy DMT 8 · 8\" coaxial · 22 L",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "stub",
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "COAXIAL"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 90,
+    "MaxSpl": 110,
+    "FrequencyLow": 55,
+    "FrequencyHigh": 20000,
+    "OmniBelow": 400,
+    "CoverageHorizontal": 90,
+    "CoverageVertical": 90,
+    "Pattern": "horn",
+    "Driver": "coaxial 8\"",
+    "EnclosureVolume": 22,
+    "FiguresTypical": true
+   }
+  }
+ },
+ "sources": [
+  "acoustic-presets"
+ ],
+ "seeded": {
+  "from": "Acoustic presets: a class's typical datasheet figures (EDITORS.Acoustic.Like.audio js/acoustics/devices.js)",
+  "fields": [
+   "ifc"
+  ]
+ }
+}

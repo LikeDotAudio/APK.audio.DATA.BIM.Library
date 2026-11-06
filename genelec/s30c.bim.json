@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/s30c",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "S30C",
+ "name": "Genelec S30C",
+ "description": "Genelec S30C · Mid field · 43–25k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 320.0,
+  "height_mm": 495.0,
+  "depth_mm": 290.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 43,
+    "FrequencyHigh": 25000,
+    "CrossoverFrequency": 420,
+    "CentreHeight": 250.0,
+    "WooferHeight": 120.0,
+    "NearField": true,
+    "MidField": true,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

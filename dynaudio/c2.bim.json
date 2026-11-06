@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/c2",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "C2",
+ "name": "Dynaudio C2",
+ "description": "Dynaudio C2 · Mid field · 40–25k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 220.0,
+  "height_mm": 400.0,
+  "depth_mm": 275.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 83,
+    "FrequencyLow": 40,
+    "FrequencyHigh": 25000,
+    "CrossoverFrequency": 2500,
+    "CentreHeight": 225.0,
+    "WooferHeight": 150.0,
+    "NearField": true,
+    "MidField": true,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

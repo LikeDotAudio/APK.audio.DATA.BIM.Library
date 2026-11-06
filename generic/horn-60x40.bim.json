@@ -1,0 +1,40 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "generic/horn-60x40",
+ "manufacturer": "Generic",
+ "maker": "generic",
+ "model": "horn-60x40",
+ "name": "Projection 60×40 horn",
+ "description": "Projection 60×40 horn",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "stub",
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 107,
+    "MaxSpl": 135,
+    "FrequencyLow": 65,
+    "FrequencyHigh": 18000,
+    "OmniBelow": 600,
+    "CoverageHorizontal": 60,
+    "CoverageVertical": 40,
+    "Pattern": "horn",
+    "EnclosureVolume": 35,
+    "FiguresTypical": true
+   }
+  }
+ },
+ "sources": [
+  "acoustic-presets"
+ ],
+ "seeded": {
+  "from": "Acoustic presets: a class's typical datasheet figures (EDITORS.Acoustic.Like.audio js/acoustics/devices.js)",
+  "fields": [
+   "ifc"
+  ]
+ }
+}

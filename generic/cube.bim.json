@@ -1,0 +1,41 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "generic/cube",
+ "manufacturer": "Generic",
+ "maker": "generic",
+ "model": "cube",
+ "name": "Mix cube",
+ "description": "Mix cube · 4.5\" full-range · 3 L",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "stub",
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 86,
+    "MaxSpl": 104,
+    "FrequencyLow": 150,
+    "FrequencyHigh": 15000,
+    "OmniBelow": 800,
+    "CoverageHorizontal": 120,
+    "CoverageVertical": 120,
+    "Pattern": "cardioid",
+    "Driver": "full-range 4.5\"",
+    "EnclosureVolume": 3,
+    "FiguresTypical": true
+   }
+  }
+ },
+ "sources": [
+  "acoustic-presets"
+ ],
+ "seeded": {
+  "from": "Acoustic presets: a class's typical datasheet figures (EDITORS.Acoustic.Like.audio js/acoustics/devices.js)",
+  "fields": [
+   "ifc"
+  ]
+ }
+}

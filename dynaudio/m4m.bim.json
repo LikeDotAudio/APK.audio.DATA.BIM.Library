@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/m4m",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "M4M",
+ "name": "Dynaudio M4M",
+ "description": "Dynaudio M4M · Main · 35–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 1000,
+  "height_mm": 1000,
+  "depth_mm": 600.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 35,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 250,
+    "CentreHeight": 500.0,
+    "WooferHeight": 500.0,
+    "NearField": false,
+    "MidField": false,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/c3",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "C3",
+ "name": "Dynaudio C3",
+ "description": "Dynaudio C3 · Main · 35–25k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 350.0,
+  "height_mm": 800.0,
+  "depth_mm": 510.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 87,
+    "FrequencyLow": 35,
+    "FrequencyHigh": 25000,
+    "CrossoverFrequency": 1000,
+    "CentreHeight": 500.0,
+    "WooferHeight": 300.0,
+    "NearField": false,
+    "MidField": true,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1039a",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1039A",
+ "name": "Genelec 1039A",
+ "description": "Genelec 1039A · Main · 30–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 1050.0,
+  "height_mm": 820.0,
+  "depth_mm": 550.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 30,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 400,
+    "CentreHeight": 410.0,
+    "WooferHeight": 410.0,
+    "NearField": false,
+    "MidField": false,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

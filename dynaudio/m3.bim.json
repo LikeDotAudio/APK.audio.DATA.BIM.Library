@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/m3",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "M3",
+ "name": "Dynaudio M3",
+ "description": "Dynaudio M3 · Main · 40–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 555.0,
+  "height_mm": 775.0,
+  "depth_mm": 505.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 88,
+    "FrequencyLow": 40,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 250,
+    "CentreHeight": 387.0,
+    "WooferHeight": 387.0,
+    "NearField": false,
+    "MidField": true,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

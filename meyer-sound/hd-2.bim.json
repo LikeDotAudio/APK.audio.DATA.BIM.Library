@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/hd-2",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "HD-2",
+ "name": "Meyer Sound HD-2",
+ "description": "Meyer HD-2 · Main · 32–22k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 355.6,
+  "height_mm": 527.1,
+  "depth_mm": 355.6
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 32,
+    "FrequencyHigh": 22000,
+    "CentreHeight": 355.6,
+    "WooferHeight": 203.2,
+    "NearField": false,
+    "MidField": true,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

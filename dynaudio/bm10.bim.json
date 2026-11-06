@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/bm10",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "BM10",
+ "name": "Dynaudio BM10",
+ "description": "Dynaudio BM10 · Near field · 50–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 230.0,
+  "height_mm": 315.0,
+  "depth_mm": 289.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 82,
+    "FrequencyLow": 50,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 2500,
+    "CentreHeight": 205.0,
+    "WooferHeight": 125.0,
+    "NearField": true,
+    "MidField": false,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

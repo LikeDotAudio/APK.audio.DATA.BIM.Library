@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1038a",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1038A",
+ "name": "Genelec 1038A",
+ "description": "Genelec 1038A · Main · 35–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 480.0,
+  "height_mm": 810.0,
+  "depth_mm": 420.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 35,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 410,
+    "CentreHeight": 650.0,
+    "WooferHeight": 240.0,
+    "NearField": false,
+    "MidField": true,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

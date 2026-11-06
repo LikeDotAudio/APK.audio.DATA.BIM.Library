@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/ppm2",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "PPM2",
+ "name": "Dynaudio PPM2",
+ "description": "Dynaudio PPM2 · Near field · 50–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 205.0,
+  "height_mm": 333.0,
+  "depth_mm": 278.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 81,
+    "FrequencyLow": 50,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 2500,
+    "CentreHeight": 160.0,
+    "WooferHeight": 90.0,
+    "NearField": true,
+    "MidField": false,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

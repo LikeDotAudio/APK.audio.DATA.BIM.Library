@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/bm15",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "BM15",
+ "name": "Dynaudio BM15",
+ "description": "Dynaudio BM15 · Mid field · 40–22k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 270.0,
+  "height_mm": 435.0,
+  "depth_mm": 435.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 88,
+    "FrequencyLow": 40,
+    "FrequencyHigh": 22000,
+    "CrossoverFrequency": 2500,
+    "CentreHeight": 210.0,
+    "WooferHeight": 150.0,
+    "NearField": true,
+    "MidField": true,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1037b",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1037B",
+ "name": "Genelec 1037B",
+ "description": "Genelec 1037B · Main · 37–21k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 400.0,
+  "height_mm": 680.0,
+  "depth_mm": 380.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 37,
+    "FrequencyHigh": 21000,
+    "CrossoverFrequency": 420,
+    "CentreHeight": 500.0,
+    "WooferHeight": 190.0,
+    "NearField": false,
+    "MidField": true,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

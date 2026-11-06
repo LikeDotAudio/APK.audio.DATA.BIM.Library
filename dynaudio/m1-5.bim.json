@@ -1,0 +1,45 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "dynaudio/m1-5",
+ "manufacturer": "Dynaudio",
+ "maker": "dynaudio",
+ "model": "M1.5",
+ "name": "Dynaudio M1.5",
+ "description": "Dynaudio M1.5 · Mid field · 40–20k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 300.0,
+  "height_mm": 440.0,
+  "depth_mm": 400.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "Sensitivity": 88,
+    "FrequencyLow": 40,
+    "FrequencyHigh": 20000,
+    "CrossoverFrequency": 2500,
+    "CentreHeight": 220.0,
+    "WooferHeight": 220.0,
+    "NearField": true,
+    "MidField": true,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

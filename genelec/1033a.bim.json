@@ -1,0 +1,44 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "genelec/1033a",
+ "manufacturer": "Genelec",
+ "maker": "genelec",
+ "model": "1033A",
+ "name": "Genelec 1033A",
+ "description": "Genelec 1033A · Main · 37–22k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 700.0,
+  "height_mm": 550.0,
+  "depth_mm": 450.0
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 37,
+    "FrequencyHigh": 22000,
+    "CrossoverFrequency": 410,
+    "CentreHeight": 285.0,
+    "WooferHeight": 270.0,
+    "NearField": false,
+    "MidField": true,
+    "MainMonitor": true
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}

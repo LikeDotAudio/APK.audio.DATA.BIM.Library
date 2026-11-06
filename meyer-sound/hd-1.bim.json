@@ -1,0 +1,43 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "meyer-sound/hd-1",
+ "manufacturer": "Meyer Sound",
+ "maker": "meyer-sound",
+ "model": "HD-1",
+ "name": "Meyer Sound HD-1",
+ "description": "Meyer HD-1 · Mid field · 32–22k Hz",
+ "category": "Audio",
+ "class": "Loudspeaker",
+ "stage": "seeded",
+ "physical": {
+  "width_mm": 304.8,
+  "height_mm": 406.4,
+  "depth_mm": 355.6
+ },
+ "ifc": {
+  "psets": {
+   "Pset_AudioVisualApplianceTypeSpeaker": {
+    "SpeakerType": "FULLRANGE"
+   },
+   "APK_LoudspeakerType": {
+    "FrequencyLow": 32,
+    "FrequencyHigh": 22000,
+    "CentreHeight": 254.0,
+    "WooferHeight": 152.4,
+    "NearField": true,
+    "MidField": true,
+    "MainMonitor": false
+   }
+  }
+ },
+ "sources": [
+  "acoustx"
+ ],
+ "seeded": {
+  "from": "Acoustic X studio-monitor database (EDITORS.Acoustic.Like.audio js/acoustx/data.json)",
+  "fields": [
+   "physical",
+   "ifc"
+  ]
+ }
+}
