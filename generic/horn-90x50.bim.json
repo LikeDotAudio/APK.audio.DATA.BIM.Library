@@ -8,7 +8,7 @@
  "description": "Projection 90×50 horn",
  "category": "Audio",
  "class": "Loudspeaker",
- "stage": "stub",
+ "stage": "declared",
  "ifc": {
   "psets": {
    "Pset_AudioVisualApplianceTypeSpeaker": {
@@ -24,17 +24,12 @@
     "CoverageVertical": 50,
     "Pattern": "horn",
     "EnclosureVolume": 45,
+    "NominalImpedance": 8,
     "FiguresTypical": true
    }
   }
  },
  "sources": [
   "acoustic-presets"
- ],
- "seeded": {
-  "from": "Acoustic presets: a class's typical datasheet figures (EDITORS.Acoustic.Like.audio js/acoustics/devices.js)",
-  "fields": [
-   "ifc"
-  ]
- }
+ ]
 }
