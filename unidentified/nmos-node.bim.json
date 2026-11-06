@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "unidentified/nmos-node",
+ "manufacturer": "Unidentified",
+ "maker": "unidentified",
+ "model": "NMOS node",
+ "name": "Unidentified NMOS node",
+ "category": "Network",
+ "class": "NMOS",
+ "stage": "stub",
+ "ports": [
+  {
+   "group": "RECEIVER 0",
+   "side": "input",
+   "domain": "network",
+   "signal": "IS-04 receiver"
+  },
+  {
+   "group": "SENDER 0",
+   "side": "output",
+   "domain": "network",
+   "signal": "IS-04 sender"
+  }
+ ],
+ "sources": [
+  "bench"
+ ],
+ "note": "a device type the bench showed and no catalogue names — a stub; each instance on the bench keeps the terminals it showed",
+ "updated_at": "2026-11-05T20:56:55-0500"
+}

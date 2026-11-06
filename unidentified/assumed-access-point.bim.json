@@ -1,0 +1,30 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "unidentified/assumed-access-point",
+ "manufacturer": "Unidentified",
+ "maker": "unidentified",
+ "model": "Assumed Access Point",
+ "name": "Unidentified Assumed Access Point",
+ "category": "Network",
+ "class": "assumed fabric",
+ "stage": "stub",
+ "ports": [
+  {
+   "group": "cell",
+   "side": "connection",
+   "domain": "network",
+   "signal": "assumed 802.11 cell — 11 associated device(s)"
+  },
+  {
+   "group": "uplink",
+   "side": "connection",
+   "domain": "network",
+   "signal": "assumed uplink to the switch"
+  }
+ ],
+ "sources": [
+  "bench"
+ ],
+ "note": "a device type the bench showed and no catalogue names — a stub; each instance on the bench keeps the terminals it showed",
+ "updated_at": "2026-11-05T20:56:55-0500"
+}
