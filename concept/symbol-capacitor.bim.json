@@ -1,0 +1,95 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/symbol-capacitor",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "symbol-capacitor",
+ "name": "Capacitor (Schematic symbol)",
+ "description": "Passive Capacitor symbol. Parallel plates.",
+ "category": "Other",
+ "class": "Concept · Schematic symbol",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PIN_A",
+   "terminal": "1",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PIN_B",
+   "terminal": "2",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "symbol.capacitor",
+   "name": "CAPACITOR",
+   "size": {
+    "w": 1.2,
+    "h": 0.6
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": 0
+     },
+     {
+      "x": -0.08,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.08,
+      "y": -0.25
+     },
+     {
+      "x": -0.08,
+      "y": 0.25
+     }
+    ],
+    [
+     {
+      "x": 0.08,
+      "y": -0.25
+     },
+     {
+      "x": 0.08,
+      "y": 0.25
+     }
+    ],
+    [
+     {
+      "x": 0.08,
+      "y": 0
+     },
+     {
+      "x": 0.45,
+      "y": 0
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "PIN_A",
+     "side": "input",
+     "label": "1"
+    },
+    {
+     "id": "PIN_B",
+     "side": "output",
+     "label": "2"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

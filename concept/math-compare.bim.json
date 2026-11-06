@@ -1,0 +1,157 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/math-compare",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "math-compare",
+ "name": "Math Cmp (Math & Logic)",
+ "description": "Arithmetic Comparator (A vs B). Outputs EQ, GT, LT booleans.",
+ "category": "Other",
+ "class": "Concept · Math & Logic",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "A",
+   "terminal": "A",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "numeric"
+  },
+  {
+   "group": "B",
+   "terminal": "B",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "numeric"
+  },
+  {
+   "group": "EQ",
+   "terminal": "=",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  },
+  {
+   "group": "GT",
+   "terminal": ">",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  },
+  {
+   "group": "LT",
+   "terminal": "<",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "math.compare",
+   "name": "MATH_CMP",
+   "size": {
+    "w": 1.6,
+    "h": 1.2
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.4,
+      "y": -0.4
+     },
+     {
+      "x": 0.4,
+      "y": -0.4
+     },
+     {
+      "x": 0.4,
+      "y": 0.4
+     },
+     {
+      "x": -0.4,
+      "y": 0.4
+     },
+     {
+      "x": -0.4,
+      "y": -0.4
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": -0.15
+     },
+     {
+      "x": 0.2,
+      "y": -0.15
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": -0.05
+     },
+     {
+      "x": 0.2,
+      "y": -0.05
+     }
+    ],
+    [
+     {
+      "x": 0.1,
+      "y": 0.1
+     },
+     {
+      "x": -0.1,
+      "y": 0.2
+     },
+     {
+      "x": 0.1,
+      "y": 0.3
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "A",
+     "side": "input",
+     "label": "A",
+     "domain": "numeric"
+    },
+    {
+     "id": "B",
+     "side": "input",
+     "label": "B",
+     "domain": "numeric"
+    },
+    {
+     "id": "EQ",
+     "side": "output",
+     "label": "=",
+     "domain": "logic_bool"
+    },
+    {
+     "id": "GT",
+     "side": "output",
+     "label": ">",
+     "domain": "logic_bool"
+    },
+    {
+     "id": "LT",
+     "side": "output",
+     "label": "<",
+     "domain": "logic_bool"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

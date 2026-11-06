@@ -1,0 +1,109 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/adapter-transcode",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "adapter-transcode",
+ "name": "Codec Transcode (Adapter)",
+ "description": "Media Transcoder & Converter: converts video/audio codecs and formats (e.g. H.264 to ProRes, PCM to AAC).",
+ "category": "Other",
+ "class": "Concept · Adapter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "terminal": "out",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PROFILE",
+   "terminal": "prof",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "adapter.transcode",
+   "name": "CODEC_TRANSCODE",
+   "size": {
+    "w": 1.6,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": -0.3
+     },
+     {
+      "x": 0.45,
+      "y": -0.3
+     },
+     {
+      "x": 0.45,
+      "y": 0.3
+     },
+     {
+      "x": -0.45,
+      "y": 0.3
+     },
+     {
+      "x": -0.45,
+      "y": -0.3
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": -0.1
+     },
+     {
+      "x": 0.2,
+      "y": 0.1
+     }
+    ],
+    [
+     {
+      "x": 0.2,
+      "y": -0.1
+     },
+     {
+      "x": -0.2,
+      "y": 0.1
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "IN",
+     "side": "input",
+     "label": "in"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "out"
+    },
+    {
+     "id": "PROFILE",
+     "side": "control",
+     "label": "prof"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

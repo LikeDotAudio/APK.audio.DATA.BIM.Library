@@ -1,0 +1,119 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/symbol-xlr",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "symbol-xlr",
+ "name": "Xlr 3Pin (Schematic symbol)",
+ "description": "3-Pin Balanced XLR Audio Connector (Pin 1 GND, Pin 2 Hot, Pin 3 Cold).",
+ "category": "Other",
+ "class": "Concept · Schematic symbol",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PIN1_GND",
+   "terminal": "1 (GND)",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PIN2_HOT",
+   "terminal": "2 (HOT)",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PIN3_COLD",
+   "terminal": "3 (COLD)",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "symbol.xlr",
+   "name": "XLR_3PIN",
+   "size": {
+    "w": 1.4,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.3,
+      "y": -0.3
+     },
+     {
+      "x": 0.3,
+      "y": -0.3
+     },
+     {
+      "x": 0.3,
+      "y": 0.3
+     },
+     {
+      "x": -0.3,
+      "y": 0.3
+     },
+     {
+      "x": -0.3,
+      "y": -0.3
+     }
+    ],
+    [
+     {
+      "x": -0.15,
+      "y": 0.1
+     },
+     {
+      "x": -0.15,
+      "y": 0.12
+     }
+    ],
+    [
+     {
+      "x": 0.15,
+      "y": 0.1
+     },
+     {
+      "x": 0.15,
+      "y": 0.12
+     }
+    ],
+    [
+     {
+      "x": 0,
+      "y": -0.15
+     },
+     {
+      "x": 0,
+      "y": -0.13
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "PIN1_GND",
+     "side": "input",
+     "label": "1 (GND)"
+    },
+    {
+     "id": "PIN2_HOT",
+     "side": "output",
+     "label": "2 (HOT)"
+    },
+    {
+     "id": "PIN3_COLD",
+     "side": "output",
+     "label": "3 (COLD)"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/symbol-opamp",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "symbol-opamp",
+ "name": "Op Amp (Schematic symbol)",
+ "description": "Operational Amplifier. Inverting (-), Non-inverting (+), Output, Power rails.",
+ "category": "Other",
+ "class": "Concept · Schematic symbol",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "INV",
+   "terminal": "-",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "NON_INV",
+   "terminal": "+",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "terminal": "out",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "V_POS",
+   "terminal": "V+",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "V_NEG",
+   "terminal": "V-",
+   "side": "supply",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "symbol.opamp",
+   "name": "OP_AMP",
+   "size": {
+    "w": 1.6,
+    "h": 1.2
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.4,
+      "y": 0.45
+     },
+     {
+      "x": 0.4,
+      "y": 0
+     },
+     {
+      "x": -0.4,
+      "y": -0.45
+     },
+     {
+      "x": -0.4,
+      "y": 0.45
+     }
+    ],
+    [
+     {
+      "x": -0.32,
+      "y": 0.22
+     },
+     {
+      "x": -0.22,
+      "y": 0.22
+     }
+    ],
+    [
+     {
+      "x": -0.32,
+      "y": -0.22
+     },
+     {
+      "x": -0.22,
+      "y": -0.22
+     }
+    ],
+    [
+     {
+      "x": -0.27,
+      "y": -0.27
+     },
+     {
+      "x": -0.27,
+      "y": -0.17
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "INV",
+     "side": "input",
+     "label": "-"
+    },
+    {
+     "id": "NON_INV",
+     "side": "input",
+     "label": "+"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "out"
+    },
+    {
+     "id": "V_POS",
+     "side": "control",
+     "label": "V+"
+    },
+    {
+     "id": "V_NEG",
+     "side": "power",
+     "label": "V-"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

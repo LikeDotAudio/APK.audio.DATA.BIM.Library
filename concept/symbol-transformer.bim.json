@@ -1,0 +1,135 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/symbol-transformer",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "symbol-transformer",
+ "name": "Transformer (Schematic symbol)",
+ "description": "Audio Isolation Transformer. Dual coupled coils.",
+ "category": "Other",
+ "class": "Concept · Schematic symbol",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "PRI_HI",
+   "terminal": "P+",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PRI_LO",
+   "terminal": "P-",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SEC_HI",
+   "terminal": "S+",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SEC_LO",
+   "terminal": "S-",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "symbol.transformer",
+   "name": "TRANSFORMER",
+   "size": {
+    "w": 1.5,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": 0.3
+     },
+     {
+      "x": -0.2,
+      "y": 0.3
+     },
+     {
+      "x": -0.2,
+      "y": -0.3
+     },
+     {
+      "x": -0.45,
+      "y": -0.3
+     }
+    ],
+    [
+     {
+      "x": -0.05,
+      "y": 0.35
+     },
+     {
+      "x": -0.05,
+      "y": -0.35
+     }
+    ],
+    [
+     {
+      "x": 0.05,
+      "y": 0.35
+     },
+     {
+      "x": 0.05,
+      "y": -0.35
+     }
+    ],
+    [
+     {
+      "x": 0.45,
+      "y": 0.3
+     },
+     {
+      "x": 0.2,
+      "y": 0.3
+     },
+     {
+      "x": 0.2,
+      "y": -0.3
+     },
+     {
+      "x": 0.45,
+      "y": -0.3
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "PRI_HI",
+     "side": "input",
+     "label": "P+"
+    },
+    {
+     "id": "PRI_LO",
+     "side": "input",
+     "label": "P-"
+    },
+    {
+     "id": "SEC_HI",
+     "side": "output",
+     "label": "S+"
+    },
+    {
+     "id": "SEC_LO",
+     "side": "output",
+     "label": "S-"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

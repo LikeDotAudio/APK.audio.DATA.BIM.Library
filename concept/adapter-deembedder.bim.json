@@ -1,0 +1,125 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/adapter-deembedder",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "adapter-deembedder",
+ "name": "Sdi Deembedder (Adapter)",
+ "description": "SMPTE ST 299-1 SDI Audio De-embedder. Demuxes 16 channels of embedded AES3 audio from HD/3G-SDI.",
+ "category": "Other",
+ "class": "Concept · Adapter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "SDI_IN",
+   "terminal": "sdi in",
+   "side": "input",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "SDI_THRU",
+   "terminal": "sdi thru",
+   "side": "output",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO_1_8",
+   "terminal": "ch 1-8",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "AUDIO_9_16",
+   "terminal": "ch 9-16",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "adapter.deembedder",
+   "name": "SDI_DEEMBEDDER",
+   "size": {
+    "w": 1.8,
+    "h": 1.2
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": -0.35
+     },
+     {
+      "x": 0.45,
+      "y": -0.35
+     },
+     {
+      "x": 0.45,
+      "y": 0.35
+     },
+     {
+      "x": -0.45,
+      "y": 0.35
+     },
+     {
+      "x": -0.45,
+      "y": -0.35
+     }
+    ],
+    [
+     {
+      "x": -0.25,
+      "y": 0
+     },
+     {
+      "x": 0.25,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0.25,
+      "y": -0.2
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "SDI_IN",
+     "side": "input",
+     "label": "sdi in",
+     "domain": "video"
+    },
+    {
+     "id": "SDI_THRU",
+     "side": "output",
+     "label": "sdi thru",
+     "domain": "video"
+    },
+    {
+     "id": "AUDIO_1_8",
+     "side": "output",
+     "label": "ch 1-8",
+     "domain": "audio"
+    },
+    {
+     "id": "AUDIO_9_16",
+     "side": "output",
+     "label": "ch 9-16",
+     "domain": "audio"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

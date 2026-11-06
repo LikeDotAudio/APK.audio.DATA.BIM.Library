@@ -1,0 +1,113 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/idea-value",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "idea-value",
+ "name": "Idea Value (Math & Logic)",
+ "description": "Idea / Parameter Value source. Inlines an idea, constant, or switch into the schematic.",
+ "category": "Other",
+ "class": "Concept · Math & Logic",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VAL_IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "universal"
+  },
+  {
+   "group": "VAL_OUT",
+   "terminal": "idea",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "universal"
+  },
+  {
+   "group": "PARAM",
+   "terminal": "param",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1,
+   "signal": "universal"
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "idea.value",
+   "name": "IDEA_VALUE",
+   "size": {
+    "w": 1.5,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.35,
+      "y": 0
+     },
+     {
+      "x": -0.18,
+      "y": 0.3
+     },
+     {
+      "x": 0.18,
+      "y": 0.3
+     },
+     {
+      "x": 0.35,
+      "y": 0
+     },
+     {
+      "x": 0.18,
+      "y": -0.3
+     },
+     {
+      "x": -0.18,
+      "y": -0.3
+     },
+     {
+      "x": -0.35,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.1,
+      "y": 0
+     },
+     {
+      "x": 0.1,
+      "y": 0
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "VAL_IN",
+     "side": "input",
+     "label": "in",
+     "domain": "universal"
+    },
+    {
+     "id": "VAL_OUT",
+     "side": "output",
+     "label": "idea",
+     "domain": "universal"
+    },
+    {
+     "id": "PARAM",
+     "side": "control",
+     "label": "param",
+     "domain": "universal"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

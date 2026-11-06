@@ -1,0 +1,121 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/flow-process",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "flow-process",
+ "name": "Flow Process (Flow)",
+ "description": "Something done to the signal on its way through.",
+ "category": "Other",
+ "class": "Concept · Flow",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "terminal": "out",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "CTL",
+   "terminal": "ctl",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PWR",
+   "terminal": "pwr",
+   "side": "supply",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "flow.process",
+   "name": "FLOW_PROCESS",
+   "size": {
+    "w": 1.6,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": 0
+     },
+     {
+      "x": -0.15,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.15,
+      "y": -0.28
+     },
+     {
+      "x": -0.15,
+      "y": 0.28
+     },
+     {
+      "x": 0.15,
+      "y": 0.28
+     },
+     {
+      "x": 0.15,
+      "y": -0.28
+     },
+     {
+      "x": -0.15,
+      "y": -0.28
+     }
+    ],
+    [
+     {
+      "x": 0.15,
+      "y": 0
+     },
+     {
+      "x": 0.45,
+      "y": 0
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "IN",
+     "side": "input",
+     "label": "in"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "out"
+    },
+    {
+     "id": "CTL",
+     "side": "control",
+     "label": "ctl"
+    },
+    {
+     "id": "PWR",
+     "side": "power",
+     "label": "pwr"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

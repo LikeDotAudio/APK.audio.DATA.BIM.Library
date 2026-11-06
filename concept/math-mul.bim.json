@@ -1,0 +1,115 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/math-mul",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "math-mul",
+ "name": "Math Mul (Math & Logic)",
+ "description": "Arithmetic Multiplication (A × B). Scale factor or product.",
+ "category": "Other",
+ "class": "Concept · Math & Logic",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "A",
+   "terminal": "A",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "numeric"
+  },
+  {
+   "group": "B",
+   "terminal": "B",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "numeric"
+  },
+  {
+   "group": "OUT",
+   "terminal": "×",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "numeric"
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "math.mul",
+   "name": "MATH_MUL",
+   "size": {
+    "w": 1.4,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.35,
+      "y": -0.35
+     },
+     {
+      "x": 0.35,
+      "y": -0.35
+     },
+     {
+      "x": 0.35,
+      "y": 0.35
+     },
+     {
+      "x": -0.35,
+      "y": 0.35
+     },
+     {
+      "x": -0.35,
+      "y": -0.35
+     }
+    ],
+    [
+     {
+      "x": -0.15,
+      "y": -0.15
+     },
+     {
+      "x": 0.15,
+      "y": 0.15
+     }
+    ],
+    [
+     {
+      "x": -0.15,
+      "y": 0.15
+     },
+     {
+      "x": 0.15,
+      "y": -0.15
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "A",
+     "side": "input",
+     "label": "A",
+     "domain": "numeric"
+    },
+    {
+     "id": "B",
+     "side": "input",
+     "label": "B",
+     "domain": "numeric"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "×",
+     "domain": "numeric"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

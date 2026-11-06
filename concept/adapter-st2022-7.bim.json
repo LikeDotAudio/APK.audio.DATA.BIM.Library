@@ -1,0 +1,124 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/adapter-st2022-7",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "adapter-st2022-7",
+ "name": "St2022 7 Redundancy (Adapter)",
+ "description": "SMPTE ST 2022-7 Seamless Hitless Protection Switching. Merges redundant Red & Blue network paths.",
+ "category": "Other",
+ "class": "Concept · Adapter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "RED_PATH",
+   "terminal": "red (A)",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "BLUE_PATH",
+   "terminal": "blue (B)",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "terminal": "stream",
+   "side": "output",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "STATUS",
+   "terminal": "stat",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "adapter.st2022_7",
+   "name": "ST2022_7_REDUNDANCY",
+   "size": {
+    "w": 1.6,
+    "h": 1.1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.4,
+      "y": -0.3
+     },
+     {
+      "x": 0.4,
+      "y": -0.3
+     },
+     {
+      "x": 0.4,
+      "y": 0.3
+     },
+     {
+      "x": -0.4,
+      "y": 0.3
+     },
+     {
+      "x": -0.4,
+      "y": -0.3
+     }
+    ],
+    [
+     {
+      "x": -0.25,
+      "y": -0.15
+     },
+     {
+      "x": 0.25,
+      "y": -0.15
+     }
+    ],
+    [
+     {
+      "x": -0.25,
+      "y": 0.15
+     },
+     {
+      "x": 0.25,
+      "y": 0.15
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "RED_PATH",
+     "side": "input",
+     "label": "red (A)",
+     "domain": "network"
+    },
+    {
+     "id": "BLUE_PATH",
+     "side": "input",
+     "label": "blue (B)",
+     "domain": "network"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "stream",
+     "domain": "network"
+    },
+    {
+     "id": "STATUS",
+     "side": "control",
+     "label": "stat"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

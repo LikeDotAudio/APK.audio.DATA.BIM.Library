@@ -1,0 +1,137 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/adapter-demux",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "adapter-demux",
+ "name": "Container Demux (Adapter)",
+ "description": "Media Container Demultiplexer: demuxes MP4, MOV, MKV, MXF into Video, Audio, and ANC tracks.",
+ "category": "Other",
+ "class": "Concept · Adapter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "FILE_IN",
+   "terminal": "file",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "container"
+  },
+  {
+   "group": "VIDEO_OUT",
+   "terminal": "video",
+   "side": "output",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO_OUT",
+   "terminal": "audio",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "ANC_OUT",
+   "terminal": "anc",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "ancillary"
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "adapter.demux",
+   "name": "CONTAINER_DEMUX",
+   "size": {
+    "w": 1.8,
+    "h": 1.4
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.4,
+      "y": -0.2
+     },
+     {
+      "x": 0.4,
+      "y": -0.45
+     },
+     {
+      "x": 0.4,
+      "y": 0.45
+     },
+     {
+      "x": -0.4,
+      "y": 0.2
+     },
+     {
+      "x": -0.4,
+      "y": -0.2
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": 0
+     },
+     {
+      "x": 0.15,
+      "y": -0.25
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": 0
+     },
+     {
+      "x": 0.15,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": 0
+     },
+     {
+      "x": 0.15,
+      "y": 0.25
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "FILE_IN",
+     "side": "input",
+     "label": "file",
+     "domain": "container"
+    },
+    {
+     "id": "VIDEO_OUT",
+     "side": "output",
+     "label": "video",
+     "domain": "video"
+    },
+    {
+     "id": "AUDIO_OUT",
+     "side": "output",
+     "label": "audio",
+     "domain": "audio"
+    },
+    {
+     "id": "ANC_OUT",
+     "side": "output",
+     "label": "anc",
+     "domain": "ancillary"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

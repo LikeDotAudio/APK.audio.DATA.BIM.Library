@@ -1,0 +1,182 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/adapter-st2110-gateway",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "adapter-st2110-gateway",
+ "name": "St2110 Gateway (Adapter)",
+ "description": "SMPTE ST 2110 IP Media Gateway. Separates or combines -20 video, -30 audio, -40 ANC over 10G/25G IP.",
+ "category": "Other",
+ "class": "Concept · Adapter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "ETH_PRIMARY",
+   "terminal": "eth1",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ETH_SECONDARY",
+   "terminal": "eth2",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "ST2110_20",
+   "terminal": "video (-20)",
+   "side": "output",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "ST2110_30",
+   "terminal": "audio (-30)",
+   "side": "output",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "ST2110_40",
+   "terminal": "anc (-40)",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "ancillary"
+  },
+  {
+   "group": "PTP_10",
+   "terminal": "ptp (-10)",
+   "side": "connection",
+   "domain": "clock",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "adapter.st2110_gateway",
+   "name": "ST2110_GATEWAY",
+   "size": {
+    "w": 2,
+    "h": 1.5
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.5,
+      "y": -0.4
+     },
+     {
+      "x": 0.5,
+      "y": -0.4
+     },
+     {
+      "x": 0.5,
+      "y": 0.4
+     },
+     {
+      "x": -0.5,
+      "y": 0.4
+     },
+     {
+      "x": -0.5,
+      "y": -0.4
+     }
+    ],
+    [
+     {
+      "x": -0.3,
+      "y": -0.15
+     },
+     {
+      "x": -0.3,
+      "y": 0.15
+     }
+    ],
+    [
+     {
+      "x": -0.4,
+      "y": 0
+     },
+     {
+      "x": -0.2,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": 0.1,
+      "y": -0.2
+     },
+     {
+      "x": 0.4,
+      "y": -0.2
+     }
+    ],
+    [
+     {
+      "x": 0.1,
+      "y": 0
+     },
+     {
+      "x": 0.4,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": 0.1,
+      "y": 0.2
+     },
+     {
+      "x": 0.4,
+      "y": 0.2
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "ETH_PRIMARY",
+     "side": "input",
+     "label": "eth1",
+     "domain": "network"
+    },
+    {
+     "id": "ETH_SECONDARY",
+     "side": "input",
+     "label": "eth2",
+     "domain": "network"
+    },
+    {
+     "id": "ST2110_20",
+     "side": "output",
+     "label": "video (-20)",
+     "domain": "video"
+    },
+    {
+     "id": "ST2110_30",
+     "side": "output",
+     "label": "audio (-30)",
+     "domain": "audio"
+    },
+    {
+     "id": "ST2110_40",
+     "side": "output",
+     "label": "anc (-40)",
+     "domain": "ancillary"
+    },
+    {
+     "id": "PTP_10",
+     "side": "control",
+     "label": "ptp (-10)",
+     "domain": "clock"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

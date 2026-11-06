@@ -1,0 +1,115 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/flow-split",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "flow-split",
+ "name": "Flow Split (Flow)",
+ "description": "One in, two out. Two ports on one edge, spread by the rule.",
+ "category": "Other",
+ "class": "Concept · Flow",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "OUT_A",
+   "terminal": "A",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "OUT_B",
+   "terminal": "B",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "CTL",
+   "terminal": "ctl",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PWR",
+   "terminal": "pwr",
+   "side": "supply",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "flow.split",
+   "name": "FLOW_SPLIT",
+   "size": {
+    "w": 1.6,
+    "h": 1.2
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0.45,
+      "y": 0.28
+     }
+    ],
+    [
+     {
+      "x": 0,
+      "y": 0
+     },
+     {
+      "x": 0.45,
+      "y": -0.28
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "IN",
+     "side": "input",
+     "label": "in"
+    },
+    {
+     "id": "OUT_A",
+     "side": "output",
+     "label": "A"
+    },
+    {
+     "id": "OUT_B",
+     "side": "output",
+     "label": "B"
+    },
+    {
+     "id": "CTL",
+     "side": "control",
+     "label": "ctl"
+    },
+    {
+     "id": "PWR",
+     "side": "power",
+     "label": "pwr"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

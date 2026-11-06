@@ -1,0 +1,127 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/symbol-compressor",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "symbol-compressor",
+ "name": "Compressor (Schematic symbol)",
+ "description": "Dynamics Compressor / Limiter block with sidechain.",
+ "category": "Other",
+ "class": "Concept · Schematic symbol",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "terminal": "out",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "SIDECHAIN",
+   "terminal": "sc",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "THRESH",
+   "terminal": "thr",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PWR",
+   "terminal": "pwr",
+   "side": "supply",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "symbol.compressor",
+   "name": "COMPRESSOR",
+   "size": {
+    "w": 1.6,
+    "h": 1.1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.4,
+      "y": 0.35
+     },
+     {
+      "x": 0.4,
+      "y": 0.35
+     },
+     {
+      "x": 0.4,
+      "y": -0.35
+     },
+     {
+      "x": -0.4,
+      "y": -0.35
+     },
+     {
+      "x": -0.4,
+      "y": 0.35
+     }
+    ],
+    [
+     {
+      "x": -0.3,
+      "y": -0.2
+     },
+     {
+      "x": 0,
+      "y": -0.1
+     },
+     {
+      "x": 0.3,
+      "y": 0.05
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "IN",
+     "side": "input",
+     "label": "in"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "out"
+    },
+    {
+     "id": "SIDECHAIN",
+     "side": "input",
+     "label": "sc"
+    },
+    {
+     "id": "THRESH",
+     "side": "control",
+     "label": "thr"
+    },
+    {
+     "id": "PWR",
+     "side": "power",
+     "label": "pwr"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

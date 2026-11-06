@@ -1,0 +1,107 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/symbol-preamp",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "symbol-preamp",
+ "name": "Preamp (Schematic symbol)",
+ "description": "Mic/Line Preamplifier block. Low-noise gain stage.",
+ "category": "Other",
+ "class": "Concept · Schematic symbol",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "OUT",
+   "terminal": "out",
+   "side": "output",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "GAIN",
+   "terminal": "gain",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PWR",
+   "terminal": "pwr",
+   "side": "supply",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "symbol.preamp",
+   "name": "PREAMP",
+   "size": {
+    "w": 1.6,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": -0.3
+     },
+     {
+      "x": 0.35,
+      "y": 0
+     },
+     {
+      "x": -0.45,
+      "y": 0.3
+     },
+     {
+      "x": -0.45,
+      "y": -0.3
+     }
+    ],
+    [
+     {
+      "x": -0.1,
+      "y": -0.1
+     },
+     {
+      "x": 0.1,
+      "y": 0.1
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "IN",
+     "side": "input",
+     "label": "in"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "out"
+    },
+    {
+     "id": "GAIN",
+     "side": "control",
+     "label": "gain"
+    },
+    {
+     "id": "PWR",
+     "side": "power",
+     "label": "pwr"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

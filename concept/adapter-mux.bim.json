@@ -1,0 +1,137 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/adapter-mux",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "adapter-mux",
+ "name": "Container Mux (Adapter)",
+ "description": "Media Container Multiplexer: multiplexes Video, Audio, and ANC into an MP4/MKV/MXF container.",
+ "category": "Other",
+ "class": "Concept · Adapter",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "VIDEO_IN",
+   "terminal": "video",
+   "side": "input",
+   "domain": "video",
+   "count": 1
+  },
+  {
+   "group": "AUDIO_IN",
+   "terminal": "audio",
+   "side": "input",
+   "domain": "audio",
+   "count": 1
+  },
+  {
+   "group": "ANC_IN",
+   "terminal": "anc",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "ancillary"
+  },
+  {
+   "group": "FILE_OUT",
+   "terminal": "file",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "container"
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "adapter.mux",
+   "name": "CONTAINER_MUX",
+   "size": {
+    "w": 1.8,
+    "h": 1.4
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.4,
+      "y": -0.45
+     },
+     {
+      "x": 0.4,
+      "y": -0.2
+     },
+     {
+      "x": 0.4,
+      "y": 0.2
+     },
+     {
+      "x": -0.4,
+      "y": 0.45
+     },
+     {
+      "x": -0.4,
+      "y": -0.45
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": -0.25
+     },
+     {
+      "x": 0.15,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": 0
+     },
+     {
+      "x": 0.15,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": 0.25
+     },
+     {
+      "x": 0.15,
+      "y": 0
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "VIDEO_IN",
+     "side": "input",
+     "label": "video",
+     "domain": "video"
+    },
+    {
+     "id": "AUDIO_IN",
+     "side": "input",
+     "label": "audio",
+     "domain": "audio"
+    },
+    {
+     "id": "ANC_IN",
+     "side": "input",
+     "label": "anc",
+     "domain": "ancillary"
+    },
+    {
+     "id": "FILE_OUT",
+     "side": "output",
+     "label": "file",
+     "domain": "container"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

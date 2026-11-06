@@ -1,0 +1,107 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/shop-nic",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "shop-nic",
+ "name": "Shop Nic (Shop)",
+ "description": "An ethernet interface, as the Terminals table terminates one: rx in, tx out. Place it and name it after the interface — enp12s0, enp5s0f0.",
+ "category": "Other",
+ "class": "Concept · Shop",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "rx",
+   "terminal": "rx",
+   "side": "input",
+   "domain": "network",
+   "count": 1
+  },
+  {
+   "group": "tx",
+   "terminal": "tx",
+   "side": "output",
+   "domain": "network",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "shop.nic",
+   "name": "SHOP_NIC",
+   "size": {
+    "w": 1.6,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.3,
+      "y": -0.3
+     },
+     {
+      "x": 0.3,
+      "y": -0.3
+     },
+     {
+      "x": 0.3,
+      "y": 0.3
+     },
+     {
+      "x": -0.3,
+      "y": 0.3
+     },
+     {
+      "x": -0.3,
+      "y": -0.3
+     }
+    ],
+    [
+     {
+      "x": -0.12,
+      "y": 0.3
+     },
+     {
+      "x": -0.12,
+      "y": 0.42
+     },
+     {
+      "x": 0.12,
+      "y": 0.42
+     },
+     {
+      "x": 0.12,
+      "y": 0.3
+     }
+    ],
+    [
+     {
+      "x": -0.21,
+      "y": -0.12
+     },
+     {
+      "x": 0.21,
+      "y": -0.12
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "rx",
+     "side": "input",
+     "label": "rx",
+     "domain": "network"
+    },
+    {
+     "id": "tx",
+     "side": "output",
+     "label": "tx",
+     "domain": "network"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

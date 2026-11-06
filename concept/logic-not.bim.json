@@ -1,0 +1,99 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/logic-not",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "logic-not",
+ "name": "Logic Not (Math & Logic)",
+ "description": "ANSI / IEEE NOT Inverter Gate. Inverts true / false.",
+ "category": "Other",
+ "class": "Concept · Math & Logic",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  },
+  {
+   "group": "OUT",
+   "terminal": "out",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "logic.not",
+   "name": "LOGIC_NOT",
+   "size": {
+    "w": 1.4,
+    "h": 0.8
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.35,
+      "y": -0.3
+     },
+     {
+      "x": 0.15,
+      "y": 0
+     },
+     {
+      "x": -0.35,
+      "y": 0.3
+     },
+     {
+      "x": -0.35,
+      "y": -0.3
+     }
+    ],
+    [
+     {
+      "x": 0.15,
+      "y": -0.06
+     },
+     {
+      "x": 0.27,
+      "y": -0.06
+     },
+     {
+      "x": 0.27,
+      "y": 0.06
+     },
+     {
+      "x": 0.15,
+      "y": 0.06
+     },
+     {
+      "x": 0.15,
+      "y": -0.06
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "IN",
+     "side": "input",
+     "label": "in",
+     "domain": "logic_bool"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "out",
+     "domain": "logic_bool"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

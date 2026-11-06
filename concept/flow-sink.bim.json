@@ -1,0 +1,107 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/flow-sink",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "flow-sink",
+ "name": "Flow Sink (Flow)",
+ "description": "Where signal stops. Input only, on the left.",
+ "category": "Other",
+ "class": "Concept · Flow",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "IN",
+   "terminal": "in",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "CTL",
+   "terminal": "ctl",
+   "side": "connection",
+   "domain": "signal",
+   "count": 1
+  },
+  {
+   "group": "PWR",
+   "terminal": "pwr",
+   "side": "supply",
+   "domain": "power",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "flow.sink",
+   "name": "FLOW_SINK",
+   "size": {
+    "w": 1.6,
+    "h": 1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.45,
+      "y": 0
+     },
+     {
+      "x": 0.05,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": 0.05,
+      "y": -0.3
+     },
+     {
+      "x": 0.05,
+      "y": 0.3
+     }
+    ],
+    [
+     {
+      "x": 0.25,
+      "y": -0.18
+     },
+     {
+      "x": 0.25,
+      "y": 0.18
+     }
+    ],
+    [
+     {
+      "x": 0.42,
+      "y": -0.08
+     },
+     {
+      "x": 0.42,
+      "y": 0.08
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "IN",
+     "side": "input",
+     "label": "in"
+    },
+    {
+     "id": "CTL",
+     "side": "control",
+     "label": "ctl"
+    },
+    {
+     "id": "PWR",
+     "side": "power",
+     "label": "pwr"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/symbol-ground",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "symbol-ground",
+ "name": "Ground (Schematic symbol)",
+ "description": "Earth / Signal Ground termination symbol.",
+ "category": "Other",
+ "class": "Concept · Schematic symbol",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "GND",
+   "terminal": "gnd",
+   "side": "input",
+   "domain": "signal",
+   "count": 1
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "symbol.ground",
+   "name": "GROUND",
+   "size": {
+    "w": 1,
+    "h": 0.8
+   },
+   "glyph": [
+    [
+     {
+      "x": 0,
+      "y": 0.3
+     },
+     {
+      "x": 0,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.3,
+      "y": 0
+     },
+     {
+      "x": 0.3,
+      "y": 0
+     }
+    ],
+    [
+     {
+      "x": -0.2,
+      "y": -0.1
+     },
+     {
+      "x": 0.2,
+      "y": -0.1
+     }
+    ],
+    [
+     {
+      "x": -0.1,
+      "y": -0.2
+     },
+     {
+      "x": 0.1,
+      "y": -0.2
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "GND",
+     "side": "input",
+     "label": "gnd"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}

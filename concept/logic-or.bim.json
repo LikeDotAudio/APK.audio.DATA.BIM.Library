@@ -1,0 +1,103 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "concept/logic-or",
+ "manufacturer": "Concept",
+ "maker": "concept",
+ "model": "logic-or",
+ "name": "Logic Or (Math & Logic)",
+ "description": "ANSI / IEEE OR Gate. True when any input is true.",
+ "category": "Other",
+ "class": "Concept · Math & Logic",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "A",
+   "terminal": "A",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  },
+  {
+   "group": "B",
+   "terminal": "B",
+   "side": "input",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  },
+  {
+   "group": "OUT",
+   "terminal": "out",
+   "side": "output",
+   "domain": "signal",
+   "count": 1,
+   "signal": "logic_bool"
+  }
+ ],
+ "ext": {
+  "cad": {
+   "definition": "logic.or",
+   "name": "LOGIC_OR",
+   "size": {
+    "w": 1.6,
+    "h": 1.1
+   },
+   "glyph": [
+    [
+     {
+      "x": -0.4,
+      "y": -0.4
+     },
+     {
+      "x": -0.2,
+      "y": 0
+     },
+     {
+      "x": -0.4,
+      "y": 0.4
+     },
+     {
+      "x": 0,
+      "y": 0.35
+     },
+     {
+      "x": 0.4,
+      "y": 0
+     },
+     {
+      "x": 0,
+      "y": -0.35
+     },
+     {
+      "x": -0.4,
+      "y": -0.4
+     }
+    ]
+   ],
+   "ports": [
+    {
+     "id": "A",
+     "side": "input",
+     "label": "A",
+     "domain": "logic_bool"
+    },
+    {
+     "id": "B",
+     "side": "input",
+     "label": "B",
+     "domain": "logic_bool"
+    },
+    {
+     "id": "OUT",
+     "side": "output",
+     "label": "out",
+     "domain": "logic_bool"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "cad-catalog"
+ ]
+}
