@@ -43,7 +43,7 @@ DATA;
 #36=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #37=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #38=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Distortion'),$);
-#39=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X2\FE0F\X0\'),$);
+#39=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F39B\X0\\X2\FE0F\X0\'),$);
 #40=IFCPROPERTYSET('12YtMnnCzTSu9uHXQ_lVqp',#5,'APK_Part',$,(#35,#36,#37,#38,#39));
 #41=IFCFLOWINSTRUMENTTYPE('1HflNZil5S$fll2GZQCEcH',#5,'Audio Precision Portable One Dual Domain','Portable analog + digital (AES/EBU, SPDIF, optical) audio analyser and generator',$,(#31,#34,#40),$,'audio-precision/portable-one-dual-domain','Distortion',.USERDEFINED.);
 #42=IFCRELDECLARES('10fS8SRSnRBAEmplvoxoBG',#5,$,$,#26,(#41));

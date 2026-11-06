@@ -42,7 +42,7 @@ DATA;
 #35=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #36=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #37=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Oscilloscope'),$);
-#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F4DF\X0\'),$);
 #39=IFCPROPERTYSINGLEVALUE('Mount',$,IFCLABEL('rack'),$);
 #40=IFCPROPERTYSET('1KQUb2b41TWhVkcVvPoq7w',#5,'APK_Part',$,(#34,#35,#36,#37,#38,#39));
 #41=IFCFLOWINSTRUMENTTYPE('1JFrrt_gLIhgPybt_ZH8SI',#5,'Rigol DS1104Z','Digital storage oscilloscope \X2\2014\X0\ 4 analog channels, 100 MHz',$,(#31,#33,#40),$,'rigol/ds1104z','Oscilloscope',.USERDEFINED.);

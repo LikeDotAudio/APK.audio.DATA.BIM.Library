@@ -40,7 +40,7 @@ DATA;
 #33=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #34=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Infrastructure'),$);
 #35=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Chassis'),$);
-#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X2\FE0F\X0\'),$);
+#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F5C4\X0\\X2\FE0F\X0\'),$);
 #37=IFCPROPERTYSINGLEVALUE('Mount',$,IFCLABEL('rack'),$);
 #38=IFCPROPERTYSET('3xX6VL$GXNkxW_XUg06x3R',#5,'APK_Part',$,(#32,#33,#34,#35,#36,#37));
 #39=IFCELEMENTASSEMBLYTYPE('3zCXEVMTPPnw4GOo349Dsj',#5,'Agilent 3235 / 3235A','Modular instrument chassis \X2\2014\X0\ what it has on the front is whichever cards are in it',$,(#31,#38),$,'keysight/3235','Chassis',.USERDEFINED.);

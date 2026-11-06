@@ -40,7 +40,7 @@ DATA;
 #33=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #34=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #35=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('DMM'),$);
-#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F522\X0\'),$);
 #37=IFCPROPERTYSET('0ts4Dc$X9V0vJgOh7bnuJL',#5,'APK_Part',$,(#32,#33,#34,#35,#36));
 #38=IFCFLOWINSTRUMENTTYPE('0A2anyLUfQVeAUPlRsLigi',#5,'Keysight 34450A','5\X2\00BD\X0\-digit dual-display OLED bench DMM; USB + 5-pin serial standard, GPIB optional (3445GPBU / 34450A-800); no LAN, no rear inputs.',$,(#31,#37),$,'keysight/34450a','DMM',.VOLTMETER_RMS.);
 #39=IFCRELDECLARES('2iLdGPeV1M_9JvJywuCP7f',#5,$,$,#26,(#38));

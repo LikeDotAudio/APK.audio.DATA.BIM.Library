@@ -42,7 +42,7 @@ DATA;
 #35=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #36=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #37=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Power'),$);
-#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F50B\X0\'),$);
 #39=IFCPROPERTYSINGLEVALUE('Mount',$,IFCLABEL('rack'),$);
 #40=IFCPROPERTYSET('2nccRZwhPS6RLRwgocYU3G',#5,'APK_Part',$,(#34,#35,#36,#37,#38,#39));
 #41=IFCFLOWINSTRUMENTTYPE('0IfweMsaLN8Oy072sXY9c$',#5,'Keysight N6701C','Low-profile modular power system mainframe, 1U \X2\2014\X0\ 4 module slots, 600 W',$,(#31,#33,#40),$,'keysight/n6701c','Power',.USERDEFINED.);

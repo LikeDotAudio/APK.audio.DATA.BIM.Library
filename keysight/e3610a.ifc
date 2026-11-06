@@ -40,7 +40,7 @@ DATA;
 #33=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #34=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #35=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Power'),$);
-#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F50B\X0\'),$);
 #37=IFCPROPERTYSET('19ijjTLhrJ7O_uz2Pv9SxC',#5,'APK_Part',$,(#32,#33,#34,#35,#36));
 #38=IFCFLOWINSTRUMENTTYPE('0vGu5it2fGohnUPBL12vtk',#5,'Keysight E3610A','30 W dual-range bench DC supply \X2\2014\X0\ 8 V / 3 A or 15 V / 2 A',$,(#31,#37),$,'keysight/e3610a','Power',.USERDEFINED.);
 #39=IFCRELDECLARES('3njzrW3znJgfvWT_JqEFPA',#5,$,$,#26,(#38));

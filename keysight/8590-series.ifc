@@ -42,7 +42,7 @@ DATA;
 #35=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #36=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #37=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Spectrum'),$);
-#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F4F6\X0\'),$);
 #39=IFCPROPERTYSET('3mqWKtW5fQ1R6DZCjI$KPs',#5,'APK_Part',$,(#34,#35,#36,#37,#38));
 #40=IFCFLOWINSTRUMENTTYPE('00O7j$7NzQAB_j21FFUYo8',#5,'HP 8590 Series','Portable spectrum analyzer family; panel below is the 8591E (9 kHz to 1.8 GHz) as specified in the 8590 E-Series Calibration Guide',$,(#31,#33,#39),$,'keysight/8590-series','Spectrum',.USERDEFINED.);
 #41=IFCRELDECLARES('2s9xI9y$vLSvLLsqmvAOeo',#5,$,$,#26,(#40));

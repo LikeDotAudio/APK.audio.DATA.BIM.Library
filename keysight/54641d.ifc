@@ -42,7 +42,7 @@ DATA;
 #35=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #36=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #37=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Oscilloscope'),$);
-#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F4DF\X0\'),$);
 #39=IFCPROPERTYSINGLEVALUE('Mount',$,IFCLABEL('rack'),$);
 #40=IFCPROPERTYSET('05ShdtfbrQTQjvpYmQOlNv',#5,'APK_Part',$,(#34,#35,#36,#37,#38,#39));
 #41=IFCFLOWINSTRUMENTTYPE('3XEYu8viLLJxS7O5e7$4Cq',#5,'Agilent 54641D','Mixed-signal oscilloscope \X2\2014\X0\ 2 analog + 16 digital channels, 350 MHz',$,(#31,#33,#40),$,'keysight/54641d','Oscilloscope',.USERDEFINED.);

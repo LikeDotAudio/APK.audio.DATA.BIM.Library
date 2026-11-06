@@ -40,7 +40,7 @@ DATA;
 #33=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #34=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #35=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Power'),$);
-#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F50C\X0\'),$);
 #37=IFCPROPERTYSINGLEVALUE('Mount',$,IFCLABEL('bench'),$);
 #38=IFCPROPERTYSET('0EuCRqnMTQ8P4Sbp9PZmiA',#5,'APK_Part',$,(#32,#33,#34,#35,#36,#37));
 #39=IFCFLOWINSTRUMENTTYPE('3mJ_CdA1vGeR_tTa1a8w4p',#5,'Keysight E36300 Series','Triple-output programmable bench DC power supply series: E36311A (6 V/5 A, \X2\00B1\X0\25 V/1 A tracking, 80 W), E36312A (6 V/5 A, 2 \X2\00D7\X0\ 25 V/1 A, 80 W), E36313A (6 V/10 A, 2 \X2\00D7\X0\ 25 V/2 A, 160 W)',$,(#31,#38),$,'keysight/e36300-series','Power',.USERDEFINED.);

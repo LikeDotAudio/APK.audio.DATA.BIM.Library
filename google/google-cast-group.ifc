@@ -40,7 +40,7 @@ DATA;
 #33=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #34=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Audio'),$);
 #35=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Virtual Group'),$);
-#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F517\X0\'),$);
 #37=IFCPROPERTYSET('04cPTG00XGV9mvCP$taF74',#5,'APK_Part',$,(#32,#33,#34,#35,#36));
 #38=IFCAUDIOVISUALAPPLIANCETYPE('1eV2$B2X5K9hmsWc25DCq$',#5,'Google Cast speaker group (virtual)','A VIRTUAL device: a speaker group made in the Google Home app, announced over mDNS as its own Cast target. It has no hardware, no power and no ports of its own; casting to it plays on every member speaker, and its volume scales its members''.',$,(#31,#37),$,'google/google-cast-group','Virtual Group',.USERDEFINED.);
 #39=IFCRELDECLARES('3UxRgXqU5QpgJsPTSp1dgd',#5,$,$,#26,(#38));

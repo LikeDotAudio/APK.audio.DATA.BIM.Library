@@ -40,7 +40,7 @@ DATA;
 #33=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #34=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #35=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Load'),$);
-#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#36=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001FAAB\X0\'),$);
 #37=IFCPROPERTYSET('34e4gx8k1P3xr6afLLOJKM',#5,'APK_Part',$,(#32,#33,#34,#35,#36));
 #38=IFCFLOWINSTRUMENTTYPE('0vZG0z5aPS1QmMp8ebbzXg',#5,'Keysight N3300A','Modular electronic load mainframe \X2\2014\X0\ 6 slots for N3302A\X2\2013\X0\N3307A load modules, 1800 W',$,(#31,#37),$,'keysight/n3300a','Load',.USERDEFINED.);
 #39=IFCRELDECLARES('2cpHzJhZTNJOVyOnZ$uwu$',#5,$,$,#26,(#38));

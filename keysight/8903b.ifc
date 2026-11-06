@@ -42,7 +42,7 @@ DATA;
 #35=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #36=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #37=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('Distortion'),$);
-#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X2\FE0F\X0\'),$);
+#38=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F39A\X0\\X2\FE0F\X0\'),$);
 #39=IFCPROPERTYSINGLEVALUE('Mount',$,IFCLABEL('rack'),$);
 #40=IFCPROPERTYSET('1SRoXMy9LTiA1R9Bkn$cfo',#5,'APK_Part',$,(#34,#35,#36,#37,#38,#39));
 #41=IFCFLOWINSTRUMENTTYPE('0HFuWkgvvIGvvMzFTW9O2v',#5,'HP 8903B','Audio analyzer \X2\2014\X0\ distortion, level and frequency, with its own low-distortion source',$,(#31,#33,#40),$,'keysight/8903b','Distortion',.USERDEFINED.);

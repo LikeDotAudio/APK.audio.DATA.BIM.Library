@@ -45,7 +45,7 @@ DATA;
 #38=IFCPROPERTYSINGLEVALUE('Stage',$,IFCLABEL('declared'),$);
 #39=IFCPROPERTYSINGLEVALUE('Category',$,IFCLABEL('Test & Measurement'),$);
 #40=IFCPROPERTYSINGLEVALUE('Class',$,IFCLABEL('DAQ'),$);
-#41=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL(''),$);
+#41=IFCPROPERTYSINGLEVALUE('Symbol',$,IFCLABEL('\X4\0001F4CA\X0\'),$);
 #42=IFCPROPERTYSET('25y9v1SZHM5hjuoETnpO4R',#5,'APK_Part',$,(#37,#38,#39,#40,#41));
 #43=IFCFLOWINSTRUMENTTYPE('1WcvaKA$bVxwWymX4zdxsy',#5,'Keysight 34970A','Data acquisition / switch unit, 3-slot mainframe with internal 6\X2\00BD\X0\-digit DMM (GPIB / RS-232)',$,(#31,#34,#36,#42),$,'keysight/34970a','DAQ',.USERDEFINED.);
 #44=IFCRELDECLARES('0Fj5aDPm1Jqw2FtTyHxq9i',#5,$,$,#26,(#43));
