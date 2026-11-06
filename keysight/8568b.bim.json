@@ -16,6 +16,14 @@
   "depth_mm": 609.6,
   "weight_kg": 45
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 45
+  }
+ },
  "ports": [
   {
    "group": "INPUT 1",
@@ -245,12 +253,6 @@
     "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%208568B%20Operating%20&%20Programming.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

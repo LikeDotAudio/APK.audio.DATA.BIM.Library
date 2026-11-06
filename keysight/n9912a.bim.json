@@ -16,6 +16,14 @@
   "depth_mm": 72,
   "weight_kg": 2.8
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 2.8
+  }
+ },
  "ports": [
   {
    "group": "RF OUT",
@@ -101,12 +109,6 @@
     "url": "https://valuetronics.com/cdn/shop/files/Agilent_N9912A_Quick_Reference_Guide.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

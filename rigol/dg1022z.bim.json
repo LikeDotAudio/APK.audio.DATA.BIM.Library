@@ -14,6 +14,17 @@
   "watts": 30,
   "btu_hr": 102
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator",
+  "psets": {
+   "Pset_ElectricalDeviceCommon": {
+    "NominalPowerConsumption": 30,
+    "HeatDissipation": 30
+   }
+  }
+ },
  "ports": [
   {
    "group": "CHANNEL OUTPUT",
@@ -110,12 +121,6 @@
     "url": "https://intranet.ee.ucl.ac.uk/dept-facilites/teaching-lab/dg1000z-user-guide.pdf/@@download/file/DG1000Z%20User%20Guide.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

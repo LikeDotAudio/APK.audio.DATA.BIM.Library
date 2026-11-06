@@ -16,6 +16,14 @@
   "depth_mm": 130,
   "weight_kg": 3.5
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 3.5
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -134,12 +142,6 @@
     "url": "https://assets.testequity.com/te1/Documents/pdf/rigol/Rigol-MSO5072-Quick-Guide.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

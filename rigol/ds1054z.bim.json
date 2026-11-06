@@ -16,6 +16,14 @@
   "depth_mm": 122.4,
   "weight_kg": 3.2
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 3.2
+  }
+ },
  "ports": [
   {
    "group": "USB HOST",
@@ -97,12 +105,6 @@
     "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/oscilloscopes/DS1000Z_DataSheet_EN.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

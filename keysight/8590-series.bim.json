@@ -13,6 +13,14 @@
  "physical": {
   "weight_kg": 15.4
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 15.4
+  }
+ },
  "ports": [
   {
    "group": "INPUT 50Ω",
@@ -286,12 +294,6 @@
     "url": "https://xdevs.com/doc/HP_Agilent_Keysight/08590-90301%208590E%2090L%20Users%20Guide%20Jul98.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

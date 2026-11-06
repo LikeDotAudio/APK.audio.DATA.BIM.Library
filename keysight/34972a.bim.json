@@ -17,6 +17,20 @@
   "watts": 12,
   "btu_hr": 41
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "DAQ",
+  "psets": {
+   "Pset_ElectricalDeviceCommon": {
+    "NominalPowerConsumption": 12,
+    "HeatDissipation": 12
+   }
+  },
+  "qto": {
+   "GrossWeight": 3.6
+  }
+ },
  "ports": [
   {
    "group": "MODULE SLOT",
@@ -80,12 +94,6 @@
     "url": "https://www.keysight.com/content/dam/keysight/en/doc/ungate/technical-overviews/5965-5290.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

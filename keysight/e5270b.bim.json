@@ -16,6 +16,14 @@
   "depth_mm": 575,
   "weight_kg": 17
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "SMU",
+  "qto": {
+   "GrossWeight": 17
+  }
+ },
  "ports": [
   {
    "group": "SLOTS 1–8",
@@ -139,12 +147,6 @@
     "url": "https://www.transcat.com/media/pdf/Keysight-E5270B-Datasheet.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

@@ -10,6 +10,11 @@
  "class": "SMU",
  "symbol": "⚡",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "SMU"
+ },
  "ports": [
   {
    "group": "INPUT/OUTPUT HI",
@@ -195,12 +200,6 @@
     "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2400/2400S-900-01_K-Sep%202011_User.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

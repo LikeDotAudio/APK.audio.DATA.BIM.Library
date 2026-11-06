@@ -16,6 +16,14 @@
   "depth_mm": 142,
   "weight_kg": 4.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 4
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -174,12 +182,6 @@
     "url": "https://valuetronics.com/cdn/shop/files/Keysight_3000T-X_Series_Users_Guide.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

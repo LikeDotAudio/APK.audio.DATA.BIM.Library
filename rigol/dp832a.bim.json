@@ -16,6 +16,14 @@
   "depth_mm": 418,
   "weight_kg": 10.5
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Power",
+  "qto": {
+   "GrossWeight": 10.5
+  }
+ },
  "ports": [
   {
    "group": "CH1 +",
@@ -177,12 +185,6 @@
     "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/dc-powers/DP800_DataSheet_EN.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

@@ -16,6 +16,14 @@
   "depth_mm": 296,
   "weight_kg": 14.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "VNA",
+  "qto": {
+   "GrossWeight": 14
+  }
+ },
  "ports": [
   {
    "group": "Port 1 / Port 2",
@@ -198,12 +206,6 @@
     "url": "https://helpfiles.keysight.com/csg/e5061b/overview/front_panel.htm"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

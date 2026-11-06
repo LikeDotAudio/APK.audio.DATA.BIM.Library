@@ -10,6 +10,11 @@
  "class": "Generator",
  "symbol": "〰️",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator"
+ },
  "ports": [
   {
    "group": "CHANNEL OUTPUT",
@@ -106,12 +111,6 @@
     "url": "https://user-web.icecube.wisc.edu/~kjero/PDOM/DG4000%20UserGuide.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

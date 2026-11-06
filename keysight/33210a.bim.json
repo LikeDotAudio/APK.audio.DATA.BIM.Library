@@ -16,6 +16,11 @@
   "mount": "rack",
   "height_mm": 88.9
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator"
+ },
  "ports": [
   {
    "group": "OUTPUT",
@@ -134,12 +139,6 @@
     "url": "https://drive.google.com/open?id=0B0yR0b5T78SKb1E1WTZLbEM4VkE"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

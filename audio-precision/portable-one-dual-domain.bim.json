@@ -14,6 +14,17 @@
   "watts": 60,
   "btu_hr": 205
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Distortion",
+  "psets": {
+   "Pset_ElectricalDeviceCommon": {
+    "NominalPowerConsumption": 60,
+    "HeatDissipation": 60
+   }
+  }
+ },
  "ports": [
   {
    "group": "ANALOG OUTPUTS",
@@ -171,12 +182,6 @@
     "url": "https://www.ap.com/fileadmin-ap/technical-library/8211_1_.0029_P1_PA_Users_Manual.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

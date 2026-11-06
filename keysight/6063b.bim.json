@@ -10,6 +10,11 @@
  "class": "Load",
  "symbol": "🪫",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Load"
+ },
  "ports": [
   {
    "group": "INPUT +",
@@ -116,12 +121,6 @@
     "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/6060oper.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

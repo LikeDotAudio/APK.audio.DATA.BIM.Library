@@ -16,6 +16,14 @@
   "depth_mm": 147,
   "weight_kg": 3
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 3
+  }
+ },
  "ports": [
   {
    "group": "RF INPUT",
@@ -104,12 +112,6 @@
     "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/5214_7112_22/FPC_specs_en_5214-7112-22_v0700.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

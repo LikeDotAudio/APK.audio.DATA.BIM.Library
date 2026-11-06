@@ -16,13 +16,21 @@
   "depth_mm": 72,
   "weight_kg": 3.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 3
+  }
+ },
  "ports": [
   {
    "group": "PORT 1",
    "terminal": "Port 1 RF Output",
    "side": "output",
    "domain": "rf",
-   "connector": "TRS-3.5-M",
+   "connector": "COAX-APC-3.5-M",
    "signal": "test port 1 — stimulus out and response in, 50 Ω, +27 dBm / ±50 VDC max",
    "count": 1,
    "connector_as_declared": "3.5 mm male"
@@ -32,7 +40,7 @@
    "terminal": "Port 2 SA RF Input",
    "side": "output",
    "domain": "rf",
-   "connector": "TRS-3.5-M",
+   "connector": "COAX-APC-3.5-M",
    "signal": "test port 2 — stimulus out and response in (SA RF input; transmission port in CAT/NA), +27 dBm / ±50 VDC max",
    "count": 1,
    "connector_as_declared": "3.5 mm male"
@@ -147,12 +155,6 @@
     "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/5990-9783EN%20FieldFox%20Handheld%20Analyzers%20-%20Data%20Sheet%20c20140902%20%5B34%5D.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

@@ -10,6 +10,11 @@
  "class": "Generator",
  "symbol": "〰️",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator"
+ },
  "ports": [
   {
    "group": "OUTPUT",
@@ -119,12 +124,6 @@
     "url": "https://xdevs.com/doc/HP_Agilent_Keysight/HP%2033250A%20User.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

@@ -16,6 +16,14 @@
   "depth_mm": 128.1,
   "weight_kg": 4.17
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 4.17
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -98,12 +106,6 @@
     "url": "https://docs.rs-online.com/27c5/A700000015413843.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

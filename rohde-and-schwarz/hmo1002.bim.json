@@ -16,6 +16,14 @@
   "depth_mm": 140,
   "weight_kg": 2.5
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 2.5
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -131,12 +139,6 @@
     "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Rohde___Schwarz_HMO1002,HMO1202_Series_Spec_Sheet.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

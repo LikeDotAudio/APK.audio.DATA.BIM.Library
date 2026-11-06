@@ -15,6 +15,11 @@
   "mount": "rack",
   "height_mm": 133.35
  },
+ "ifc": {
+  "entity": "IfcElectricGeneratorType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Power"
+ },
  "ports": [
   {
    "group": "DC OUT +",
@@ -95,12 +100,6 @@
     "url": "https://drive.google.com/open?id=0B0yR0b5T78SKQm5oTEFlZFpwNU0"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcElectricGenerator",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

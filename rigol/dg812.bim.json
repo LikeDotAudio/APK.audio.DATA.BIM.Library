@@ -14,6 +14,17 @@
   "watts": 30,
   "btu_hr": 102
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator",
+  "psets": {
+   "Pset_ElectricalDeviceCommon": {
+    "NominalPowerConsumption": 30,
+    "HeatDissipation": 30
+   }
+  }
+ },
  "ports": [
   {
    "group": "CHANNEL OUTPUT",
@@ -101,12 +112,6 @@
     "url": "https://www.ujaen.es/departamentos/ingele/sites/departamento_ingele/files/uploads/node_seccion_de_micrositio/2024-09/Manual%20generador%20Rigol%20DG800.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

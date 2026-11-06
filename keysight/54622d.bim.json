@@ -16,6 +16,14 @@
   "depth_mm": 317.5,
   "weight_kg": 6.35
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 6.35
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -124,12 +132,6 @@
     "url": "https://rose-hulman.edu/class/ee/doering/From_Novell/Ec200/Doering/instrumentation/pdf/54622D_UserGuide.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

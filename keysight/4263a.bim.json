@@ -15,6 +15,11 @@
   "mount": "rack",
   "height_mm": 133.35
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "LCR"
+ },
  "ports": [
   {
    "group": "Hcur",
@@ -125,12 +130,6 @@
     "url": "https://www.keysight.com/us/en/assets/9018-01314/user-manuals/9018-01314.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

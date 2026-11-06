@@ -16,6 +16,14 @@
   "depth_mm": 409,
   "weight_kg": 13.2
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 13.2
+  }
+ },
  "ports": [
   {
    "group": "INPUT 50Ω",
@@ -211,12 +219,6 @@
     "url": "https://valuetronics.com/cdn/shop/files/Agilent_E4401B_E4402B_E4404B_E4405B_E4407B.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

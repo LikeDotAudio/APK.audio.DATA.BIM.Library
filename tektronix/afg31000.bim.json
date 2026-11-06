@@ -21,6 +21,20 @@
   "watts": 120,
   "btu_hr": 409
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator",
+  "psets": {
+   "Pset_ElectricalDeviceCommon": {
+    "NominalPowerConsumption": 120,
+    "HeatDissipation": 120
+   }
+  },
+  "qto": {
+   "GrossWeight": 4.7
+  }
+ },
  "ports": [
   {
    "group": "CH1 OUTPUT",
@@ -181,12 +195,6 @@
     "url": "https://download.tek.com/datasheet/AFG31000-Arbitrary-Function-Generators-Datasheet-75W614443.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

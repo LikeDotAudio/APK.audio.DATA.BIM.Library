@@ -16,6 +16,11 @@
   "mount": "rack",
   "height_mm": 177.8
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope"
+ },
  "ports": [
   {
    "group": "CH",
@@ -103,12 +108,6 @@
     "url": "https://beyondmeasure.rigoltech.com/acton/attachment/1579/f-03ee/1/-/-/-/-/DS1000Z_ProgrammingGuide_EN.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

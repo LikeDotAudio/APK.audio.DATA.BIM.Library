@@ -13,6 +13,14 @@
  "physical": {
   "weight_kg": 18.2
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "VNA",
+  "qto": {
+   "GrossWeight": 18.2
+  }
+ },
  "ports": [
   {
    "group": "Test Port",
@@ -206,12 +214,6 @@
     "url": "https://helpfiles.keysight.com/csg/e5071c/overview/front_panel_names_and_functions_of_parts.htm"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

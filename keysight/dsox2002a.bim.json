@@ -16,6 +16,14 @@
   "depth_mm": 142,
   "weight_kg": 3.9
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 3.9
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -174,12 +182,6 @@
     "url": "https://www.ee.torontomu.ca/~fernando/ELE635/Agilent%20DSO-X%202000%20Series%20User's%20Guide.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

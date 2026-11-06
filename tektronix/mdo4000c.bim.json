@@ -16,6 +16,14 @@
   "depth_mm": 147,
   "weight_kg": 5.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 5
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -165,12 +173,6 @@
     "url": "https://assets.testequity.com/te1/Documents/pdf/tektronix/Tektronix_MDO4000C-Series_Datasheet_0724.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

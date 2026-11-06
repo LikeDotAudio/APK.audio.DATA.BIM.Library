@@ -16,6 +16,14 @@
   "depth_mm": 147.4,
   "weight_kg": 4.2
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 4.2
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -149,12 +157,6 @@
     "url": "https://web.mit.edu/6.101/www/reference/mdo3000/MDO3000-Installation-and-Safety-Instructions.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

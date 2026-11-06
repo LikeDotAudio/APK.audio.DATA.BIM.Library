@@ -15,6 +15,11 @@
   "mount": "rack",
   "height_mm": 222.25
  },
+ "ifc": {
+  "entity": "IfcElementAssemblyType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Chassis"
+ },
  "ports": [
   {
    "group": "VXI BACKPLANE",
@@ -65,12 +70,6 @@
     "url": "https://drive.google.com/open?id=0B0yR0b5T78SKSm5XcDJCTVdNMGc"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcElementAssembly",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs"

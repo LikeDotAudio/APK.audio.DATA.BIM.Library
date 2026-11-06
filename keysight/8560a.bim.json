@@ -16,6 +16,14 @@
   "depth_mm": 427,
   "weight_kg": 18.2
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 18.2
+  }
+ },
  "ports": [
   {
    "group": "INPUT 50Ω",
@@ -147,12 +155,6 @@
     "url": "https://xdevs.com/doc/HP/8560.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

@@ -16,6 +16,14 @@
   "depth_mm": 40.4,
   "weight_kg": 1.8
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 1.8
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -128,12 +136,6 @@
     "url": "https://www.manualslib.de/manual/906282/Tektronix-2-Serie.html?page=19"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

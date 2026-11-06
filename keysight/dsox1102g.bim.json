@@ -16,6 +16,14 @@
   "depth_mm": 130,
   "weight_kg": 3.12
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 3.12
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -113,12 +121,6 @@
     "url": "https://s1.dtsheet.com/store/data/003018683.pdf?key=b728c162bd45f02c6c1953298ad5272a&r=1"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

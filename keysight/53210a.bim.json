@@ -16,6 +16,14 @@
   "depth_mm": 303.2,
   "weight_kg": 3.9
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Counter",
+  "qto": {
+   "GrossWeight": 3.9
+  }
+ },
  "ports": [
   {
    "group": "CHANNEL 1",
@@ -126,12 +134,6 @@
     "url": "https://xdevs.com/doc/HP_Agilent_Keysight/5990-6283EN%2053200%20Series%20RF%20Universal%20Frequency%20Counters%20Timers%20-%20Data%20Sheet%20c20141029%20%5B24%5D.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

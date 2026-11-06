@@ -16,6 +16,14 @@
   "depth_mm": 124.2,
   "weight_kg": 2.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 2
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -81,12 +89,6 @@
     "url": "https://assets.testequity.com/te1/Documents/pdf/TBS1000B_Fact_Sheet.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

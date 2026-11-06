@@ -10,6 +10,11 @@
  "class": "SMU",
  "symbol": "⚡",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "SMU"
+ },
  "ports": [
   {
    "group": "USB HOST",
@@ -151,12 +156,6 @@
     "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2600/PA-1084%20Series%202600B%20UL%20Safety%20Supplement.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

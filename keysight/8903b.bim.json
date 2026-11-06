@@ -15,6 +15,11 @@
   "mount": "rack",
   "height_mm": 177.8
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Distortion"
+ },
  "ports": [
   {
    "group": "INPUT HI",
@@ -95,12 +100,6 @@
     "url": "https://www.keysight.com/us/en/assets/9018-05187/service-manuals/9018-05187.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

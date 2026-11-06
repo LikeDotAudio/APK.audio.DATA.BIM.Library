@@ -16,6 +16,14 @@
   "depth_mm": 450,
   "weight_kg": 5.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "SMU",
+  "qto": {
+   "GrossWeight": 5
+  }
+ },
  "ports": [
   {
    "group": "CHANNEL 1",
@@ -101,12 +109,6 @@
     "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/B2900A%20Series%20Precision%20Source%20Measure%20Unit%20Product%20-%20Brochure%205990-7515EN%20c20130425%20%5B16%5D.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

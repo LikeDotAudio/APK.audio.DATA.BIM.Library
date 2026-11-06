@@ -16,6 +16,14 @@
   "depth_mm": 582.3,
   "weight_kg": 46.3
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "VNA",
+  "qto": {
+   "GrossWeight": 46.3
+  }
+ },
  "ports": [
   {
    "group": "Test Ports",
@@ -101,7 +109,7 @@
    "terminal": "RF OUT, LO OUT",
    "side": "output",
    "domain": "rf",
-   "connector": "TRS-3.5-F",
+   "connector": "COAX-APC-3.5-F",
    "signal": "remote-mixer drive: RF 3.2–19 GHz, LO 0.01–26.5 GHz",
    "count": 2,
    "connector_as_declared": "3.5 mm female"
@@ -253,12 +261,6 @@
     "url": "https://helpfiles.keysight.com/csg/N52xxB/Rear_Panel/XRtour.htm"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

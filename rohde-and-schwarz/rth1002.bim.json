@@ -16,6 +16,14 @@
   "depth_mm": 74,
   "weight_kg": 2.4
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 2.4
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -111,12 +119,6 @@
     "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/3607_0517_22/RTH_Scope_Rider_specs_en_3607-0517-22_v3000.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

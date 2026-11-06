@@ -16,6 +16,14 @@
   "depth_mm": 69,
   "weight_kg": 3.2
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 3.2
+  }
+ },
  "ports": [
   {
    "group": "RF IN",
@@ -101,12 +109,6 @@
     "url": "https://assets.testequity.com/te1/Documents/pdf/keysight/N9342C-ds.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

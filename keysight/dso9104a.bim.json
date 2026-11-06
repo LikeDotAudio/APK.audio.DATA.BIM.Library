@@ -16,6 +16,14 @@
   "depth_mm": 230,
   "weight_kg": 11.8
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 11.8
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -204,12 +212,6 @@
     "url": "https://atecorp.com/getmedia/6dd93cd4-4368-4c87-bcaa-21ff0a082ec1/keysight-dso9104a-datasheet-new.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

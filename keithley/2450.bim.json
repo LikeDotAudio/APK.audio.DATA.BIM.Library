@@ -10,6 +10,11 @@
  "class": "SMU",
  "symbol": "⚡",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "SMU"
+ },
  "ports": [
   {
    "group": "FORCE HI",
@@ -191,12 +196,6 @@
     "url": "https://docs.ampnuts.ru/eevblog.docs/Keithley/2450/2450-900-01_C_Dec_2013_Users.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

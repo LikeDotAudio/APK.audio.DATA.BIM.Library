@@ -16,6 +16,14 @@
   "depth_mm": 368,
   "weight_kg": 18
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 18
+  }
+ },
  "ports": [
   {
    "group": "RF INPUT",
@@ -211,12 +219,6 @@
     "url": "https://go.keysight.com/au/en/assets/9018-70012/technical-specifications/9018-70012.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

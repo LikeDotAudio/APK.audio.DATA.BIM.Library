@@ -15,12 +15,17 @@
   "height_mm": 197,
   "depth_mm": 417
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum"
+ },
  "ports": [
   {
    "group": "RF INPUT 50 Ω",
    "side": "input",
    "domain": "rf",
-   "connector": "COAX-N-F / TRS-3.5-M / COAX-APC-2.92-M",
+   "connector": "COAX-N-F / COAX-APC-3.5-M / COAX-APC-2.92-M",
    "signal": "RF input, 50 Ω",
    "terminal": "RF INPUT 50 Ω",
    "count": 1,
@@ -282,12 +287,6 @@
     "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/5216_1334_22/FSV3000_specs_en_5216-1334-22_v1601.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

@@ -16,6 +16,14 @@
   "depth_mm": 332,
   "weight_kg": 6.9
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Power",
+  "qto": {
+   "GrossWeight": 6.9
+  }
+ },
  "ports": [
   {
    "group": "OUTPUT +",
@@ -85,12 +93,6 @@
     "url": "https://www.rigol.com/dam/global/downloads/brochures/en/data-sheet/dc-powers/DP700_DataSheet_EN.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

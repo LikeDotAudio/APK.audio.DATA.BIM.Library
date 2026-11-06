@@ -10,6 +10,11 @@
  "class": "SMU",
  "symbol": "⚡",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "SMU"
+ },
  "ports": [
   {
    "group": "FORCE HI",
@@ -193,12 +198,6 @@
     "url": "https://www.tek.com.cn/-/media/files/071335401_oct_2019_2460-kit.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

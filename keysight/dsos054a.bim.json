@@ -16,6 +16,14 @@
   "depth_mm": 230,
   "weight_kg": 12.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 12
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -209,12 +217,6 @@
     "url": "https://xdevs.com/doc/HP_Agilent_Keysight/54911-97000%20User%27s%20Guide%20for%20Infiniium%20S-Series%20Oscilloscopes%20%5B68%5D.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

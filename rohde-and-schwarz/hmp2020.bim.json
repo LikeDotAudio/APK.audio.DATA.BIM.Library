@@ -16,6 +16,14 @@
   "depth_mm": 365,
   "weight_kg": 8.5
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Power",
+  "qto": {
+   "GrossWeight": 8.5
+  }
+ },
  "ports": [
   {
    "group": "CH1 +",
@@ -135,12 +143,6 @@
     "url": "https://llrwikieln.in2p3.fr/wp-content/uploads/2026/08/HAMEG_MAN_DE_EN_HMPSeries.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

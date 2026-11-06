@@ -16,6 +16,14 @@
   "depth_mm": 457,
   "weight_kg": 27
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "VNA",
+  "qto": {
+   "GrossWeight": 27
+  }
+ },
  "ports": [
   {
    "group": "PORT 1 / PORT 2",
@@ -159,12 +167,6 @@
     "url": "https://www.montana.edu/aolson/ee433/hp_8720e.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

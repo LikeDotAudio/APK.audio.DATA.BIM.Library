@@ -16,6 +16,14 @@
   "depth_mm": 461,
   "weight_kg": 20
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 20
+  }
+ },
  "ports": [
   {
    "group": "INPUT 50Ω",
@@ -181,12 +189,6 @@
     "url": "https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/08560-90146%208660E%20Users%20Guide%20Dec97.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

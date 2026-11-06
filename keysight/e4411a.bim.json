@@ -16,6 +16,14 @@
   "depth_mm": 409,
   "weight_kg": 12.3
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum",
+  "qto": {
+   "GrossWeight": 12.3
+  }
+ },
  "ports": [
   {
    "group": "INPUT 50Ω",
@@ -208,12 +216,6 @@
     "url": "https://www.testequipmenthq.com/datasheets/Keysight-E4411A%20(ESA-L1500A)-Datasheet.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

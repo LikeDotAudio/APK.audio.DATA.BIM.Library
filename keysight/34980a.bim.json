@@ -22,6 +22,20 @@
   "watts": 150,
   "btu_hr": 512
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "DAQ",
+  "psets": {
+   "Pset_ElectricalDeviceCommon": {
+    "NominalPowerConsumption": 150,
+    "HeatDissipation": 150
+   }
+  },
+  "qto": {
+   "GrossWeight": 8.8
+  }
+ },
  "ports": [
   {
    "group": "MODULE SLOT",
@@ -122,12 +136,6 @@
     "url": "https://archive.org/download/manualsonline-id-e7fec896-eb7b-4308-9f28-0691460b042d/e7fec896-eb7b-4308-9f28-0691460b042d.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

@@ -10,6 +10,11 @@
  "class": "Generator",
  "symbol": "〰️",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator"
+ },
  "ports": [
   {
    "group": "OUTPUT",
@@ -99,12 +104,6 @@
     "url": "https://www.physics.wisc.edu/courses/home/spring2020/407/407_Lab_Instrument_Manuals/33120A_Function_Generator.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

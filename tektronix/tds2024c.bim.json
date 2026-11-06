@@ -16,6 +16,14 @@
   "depth_mm": 124.2,
   "weight_kg": 2.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 2
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -84,12 +92,6 @@
     "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/TDS2000C-TDS1000C-EDU-Service-077044602_RevA.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

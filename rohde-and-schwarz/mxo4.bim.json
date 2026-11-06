@@ -16,6 +16,14 @@
   "depth_mm": 162,
   "weight_kg": 6.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 6
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -191,12 +199,6 @@
     "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/3609_8473_22/MXO-4_specs_en_3609-8473-22_v2100.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

@@ -16,6 +16,14 @@
   "depth_mm": 427,
   "weight_kg": 29
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "VNA",
+  "qto": {
+   "GrossWeight": 29
+  }
+ },
  "ports": [
   {
    "group": "Test Ports",
@@ -212,12 +220,6 @@
     "url": "https://xdevs.com/doc/HP_Agilent_Keysight/E8361-90007%20Technical%20Specifications%2C%20E8361A%20and%20E8361C%20PNA%20Series%20Network%20Analyzers%20c20140916%20%5B200%5D.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

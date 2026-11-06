@@ -16,6 +16,14 @@
   "depth_mm": 152,
   "weight_kg": 2.5
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 2.5
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -149,12 +157,6 @@
     "url": "https://scdn.rohde-schwarz.com/ur/pws/dl_downloads/pdm/cl_brochures_and_datasheets/specifications/3607_4270_22/RTB2000_dat-sw_en_3607-4270-22_v1700.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

@@ -15,6 +15,11 @@
   "mount": "rack",
   "height_mm": 133.35
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Load"
+ },
  "ports": [
   {
    "group": "LOAD IN +",
@@ -115,12 +120,6 @@
     "url": "https://drive.google.com/open?id=0B0yR0b5T78SKakdVTnlQcWNvbDQ"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

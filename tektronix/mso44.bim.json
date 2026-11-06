@@ -16,6 +16,14 @@
   "depth_mm": 155,
   "weight_kg": 7.6
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 7.6
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -138,12 +146,6 @@
     "url": "https://www.farnell.com/datasheets/2817430.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

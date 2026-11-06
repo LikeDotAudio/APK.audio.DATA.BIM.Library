@@ -10,6 +10,11 @@
  "class": "Spectrum",
  "symbol": "📶",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum"
+ },
  "ports": [
   {
    "group": "RF IN",
@@ -107,12 +112,6 @@
     "url": "https://www.keysight.com/us/en/assets/9018-02059/programming-guides/9018-02059.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

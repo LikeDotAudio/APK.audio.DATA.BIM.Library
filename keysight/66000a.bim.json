@@ -17,6 +17,14 @@
   "weight_kg": 15,
   "mount": "rack"
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Power",
+  "qto": {
+   "GrossWeight": 15
+  }
+ },
  "ports": [
   {
    "group": "MODULE OUTPUT",
@@ -113,12 +121,6 @@
     "url": "https://hawk.cfd.rit.edu/products/manuals/Agilent/power%20supplies/CD1/Model/66000ins.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

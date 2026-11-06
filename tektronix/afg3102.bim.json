@@ -10,6 +10,11 @@
  "class": "Generator",
  "symbol": "〰️",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator"
+ },
  "ports": [
   {
    "group": "CHANNEL OUTPUT",
@@ -146,12 +151,6 @@
     "url": "https://www.manualsdir.com/manuals/213151/tektronix-afg3000.html"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

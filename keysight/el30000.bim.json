@@ -15,6 +15,11 @@
   "width_mm": 215.9,
   "mount": "bench"
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Load"
+ },
  "ports": [
   {
    "group": "CH1 INPUT",
@@ -106,12 +111,6 @@
     "url": "https://www.manualslib.fr/manual/703454/Keysight-El30000-Serie.html?page=18"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

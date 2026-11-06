@@ -15,6 +15,11 @@
   "height_mm": 300,
   "depth_mm": 144
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Spectrum"
+ },
  "ports": [
   {
    "group": "RF INPUT",
@@ -125,12 +130,6 @@
     "url": "https://www.4test.no/files/Rohde-Schwarz/FSH-DS.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

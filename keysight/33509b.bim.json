@@ -22,6 +22,20 @@
   "watts": 45,
   "btu_hr": 154
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Generator",
+  "psets": {
+   "Pset_ElectricalDeviceCommon": {
+    "NominalPowerConsumption": 45,
+    "HeatDissipation": 45
+   }
+  },
+  "qto": {
+   "GrossWeight": 3.3
+  }
+ },
  "ports": [
   {
    "group": "CHANNEL OUTPUT",
@@ -152,12 +166,6 @@
     "url": "https://www.keysight.com/us/en/assets/9018-03714/user-manuals/9018-03714.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",

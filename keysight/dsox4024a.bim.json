@@ -16,6 +16,14 @@
   "depth_mm": 156,
   "weight_kg": 6.3
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "Oscilloscope",
+  "qto": {
+   "GrossWeight": 6.3
+  }
+ },
  "ports": [
   {
    "group": "CH",
@@ -174,12 +182,6 @@
     "url": "https://xdevs.com/doc/HP_Agilent_Keysight/54709-97037%20English%20_%202014-11-01%20_%20PDF%209.45%20MB%20c20141014%20%5B508%5D.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "inputs",

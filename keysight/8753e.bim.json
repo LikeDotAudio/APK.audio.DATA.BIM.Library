@@ -16,6 +16,14 @@
   "depth_mm": 457,
   "weight_kg": 21
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "USERDEFINED",
+  "element_type": "VNA",
+  "qto": {
+   "GrossWeight": 21
+  }
+ },
  "ports": [
   {
    "group": "PORT 1 / PORT 2",
@@ -173,12 +181,6 @@
     "url": "https://www.manualsdir.com/manuals/318371/atec-agilent-8753e.html?page=17"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "USERDEFINED"
-  }
  },
  "roles": [
   "source",
