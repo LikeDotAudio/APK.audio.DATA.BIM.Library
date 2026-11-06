@@ -1,0 +1,109 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "protocol/midi",
+ "manufacturer": "Protocol",
+ "maker": "protocol",
+ "model": "midi",
+ "name": "Protocol midi",
+ "description": "What every device PLUGIN.MIDI finds presents: its midi panel, verbs and topics",
+ "category": "Network",
+ "class": "Protocol",
+ "stage": "declared",
+ "ext": {
+  "protocol": {
+   "plugin": "PLUGIN.MIDI",
+   "family": "midi"
+  }
+ },
+ "protocols": {
+  "bus": {
+   "reads": [
+    "name",
+    "type"
+   ]
+  }
+ },
+ "panel": {
+  "template": "midi",
+  "frames": {
+   "midi.json": {
+    "midi_Console": {
+     "type": "OcaBin",
+     "id": "50.100.27.1",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "description": {
+      "En": "MIDI port — ${model}",
+      "Fr": "MIDI port — ${model}",
+      "De": "MIDI port — ${model}",
+      "Es": "MIDI port — ${model}"
+     },
+     "blocks": {
+      "Identity": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "MIDI port",
+        "Fr": "Identité",
+        "De": "Identität",
+        "Es": "Identidad",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "name": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Name",
+          "Fr": "Name",
+          "De": "Name",
+          "Es": "Name"
+         },
+         "value_default": "---",
+         "device_state": "name",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "direction": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Direction",
+          "Fr": "Direction",
+          "De": "Direction",
+          "Es": "Direction"
+         },
+         "value_default": "---",
+         "device_state": "type",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "origin": {
+   "midi.json": "PLUGINS/PLUGIN.MIDI/SRC/gui/midi/midi.json"
+  },
+  "hash": "a3ec5fb11c3a7ff72d90c4b2ecc1ab0ea1c5ac797928f03bf2332cc3fb6c26aa"
+ },
+ "sources": [
+  "plugin"
+ ]
+}

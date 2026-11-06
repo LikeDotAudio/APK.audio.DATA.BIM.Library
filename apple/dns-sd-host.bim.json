@@ -8,6 +8,14 @@
  "category": "Network",
  "class": "dnssd",
  "stage": "stub",
+ "protocols": {
+  "speaks": [
+   {
+    "kind": "protocol",
+    "part": "protocol/dnssd"
+   }
+  ]
+ },
  "sources": [
   "bench"
  ],

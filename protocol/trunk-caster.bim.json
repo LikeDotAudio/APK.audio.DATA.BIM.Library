@@ -1,0 +1,331 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "protocol/trunk-caster",
+ "manufacturer": "Protocol",
+ "maker": "protocol",
+ "model": "trunk_caster",
+ "name": "Protocol trunk_caster",
+ "description": "What every device PLUGIN.TRUNK_CASTER finds presents: its trunk_caster panel, verbs and topics",
+ "category": "Network",
+ "class": "Protocol",
+ "stage": "declared",
+ "ext": {
+  "protocol": {
+   "plugin": "PLUGIN.TRUNK_CASTER",
+   "family": "trunk_caster"
+  }
+ },
+ "protocols": {
+  "bus": {
+   "reads": [
+    "protocols",
+    "frames",
+    "trunks",
+    "connections",
+    "crosspoints",
+    "bookings",
+    "wardbeck",
+    "remote_frames",
+    "granted",
+    "denied",
+    "clock",
+    "speed",
+    "running"
+   ]
+  }
+ },
+ "panel": {
+  "template": "trunk_caster",
+  "frames": {
+   "trunk_caster.json": {
+    "trunk_caster_Console": {
+     "type": "OcaBin",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "id": "50.100.42.1",
+     "description": {
+      "En": "Trunk-Caster — ${name}",
+      "Fr": "Trunk-Caster — ${name}",
+      "De": "Trunk-Caster — ${name}",
+      "Es": "Trunk-Caster — ${name}"
+     },
+     "blocks": {
+      "Fleet": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Fleet",
+        "Fr": "Fleet",
+        "De": "Fleet",
+        "Es": "Fleet",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "protocols": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Protocols",
+          "Fr": "Protocols",
+          "De": "Protocols",
+          "Es": "Protocols"
+         },
+         "value_default": "---",
+         "device_state": "protocols",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "frames": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Frames",
+          "Fr": "Frames",
+          "De": "Frames",
+          "Es": "Frames"
+         },
+         "value_default": "---",
+         "device_state": "frames",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "trunks": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Trunks",
+          "Fr": "Trunks",
+          "De": "Trunks",
+          "Es": "Trunks"
+         },
+         "value_default": "---",
+         "device_state": "trunks",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "connections": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Connections",
+          "Fr": "Connections",
+          "De": "Connections",
+          "Es": "Connections"
+         },
+         "value_default": "---",
+         "device_state": "connections",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "crosspoints": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Crosspoints closed",
+          "Fr": "Crosspoints closed",
+          "De": "Crosspoints closed",
+          "Es": "Crosspoints closed"
+         },
+         "value_default": "---",
+         "device_state": "crosspoints",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "bookings": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Bookings",
+          "Fr": "Bookings",
+          "De": "Bookings",
+          "Es": "Bookings"
+         },
+         "value_default": "---",
+         "device_state": "bookings",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        }
+       }
+      },
+      "Wire": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Ward-Beck",
+        "Fr": "Ward-Beck",
+        "De": "Ward-Beck",
+        "Es": "Ward-Beck",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "wardbeck": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Ward-Beck port",
+          "Fr": "Ward-Beck port",
+          "De": "Ward-Beck port",
+          "Es": "Ward-Beck port"
+         },
+         "value_default": "---",
+         "device_state": "wardbeck",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "remote_frames": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Remote frames",
+          "Fr": "Remote frames",
+          "De": "Remote frames",
+          "Es": "Remote frames"
+         },
+         "value_default": "---",
+         "device_state": "remote_frames",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "granted": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Granted",
+          "Fr": "Granted",
+          "De": "Granted",
+          "Es": "Granted"
+         },
+         "value_default": "---",
+         "device_state": "granted",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "denied": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Denied",
+          "Fr": "Denied",
+          "De": "Denied",
+          "Es": "Denied"
+         },
+         "value_default": "---",
+         "device_state": "denied",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        }
+       }
+      },
+      "Clock": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Simulation",
+        "Fr": "Simulation",
+        "De": "Simulation",
+        "Es": "Simulation",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "clock": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Clock",
+          "Fr": "Clock",
+          "De": "Clock",
+          "Es": "Clock"
+         },
+         "value_default": "---",
+         "device_state": "clock",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "speed": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Speed ×",
+          "Fr": "Speed ×",
+          "De": "Speed ×",
+          "Es": "Speed ×"
+         },
+         "value_default": "---",
+         "device_state": "speed",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "running": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Running",
+          "Fr": "Running",
+          "De": "Running",
+          "Es": "Running"
+         },
+         "value_default": "---",
+         "device_state": "running",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "origin": {
+   "trunk_caster.json": "PLUGINS/PLUGIN.TRUNK_CASTER/SRC/gui/trunk_caster/trunk_caster.json",
+   "no_trailing_newline": "trunk_caster.json"
+  },
+  "hash": "bd3d1abdc1c542c3465e9ab02048de3cc1047ae0952ff0099eeec925dc8288d2"
+ },
+ "sources": [
+  "plugin"
+ ]
+}

@@ -8,6 +8,18 @@
  "category": "Audio",
  "class": "ravenna",
  "stage": "stub",
+ "protocols": {
+  "speaks": [
+   {
+    "kind": "protocol",
+    "part": "protocol/sap"
+   },
+   {
+    "kind": "protocol",
+    "part": "protocol/ravenna"
+   }
+  ]
+ },
  "sources": [
   "bench"
  ],

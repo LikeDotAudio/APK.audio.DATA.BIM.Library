@@ -8,6 +8,14 @@
  "category": "Control",
  "class": "Serial_Port",
  "stage": "stub",
+ "protocols": {
+  "speaks": [
+   {
+    "kind": "protocol",
+    "part": "protocol/serial-port"
+   }
+  ]
+ },
  "sources": [
   "bench"
  ],

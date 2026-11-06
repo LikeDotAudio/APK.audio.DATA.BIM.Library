@@ -8,6 +8,18 @@
  "category": "Audio",
  "class": "sap",
  "stage": "stub",
+ "protocols": {
+  "speaks": [
+   {
+    "kind": "protocol",
+    "part": "protocol/sap"
+   },
+   {
+    "kind": "protocol",
+    "part": "protocol/dnssd"
+   }
+  ]
+ },
  "sources": [
   "bench"
  ],

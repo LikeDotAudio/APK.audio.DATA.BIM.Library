@@ -1,0 +1,84 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "protocol/sap",
+ "manufacturer": "Protocol",
+ "maker": "protocol",
+ "model": "sap",
+ "name": "Protocol sap",
+ "description": "What every device PLUGIN.SAP finds presents: its sap panel, verbs and topics",
+ "category": "Network",
+ "class": "Protocol",
+ "stage": "declared",
+ "ext": {
+  "protocol": {
+   "plugin": "PLUGIN.SAP",
+   "family": "sap"
+  }
+ },
+ "panel": {
+  "template": "sap",
+  "frames": {
+   "sap.json": {
+    "sap_Console": {
+     "type": "OcaBin",
+     "id": "50.100.22.2",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "description": {
+      "En": "SAP / AES67 device — ${model}",
+      "Fr": "SAP / AES67 device — ${model}",
+      "De": "SAP / AES67 device — ${model}",
+      "Es": "SAP / AES67 device — ${model}"
+     },
+     "blocks": {
+      "Identity": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "SAP device — every session it announces",
+        "Fr": "Identité",
+        "De": "Identität",
+        "Es": "Identidad",
+        "show_label": true
+       },
+       "layout_columns": 1,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "device": {
+         "type": "_DataJsonTree",
+         "label": {
+          "En": "Announcement",
+          "Fr": "Annonce",
+          "De": "Ankündigung",
+          "Es": "Anuncio"
+         },
+         "device_doc": true,
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "height": 600
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "origin": {
+   "sap.json": "PLUGINS/PLUGIN.SAP/SRC/gui/sap/sap.json"
+  },
+  "hash": "4e8ddcfe393021cf98824aa1be1c82477533f0d2627d678dbaf9abb0a70c19c2"
+ },
+ "sources": [
+  "plugin"
+ ]
+}

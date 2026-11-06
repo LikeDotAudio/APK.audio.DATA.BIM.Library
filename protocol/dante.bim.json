@@ -1,0 +1,484 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "protocol/dante",
+ "manufacturer": "Protocol",
+ "maker": "protocol",
+ "model": "dante",
+ "name": "Protocol dante",
+ "description": "What every device PLUGIN.DANTE finds presents: its dante panel, verbs and topics",
+ "category": "Network",
+ "class": "Protocol",
+ "stage": "declared",
+ "ext": {
+  "protocol": {
+   "plugin": "PLUGIN.DANTE",
+   "family": "dante"
+  }
+ },
+ "protocols": {
+  "bus": {
+   "reads": [
+    "device",
+    "manufacturer",
+    "vendor",
+    "model",
+    "mac",
+    "discovery",
+    "services",
+    "addresses",
+    "port",
+    "hostname",
+    "status",
+    "online_since",
+    "sample_rate",
+    "encoding",
+    "latency_ms",
+    "clock_role",
+    "channels",
+    "rx_channels",
+    "subscriptions",
+    "routing",
+    "flows",
+    "flow_summary"
+   ]
+  }
+ },
+ "panel": {
+  "template": "dante",
+  "frames": {
+   "dante.json": {
+    "dante_Console": {
+     "type": "OcaBin",
+     "id": "50.100.21.1",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "description": {
+      "En": "Dante device — ${model}",
+      "Fr": "Dante device — ${model}",
+      "De": "Dante device — ${model}",
+      "Es": "Dante device — ${model}"
+     },
+     "blocks": {
+      "Identity": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Dante device",
+        "Fr": "Identité",
+        "De": "Identität",
+        "Es": "Identidad",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "device": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Device",
+          "Fr": "Device",
+          "De": "Device",
+          "Es": "Device"
+         },
+         "value_default": "---",
+         "device_state": "device",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "manufacturer": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Manufacturer",
+          "Fr": "Manufacturer",
+          "De": "Manufacturer",
+          "Es": "Manufacturer"
+         },
+         "value_default": "---",
+         "device_state": "manufacturer",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "vendor": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Vendor",
+          "Fr": "Vendor",
+          "De": "Vendor",
+          "Es": "Vendor"
+         },
+         "value_default": "---",
+         "device_state": "vendor",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "model": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Model",
+          "Fr": "Model",
+          "De": "Model",
+          "Es": "Model"
+         },
+         "value_default": "---",
+         "device_state": "model",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "mac": {
+         "type": "_TextInput",
+         "label": {
+          "En": "MAC",
+          "Fr": "MAC",
+          "De": "MAC",
+          "Es": "MAC"
+         },
+         "value_default": "---",
+         "device_state": "mac",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "discovery": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Discovery",
+          "Fr": "Discovery",
+          "De": "Discovery",
+          "Es": "Discovery"
+         },
+         "value_default": "---",
+         "device_state": "discovery",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "services": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Services",
+          "Fr": "Services",
+          "De": "Services",
+          "Es": "Services"
+         },
+         "value_default": "---",
+         "device_state": "services",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "addresses": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Address",
+          "Fr": "Address",
+          "De": "Address",
+          "Es": "Address"
+         },
+         "value_default": "---",
+         "device_state": "addresses",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "port": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Port",
+          "Fr": "Port",
+          "De": "Port",
+          "Es": "Port"
+         },
+         "value_default": "---",
+         "device_state": "port",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "hostname": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Hostname",
+          "Fr": "Hostname",
+          "De": "Hostname",
+          "Es": "Hostname"
+         },
+         "value_default": "---",
+         "device_state": "hostname",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "status": {
+         "type": "_SmartLight",
+         "label": {
+          "En": "Status",
+          "Fr": "Status",
+          "De": "Status",
+          "Es": "Status"
+         },
+         "value_default": "unknown",
+         "device_state": "status",
+         "notes": "A state, not a string: contracts/tokens/state.json decides the colour a _SmartLight draws. Every other field on this panel is a read-only _TextInput because a string is all it is.",
+         "layout": {
+          "width": "100%"
+         }
+        },
+        "last_seen": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Online since",
+          "Fr": "En ligne depuis",
+          "De": "Online seit",
+          "Es": "En línea desde"
+         },
+         "value_default": "---",
+         "device_state": "online_since",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        }
+       }
+      },
+      "Routing": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Settings & routing",
+        "Fr": "Réglages et routage",
+        "De": "Einstellungen & Routing",
+        "Es": "Ajustes y enrutamiento",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "sample_rate": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Sample rate",
+          "Fr": "Sample rate",
+          "De": "Sample rate",
+          "Es": "Sample rate"
+         },
+         "value_default": "---",
+         "device_state": "sample_rate",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "encoding": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Bit depth",
+          "Fr": "Bit depth",
+          "De": "Bit depth",
+          "Es": "Bit depth"
+         },
+         "value_default": "---",
+         "device_state": "encoding",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "latency_ms": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Latency (ms)",
+          "Fr": "Latency (ms)",
+          "De": "Latency (ms)",
+          "Es": "Latency (ms)"
+         },
+         "value_default": "---",
+         "device_state": "latency_ms",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "clock_role": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Clock role",
+          "Fr": "Clock role",
+          "De": "Clock role",
+          "Es": "Clock role"
+         },
+         "value_default": "---",
+         "device_state": "clock_role",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "channels": {
+         "type": "_TextInput",
+         "label": {
+          "En": "TX channels",
+          "Fr": "TX channels",
+          "De": "TX channels",
+          "Es": "TX channels"
+         },
+         "value_default": "---",
+         "device_state": "channels",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "rx_channels": {
+         "type": "_TextInput",
+         "label": {
+          "En": "RX channels",
+          "Fr": "RX channels",
+          "De": "RX channels",
+          "Es": "RX channels"
+         },
+         "value_default": "---",
+         "device_state": "rx_channels",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "subscriptions": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Subscriptions (connected/subscribed)",
+          "Fr": "Subscriptions (connected/subscribed)",
+          "De": "Subscriptions (connected/subscribed)",
+          "Es": "Subscriptions (connected/subscribed)"
+         },
+         "value_default": "---",
+         "device_state": "subscriptions",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "routing": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Receive routing (rx ← tx@device)",
+          "Fr": "Receive routing (rx ← tx@device)",
+          "De": "Receive routing (rx ← tx@device)",
+          "Es": "Receive routing (rx ← tx@device)"
+         },
+         "value_default": "---",
+         "device_state": "routing",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 12
+         },
+         "notes": "Read-only on purpose. Routing is changed by publishing a JSON command to APK.audio/System/Protocols/dante/Command (see the plugin README), and only when config.ini sets control_enabled = true; the whole matrix is retained as JSON at APK.audio/System/Protocols/dante/Routing."
+        }
+       }
+      },
+      "Flows": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Flows",
+        "Fr": "Flux",
+        "De": "Flows",
+        "Es": "Flujos",
+        "show_label": true
+       },
+       "layout_columns": 1,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "flows": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Flows (tx + rx)",
+          "Fr": "Flows (tx + rx)",
+          "De": "Flows (tx + rx)",
+          "Es": "Flows (tx + rx)"
+         },
+         "value_default": "---",
+         "device_state": "flows",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "flow_summary": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Flows and their channels (tx-N→receiver / rx-N←transmitter: slot names)",
+          "Fr": "Flows and their channels (tx-N→receiver / rx-N←transmitter: slot names)",
+          "De": "Flows and their channels (tx-N→receiver / rx-N←transmitter: slot names)",
+          "Es": "Flows and their channels (tx-N→receiver / rx-N←transmitter: slot names)"
+         },
+         "value_default": "---",
+         "device_state": "flow_summary",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 12
+         },
+         "notes": "One line per device. Every flow is also retained leaf by leaf at APK.audio/System/Protocols/dante/Device/{name}/Flow/{tx|rx}-{id}/… (with Slot/{n}/{channel,name,source}), and the whole network as JSON at APK.audio/System/Protocols/dante/Flows."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "origin": {
+   "dante.json": "PLUGINS/PLUGIN.DANTE/SRC/gui/dante/dante.json"
+  },
+  "hash": "e9edcf77ef92f753af0bde89b869738cbbf46cfda2619ab4749fc19623157b8d"
+ },
+ "sources": [
+  "plugin"
+ ]
+}

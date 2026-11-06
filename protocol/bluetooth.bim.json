@@ -1,0 +1,245 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "protocol/bluetooth",
+ "manufacturer": "Protocol",
+ "maker": "protocol",
+ "model": "bluetooth",
+ "name": "Protocol bluetooth",
+ "description": "What every device PLUGIN.BLUETOOTH finds presents: its bluetooth panel, verbs and topics",
+ "category": "Network",
+ "class": "Protocol",
+ "stage": "declared",
+ "ext": {
+  "protocol": {
+   "plugin": "PLUGIN.BLUETOOTH",
+   "family": "bluetooth"
+  }
+ },
+ "protocols": {
+  "bus": {
+   "reads": [
+    "name",
+    "address",
+    "status",
+    "device_class",
+    "bus",
+    "powered",
+    "discovering",
+    "peers",
+    "errors",
+    "last_online"
+   ]
+  }
+ },
+ "panel": {
+  "template": "bluetooth",
+  "frames": {
+   "bluetooth.json": {
+    "Bluetooth_Adapter": {
+     "type": "OcaBin",
+     "id": "50.100.20.6",
+     "geometry": {
+      "anchor": "NSEW"
+     },
+     "behavior": {
+      "overflow_ns": "auto",
+      "overflow_ew": "auto",
+      "fluid_ew": true
+     },
+     "description": {
+      "En": "Bluetooth — ${name}",
+      "Fr": "Bluetooth — ${name}",
+      "De": "Bluetooth — ${name}",
+      "Es": "Bluetooth — ${name}"
+     },
+     "blocks": {
+      "Adapter": {
+       "type": "OcaBlock",
+       "description": {
+        "En": "Host controller",
+        "Fr": "Contrôleur hôte",
+        "De": "Host-Controller",
+        "Es": "Controlador anfitrión",
+        "show_label": true
+       },
+       "layout_columns": 2,
+       "layout": {
+        "pady": 4,
+        "sticky": "nsew"
+       },
+       "fields": {
+        "name": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Name",
+          "Fr": "Nom",
+          "De": "Name",
+          "Es": "Nombre"
+         },
+         "value_default": "---",
+         "device_state": "name",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "address": {
+         "type": "_TextInput",
+         "label": {
+          "En": "BD address",
+          "Fr": "Adresse BD",
+          "De": "BD-Adresse",
+          "Es": "Dirección BD"
+         },
+         "value_default": "---",
+         "device_state": "address",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "status": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Status",
+          "Fr": "État",
+          "De": "Status",
+          "Es": "Estado"
+         },
+         "value_default": "---",
+         "device_state": "status",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "device_class": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Class",
+          "Fr": "Classe",
+          "De": "Klasse",
+          "Es": "Clase"
+         },
+         "value_default": "---",
+         "device_state": "device_class",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "bus": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Bus",
+          "Fr": "Bus",
+          "De": "Bus",
+          "Es": "Bus"
+         },
+         "value_default": "---",
+         "device_state": "bus",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "powered": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Powered",
+          "Fr": "Alimenté",
+          "De": "Eingeschaltet",
+          "Es": "Encendido"
+         },
+         "value_default": "---",
+         "device_state": "powered",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "discovering": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Discovering",
+          "Fr": "Recherche",
+          "De": "Suche",
+          "Es": "Buscando"
+         },
+         "value_default": "---",
+         "device_state": "discovering",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "peers": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Peers heard",
+          "Fr": "Pairs entendus",
+          "De": "Gehörte Geräte",
+          "Es": "Dispositivos oídos"
+         },
+         "value_default": "---",
+         "device_state": "peers",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "errors": {
+         "type": "_TextInput",
+         "label": {
+          "En": "HCI errors (rx/tx)",
+          "Fr": "Erreurs HCI (rx/tx)",
+          "De": "HCI-Fehler (rx/tx)",
+          "Es": "Errores HCI (rx/tx)"
+         },
+         "value_default": "---",
+         "device_state": "errors",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        },
+        "last_online": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Last online",
+          "Fr": "Vu en ligne",
+          "De": "Zuletzt online",
+          "Es": "Última vez en línea"
+         },
+         "value_default": "---",
+         "device_state": "last_online",
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "origin": {
+   "bluetooth.json": "PLUGINS/PLUGIN.BLUETOOTH/SRC/gui/bluetooth/bluetooth.json"
+  },
+  "hash": "a386fc3eef436120fe71c8299d524f26ebb88d432b344eef5b4e838858f9acca"
+ },
+ "sources": [
+  "plugin"
+ ]
+}
