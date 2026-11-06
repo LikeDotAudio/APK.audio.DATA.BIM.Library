@@ -14,48 +14,53 @@
    "group": "USB Mini-Config",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "12G-SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "12G-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "FIBER IN",
    "block": "Video",
    "side": "input",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "FIBER OUT",
    "block": "Video",
    "side": "output",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "BALANCED ANALOG AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -63,13 +68,14 @@
     "AN-IN-2",
     "AN-IN-3",
     "AN-IN-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "BALANCED ANALOG AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -77,15 +83,17 @@
     "AN-OUT-2",
     "AN-OUT-3",
     "AN-OUT-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "5–20 VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "sources": [

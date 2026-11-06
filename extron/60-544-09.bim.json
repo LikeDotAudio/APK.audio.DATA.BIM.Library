@@ -22,15 +22,16 @@
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "AC OUTPUTS",
    "block": "Power",
    "side": "output",
-   "connector": "IEC C13",
+   "connector": "IEC-C13",
    "domain": "power",
    "count": 4,
    "labels": [
@@ -38,7 +39,8 @@
     "OUTPUT 2",
     "OUTPUT 3",
     "OUTPUT 4"
-   ]
+   ],
+   "connector_as_declared": "IEC C13"
   }
  ],
  "sources": [

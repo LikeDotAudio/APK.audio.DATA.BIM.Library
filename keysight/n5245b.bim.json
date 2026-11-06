@@ -22,9 +22,10 @@
    "terminal": "Port 1, Port 2",
    "side": "output",
    "domain": "rf",
-   "connector": "2.4 mm male",
+   "connector": "COAX-APC-2.4-M",
    "signal": "test port N — stimulus out and response in, 50 Ω (4-port options 42x add Ports 3, 4; front-panel jumpers are 2.4 mm female)",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "2.4 mm male"
   },
   {
    "group": "USB",
@@ -40,126 +41,140 @@
    "terminal": "10 MHz Ref In",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10/20/80/100 MHz ±1 ppm ref in, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "10 MHz Reference Out",
    "terminal": "10 MHz Ref Out",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10/100 MHz sine ref out, +10 dBm ±4 dB, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "SRC3 (Option XSB)",
    "terminal": "SRC3",
    "side": "output",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "third source out, 10 MHz–13.5 GHz (Option XSB)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "Trigger I/O",
    "terminal": "MEAS TRIG IN, AUX TRIG 1 IN, AUX TRIG 2 IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL/CMOS trigger inputs",
-   "count": 3
+   "count": 3,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "Trigger I/O",
    "terminal": "MEAS TRIG RDY, AUX TRIG 1 OUT, AUX TRIG 2 OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL/CMOS trigger outputs",
-   "count": 3
+   "count": 3,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "External IF Inputs",
    "terminal": "A, B, R1, R2",
    "side": "input",
    "domain": "signal",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "external IF inputs from remote mixers, 50 Ω (Option 020)",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "External Test Set Driver",
    "terminal": "RF OUT, LO OUT",
    "side": "output",
    "domain": "rf",
-   "connector": "3.5 mm female",
+   "connector": "TRS-3.5-F",
    "signal": "remote-mixer drive: RF 3.2–19 GHz, LO 0.01–26.5 GHz",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "3.5 mm female"
   },
   {
    "group": "Pulse I/O",
    "side": "connection",
    "domain": "signal",
-   "connector": "DE-15 (15-pin mini D-sub)",
+   "connector": "VGA",
    "signal": "pulse gates/modulator I/O, TTL",
    "terminal": "Pulse I/O",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15 (15-pin mini D-sub)"
   },
   {
    "group": "+28 VDC",
    "terminal": "+28 V noise source drive",
    "side": "supply",
    "domain": "power",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "+28 VDC noise-source supply, 300 mA steady state",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Bias Tee Inputs",
    "terminal": "Bias IN port 1, port 2",
    "side": "input",
    "domain": "power",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "test-port bias, ±40 VDC, ±200 mA, fused 500 mA",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "Test Set IO",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25",
+   "connector": "DSUB-25",
    "signal": "external test set control",
    "terminal": "Test Set IO",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25"
   },
   {
    "group": "Power IO",
    "terminal": "Power I/O",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 female",
+   "connector": "DSUB-9-F",
    "signal": "analog and digital I/O",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 female"
   },
   {
    "group": "Handler IO",
    "terminal": "Material Handler I/O",
    "side": "connection",
    "domain": "control",
-   "connector": "36-pin parallel",
+   "connector": "CENTRONICS-36",
    "signal": "handler I/O, negative logic default",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "36-pin parallel"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB controller, GPIB talker/listener",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488 (24-pin D-24 female)",
+   "connector": "GPIB",
    "signal": "dedicated controller + dedicated talker/listener",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "IEEE-488 (24-pin D-24 female)"
   },
   {
    "group": "USB",
@@ -201,27 +216,30 @@
    "terminal": "VGA (CPU 7.0/8.0)",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15",
+   "connector": "VGA",
    "signal": "VGA out (CPU 7.0/8.0; Mini DisplayPort also; CPU 9.0 has DisplayPort instead)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15"
   },
   {
    "group": "PCIe",
    "terminal": "PCIe x4 (CPU 7.0/8.0)",
    "side": "connection",
    "domain": "control",
-   "connector": "cabled PCIe x4",
+   "connector": "PCIE-CABLED",
    "signal": "reserved (CPU 7.0/8.0 only)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "cabled PCIe x4"
   },
   {
    "group": "Line Power",
    "terminal": "Line",
    "side": "input",
    "domain": "power",
-   "connector": "power-cord receptacle",
+   "connector": "IEC-INLET",
    "signal": "mains, auto-switching 100–120/220–240 VAC, 575 W max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "power-cord receptacle"
   }
  ],
  "media": {

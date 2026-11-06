@@ -14,35 +14,38 @@
    "group": "USB",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI OUT 1",
     "SDI OUT 2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ANALOG AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -50,27 +53,30 @@
     "ANALOG 2",
     "ANALOG 3",
     "ANALOG 4"
-   ]
+   ],
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "AES/EBU AUDIO IN",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "audio",
    "count": 2,
    "labels": [
     "AES/EBU IN 1",
     "AES/EBU IN 2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin",
+   "connector": "CIRCULAR-POWER-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin"
   }
  ],
  "media": {

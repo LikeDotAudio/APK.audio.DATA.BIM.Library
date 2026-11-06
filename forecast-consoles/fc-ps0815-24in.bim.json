@@ -18,7 +18,7 @@
    "group": "NEMA 5-15R 120V OUTLETS",
    "block": "Ac Outlets",
    "side": "output",
-   "connector": "NEMA 5-15R",
+   "connector": "NEMA-5-15R",
    "domain": "power",
    "count": 8,
    "labels": [
@@ -30,15 +30,17 @@
     "OUTLET-6",
     "OUTLET-7",
     "OUTLET-8"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-15R"
   },
   {
    "group": "INPUT CORD NEMA 5-15P 15FT",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-15P",
+   "connector": "NEMA-5-15P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-15P"
   }
  ],
  "sources": [

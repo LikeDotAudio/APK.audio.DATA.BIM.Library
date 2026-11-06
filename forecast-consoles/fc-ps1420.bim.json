@@ -18,7 +18,7 @@
    "group": "NEMA 5-15/20R 120V OUTLETS",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-20R",
+   "connector": "NEMA-5-20R",
    "domain": "power",
    "count": 14,
    "labels": [
@@ -36,15 +36,17 @@
     "OUTLET-12",
     "OUTLET-13",
     "OUTLET-14"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-20R"
   },
   {
    "group": "INPUT CORD NEMA L5-20P 120V 15'",
    "block": "Power",
    "side": "input",
-   "connector": "L5-20P",
+   "connector": "NEMA-L5-20P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "L5-20P"
   }
  ],
  "sources": [

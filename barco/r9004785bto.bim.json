@@ -26,21 +26,23 @@
    "group": "DISPLAYPORT IN",
    "block": "Video",
    "side": "input",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "12G-SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-1",
     "SDI-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   }
  ],
  "sources": [

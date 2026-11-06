@@ -45,7 +45,7 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -53,7 +53,8 @@
     "SDI-IN-2",
     "SDI-IN-3",
     "SDI-IN-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HDMI IN",
@@ -73,13 +74,14 @@
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-OUT-1",
     "SDI-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HDMI OUT",
@@ -97,21 +99,23 @@
    "group": "BALANCED ANALOG AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 2,
    "labels": [
     "AN-IN-1",
     "AN-IN-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

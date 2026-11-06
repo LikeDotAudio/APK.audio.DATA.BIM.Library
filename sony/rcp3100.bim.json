@@ -14,10 +14,11 @@
    "group": "HEADSET",
    "block": "Front Panel",
    "side": "connection",
-   "connector": "XLR-5 F",
+   "connector": "XLR5-F",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "XLR-5 F"
   },
   {
    "group": "LAN",
@@ -39,25 +40,28 @@
    "group": "REMOTE",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "TALLY",
    "block": "Gpio",
    "side": "input",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "DC IN 12V",
    "block": "Power",
    "side": "input",
-   "connector": "XLR-4 F",
+   "connector": "XLR4-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-4 F"
   }
  ],
  "media": {

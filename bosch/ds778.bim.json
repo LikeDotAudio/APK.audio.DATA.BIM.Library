@@ -14,38 +14,41 @@
    "group": "ALARM RELAY",
    "block": "Gpio",
    "side": "output",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 1,
    "labels": [
     "NC",
     "C",
     "NO"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "TAMPER",
    "block": "Gpio",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 1,
    "labels": [
     "T",
     "T"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "12 VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 1,
    "labels": [
     "+",
     "-"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "sources": [

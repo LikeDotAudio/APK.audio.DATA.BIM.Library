@@ -34,7 +34,7 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 20,
    "labels": [
@@ -58,13 +58,14 @@
     "IN-18",
     "IN-19",
     "IN-20"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 12,
    "labels": [
@@ -80,39 +81,43 @@
     "OUT-10",
     "OUT-11",
     "OUT-12"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "MULTI VIEW",
    "block": "Mv",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "MV-1",
     "MV-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 2,
    "labels": [
     "AC-IN-1",
     "AC-IN-2"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

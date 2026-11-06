@@ -14,10 +14,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS M",
+   "connector": "TRS-6.35-M",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS M"
   },
   {
    "group": "USB",
@@ -44,13 +45,14 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 2,
    "labels": [
     "PSU-1",
     "PSU-2"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

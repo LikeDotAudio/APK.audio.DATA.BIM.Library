@@ -21,54 +21,60 @@
    "terminal": "DC OUT +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "the rail the supply delivers",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "binding post"
   },
   {
    "group": "DC OUT -",
    "terminal": "DC OUT -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "the return leg",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "binding post"
   },
   {
    "group": "SENSE +",
    "terminal": "SENSE +",
    "side": "input",
    "domain": "power",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "remote sense — what the supply reads back from the load",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "SENSE -",
    "terminal": "SENSE -",
    "side": "input",
    "domain": "power",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "remote sense return",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "MPS BUS",
    "terminal": "MPS BUS",
    "side": "connection",
    "domain": "control",
-   "connector": "mainframe backplane",
+   "connector": "MODULE-SLOT",
    "signal": "the modular power system bus the mainframe addresses it on",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "mainframe backplane"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "mainframe backplane",
+   "connector": "MODULE-SLOT",
    "signal": "AC drawn through the mainframe",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "mainframe backplane"
   }
  ],
  "media": {

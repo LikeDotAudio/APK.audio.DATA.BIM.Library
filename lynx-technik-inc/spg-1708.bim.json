@@ -14,15 +14,16 @@
    "group": "GENLOCK IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SYNC OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 8,
    "labels": [
@@ -34,7 +35,8 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "sources": [

@@ -14,15 +14,16 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-20P",
+   "connector": "NEMA-5-20P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-20P"
   },
   {
    "group": "NEMA 5-20R OUTLETS",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-20R",
+   "connector": "NEMA-5-20R",
    "domain": "power",
    "count": 9,
    "labels": [
@@ -35,7 +36,8 @@
     "OUT-7",
     "OUT-8",
     "OUT-9"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-20R"
   }
  ],
  "media": {

@@ -22,9 +22,10 @@
    "group": "VGA IN",
    "block": "Video",
    "side": "input",
-   "connector": "HD-15 F (VGA)",
+   "connector": "VGA",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HD-15 F (VGA)"
   },
   {
    "group": "COMPONENT IN",
@@ -43,17 +44,19 @@
    "group": "AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "DC 5V",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "sources": [

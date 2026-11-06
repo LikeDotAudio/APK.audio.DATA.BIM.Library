@@ -31,30 +31,33 @@
    "terminal": "Digital Channel Input Interface",
    "side": "input",
    "domain": "signal",
-   "connector": "RIGOL logic probe connector (proprietary)",
+   "connector": "LOGIC-PROBE",
    "signal": "16 digital channels D0-D15; interface fitted on DS1000Z Plus, needs RPL1116 logic probe (MSO upgrade) to use — option: interface standard on Plus; RPL1116 probe / MSO upgrade optional",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "RIGOL logic probe connector (proprietary)"
   },
   {
    "group": "CH",
    "terminal": "CH1..CH4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog channel inputs (probe BNC per guide)",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Probe comp",
    "terminal": "Probe Compensation Signal Output / Ground",
    "side": "output",
    "domain": "signal",
-   "connector": "terminal (hook)",
+   "connector": "SCREW-TERMINAL",
    "signal": "probe compensation signal + ground terminal",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "terminal (hook)"
   },
   {
    "group": "LAN",

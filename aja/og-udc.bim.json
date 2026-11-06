@@ -14,21 +14,23 @@
    "group": "3G-SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "3G-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-OUT-1",
     "SDI-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HDMI OUT",
@@ -54,9 +56,10 @@
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   }
  ],
  "media": {

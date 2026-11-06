@@ -22,10 +22,11 @@
    "terminal": "CH",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog channel, 1 MΩ (11 pF)",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DIGITAL D0-D7",
@@ -41,30 +42,33 @@
    "terminal": "GEN OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "20 MHz WaveGen output — requires DSOX2WAVEGEN license",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DEMO 1 / DEMO 2",
    "terminal": "DEMO 1 / DEMO 2",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp terminals",
+   "connector": "PROBE-COMP",
    "signal": "probe comp (Demo 2) and demo/training signals",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "probe-comp terminals"
   },
   {
    "group": "GROUND",
    "terminal": "GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "ground terminal",
+   "connector": "GROUND-LUG",
    "signal": "probe ground",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "ground terminal"
   },
   {
    "group": "USB HOST",
@@ -81,20 +85,22 @@
    "terminal": "EXT TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external trigger input",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIG OUT",
    "terminal": "TRIG OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "trigger output",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",
@@ -141,10 +147,11 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "OPTIONAL DSOXGPIB module (only one module at a time)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

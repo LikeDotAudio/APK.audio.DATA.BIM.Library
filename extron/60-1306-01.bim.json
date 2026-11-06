@@ -22,22 +22,24 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 3,
    "labels": [
     "TX",
     "RX",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "CONFIG",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "HDMI OUT",
@@ -51,23 +53,25 @@
    "group": "RGB/YPbPr",
    "block": "Video",
    "side": "output",
-   "connector": "HD-15 F (VGA)",
+   "connector": "VGA",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HD-15 F (VGA)"
   },
   {
    "group": "S/PDIF",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "SPDIF",
+   "connector": "SPDIF-RCA",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SPDIF"
   },
   {
    "group": "AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 5,
    "labels": [
@@ -76,19 +80,21 @@
     "R+",
     "R-",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "12V",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "12V +",
     "12V -"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "media": {

@@ -16,36 +16,40 @@
    "terminal": "RF IN",
    "side": "input",
    "domain": "signal",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "the spectrum under analysis, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "TG OUT",
    "terminal": "TG OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "tracking generator, where the option is fitted",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "EXT REF IN",
    "terminal": "EXT REF IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external 10 MHz reference",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "VGA OUT",
    "terminal": "VGA OUT",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15",
+   "connector": "VGA",
    "signal": "the screen, out to a monitor",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15"
   },
   {
    "group": "LAN",
@@ -79,9 +83,10 @@
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "DC barrel from PSU",
+   "connector": "DC-BARREL",
    "signal": "external supply, or the battery it charges",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DC barrel from PSU"
   }
  ],
  "media": {

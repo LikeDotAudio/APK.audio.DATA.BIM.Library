@@ -16,90 +16,100 @@
    "terminal": "OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel main output, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SYNC",
    "terminal": "SYNC",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel Sync connector",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10 MHz IN",
    "terminal": "10 MHz IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel external 10 MHz reference input",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10 MHz OUT",
    "terminal": "10 MHz OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel internal 10 MHz reference output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MOD IN",
    "terminal": "MOD IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel external modulation input",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIG IN / OUT",
    "terminal": "TRIG IN / OUT",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel External Trig / FSK / Burst Gate in; Trigger Output out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB interface",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "RS-232 interface",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "CHASSIS GROUND",
    "terminal": "CHASSIS GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "screw terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "chassis ground screw",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "screw terminal"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

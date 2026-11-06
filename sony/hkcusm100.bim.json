@@ -15,22 +15,24 @@
    "block": "Card",
    "card": "SMPTE to Single Mode Conversion Unit",
    "side": "connection",
-   "connector": "HFOS",
+   "connector": "SMPTE-311-F",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HFOS"
   },
   {
    "group": "SINGLE MODE OPTICAL",
    "block": "Card",
    "card": "SMPTE to Single Mode Conversion Unit",
    "side": "connection",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "OPTICAL-A",
     "OPTICAL-B"
-   ]
+   ],
+   "connector_as_declared": "LC Duplex"
   }
  ],
  "sources": [

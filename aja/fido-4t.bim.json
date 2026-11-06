@@ -14,7 +14,7 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -22,13 +22,14 @@
     "IN-2",
     "IN-3",
     "IN-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "OPTICAL OUT",
    "block": "Video",
    "side": "output",
-   "connector": "LC Simplex",
+   "connector": "FIBRE-LC-SIMPLEX",
    "domain": "network",
    "count": 4,
    "labels": [
@@ -36,15 +37,17 @@
     "OUT-2",
     "OUT-3",
     "OUT-4"
-   ]
+   ],
+   "connector_as_declared": "LC Simplex"
   },
   {
    "group": "5–20 VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "sources": [

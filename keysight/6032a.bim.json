@@ -16,90 +16,99 @@
    "terminal": "OUTPUT +",
    "side": "output",
    "domain": "power",
-   "connector": "bus bar",
+   "connector": "BUSBAR",
    "signal": "positive DC output (rear screw-on bus bar)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "bus bar"
   },
   {
    "group": "OUTPUT -",
    "terminal": "OUTPUT -",
    "side": "output",
    "domain": "power",
-   "connector": "bus bar",
+   "connector": "BUSBAR",
    "signal": "negative DC output (rear bus bar)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "bus bar"
   },
   {
    "group": "SENSE +",
    "terminal": "SENSE +",
    "side": "output",
    "domain": "power",
-   "connector": "barrier block",
+   "connector": "BARRIER-STRIP",
    "signal": "remote sense +",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "barrier block"
   },
   {
    "group": "SENSE -",
    "terminal": "SENSE -",
    "side": "output",
    "domain": "power",
-   "connector": "barrier block",
+   "connector": "BARRIER-STRIP",
    "signal": "remote sense −",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "barrier block"
   },
   {
    "group": "ANALOG PROG IN",
    "terminal": "ANALOG PROG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "barrier block",
+   "connector": "BARRIER-STRIP",
    "signal": "analogue programming of voltage / current — 0–5 V or 0–4 kΩ, common tied to output −",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "barrier block"
   },
   {
    "group": "VM / IM MONITOR",
    "terminal": "VM / IM MONITOR",
    "side": "output",
    "domain": "signal",
-   "connector": "barrier block",
+   "connector": "BARRIER-STRIP",
    "signal": "voltage and current monitor outputs, 0–5 V full scale, 10.2 kΩ",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "barrier block"
   },
   {
    "group": "FLT / INH",
    "terminal": "FLT / INH",
    "side": "connection",
    "domain": "control",
-   "connector": "4-terminal removable connector",
+   "connector": "EUROBLOCK-4",
    "signal": "fault indicator output (FLT) and remote inhibit input (INH)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "4-terminal removable connector"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "barrier block",
+   "connector": "BARRIER-STRIP",
    "signal": "mains — L / N / earth on the rear AC input barrier block",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "barrier block"
   }
  ],
  "media": {

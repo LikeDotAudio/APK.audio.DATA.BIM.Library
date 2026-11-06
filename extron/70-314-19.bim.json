@@ -14,18 +14,20 @@
    "group": "RJ-45 (Neutrik EtherCon) CAT 5E",
    "block": "Front Panel",
    "side": "output",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "PUNCHDOWN 110 CAT 5E",
    "block": "Networking-Media",
    "side": "output",
-   "connector": "110 Punch-down",
+   "connector": "PUNCH-110",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "110 Punch-down"
   }
  ],
  "sources": [

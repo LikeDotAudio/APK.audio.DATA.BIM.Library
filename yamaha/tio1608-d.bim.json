@@ -18,82 +18,91 @@
    "group": "Mic/Line In 1-4 (+48V)",
    "terminal": "IN_1_4",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Mic/Line In 5-8 (+48V)",
    "terminal": "IN_5_8",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Mic/Line In 9-12 (+48V)",
    "terminal": "IN_9_12",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Mic/Line In 13-16 (+48V)",
    "terminal": "IN_13_16",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Line Out 1-4 (DA)",
    "terminal": "OUT_1_4",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Line Out 5-8 (DA)",
    "terminal": "OUT_5_8",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Dante Primary etherCON",
    "terminal": "DANTE_PRI",
    "side": "connection",
-   "connector": "EtherCON",
+   "connector": "ETHERCON",
    "signal": "Dante / AES67",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "EtherCON"
   },
   {
    "group": "Dante Secondary etherCON",
    "terminal": "DANTE_SEC",
    "side": "connection",
-   "connector": "EtherCON",
+   "connector": "ETHERCON",
    "signal": "Dante / AES67",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "EtherCON"
   },
   {
    "group": "AC Mains 100-240V IEC",
    "terminal": "AC_POWER",
    "side": "input",
-   "connector": "IEC",
+   "connector": "IEC-INLET",
    "signal": "AC Mains 120/240V",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "IEC"
   }
  ],
  "sources": [

@@ -14,9 +14,10 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "INPUTS",
@@ -44,33 +45,37 @@
    "group": "AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "S/PDIF OUT",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "SPDIF",
+   "connector": "SPDIF-RCA",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SPDIF"
   },
   {
    "group": "REMOTE",
    "block": "Gpio",
    "side": "input",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "media": {

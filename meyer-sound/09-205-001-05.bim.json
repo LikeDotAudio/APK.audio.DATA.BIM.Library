@@ -14,7 +14,7 @@
    "group": "LOUDSPEAKER OUTPUT",
    "block": "Loudspeaker Outputs",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -26,15 +26,17 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

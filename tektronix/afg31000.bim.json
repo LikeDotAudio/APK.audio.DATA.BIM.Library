@@ -27,36 +27,40 @@
    "terminal": "CH1 OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "channel 1 waveform, 50 Ω, floating common",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "CH2 OUTPUT",
    "terminal": "CH2 OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "channel 2 waveform, 50 Ω — two-channel models (AFG310x2) only",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIGGER",
    "terminal": "Trigger Input",
    "side": "input",
    "domain": "control",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front: external trigger / gate, TTL, 10 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIGGER",
    "terminal": "Trigger Output",
    "side": "output",
    "domain": "control",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front: CH1 trigger out, positive TTL pulse",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",
@@ -72,45 +76,50 @@
    "terminal": "Add In",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear: external signal added to CH1, 50 Ω, ±1 V, DC–10 MHz",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT MOD INPUT",
    "terminal": "Ext Mod Input CH1",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear: CH1 AM/FM/PM/PWM ±1 V, FSK 3.3 V logic",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT MOD INPUT",
    "terminal": "Ext Mod Input CH2",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear: CH2 external modulation",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT REF",
    "terminal": "Ext Ref Input",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear: 10 MHz reference in, 1 kΩ AC coupled",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT REF",
    "terminal": "Ext Ref Output",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear: 10 MHz reference out, 1.2 Vpp into 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LAN",
@@ -135,27 +144,30 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "rear: GPIB remote control, standard",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "CHASSIS GROUND",
    "terminal": "Chassis ground screw",
    "side": "connection",
    "domain": "power",
-   "connector": "#6-32 screw",
+   "connector": "SCREW-TERMINAL",
    "signal": "rear: chassis ground",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "#6-32 screw"
   },
   {
    "group": "MAINS",
    "terminal": "Power receptacle",
    "side": "input",
    "domain": "power",
-   "connector": "AC power receptacle",
+   "connector": "AC-OUTLET",
    "signal": "what the instrument draws from the wall: 100–240 V 47–63 Hz, 120 W",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power receptacle"
   }
  ],
  "media": {

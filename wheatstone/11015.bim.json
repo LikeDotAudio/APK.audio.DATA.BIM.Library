@@ -30,7 +30,7 @@
    "group": "MIC INPUTS",
    "block": "Preamp/Line",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -38,13 +38,14 @@
     "MIC-2",
     "MIC-3",
     "MIC-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "GPI",
    "block": "Gpio",
    "side": "input",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "control",
    "count": 8,
    "labels": [
@@ -56,13 +57,14 @@
     "GPI-6",
     "GPI-7",
     "GPI-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "GPO",
    "block": "Gpio",
    "side": "output",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "control",
    "count": 8,
    "labels": [
@@ -74,15 +76,17 @@
     "GPO-6",
     "GPO-7",
     "GPO-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

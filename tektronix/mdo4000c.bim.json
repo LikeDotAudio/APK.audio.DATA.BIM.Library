@@ -22,18 +22,20 @@
    "terminal": "1-4",
    "side": "input",
    "domain": "signal",
-   "connector": "TekVPI BNC",
+   "connector": "COAX-BNC-PROBE",
    "signal": "Analog channel inputs with TekVPI versatile probe interface",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "TekVPI BNC"
   },
   {
    "group": "RF IN",
    "terminal": "RF input",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type",
+   "connector": "COAX-N",
    "signal": "Dedicated RF input; ONLY with option SA3 or SA6",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type"
   },
   {
    "group": "AUX IN",
@@ -48,27 +50,30 @@
    "terminal": "Digital channel input",
    "side": "input",
    "domain": "signal",
-   "connector": "Tek logic probe connector",
+   "connector": "LOGIC-PROBE",
    "signal": "16 digital channels (MSO option)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Tek logic probe connector"
   },
   {
    "group": "PROBE COMP",
    "terminal": "PROBE COMP",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp tab + ground",
+   "connector": "PROBE-COMP",
    "signal": "1 kHz, 0-2.5 V (1 kOhm source)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "probe-comp tab + ground"
   },
   {
    "group": "Ground",
    "terminal": "Ground / ground strap",
    "side": "connection",
    "domain": "power",
-   "connector": "ground terminal",
+   "connector": "GROUND-LUG",
    "signal": "Front ground + ground-strap connector",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "ground terminal"
   },
   {
    "group": "USB HOST",
@@ -117,9 +122,10 @@
    "terminal": "Video Out",
    "side": "output",
    "domain": "video",
-   "connector": "VGA (DB-15 female)",
+   "connector": "VGA",
    "signal": "External monitor/projector",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "VGA (DB-15 female)"
   },
   {
    "group": "USB DEVICE",

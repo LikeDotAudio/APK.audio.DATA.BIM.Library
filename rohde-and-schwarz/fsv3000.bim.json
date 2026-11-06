@@ -20,64 +20,71 @@
    "group": "RF INPUT 50 Ω",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type female (FSV3004/3007/3013); 3.5 mm male (FSV3030); 2.92 mm male (FSV3044)",
+   "connector": "COAX-N-F / TRS-3.5-M / COAX-APC-2.92-M",
    "signal": "RF input, 50 Ω",
    "terminal": "RF INPUT 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female (FSV3004/3007/3013); 3.5 mm male (FSV3030); 2.92 mm male (FSV3044)"
   },
   {
    "group": "TRIGGER 1",
    "terminal": "Trigger 1 Input/Output",
    "side": "connection",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external trigger / gate in or TTL out, 10 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "PROBE POWER",
    "side": "supply",
    "domain": "power",
-   "connector": "3-pin probe power connector",
+   "connector": "PROBE-POWER",
    "signal": "+15 V / −12.6 V / ground, max 150 mA",
    "terminal": "PROBE POWER",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3-pin probe power connector"
   },
   {
    "group": "NOISE SOURCE / POWER SENSOR",
    "terminal": "LEMOSA",
    "side": "connection",
    "domain": "control",
-   "connector": "7-pin LEMOSA female",
+   "connector": "LEMO-7-F",
    "signal": "smart noise sources and NRP-Zxx power sensors",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "7-pin LEMOSA female"
   },
   {
    "group": "EXT MIXER (FSV3-B21)",
    "terminal": "LO OUT / IF IN",
    "side": "connection",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "external mixer LO out / IF in, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "AF OUT (FSV3-B3)",
    "side": "output",
    "domain": "audio",
-   "connector": "3.5 mm mini jack",
+   "connector": "TRS-3.5",
    "signal": "AM/FM audio, 32 Ω",
    "terminal": "AF OUT (FSV3-B3)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm mini jack"
   },
   {
    "group": "BASEBAND INPUT (option)",
    "terminal": "I, Q, Ī, Q̄",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "analog I/Q baseband in, 50 Ω",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "USB (front)",
@@ -110,10 +117,11 @@
    "group": "DISPLAY PORT (FSV3-B114)",
    "side": "output",
    "domain": "video",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "signal": "external display",
    "terminal": "DISPLAY PORT (FSV3-B114)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "LAN 1",
@@ -138,108 +146,120 @@
    "terminal": "IEEE 488 / IEC625",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB, 24-pin Amphenol female",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "NOISE SOURCE CONTROL (FSV3-B28V)",
    "side": "supply",
    "domain": "power",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "0 V / 28 V noise source supply, max 100 mA",
    "terminal": "NOISE SOURCE CONTROL (FSV3-B28V)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TRIGGER 2",
    "terminal": "Trigger 2 In/Out",
    "side": "connection",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "trigger in/out, TTL 0/5 V",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TRIGGER 3 (FSV3-B5/B5E)",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "trigger out, TTL 0/5 V",
    "terminal": "TRIGGER 3 (FSV3-B5/B5E)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "REF INPUT 1",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external reference 1–100 MHz, 0–15 dBm, 50 Ω",
    "terminal": "REF INPUT 1",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "REF OUTPUT 1",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz reference out, > 0 dBm, 50 Ω",
    "terminal": "REF OUTPUT 1",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "REF INPUT 2 (FSV3-K703)",
    "side": "input",
    "domain": "clock",
-   "connector": "SMA",
+   "connector": "COAX-SMA",
    "signal": "external reference 10/100/128/640/1000/1280 MHz, 50 Ω",
    "terminal": "REF INPUT 2 (FSV3-K703)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA"
   },
   {
    "group": "REF OUTPUT 2 (FSV3-K703)",
    "side": "output",
    "domain": "clock",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "640 MHz reference out, 10 dBm, 50 Ω",
    "terminal": "REF OUTPUT 2 (FSV3-K703)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "IF OUT (FSV3-B5/B5E)",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "IF out, 50 Ω",
    "terminal": "IF OUT (FSV3-B5/B5E)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "VIDEO OUT (FSV3-B5/B5E)",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "video out, 1 V into 50 Ω",
    "terminal": "VIDEO OUT (FSV3-B5/B5E)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "AUX PORT (FSV3-B5/B5E)",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 male",
+   "connector": "DSUB-9-M",
    "signal": "TTL control out/in, max 5 V",
    "terminal": "AUX PORT (FSV3-B5/B5E)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 male"
   },
   {
    "group": "AUX CONTROL (FSV3-B5/B5E)",
    "side": "input",
    "domain": "control",
-   "connector": "DE-9 female",
+   "connector": "DSUB-9-F",
    "signal": "TTL control in (external generator control)",
    "terminal": "AUX CONTROL (FSV3-B5/B5E)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 female"
   },
   {
    "group": "MAINS IN",

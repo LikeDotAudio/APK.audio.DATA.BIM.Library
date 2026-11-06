@@ -18,109 +18,121 @@
    "group": "Mic/Line 1 (Discrete)",
    "terminal": "MIC_IN_1",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Mic/Line 2 (Discrete)",
    "terminal": "MIC_IN_2",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Mic/Line 3 (Discrete)",
    "terminal": "MIC_IN_3",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Mic/Line 4 (Discrete)",
    "terminal": "MIC_IN_4",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Monitor Source A L/R",
    "terminal": "MON_SRC_A",
    "side": "input",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "TRS"
   },
   {
    "group": "Monitor Source B L/R",
    "terminal": "MON_SRC_B",
    "side": "input",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "TRS"
   },
   {
    "group": "Main Speaker Left",
    "terminal": "MON_MAIN_L",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Main Speaker Right",
    "terminal": "MON_MAIN_R",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Alt Speaker Left",
    "terminal": "MON_ALT_L",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Alt Speaker Right",
    "terminal": "MON_ALT_R",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Headphone 1 (Front)",
    "terminal": "HP_OUT_1",
    "side": "output",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "TRS"
   },
   {
    "group": "Headphone 2 (Front)",
    "terminal": "HP_OUT_2",
    "side": "output",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "TRS"
   },
   {
    "group": "USB 2.0 Audio 8x8",
@@ -135,19 +147,21 @@
    "group": "Talkback Remote Switch",
    "terminal": "TALKBACK_SW",
    "side": "input",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "signal": "GPIO",
    "count": 1,
-   "domain": "control"
+   "domain": "control",
+   "connector_as_declared": "TRS"
   },
   {
    "group": "DC +24V Supply",
    "terminal": "DC_PWR_IN",
    "side": "input",
-   "connector": "PowerCon",
+   "connector": "POWERCON",
    "signal": "DC Low Voltage",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "PowerCon"
   }
  ],
  "sources": [

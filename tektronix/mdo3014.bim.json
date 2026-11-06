@@ -22,45 +22,50 @@
    "terminal": "1-4",
    "side": "input",
    "domain": "signal",
-   "connector": "TekVPI BNC",
+   "connector": "COAX-BNC-PROBE",
    "signal": "Analog channel inputs with TekVPI versatile probe interface",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "TekVPI BNC"
   },
   {
    "group": "RF IN",
    "terminal": "RF input",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type",
+   "connector": "COAX-N",
    "signal": "Dedicated spectrum-analyzer RF input (N-connector); max ±40 VDC, +20 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type"
   },
   {
    "group": "D15-D0",
    "terminal": "Logic Probe Connector",
    "side": "input",
    "domain": "signal",
-   "connector": "Tek P6316 logic probe connector",
+   "connector": "LOGIC-PROBE",
    "signal": "16 digital channels; requires option MDO3MSO (P6316 probe)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Tek P6316 logic probe connector"
   },
   {
    "group": "PROBE COMP",
    "terminal": "PROBE COMP",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp tab + ground",
+   "connector": "PROBE-COMP",
    "signal": "1 kHz square wave 0-2.5 V behind 1 kOhm, for probe compensation",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "probe-comp tab + ground"
   },
   {
    "group": "Ground",
    "terminal": "Ground",
    "side": "connection",
    "domain": "power",
-   "connector": "ground terminal",
+   "connector": "GROUND-LUG",
    "signal": "Front-panel ground; side panel also has ground-strap receptacle",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "ground terminal"
   },
   {
    "group": "USB HOST",
@@ -101,9 +106,10 @@
    "terminal": "Video Out",
    "side": "output",
    "domain": "video",
-   "connector": "VGA (DB-15 female)",
+   "connector": "VGA",
    "signal": "External monitor/projector",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "VGA (DB-15 female)"
   },
   {
    "group": "USB DEVICE",

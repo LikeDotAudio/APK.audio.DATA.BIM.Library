@@ -18,38 +18,41 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "power",
    "count": 3,
    "labels": [
     "L",
     "N",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "DC OUTPUT 12/24V",
    "block": "Power",
    "side": "output",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "DC+",
     "DC-"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   },
   {
    "group": "BATTERY",
    "block": "Power",
    "side": "output",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "BAT+",
     "BAT-"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "sources": [

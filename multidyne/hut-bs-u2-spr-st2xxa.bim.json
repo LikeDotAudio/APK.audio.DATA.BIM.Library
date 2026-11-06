@@ -14,29 +14,32 @@
    "group": "SMPTE-304M HYBRID CABLE",
    "block": "Video",
    "side": "output",
-   "connector": "SMPTEP/S",
+   "connector": "SMPTE-304",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMPTEP/S"
   },
   {
    "group": "ST FIBER (SINGLEMODE)",
    "block": "Video",
    "side": "output",
-   "connector": "STS-S",
+   "connector": "FIBRE-ST-SM-SIMPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "ST-1",
     "ST-2"
-   ]
+   ],
+   "connector_as_declared": "STS-S"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

@@ -40,19 +40,20 @@
    "group": "ANALOG INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 2,
    "labels": [
     "ANALOG-IN-1",
     "ANALOG-IN-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "INPUTS (SUBWOOFER)",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 6,
    "labels": [
@@ -62,13 +63,14 @@
     "IN-4",
     "IN-5",
     "LFE-IN"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "OUTPUTS (SUBWOOFER)",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 5,
    "labels": [
@@ -77,20 +79,22 @@
     "OUT-3",
     "OUT-4",
     "OUT-5"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "MAINS INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 3,
    "labels": [
     "AC-SPK-1",
     "AC-SPK-2",
     "AC-SUB"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

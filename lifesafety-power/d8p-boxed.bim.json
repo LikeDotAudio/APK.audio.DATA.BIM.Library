@@ -14,15 +14,16 @@
    "group": "DC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "AUX OUTPUTS",
    "block": "Power",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -34,7 +35,8 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "sources": [

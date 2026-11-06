@@ -14,9 +14,10 @@
    "group": "USB",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "HDMI IN",
@@ -38,21 +39,23 @@
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-OUT-1",
     "SDI-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "5-20VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "sources": [

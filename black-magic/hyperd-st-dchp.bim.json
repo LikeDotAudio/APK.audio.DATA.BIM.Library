@@ -14,10 +14,11 @@
    "group": "HEADPHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "ETHERNET",
@@ -31,9 +32,10 @@
    "group": "REMOTE (RS-422)",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "USB-C (EXTERNAL DISK)",
@@ -47,17 +49,19 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HDMI IN",
@@ -79,33 +83,37 @@
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TIME CODE IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TIME CODE OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC POWER",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

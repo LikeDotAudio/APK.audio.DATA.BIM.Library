@@ -22,9 +22,10 @@
    "terminal": "Port 1, Port 2",
    "side": "output",
    "domain": "rf",
-   "connector": "1.85 mm male",
+   "connector": "COAX-APC-1.85-M",
    "signal": "test port N — stimulus out and response in, 50 Ω",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "1.85 mm male"
   },
   {
    "group": "USB",
@@ -40,126 +41,140 @@
    "terminal": "Trigger in",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL/CMOS trigger in",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "Trigger Inputs/Outputs",
    "terminal": "Trigger out",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL/CMOS trigger out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "10 MHz Reference In",
    "terminal": "10 MHz Ref In",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz ±10 ppm ref in, −15 to +20 dBm, 200 Ω nominal",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "10 MHz Reference Out",
    "terminal": "10 MHz Ref Out",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz sine ref out, +10 dBm ±4 dB, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "IF inputs (Option H08/H11)",
    "terminal": "A, R1, R2, B",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external IF in, 8⅓ MHz, 50 Ω (Options H08/H11)",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Pulse inputs (Option H08)",
    "terminal": "A, R1, R2, B",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "IF gate pulse inputs, TTL, 1 kΩ (Option H08)",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Bias Tee Inputs (Option UNL)",
    "terminal": "Port 1, Port 2 bias",
    "side": "input",
    "domain": "power",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "test-port bias, ±40 VDC, ±200 mA, fused 500 mA (Option UNL)",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "VGA Video Output",
    "terminal": "VGA",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15",
+   "connector": "VGA",
    "signal": "VGA video out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15"
   },
   {
    "group": "Test Set IO",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25",
+   "connector": "DSUB-25",
    "signal": "external test set control",
    "terminal": "Test Set IO",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25"
   },
   {
    "group": "Aux IO",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 male",
+   "connector": "DSUB-25-M",
    "signal": "analog and digital I/O",
    "terminal": "Aux IO",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 male"
   },
   {
    "group": "Handler IO",
    "side": "connection",
    "domain": "control",
-   "connector": "36-pin parallel",
+   "connector": "CENTRONICS-36",
    "signal": "material-handler I/O, negative logic default",
    "terminal": "Handler IO",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "36-pin parallel"
   },
   {
    "group": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488 (24-pin D-24 female)",
+   "connector": "GPIB",
    "signal": "GPIB",
    "terminal": "GPIB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488 (24-pin D-24 female)"
   },
   {
    "group": "Parallel Port (LPT1)",
    "terminal": "LPT1",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female",
+   "connector": "DSUB-25-F",
    "signal": "parallel printer port",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 female"
   },
   {
    "group": "Serial Port (COM 1)",
    "terminal": "COM1",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 male",
+   "connector": "DSUB-9-M",
    "signal": "RS-232",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 male"
   },
   {
    "group": "USB",
@@ -184,9 +199,10 @@
    "terminal": "Line",
    "side": "input",
    "domain": "power",
-   "connector": "power-cord receptacle",
+   "connector": "IEC-INLET",
    "signal": "mains, 100–120 V 50/60/400 Hz or 220–240 V 50/60 Hz, 350 W max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "power-cord receptacle"
   }
  ],
  "media": {

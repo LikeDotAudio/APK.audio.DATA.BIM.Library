@@ -22,50 +22,55 @@
    "terminal": "CH",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog channel, 1 MΩ",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT TRIG IN",
    "terminal": "EXT TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external trigger input, 1 MΩ",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "GEN OUT",
    "terminal": "GEN OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "20 MHz WaveGen output, 50 Ω; can also carry trigger out / mask-fail",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DEMO / PROBE COMP",
    "terminal": "DEMO / PROBE COMP",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp terminal",
+   "connector": "PROBE-COMP",
    "signal": "probe comp / demo signals",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "probe-comp terminal"
   },
   {
    "group": "GROUND",
    "terminal": "GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "ground terminal",
+   "connector": "GROUND-LUG",
    "signal": "probe ground",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "ground terminal"
   },
   {
    "group": "USB HOST",

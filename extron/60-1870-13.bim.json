@@ -34,7 +34,7 @@
    "group": "AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 1,
    "labels": [
@@ -43,19 +43,21 @@
     "R+",
     "R-",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 1,
    "labels": [
     "+12V",
     "GND"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "sources": [

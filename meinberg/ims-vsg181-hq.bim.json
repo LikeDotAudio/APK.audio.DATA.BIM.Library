@@ -14,7 +14,7 @@
    "group": "BLACK BURST / TRI-LEVEL SYNC OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 8,
    "labels": [
@@ -26,13 +26,14 @@
     "SYNC-6",
     "SYNC-7",
     "SYNC-8"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "WORD CLOCK OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 4,
    "labels": [
@@ -40,13 +41,14 @@
     "WC-2",
     "WC-3",
     "WC-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DARS OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 4,
    "labels": [
@@ -54,19 +56,21 @@
     "DARS-2",
     "DARS-3",
     "DARS-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LTC OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 2,
    "labels": [
     "LTC-1",
     "LTC-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "media": {

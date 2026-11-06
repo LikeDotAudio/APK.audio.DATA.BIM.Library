@@ -14,17 +14,19 @@
    "group": "PUW",
    "block": "Video",
    "side": "input",
-   "connector": "HFOP",
+   "connector": "SMPTE-311-M",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HFOP"
   },
   {
    "group": "FUW",
    "block": "Video",
    "side": "output",
-   "connector": "HFOS",
+   "connector": "SMPTE-311-F",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HFOS"
   }
  ],
  "sources": [

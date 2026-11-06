@@ -14,35 +14,38 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 3,
    "labels": [
     "TX",
     "RX",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "FIBER",
    "block": "Networking-Media",
    "side": "input",
-   "connector": "LCM4D",
+   "connector": "FIBRE-LC-MM-OM4-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "A",
     "B"
-   ]
+   ],
+   "connector_as_declared": "LCM4D"
   },
   {
    "group": "HDMI OUT",
@@ -56,7 +59,7 @@
    "group": "AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 5,
    "labels": [
@@ -65,19 +68,21 @@
     "R+",
     "R-",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "+12V",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "sources": [

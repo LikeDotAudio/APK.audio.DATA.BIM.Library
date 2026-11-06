@@ -30,15 +30,16 @@
    "group": "RS-232",
    "block": "Auxiliary",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "BANK 1 (BATTERY BACKUP)",
    "block": "Power Output",
    "side": "output",
-   "connector": "NEMA 5-15R",
+   "connector": "NEMA-5-15R",
    "domain": "power",
    "count": 4,
    "labels": [
@@ -46,13 +47,14 @@
     "BANK1-2",
     "BANK1-3",
     "BANK1-4"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-15R"
   },
   {
    "group": "BANK 2 (SURGE ONLY)",
    "block": "Power Output",
    "side": "output",
-   "connector": "NEMA 5-15R",
+   "connector": "NEMA-5-15R",
    "domain": "power",
    "count": 4,
    "labels": [
@@ -60,15 +62,17 @@
     "BANK2-2",
     "BANK2-3",
     "BANK2-4"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-15R"
   },
   {
    "group": "AC INPUT 120V",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-15P",
+   "connector": "NEMA-5-15P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-15P"
   }
  ],
  "sources": [

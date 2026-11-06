@@ -22,72 +22,80 @@
    "terminal": "Port 1 RF Output",
    "side": "output",
    "domain": "rf",
-   "connector": "3.5 mm male",
+   "connector": "TRS-3.5-M",
    "signal": "test port 1 — stimulus out and response in, 50 Ω, +27 dBm / ±50 VDC max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm male"
   },
   {
    "group": "PORT 2",
    "terminal": "Port 2 SA RF Input",
    "side": "output",
    "domain": "rf",
-   "connector": "3.5 mm male",
+   "connector": "TRS-3.5-M",
    "signal": "test port 2 — stimulus out and response in (SA RF input; transmission port in CAT/NA), +27 dBm / ±50 VDC max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm male"
   },
   {
    "group": "GPS ANT",
    "terminal": "GPS Ant",
    "side": "input",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "GPS antenna, 3.3 V bias",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "REF IN/TRIG IN",
    "terminal": "Ref In/Trig In",
    "side": "input",
    "domain": "clock",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "10 MHz reference in (−5 to +10 dBm) or 3.3/5 V TTL trigger in, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "REF OUT",
    "terminal": "Freq Ref Out",
    "side": "output",
    "domain": "clock",
-   "connector": "SMB male",
+   "connector": "COAX-SMB-M",
    "signal": "10 MHz reference out, 50 Ω, ≥0 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMB male"
   },
   {
    "group": "TRIG OUT",
    "terminal": "Trigger Out",
    "side": "output",
    "domain": "signal",
-   "connector": "SMB male",
+   "connector": "COAX-SMB-M",
    "signal": "trigger out, reserved for future use",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMB male"
   },
   {
    "group": "IF OUT",
    "terminal": "IF Out",
    "side": "output",
    "domain": "signal",
-   "connector": "SMB male",
+   "connector": "COAX-SMB-M",
    "signal": "SA IF out, 33.75 MHz",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMB male"
   },
   {
    "group": "DC BIAS",
    "terminal": "DC Voltage Source",
    "side": "supply",
    "domain": "power",
-   "connector": "SMB male",
+   "connector": "COAX-SMB-M",
    "signal": "variable DC bias +1 to +32 V, 0.65 A max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMB male"
   },
   {
    "group": "LAN",
@@ -112,18 +120,20 @@
    "terminal": "Mini USB",
    "side": "connection",
    "domain": "control",
-   "connector": "USB mini",
+   "connector": "USB-MINI-B",
    "signal": "USB 2.0, reserved for future use",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "USB mini"
   },
   {
    "group": "HEADPHONE",
    "terminal": "Audio output",
    "side": "output",
    "domain": "audio",
-   "connector": "3.5 mm miniature audio jack",
+   "connector": "TRS-3.5",
    "signal": "SA tune-and-listen audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm miniature audio jack"
   }
  ],
  "media": {

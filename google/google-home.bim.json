@@ -25,19 +25,21 @@
    "group": "DC POWER",
    "terminal": "DC_IN",
    "side": "input",
-   "connector": "DC jack",
+   "connector": "DC-BARREL",
    "domain": "power",
    "signal": "16.5 V, 2 A adapter included (100-240 V)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DC jack"
   },
   {
    "group": "MICRO USB (SERVICE)",
    "terminal": "USB_SVC",
    "side": "connection",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "signal": "for service only",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "Wi-Fi",

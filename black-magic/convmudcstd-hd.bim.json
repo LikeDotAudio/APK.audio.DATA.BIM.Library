@@ -14,29 +14,32 @@
    "group": "USB",
    "block": "Networking (Control, Management, Media)",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-OUT-1",
     "SDI-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HDMI IN",
@@ -58,17 +61,19 @@
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "12V",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "media": {

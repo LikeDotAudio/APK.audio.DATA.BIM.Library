@@ -22,50 +22,55 @@
    "terminal": "CH",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC (AutoProbe interface)",
+   "connector": "COAX-BNC-PROBE",
    "signal": "analog channel, 1 MΩ (16 pF) / 50 Ω selectable",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC (AutoProbe interface)"
   },
   {
    "group": "EXT TRIG IN",
    "terminal": "EXT TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external trigger input, 1 MΩ",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "GEN OUT",
    "terminal": "GEN OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "dual 20 MHz WaveGen outputs, 50 Ω — requires DSOX4WAVEGEN2 license",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DEMO 1 / DEMO 2",
    "terminal": "DEMO 1 / DEMO 2",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp terminals",
+   "connector": "PROBE-COMP",
    "signal": "probe comp (Demo 2) and demo/training signals",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "probe-comp terminals"
   },
   {
    "group": "GROUND",
    "terminal": "GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "ground terminal",
+   "connector": "GROUND-LUG",
    "signal": "probe ground",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "ground terminal"
   },
   {
    "group": "USB HOST",
@@ -82,20 +87,22 @@
    "terminal": "TRIG OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "trigger out: triggers, mask, WaveGen 1/2 sync",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10 MHz REF",
    "terminal": "10 MHz REF",
    "side": "connection",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "10 MHz reference out or in (selectable)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DIGITAL D0-D15",

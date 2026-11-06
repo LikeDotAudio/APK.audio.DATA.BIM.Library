@@ -22,10 +22,11 @@
    "terminal": "CHANNEL 1",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "channel 1 source-and-measure — force / sense, 2-wire or 4-wire (front); banana-to-triax adapter below 1 nA",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "USB HOST",
@@ -42,20 +43,22 @@
    "terminal": "DIGITAL I/O",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female",
+   "connector": "DSUB-25-F",
    "signal": "14 open-drain I/O bits — trigger in / out, handler control, safety interlock (>42 V), +5 V",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-25 female"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "USB DEVICE",

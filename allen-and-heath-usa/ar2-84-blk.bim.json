@@ -19,15 +19,16 @@
    "group": "dSNAKE",
    "block": "Networking-Media",
    "side": "input",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -39,13 +40,14 @@
     "IN-6",
     "IN-7",
     "IN-8"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "OUTPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -53,15 +55,17 @@
     "OUT-2",
     "OUT-3",
     "OUT-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "MAINS IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

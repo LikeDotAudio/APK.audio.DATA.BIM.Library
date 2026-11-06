@@ -14,7 +14,7 @@
    "group": "INPUTS 1–16",
    "block": "Front Panel",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 16,
    "labels": [
@@ -35,13 +35,14 @@
     "IN-15",
     "IN-16"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "OUTPUTS 1–8",
    "block": "Front Panel",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -54,27 +55,30 @@
     "OUT-7",
     "OUT-8"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "DANTE",
    "block": "Networking-Media",
    "side": "input",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
    "count": 2,
    "labels": [
     "PRIMARY",
     "SECONDARY"
-   ]
+   ],
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

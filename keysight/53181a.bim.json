@@ -22,9 +22,10 @@
    "terminal": "CHANNEL 1",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "counter input, 1 MΩ or 50 Ω selectable; Option 060 adds a parallel rear terminal",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "CHANNEL 2",
@@ -63,18 +64,20 @@
    "terminal": "HP-IB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "IEEE-488.1/488.2 remote control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 male",
+   "connector": "DSUB-9-M",
    "signal": "talk-only serial printer output; pin 4 limit output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 male"
   },
   {
    "group": "MAINS IN",

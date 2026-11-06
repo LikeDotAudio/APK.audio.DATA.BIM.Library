@@ -14,15 +14,16 @@
    "group": "WORD CLOCK IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "WORD CLOCK OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 9,
    "labels": [
@@ -35,7 +36,8 @@
     "WC-OUT-7",
     "WC-OUT-8",
     "WC-OUT-9"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "sources": [

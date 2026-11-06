@@ -14,15 +14,16 @@
    "group": "AC LINE CORD",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-15P",
+   "connector": "NEMA-5-15P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-15P"
   },
   {
    "group": "5VDC OUTPUTS",
    "block": "Power",
    "side": "output",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
    "count": 8,
    "labels": [
@@ -34,7 +35,8 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "sources": [

@@ -14,23 +14,25 @@
    "group": "DX IN",
    "block": "Networking-Media",
    "side": "input",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "DX OUT",
    "block": "Networking-Media",
    "side": "output",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 16,
    "labels": [
@@ -50,13 +52,14 @@
     "IN-14",
     "IN-15",
     "IN-16"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "OUTPUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -68,15 +71,17 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

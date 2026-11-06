@@ -14,7 +14,7 @@
    "group": "LOW VOLTAGE CONTROL",
    "block": "Gpio",
    "side": "input",
-   "connector": "Terminal Block 4-pin",
+   "connector": "EUROBLOCK-4",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -22,20 +22,22 @@
     "STOP",
     "DOWN",
     "COM"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 4-pin"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "power",
    "count": 3,
    "labels": [
     "LINE",
     "NEUTRAL",
     "GROUND"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   }
  ],
  "sources": [

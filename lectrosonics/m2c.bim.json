@@ -14,7 +14,7 @@
    "group": "INPUTS 1–8",
    "block": "Antenna",
    "side": "input",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
    "count": 8,
    "labels": [
@@ -26,23 +26,26 @@
     "IN-6",
     "IN-7",
     "IN-8"
-   ]
+   ],
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "ANTENNA OUT",
    "block": "Antenna",
    "side": "output",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

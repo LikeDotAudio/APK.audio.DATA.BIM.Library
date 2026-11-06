@@ -22,17 +22,19 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "USB CONFIG",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "HDMI INPUTS",
@@ -60,7 +62,7 @@
    "group": "AUDIO INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -68,39 +70,44 @@
     "IN 2",
     "IN 3",
     "IN 4"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "AUDIO OUTPUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF LOOP",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

@@ -17,41 +17,46 @@
    "group": "3G-SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "3G-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "OPTICAL IN",
    "block": "Video",
    "side": "input",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "OPTICAL OUT",
    "block": "Video",
    "side": "output",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "5–20V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "sources": [

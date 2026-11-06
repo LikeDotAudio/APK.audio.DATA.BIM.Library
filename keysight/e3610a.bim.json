@@ -16,30 +16,33 @@
    "terminal": "OUTPUT +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "positive DC output",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "OUTPUT -",
    "terminal": "OUTPUT -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "negative DC output / return",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "ground terminal — either output terminal may be strapped to it",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "MAINS IN",

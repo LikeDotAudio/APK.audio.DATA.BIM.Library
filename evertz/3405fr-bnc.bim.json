@@ -18,105 +18,113 @@
    "group": "SFP MODULE BAY 1",
    "block": "Front Panel",
    "side": "connection",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "SFP1-OPT-A",
     "SFP1-OPT-B"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "SFP MODULE BAY 2",
    "block": "Front Panel",
    "side": "connection",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "SFP2-OPT-A",
     "SFP2-OPT-B"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "SFP MODULE BAY 3",
    "block": "Front Panel",
    "side": "connection",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "SFP3-OPT-A",
     "SFP3-OPT-B"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "SFP MODULE BAY 4",
    "block": "Front Panel",
    "side": "connection",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "SFP4-OPT-A",
     "SFP4-OPT-B"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "BNC I/O",
    "block": "Card",
    "card": "MODULE BAY 1",
    "side": "connection",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "signal",
    "count": 2,
    "labels": [
     "BAY1-BNC-1",
     "BAY1-BNC-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "BNC I/O",
    "block": "Card",
    "card": "MODULE BAY 2",
    "side": "connection",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "signal",
    "count": 2,
    "labels": [
     "BAY2-BNC-1",
     "BAY2-BNC-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "BNC I/O",
    "block": "Card",
    "card": "MODULE BAY 3",
    "side": "connection",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "signal",
    "count": 2,
    "labels": [
     "BAY3-BNC-1",
     "BAY3-BNC-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "BNC I/O",
    "block": "Card",
    "card": "MODULE BAY 4",
    "side": "connection",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "signal",
    "count": 2,
    "labels": [
     "BAY4-BNC-1",
     "BAY4-BNC-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ETHERNET",
@@ -138,33 +146,37 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "AC INLET A",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "AC INLET B",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "CHASSIS GND",
    "block": "Ground",
    "side": "input",
-   "connector": "Spade",
+   "connector": "SPADE",
    "domain": "signal",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Spade"
   }
  ],
  "sources": [

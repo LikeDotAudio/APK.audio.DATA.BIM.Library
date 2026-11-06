@@ -14,15 +14,16 @@
    "group": "LINE CORD 20A",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-20P",
+   "connector": "NEMA-5-20P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-20P"
   },
   {
    "group": "SURGE PROTECTED OUTLETS",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-20R",
+   "connector": "NEMA-5-20R",
    "domain": "power",
    "count": 6,
    "labels": [
@@ -32,7 +33,8 @@
     "OUT-4",
     "OUT-5",
     "OUT-6"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-20R"
   }
  ],
  "sources": [

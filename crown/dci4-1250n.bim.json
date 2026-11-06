@@ -23,18 +23,20 @@
   {
    "group": "Analog In 1-4",
    "side": "input",
-   "connector": "Phoenix / Euroblock",
+   "connector": "EUROBLOCK",
    "signal": "Analog Audio",
    "count": 4,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Phoenix / Euroblock"
   },
   {
    "group": "Speaker Outputs 1-4 (Hi-Z/Low-Z)",
    "side": "output",
-   "connector": "Terminal-Strip",
+   "connector": "BARRIER-STRIP",
    "signal": "Amplified Audio",
    "count": 4,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Terminal-Strip"
   },
   {
    "group": "BLU Link Audio In/Out",

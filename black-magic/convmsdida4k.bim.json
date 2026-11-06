@@ -14,15 +14,16 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 8,
    "labels": [
@@ -34,32 +35,36 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "POWER 1",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 1-pin F",
+   "connector": "CIRCULAR-POWER-1-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 1-pin F"
   },
   {
    "group": "POWER 2",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 1-pin F",
+   "connector": "CIRCULAR-POWER-1-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 1-pin F"
   }
  ],
  "media": {

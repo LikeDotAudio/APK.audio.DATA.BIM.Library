@@ -14,33 +14,36 @@
    "group": "12G-SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "IN-1",
     "IN-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "OPTICAL OUT",
    "block": "Video",
    "side": "output",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "OPT-1",
     "OPT-2"
-   ]
+   ],
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "5–20 VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "media": {

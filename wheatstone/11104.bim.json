@@ -14,10 +14,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "WHEATNET-IP PRIMARY",
@@ -39,7 +40,7 @@
    "group": "MIC INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -51,15 +52,17 @@
     "MIC-6",
     "MIC-7",
     "MIC-8"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

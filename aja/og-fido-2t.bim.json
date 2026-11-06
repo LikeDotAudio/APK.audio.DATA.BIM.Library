@@ -14,37 +14,40 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-IN-1",
     "SDI-IN-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI LOOP",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-LOOP-1",
     "SDI-LOOP-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "OPTICAL OUT (LC, Single Mode)",
    "block": "Video",
    "side": "output",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "OPT-OUT-1",
     "OPT-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "LC Duplex"
   }
  ],
  "media": {

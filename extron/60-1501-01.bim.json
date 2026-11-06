@@ -22,34 +22,37 @@
    "group": "LINE INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 1,
    "labels": [
     "IN +",
     "IN -",
     "GND"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "SPEAKER OUTPUT 70V",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 1,
    "labels": [
     "70V",
     "COM"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

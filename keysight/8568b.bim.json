@@ -22,27 +22,30 @@
    "terminal": "INPUT #1",
    "side": "input",
    "domain": "rf",
-   "connector": "BNC female (fused)",
+   "connector": "COAX-BNC-F",
    "signal": "RF input 100 Hz-1500 MHz, dc coupled, 50 Ω, 0 V dc max (Opt 001: 75 Ω BNC female, not fused)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female (fused)"
   },
   {
    "group": "INPUT 2",
    "terminal": "INPUT #2",
    "side": "input",
    "domain": "rf",
-   "connector": "Type N female",
+   "connector": "COAX-N-F",
    "signal": "RF input 100 kHz-1500 MHz, ac coupled, 50 Ω, ±50 V dc max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Type N female"
   },
   {
    "group": "CAL OUTPUT",
    "terminal": "CAL OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "20 MHz calibrator, -10 dBm, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "PROBE POWER",
@@ -57,153 +60,170 @@
    "terminal": "1ST LO OUT",
    "side": "output",
    "domain": "rf",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "first LO 2.0-3.7 GHz, >+4 dBm, 50 Ω (rear panel)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "FREQ REFERENCE",
    "terminal": "EXT (IN)",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external 10 MHz reference in, 0 to +10 dBm, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "FREQ REFERENCE",
    "terminal": "OUT (INT)",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "internal 10 MHz reference out, 0 dBm, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "DISPLAY OUTPUTS",
    "terminal": "X",
    "side": "output",
    "domain": "video",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "X deflection for auxiliary CRT, 1 V full deflection",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "DISPLAY OUTPUTS",
    "terminal": "Y",
    "side": "output",
    "domain": "video",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "Y deflection for auxiliary CRT, 1 V full deflection",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "DISPLAY OUTPUTS",
    "terminal": "Z",
    "side": "output",
    "domain": "video",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "Z intensity, 0 to 1 V, -1 V blank",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "DISPLAY OUTPUTS",
    "terminal": "BLANK",
    "side": "output",
    "domain": "video",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "blanking, TTL >2.4 V",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "RECORDER OUTPUTS",
    "terminal": "SWEEP",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "X-Y recorder sweep 0 to +10 V, 1.7 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "RECORDER OUTPUTS",
    "terminal": "VIDEO",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "X-Y recorder video 100 mV/div, 0 to 1 V, ≤475 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "RECORDER OUTPUTS",
    "terminal": "PENLIFT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "penlift 0 V sweep / +15 V retrace",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "21.4 MHz IF OUTPUT",
    "terminal": "21.4 MHz IF OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "21.4 MHz IF output, 50 Ω, -20 dBm at reference level",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "IF INP",
    "terminal": "IF INP",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "21.4 MHz IF loop input (Quasi-Peak Adapter), 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "IF OUT",
    "terminal": "IF OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "21.4 MHz IF loop output (Quasi-Peak Adapter), 50 Ω; jumpered to IF INP when unused",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "VIDEO INP",
    "terminal": "VIDEO INP",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "video loop input 0-2 V (Quasi-Peak Adapter)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "VIDEO OUT",
    "terminal": "VIDEO OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "video loop output 0-2 V; jumpered to VIDEO INP when unused",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT TRIGGER",
    "terminal": "EXT TRIGGER",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external sweep trigger >+2.4 V, 1 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HP-IB",
    "terminal": "HP-IB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB remote control / plotter output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "LINE",

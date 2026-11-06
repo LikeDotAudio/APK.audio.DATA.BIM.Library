@@ -22,41 +22,45 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "IR/S",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "DIGITAL I/O",
    "block": "Gpio",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 1,
    "labels": [
     "I/O 1",
     "I/O 2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "RELAYS",
    "block": "Gpio",
    "side": "output",
-   "connector": "Terminal Block 6-pin",
+   "connector": "EUROBLOCK-6",
    "domain": "control",
    "count": 1,
    "labels": [
     "RELAY 1",
     "RELAY 2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 6-pin"
   }
  ],
  "media": {

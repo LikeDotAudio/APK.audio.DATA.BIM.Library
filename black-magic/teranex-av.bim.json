@@ -22,41 +22,45 @@
    "group": "RS-422 REMOTE",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "USB",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-IN-1",
     "SDI-IN-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-OUT-1",
     "SDI-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "HDMI IN",
@@ -78,46 +82,51 @@
    "group": "COMPONENT YUV IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 3,
    "labels": [
     "Y-IN",
     "PB-IN",
     "PR-IN"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "COMPOSITE IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "S-VIDEO IN",
    "block": "Video",
    "side": "input",
-   "connector": "MDIN4S",
+   "connector": "MINIDIN-4-F",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "MDIN4S"
   },
   {
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

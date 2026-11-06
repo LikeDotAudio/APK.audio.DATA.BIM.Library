@@ -14,14 +14,15 @@
    "group": "USB 3.0",
    "block": "Front Panel",
    "side": "input",
-   "connector": "USB 3 A",
+   "connector": "USB3-A",
    "domain": "usb",
    "count": 2,
    "labels": [
     "USB-FRONT-1",
     "USB-FRONT-2"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "USB 3 A"
   },
   {
    "group": "LAN",
@@ -47,7 +48,7 @@
    "group": "3G-SDI",
    "block": "Video",
    "side": "connection",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 16,
    "labels": [
@@ -67,31 +68,35 @@
     "SDI-14",
     "SDI-15",
     "SDI-16"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

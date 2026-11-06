@@ -22,7 +22,7 @@
    "group": "AUDIO INPUT 1–8",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "DB25S",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -34,13 +34,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB25S"
   },
   {
    "group": "AUDIO THRU 1–8",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "DB25S",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -52,13 +53,14 @@
     "THRU-6",
     "THRU-7",
     "THRU-8"
-   ]
+   ],
+   "connector_as_declared": "DB25S"
   },
   {
    "group": "LOUDSPEAKER OUTPUTS 1–8",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -70,15 +72,17 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

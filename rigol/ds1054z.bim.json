@@ -31,20 +31,22 @@
    "terminal": "CH1..CH4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog channel inputs (probe BNC per guide)",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Probe comp",
    "terminal": "Probe Compensation Signal Output / Ground",
    "side": "output",
    "domain": "signal",
-   "connector": "terminal (hook)",
+   "connector": "SCREW-TERMINAL",
    "signal": "probe compensation signal + ground terminal",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "terminal (hook)"
   },
   {
    "group": "LAN",

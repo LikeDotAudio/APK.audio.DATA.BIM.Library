@@ -14,19 +14,20 @@
    "group": "INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 2,
    "labels": [
     "INPUT-1",
     "INPUT-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 5,
    "labels": [
@@ -35,21 +36,23 @@
     "IN-3",
     "IN-4",
     "IN-5"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "LFE IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 5,
    "labels": [
@@ -58,27 +61,30 @@
     "OUT-3",
     "OUT-4",
     "OUT-5"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "MAINS INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 2,
    "labels": [
     "AC-8030-1",
     "AC-8030-2"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "MAINS INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

@@ -21,10 +21,11 @@
    "terminal": "FRONT TERMINALS",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm safety socket",
+   "connector": "BANANA-SAFETY-F",
    "signal": "4 front terminals — source / sink: output ± and sense ± on the 1-channel model, output ± of both channels on the 2-channel model",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm safety socket"
   },
   {
    "group": "USB HOST",
@@ -41,40 +42,44 @@
    "terminal": "CH1 REAR",
    "side": "output",
    "domain": "power",
-   "connector": "channel connector",
+   "connector": "MODULE-SLOT",
    "signal": "channel 1 rear connector — force F+ / F− and sense S+ / S−; DVM+ / DVM− pins with option NGM-K104",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "channel connector"
   },
   {
    "group": "CH2 REAR",
    "terminal": "CH2 REAR",
    "side": "output",
    "domain": "power",
-   "connector": "channel connector",
+   "connector": "MODULE-SLOT",
    "signal": "channel 2 rear connector (2-channel models only) — F± and S±; DVM+ / DVM− pins with option NGM-K104",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "channel connector"
   },
   {
    "group": "DIGITAL I/O",
    "terminal": "DIGITAL I/O",
    "side": "connection",
    "domain": "control",
-   "connector": "15-pin female socket",
+   "connector": "UNSPECIFIED-MULTIPIN",
    "signal": "inhibit, external trigger, digital in / out and fault per channel — option K103",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "15-pin female socket"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) — option B105, factory fitted",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "LAN",
@@ -111,20 +116,22 @@
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "M4 screw",
+   "connector": "SCREW-TERMINAL",
    "signal": "ground terminal to the chassis",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "M4 screw"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — AC inlet with fuse holder and 100 / 115 / 230 V selector",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "AC inlet"
   }
  ],
  "media": {

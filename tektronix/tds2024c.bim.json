@@ -22,27 +22,30 @@
    "terminal": "1-4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "Analog inputs (BNC on main board); 300 Vrms CAT II",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT TRIG",
    "terminal": "Ext Trig",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "External trigger input (all models)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "PROBE COMP",
    "terminal": "Probe Comp + ground",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp terminal + ground terminal",
+   "connector": "PROBE-COMP",
    "signal": "5.0 V ±10% into 1 MOhm, 1 kHz",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "probe-comp terminal + ground terminal"
   },
   {
    "group": "USB HOST",

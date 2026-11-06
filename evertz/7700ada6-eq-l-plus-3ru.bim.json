@@ -14,23 +14,25 @@
    "group": "INPUT",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LOOP",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "OUTPUTS",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 6,
    "labels": [
@@ -40,7 +42,8 @@
     "OUT-4",
     "OUT-5",
     "OUT-6"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "media": {

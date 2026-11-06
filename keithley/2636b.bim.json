@@ -26,40 +26,44 @@
    "terminal": "CHANNEL A SMU",
    "side": "output",
    "domain": "signal",
-   "connector": "triax",
+   "connector": "TRIAX",
    "signal": "channel A source-and-measure — triaxial connectors carrying HI, LO, sense HI, sense LO and guard",
    "count": 2,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "triax"
   },
   {
    "group": "CHANNEL B SMU",
    "terminal": "CHANNEL B SMU",
    "side": "output",
    "domain": "signal",
-   "connector": "triax",
+   "connector": "TRIAX",
    "signal": "channel B source-and-measure — triaxial connectors carrying HI, LO, sense HI, sense LO and guard",
    "count": 2,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "triax"
   },
   {
    "group": "DIGITAL I/O",
    "terminal": "DIGITAL I/O",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female",
+   "connector": "DSUB-25-F",
    "signal": "14 digital I/O pins, GND and +5 V pins, interlock pin",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-25 female"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "LAN",
@@ -96,30 +100,33 @@
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9 female",
+   "connector": "DSUB-9-F",
    "signal": "RS-232 serial remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9 female"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "ground module",
+   "connector": "GROUND-LUG",
    "signal": "ground module — connect LO to ground here, not to the chassis screw",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "ground module"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "power module",
+   "connector": "IEC-INLET",
    "signal": "mains — AC line receptacle and fuse, 100–240 V",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "power module"
   }
  ],
  "media": {

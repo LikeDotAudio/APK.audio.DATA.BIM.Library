@@ -26,33 +26,36 @@
    "group": "BALANCED INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "CH 1",
     "CH 2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "SPEAKER OUTPUTS",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 2,
    "labels": [
     "CH 1",
     "CH 2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

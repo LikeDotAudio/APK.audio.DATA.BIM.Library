@@ -19,7 +19,7 @@
    "group": "BNC",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -27,13 +27,14 @@
     "BNC-2",
     "BNC-3",
     "BNC-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MTP12",
    "block": "Fiber",
    "side": "output",
-   "connector": "MP12S",
+   "connector": "FIBRE-MPO-12",
    "domain": "network",
    "count": 12,
    "labels": [
@@ -49,7 +50,8 @@
     "MTP12-10",
     "MTP12-11",
     "MTP12-12"
-   ]
+   ],
+   "connector_as_declared": "MP12S"
   }
  ],
  "sources": [

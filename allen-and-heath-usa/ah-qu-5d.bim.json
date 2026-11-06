@@ -23,10 +23,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "NETWORK",
@@ -48,25 +49,28 @@
    "group": "MIDI IN",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "DIN5S",
+   "connector": "DIN-5-F",
    "domain": "midi",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DIN5S"
   },
   {
    "group": "MIDI OUT",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "DIN5S",
+   "connector": "DIN-5-F",
    "domain": "midi",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DIN5S"
   },
   {
    "group": "FOOTSWITCH",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "dSNAKE",
@@ -100,7 +104,7 @@
    "group": "MONO INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 32,
    "labels": [
@@ -136,31 +140,34 @@
     "30",
     "31",
     "32"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "ST1",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
    "count": 2,
    "labels": [
     "ST1-L",
     "ST1-R"
-   ]
+   ],
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "ST2",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
    "count": 2,
    "labels": [
     "ST2-L",
     "ST2-R"
-   ]
+   ],
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "ST3",
@@ -178,33 +185,36 @@
    "group": "LR",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 2,
    "labels": [
     "L",
     "R"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "AES DIGITAL OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "ALT OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
    "count": 2,
    "labels": [
     "ALT-L",
     "ALT-R"
-   ]
+   ],
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "2TRK OUT",
@@ -222,9 +232,10 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

@@ -14,7 +14,7 @@
    "group": "AES/EBU XLR MALE",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -26,13 +26,14 @@
     "AES-IN-6",
     "AES-IN-7",
     "AES-IN-8"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "AES/EBU XLR FEMALE",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -44,19 +45,21 @@
     "AES-OUT-6",
     "AES-OUT-7",
     "AES-OUT-8"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "AES/EBU DB25",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 2,
    "labels": [
     "DB25-1",
     "DB25-2"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   }
  ],
  "sources": [

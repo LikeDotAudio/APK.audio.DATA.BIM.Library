@@ -14,7 +14,7 @@
    "group": "ANALOG IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "DB25P",
+   "connector": "DSUB-25-M",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -26,15 +26,17 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB25P"
   },
   {
    "group": "MADI64 IN",
    "block": "Madi",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TOSLINK IN",

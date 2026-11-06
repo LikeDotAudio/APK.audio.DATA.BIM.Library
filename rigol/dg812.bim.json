@@ -20,45 +20,50 @@
    "terminal": "CH1 / CH2",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel CH1 / CH2 outputs, 50 Ω",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "COUNTER IN",
    "terminal": "COUNTER IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel counter input, 1 MΩ, ±2.5 V max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10MHz IN / OUT",
    "terminal": "10MHz IN / OUT",
    "side": "connection",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel 10 MHz reference — out on internal clock, in on external clock, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "CH1 SYNC / EXT MOD / TRIG / FSK",
    "terminal": "CH1 SYNC / EXT MOD / TRIG / FSK",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel BNC, 50 Ω; role follows CH1's mode — Sync out, Ext Mod / FSK in (1 kΩ), Trig In or Trig Out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "CH2 SYNC / EXT MOD / TRIG / FSK",
    "terminal": "CH2 SYNC / EXT MOD / TRIG / FSK",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel BNC, 50 Ω; role follows CH2's mode — Sync out, Ext Mod / FSK in (1 kΩ), Trig In or Trig Out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",
@@ -83,9 +88,10 @@
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — 100–127 V 45–440 Hz or 100–240 V 45–65 Hz, 30 W max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

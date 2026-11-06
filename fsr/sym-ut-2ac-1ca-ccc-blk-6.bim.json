@@ -14,14 +14,15 @@
    "group": "AC OUTLETS",
    "block": "Front Panel",
    "side": "output",
-   "connector": "NEMA 5-15R",
+   "connector": "NEMA-5-15R",
    "domain": "power",
    "count": 2,
    "labels": [
     "OUT-1",
     "OUT-2"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "NEMA 5-15R"
   },
   {
    "group": "DUAL USB CHARGER",
@@ -45,9 +46,10 @@
    "group": "AC MAINS (6' CORD)",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-15P",
+   "connector": "NEMA-5-15P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-15P"
   }
  ],
  "sources": [

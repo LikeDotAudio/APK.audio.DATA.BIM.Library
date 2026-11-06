@@ -20,18 +20,20 @@
    "terminal": "A / B",
    "side": "output",
    "domain": "audio",
-   "connector": "XLR",
+   "connector": "XLR3",
    "signal": "front-panel analog generator outputs A / B to the device under test",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "XLR"
   },
   {
    "group": "ANALOG INPUTS",
    "terminal": "A / B",
    "side": "input",
    "domain": "audio",
-   "connector": "XLR",
+   "connector": "XLR3",
    "signal": "front-panel analog analyser inputs A / B, 350 Vpk max",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "XLR"
   },
   {
    "group": "MONITOR",
@@ -46,63 +48,70 @@
    "terminal": "DIGITAL GENERATOR OUT BAL",
    "side": "output",
    "domain": "audio",
-   "connector": "XLR",
+   "connector": "XLR3",
    "signal": "rear-panel AES/EBU balanced digital out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR"
   },
   {
    "group": "DIGITAL GENERATOR OUT UNBAL",
    "terminal": "DIGITAL GENERATOR OUT UNBAL",
    "side": "output",
    "domain": "audio",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel SPDIF unbalanced digital out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DIGITAL GENERATOR OUT OPTICAL",
    "terminal": "DIGITAL GENERATOR OUT OPTICAL",
    "side": "output",
    "domain": "audio",
-   "connector": "optical",
+   "connector": "TOSLINK",
    "signal": "rear-panel optical digital out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "optical"
   },
   {
    "group": "DIGITAL ANALYZER IN BAL",
    "terminal": "DIGITAL ANALYZER IN BAL",
    "side": "input",
    "domain": "audio",
-   "connector": "XLR",
+   "connector": "XLR3",
    "signal": "rear-panel AES/EBU balanced digital in",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR"
   },
   {
    "group": "DIGITAL ANALYZER IN UNBAL",
    "terminal": "DIGITAL ANALYZER IN UNBAL",
    "side": "input",
    "domain": "audio",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel SPDIF / EIAJ unbalanced digital in (becomes a monitor out when the XLR is in use)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DIGITAL ANALYZER IN OPTICAL",
    "terminal": "DIGITAL ANALYZER IN OPTICAL",
    "side": "input",
    "domain": "audio",
-   "connector": "optical",
+   "connector": "TOSLINK",
    "signal": "rear-panel optical digital in",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "optical"
   },
   {
    "group": "DIGITAL REFERENCE INPUT",
    "terminal": "DIGITAL REFERENCE INPUT",
    "side": "input",
    "domain": "clock",
-   "connector": "XLR",
+   "connector": "XLR3",
    "signal": "rear-panel AES/EBU reference (house sync) — only the timing is used",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR"
   },
   {
    "group": "MONITOR OUTPUTS",
@@ -125,27 +134,30 @@
    "terminal": "PRINTER",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female",
+   "connector": "DSUB-25-F",
    "signal": "parallel printer port",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 female"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "IEEE-488 interface — only with option P1P-488",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "power cord connector",
+   "connector": "IEC-INLET",
    "signal": "mains — 100 / 120 / 230 / 240 VAC, 50/60 Hz, 60 VA max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "power cord connector"
   }
  ],
  "media": {

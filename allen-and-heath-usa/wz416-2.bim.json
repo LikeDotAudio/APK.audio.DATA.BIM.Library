@@ -22,7 +22,7 @@
    "group": "MIC INPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 16,
    "labels": [
@@ -42,7 +42,8 @@
     "CH-14",
     "CH-15",
     "CH-16"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "LINE INPUTS",
@@ -151,13 +152,14 @@
    "group": "MAIN MIX L/R",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "L",
     "R"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "2-TRACK IN",
@@ -187,9 +189,10 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

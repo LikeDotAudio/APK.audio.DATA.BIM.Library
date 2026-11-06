@@ -14,15 +14,16 @@
    "group": "IN",
    "block": "Fiber I/O",
    "side": "input",
-   "connector": "SCA-S",
+   "connector": "FIBRE-SC-APC-SIMPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SCA-S"
   },
   {
    "group": "OUT",
    "block": "Fiber I/O",
    "side": "output",
-   "connector": "SCA-S",
+   "connector": "FIBRE-SC-APC-SIMPLEX",
    "domain": "network",
    "count": 4,
    "labels": [
@@ -30,7 +31,8 @@
     "OUT-2",
     "OUT-3",
     "OUT-4"
-   ]
+   ],
+   "connector_as_declared": "SCA-S"
   }
  ],
  "sources": [

@@ -14,10 +14,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS M",
+   "connector": "TRS-6.35-M",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS M"
   },
   {
    "group": "NETWORK",
@@ -51,19 +52,20 @@
    "group": "SLink",
    "block": "Networking-Media",
    "side": "input",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
    "count": 2,
    "labels": [
     "SLINK-A",
     "SLINK-B"
-   ]
+   ],
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "MIC/LINE IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 12,
    "labels": [
@@ -79,13 +81,14 @@
     "MIC/LINE IN-10",
     "MIC/LINE IN-11",
     "MIC/LINE IN-12"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "LINE OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 12,
    "labels": [
@@ -101,55 +104,62 @@
     "LINE OUT-10",
     "LINE OUT-11",
     "LINE OUT-12"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "TALKBACK",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "FOOTSWITCH 1",
    "block": "Gpio",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "FOOTSWITCH 2",
    "block": "Gpio",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "WORD CLOCK IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "WORD CLOCK OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

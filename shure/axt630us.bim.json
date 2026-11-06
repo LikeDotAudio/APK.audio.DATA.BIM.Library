@@ -14,23 +14,25 @@
    "group": "ANTENNA A IN",
    "block": "Antenna",
    "side": "input",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "ANTENNA B IN",
    "block": "Antenna",
    "side": "input",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "ANTENNA A OUT",
    "block": "Antenna",
    "side": "output",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
    "count": 4,
    "labels": [
@@ -38,13 +40,14 @@
     "A-OUT-2",
     "A-OUT-3",
     "A-OUT-4"
-   ]
+   ],
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "ANTENNA B OUT",
    "block": "Antenna",
    "side": "output",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
    "count": 4,
    "labels": [
@@ -52,31 +55,35 @@
     "B-OUT-2",
     "B-OUT-3",
     "B-OUT-4"
-   ]
+   ],
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "CASCADE A OUT",
    "block": "Antenna",
    "side": "output",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "CASCADE B OUT",
    "block": "Antenna",
    "side": "output",
-   "connector": "BNC (50 Ω)",
+   "connector": "COAX-BNC-50",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (50 Ω)"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

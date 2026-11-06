@@ -28,7 +28,7 @@
    "group": "INPUTS 5–8",
    "block": "Video",
    "side": "input",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -36,7 +36,8 @@
     "INPUT 6",
     "INPUT 7",
     "INPUT 8"
-   ]
+   ],
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "PROGRAM OUT",
@@ -66,9 +67,10 @@
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "LAN",
@@ -31,20 +32,21 @@
    "group": "RS-232/422/485",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "control",
    "count": 3,
    "labels": [
     "1",
     "2",
     "3"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "IR/S",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -52,13 +54,14 @@
     "2",
     "3",
     "4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "FLEX I/O",
    "block": "Gpio",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -70,13 +73,14 @@
     "6",
     "7",
     "8"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "RELAY",
    "block": "Gpio",
    "side": "output",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -84,15 +88,17 @@
     "2",
     "3",
     "4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "12V DC 1.0A MAX",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "media": {

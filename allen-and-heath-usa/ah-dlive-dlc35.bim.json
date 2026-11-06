@@ -14,10 +14,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS M",
+   "connector": "TRS-6.35-M",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS M"
   },
   {
    "group": "USB",
@@ -64,7 +65,7 @@
    "group": "MIC/LINE IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -76,13 +77,14 @@
     "MIC-6",
     "MIC-7",
     "MIC-8"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "LINE OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -94,71 +96,79 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "AES IN",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "AESIN-1",
     "AESIN-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "AES OUT",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "AESOUT-1",
     "AESOUT-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "MIDI IN",
    "block": "Gpio",
    "side": "input",
-   "connector": "DIN5S",
+   "connector": "DIN-5-F",
    "domain": "midi",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DIN5S"
   },
   {
    "group": "MIDI OUT",
    "block": "Gpio",
    "side": "output",
-   "connector": "DIN5S",
+   "connector": "DIN-5-F",
    "domain": "midi",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DIN5S"
   },
   {
    "group": "FOOTSWITCH 1",
    "block": "Gpio",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "FOOTSWITCH 2",
    "block": "Gpio",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

@@ -14,29 +14,32 @@
    "group": "FIBER IN (LC, Single-Mode)",
    "block": "Video",
    "side": "input",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "12G-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "OUT-1",
     "OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "5–20V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin",
+   "connector": "CIRCULAR-POWER-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin"
   }
  ],
  "sources": [

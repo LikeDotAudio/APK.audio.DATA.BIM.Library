@@ -14,33 +14,37 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI LOOP",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "OPTICAL OUT",
    "block": "Video",
    "side": "output",
-   "connector": "STS-S",
+   "connector": "FIBRE-ST-SM-SIMPLEX",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "STS-S"
   },
   {
    "group": "5-20V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "media": {

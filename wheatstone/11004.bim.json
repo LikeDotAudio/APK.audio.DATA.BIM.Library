@@ -26,7 +26,7 @@
    "group": "MIC/LINE IN (DB25)",
    "block": "Preamp/Line",
    "side": "input",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -38,7 +38,8 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "MIC/LINE IN (RJ-45)",
@@ -62,7 +63,7 @@
    "group": "ANALOG OUTPUTS (DB25)",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -74,7 +75,8 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "ANALOG OUTPUTS (RJ-45)",
@@ -98,9 +100,10 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "LAN",
@@ -31,15 +32,16 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 6,
    "labels": [
@@ -49,13 +51,14 @@
     "4",
     "5",
     "6"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "OUTPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -63,15 +66,17 @@
     "2",
     "3",
     "4"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "100-240V ~ 50-60 Hz",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

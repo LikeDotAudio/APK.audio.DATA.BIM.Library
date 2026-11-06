@@ -30,43 +30,47 @@
    "group": "AUDIO INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 3,
    "labels": [
     "IN +",
     "IN -",
     "IN SHIELD"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "AUDIO LOOP OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 3,
    "labels": [
     "LOOP +",
     "LOOP -",
     "LOOP SHIELD"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "AC INPUT 100–240V~ 50–60Hz",
    "block": "Power",
    "side": "input",
-   "connector": "powerCON 20 A (in)",
+   "connector": "POWERCON-20A-BLUE",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "powerCON 20 A (in)"
   },
   {
    "group": "AC LOOP OUT",
    "block": "Power",
    "side": "output",
-   "connector": "powerCON 20 A (out)",
+   "connector": "POWERCON-20A-GREY",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "powerCON 20 A (out)"
   }
  ],
  "media": {

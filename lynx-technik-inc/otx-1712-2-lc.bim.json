@@ -14,33 +14,37 @@
    "group": "VIDEO IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "OPTICAL OUT",
    "block": "Video",
    "side": "output",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "SYNC IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin",
+   "connector": "CIRCULAR-POWER-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin"
   }
  ],
  "media": {

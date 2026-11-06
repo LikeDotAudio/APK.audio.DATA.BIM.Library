@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "XTP IN",
@@ -39,17 +40,19 @@
    "group": "AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin",
+   "connector": "CIRCULAR-POWER-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin"
   }
  ],
  "sources": [

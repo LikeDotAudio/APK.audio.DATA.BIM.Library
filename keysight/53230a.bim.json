@@ -22,27 +22,30 @@
    "terminal": "CHANNEL 1",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "baseband input, DC–350 MHz, 1 MΩ or 50 Ω selectable; Option 201 adds a parallel rear BNC(f)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "CHANNEL 2",
    "terminal": "CHANNEL 2",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "baseband input, DC–350 MHz, 1 MΩ or 50 Ω selectable; Option 201 adds a parallel rear BNC(f)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "CHANNEL 3",
    "terminal": "CHANNEL 3",
    "side": "input",
    "domain": "rf",
-   "connector": "Type-N female",
+   "connector": "COAX-N-F",
    "signal": "optional microwave input, 50 Ω — Option 106 (6 GHz) or 115 (15 GHz); Option 203 moves it to a rear SMA(f)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Type-N female"
   },
   {
    "group": "USB HOST",
@@ -58,18 +61,20 @@
    "terminal": "GATE IN/OUT",
    "side": "connection",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external gate input (1 kΩ) or gate output (50 Ω), selectable",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TRIG IN",
    "terminal": "TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external trigger, TTL, 1 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT REF IN",
@@ -110,9 +115,10 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "IEEE-488.2",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

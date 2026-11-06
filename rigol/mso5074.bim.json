@@ -22,20 +22,22 @@
    "terminal": "CH1..CH4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog channel inputs",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Logic probe / digital channels",
    "terminal": "Digital Channel Input Interface",
    "side": "input",
    "domain": "signal",
-   "connector": "RIGOL logic probe connector (proprietary)",
+   "connector": "LOGIC-PROBE",
    "signal": "16 digital channels; PLA2216 active logic probe must be ordered — option: PLA2216 probe optional",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "RIGOL logic probe connector (proprietary)"
   },
   {
    "group": "GEN OUT",
@@ -51,10 +53,11 @@
    "terminal": "Probe Compensation Signal Output / Ground",
    "side": "output",
    "domain": "signal",
-   "connector": "terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "1 kHz 3 Vpp square",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "terminal"
   },
   {
    "group": "USB HOST",
@@ -70,10 +73,11 @@
    "terminal": "Trigger Output",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "trigger out or pass/fail pulse 100 ns-10 ms",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LAN",
@@ -98,10 +102,11 @@
    "terminal": "HDMI Video Output",
    "side": "output",
    "domain": "video",
-   "connector": "HDMI type A",
+   "connector": "HDMI",
    "signal": "HDMI 1.4b",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "HDMI type A"
   },
   {
    "group": "MAINS IN",

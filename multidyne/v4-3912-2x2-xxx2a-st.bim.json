@@ -33,37 +33,40 @@
    "group": "12G SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "IN-1",
     "IN-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "12G SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "OUT-1",
     "OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "ST FIBER",
    "block": "Fiber",
    "side": "connection",
-   "connector": "STS-S",
+   "connector": "FIBRE-ST-SM-SIMPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "ST-1",
     "ST-2"
-   ]
+   ],
+   "connector_as_declared": "STS-S"
   }
  ],
  "sources": [

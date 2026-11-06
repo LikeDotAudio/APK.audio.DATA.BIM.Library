@@ -22,70 +22,77 @@
    "terminal": "CH1..CH4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC (R&S active probe interface)",
+   "connector": "COAX-BNC-PROBE",
    "signal": "analog inputs 50 Ohm / 1 MOhm, probe auto detection",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC (R&S active probe interface)"
   },
   {
    "group": "EXT TRIG",
    "terminal": "External trigger input",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "1 MOhm, +-5 V level",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "GEN OUT",
    "terminal": "Waveform generator",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "arbitrary/function generator output, hi-Z or 50 Ohm — option: R&S RTM-B6",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Demo",
    "terminal": "Demo lug + GND lug",
    "side": "output",
    "domain": "signal",
-   "connector": "lug",
+   "connector": "LUG",
    "signal": "demo signal — option: R&S RTM-B6",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "lug"
   },
   {
    "group": "Probe comp",
    "terminal": "Probe compensation output",
    "side": "output",
    "domain": "signal",
-   "connector": "lug",
+   "connector": "LUG",
    "signal": "1 kHz rectangle 0 / 1.5-3.3 V",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "lug"
   },
   {
    "group": "Pattern Generator",
    "terminal": "P3..P0",
    "side": "output",
    "domain": "signal",
-   "connector": "lug",
+   "connector": "LUG",
    "signal": "4-bit pattern source 1 mHz-25 MHz — option: R&S RTM-B6",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "lug"
   },
   {
    "group": "Ground",
    "terminal": "Ground lug",
    "side": "connection",
    "domain": "signal",
-   "connector": "lug",
+   "connector": "LUG",
    "signal": "ground",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "lug"
   },
   {
    "group": "USB HOST",
@@ -111,10 +118,11 @@
    "terminal": "AUX OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "trigger out (0-4.8 V hi-Z), 10 MHz reference out +-3.5 ppm, mask-violation pulse",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB DEVICE",
@@ -131,10 +139,11 @@
    "terminal": "Digital channel inputs D15-D8, D7-D0",
    "side": "input",
    "domain": "signal",
-   "connector": "R&S logic probe connector (proprietary)",
+   "connector": "LOGIC-PROBE",
    "signal": "16 digital channels — option: R&S RTM-B1",
    "count": 2,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "R&S logic probe connector (proprietary)"
   },
   {
    "group": "MAINS IN",

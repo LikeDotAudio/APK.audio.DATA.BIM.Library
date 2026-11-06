@@ -23,79 +23,87 @@
    "terminal": "MODULE OUTPUT",
    "side": "output",
    "domain": "power",
-   "connector": "module connector",
+   "connector": "MODULE-SLOT",
    "signal": "each installed 661xxA module's DC output and sense, on a separate connector attached to the rear of the mainframe",
    "count": 8,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "module connector"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "SERIAL LINK",
    "terminal": "SERIAL LINK",
    "side": "connection",
    "domain": "control",
-   "connector": "J1 serial-link jack",
+   "connector": "UNSPECIFIED-JACK",
    "signal": "serial link to a second (AUX) mainframe or 603xA/664xA/665xA/667xA supplies sharing one GPIB address",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "J1 serial-link jack"
   },
   {
    "group": "KEYBOARD",
    "terminal": "KEYBOARD",
    "side": "connection",
    "domain": "control",
-   "connector": "keyboard jack",
+   "connector": "UNSPECIFIED-JACK",
    "signal": "66001A MPS keyboard (front and rear jacks)",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "keyboard jack"
   },
   {
    "group": "FLT / INH",
    "terminal": "FLT / INH",
    "side": "connection",
    "domain": "control",
-   "connector": "4-pin connector with quick-disconnect plug",
+   "connector": "UNSPECIFIED-MULTIPIN",
    "signal": "fault output (FLT, pins 1–2) and remote inhibit input (INH, pins 3–4)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "4-pin connector with quick-disconnect plug"
   },
   {
    "group": "TRIGGER IN",
    "terminal": "TRIGGER IN",
    "side": "input",
    "domain": "control",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "negative-going external trigger to the modules",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIGGER OUT",
    "terminal": "TRIGGER OUT",
    "side": "output",
    "domain": "control",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "negative-going wired-OR pulse when a module triggers",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "mains — heavy power cord with ring terminals onto the L / N / earth input terminals",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   }
  ],
  "media": {

@@ -68,20 +68,22 @@
    "terminal": "REAR GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB — standard",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "REAR RS-232",
    "terminal": "REAR RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9 male",
+   "connector": "DSUB-9-M",
    "signal": "RS-232 serial — standard (GPIB or RS-232 selected in I/O menu)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9 male"
   }
  ],
  "media": {

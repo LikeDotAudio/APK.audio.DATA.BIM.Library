@@ -22,9 +22,10 @@
    "terminal": "1-4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "Analog probe connectors (BNC passive probes/cables), 1 MOhm 14 pF",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AUX IN",
@@ -39,27 +40,30 @@
    "terminal": "AFG/AUX Out",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "Front BNC multiplexed: AFG output OR Aux Out trigger pulse (select one)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "PROBE COMP",
    "terminal": "Ground and probe compensation",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp tab + ground",
+   "connector": "PROBE-COMP",
    "signal": "1 kHz 0-2.5 V, 1 kOhm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "probe-comp tab + ground"
   },
   {
    "group": "Digital",
    "terminal": "Digital probe connector",
    "side": "input",
    "domain": "signal",
-   "connector": "Tek P6316 logic probe connector",
+   "connector": "LOGIC-PROBE",
    "signal": "16 digital channels (P6316); optional on MSO24",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Tek P6316 logic probe connector"
   },
   {
    "group": "USB DEVICE",
@@ -91,9 +95,10 @@
    "terminal": "Ground lug",
    "side": "connection",
    "domain": "power",
-   "connector": "ground lug",
+   "connector": "GROUND-LUG",
    "signal": "Chassis ground; use when on battery",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "ground lug"
   },
   {
    "group": "DC IN",

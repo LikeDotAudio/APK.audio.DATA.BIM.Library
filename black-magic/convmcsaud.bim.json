@@ -14,31 +14,34 @@
    "group": "USB",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ANALOG AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -46,13 +49,14 @@
     "CH-3-4",
     "CH-5-6",
     "CH-7-8"
-   ]
+   ],
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "AES/EBU AUDIO OUT",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -60,7 +64,8 @@
     "AES-CH-3-4",
     "AES-CH-5-6",
     "AES-CH-7-8"
-   ]
+   ],
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "12V DC",

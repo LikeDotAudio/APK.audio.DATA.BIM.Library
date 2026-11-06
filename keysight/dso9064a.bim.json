@@ -22,30 +22,33 @@
    "terminal": "CH",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC (AutoProbe interface)",
+   "connector": "COAX-BNC-PROBE",
    "signal": "analog channel, 50 Ω ±2.5% / 1 MΩ ±1% (11 pF)",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC (AutoProbe interface)"
   },
   {
    "group": "AUX OUT",
    "terminal": "AUX OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "auxiliary/calibration output: DC ±2.4 V or ~755 Hz square, ~200 ps rise",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "PROBE COMP",
    "terminal": "PROBE COMP",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp terminal (square-wave label)",
+   "connector": "PROBE-COMP",
    "signal": "probe compensation square wave",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "probe-comp terminal (square-wave label)"
   },
   {
    "group": "USB HOST",
@@ -62,40 +65,44 @@
    "terminal": "AUX TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "auxiliary trigger input, ±5 V range (50 Ω up to 500 MHz)",
    "count": 1,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10 MHz REF IN",
    "terminal": "10 MHz REF IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "10 MHz timebase reference in, 50 Ω, 500 mVpp–2.0 Vpp",
    "count": 1,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10 MHz REF OUT",
    "terminal": "10 MHz REF OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "10 MHz timebase reference out, 800 mVpp–1.26 Vpp into 50 Ω",
    "count": 1,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIG OUT",
    "terminal": "TRIG OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "TTL trigger output",
    "count": 1,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LAN",
@@ -131,20 +138,22 @@
    "terminal": "VIDEO OUT",
    "side": "output",
    "domain": "video",
-   "connector": "VGA (15-pin)",
+   "connector": "VGA",
    "signal": "15-pin XGA video out (datasheet also mentions DVI / dual-monitor output)",
    "count": 1,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "VGA (15-pin)"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "9-pin COM1 serial",
    "count": 1,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "PARALLEL",
@@ -160,10 +169,11 @@
    "terminal": "PS/2",
    "side": "connection",
    "domain": "control",
-   "connector": "PS/2",
+   "connector": "MINIDIN-6-F",
    "signal": "PS/2 pointing/input devices",
    "count": 2,
-   "face": "side"
+   "face": "side",
+   "connector_as_declared": "PS/2"
   },
   {
    "group": "MAINS IN",

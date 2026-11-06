@@ -14,23 +14,25 @@
    "group": "IN",
    "block": "Rf",
    "side": "input",
-   "connector": "F-type",
+   "connector": "COAX-F",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "F-type"
   },
   {
    "group": "OUT",
    "block": "Rf",
    "side": "output",
-   "connector": "F-type",
+   "connector": "COAX-F",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "F-type"
   },
   {
    "group": "TAP",
    "block": "Rf",
    "side": "output",
-   "connector": "F-type",
+   "connector": "COAX-F",
    "domain": "rf",
    "count": 4,
    "labels": [
@@ -38,7 +40,8 @@
     "TAP-2",
     "TAP-3",
     "TAP-4"
-   ]
+   ],
+   "connector_as_declared": "F-type"
   }
  ],
  "sources": [

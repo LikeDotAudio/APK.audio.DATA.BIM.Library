@@ -14,15 +14,16 @@
    "group": "AC IN (LINE CORD) 5-15P",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-15P",
+   "connector": "NEMA-5-15P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-15P"
   },
   {
    "group": "NEMA 5-20R OUTLETS",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-20R",
+   "connector": "NEMA-5-20R",
    "domain": "power",
    "count": 8,
    "labels": [
@@ -34,7 +35,8 @@
     "OUT-6",
     "OUT-7",
     "OUT-8"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-20R"
   }
  ],
  "sources": [

@@ -16,18 +16,20 @@
    "terminal": "CH1 / CH2",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel CH1 / CH2 outputs, 50 Ω",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SYNC OUTPUT",
    "terminal": "CH1 Sync / CH2 Sync",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel CH1 / CH2 sync outputs, 50 Ω",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",
@@ -43,27 +45,30 @@
    "terminal": "CH1: Mod/FSK/Trig, CH2: Mod/FSK/Trig",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel CH1 / CH2 BNC, 50 Ω; role follows the channel's mode — Ext Mod / FSK in, Trig In or Trig Out",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10MHz IN / OUT",
    "terminal": "10MHz IN / OUT",
    "side": "connection",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel 10 MHz reference — out on internal clock, in on external clock, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "COUNTER IN",
    "terminal": "COUNTER IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel External Signal Input (Counter), 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LAN",
@@ -88,9 +93,10 @@
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — 100–240 V, 45–440 Hz",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

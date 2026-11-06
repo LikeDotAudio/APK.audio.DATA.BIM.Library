@@ -22,27 +22,30 @@
    "terminal": "Port 1, Port 2",
    "side": "output",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "test port N — stimulus out and response in, 50 Ω (75 Ω on options 117/137/217/237); Port 1 can carry DC bias (3L5)",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "Gain-phase (Option 3L5)",
    "terminal": "R, T",
    "side": "input",
    "domain": "rf",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "gain-phase receiver inputs, 50 Ω or 1 MΩ selectable (Option 3L5/3L4/3L3)",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "Gain-phase (Option 3L5)",
    "terminal": "LF Out",
    "side": "output",
    "domain": "rf",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "LF source out, 50 Ω, DC bias capable (Option 3L5/3L4/3L3)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "USB",
@@ -57,72 +60,80 @@
    "terminal": "Ground",
    "side": "connection",
    "domain": "power",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "chassis ground",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "EXT TRIG",
    "terminal": "Ext Trig In",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL trigger in, 0.5/2.1 V thresholds, ≥2 µs",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT TRIG",
    "terminal": "Ext Trig Out",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "trigger out, 0/5 V, 50 mA max, width 1 µs–1 s",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "Reference Signal Ports (10MHz)",
    "terminal": "REF IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz ±10 ppm ref in, 0 dBm ±3 dB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "Reference Signal Ports (10MHz)",
    "terminal": "REF OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz ref out, 0 dBm ±3 dB into 50 Ω, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "REF OVEN",
    "terminal": "High Stability Frequency Reference Output (Option 1E5)",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz ±1 ppm OCXO ref out, 0 dBm min (Option 1E5)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "VIDEO",
    "terminal": "External Monitor Output",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15 female",
+   "connector": "VGA",
    "signal": "VGA out (serial MY498/SG498 and above also have DisplayPort)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15 female"
   },
   {
    "group": "GPIB (Option)",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488 (24-pin D-24 female)",
+   "connector": "GPIB",
    "signal": "GPIB, external controller",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488 (24-pin D-24 female)"
   },
   {
    "group": "USB",
@@ -156,18 +167,20 @@
    "terminal": "Handler I/O",
    "side": "connection",
    "domain": "control",
-   "connector": "36-pin Centronics female",
+   "connector": "CENTRONICS-36-F",
    "signal": "handler interface",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "36-pin Centronics female"
   },
   {
    "group": "LINE",
    "terminal": "Power Cable Receptacle",
    "side": "input",
    "domain": "power",
-   "connector": "three-prong power receptacle",
+   "connector": "AC-OUTLET",
    "signal": "mains, 90–264 VAC, 47–63 Hz, 300 VA max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "three-prong power receptacle"
   }
  ],
  "media": {

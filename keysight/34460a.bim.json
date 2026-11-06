@@ -31,70 +31,77 @@
    "terminal": "FRONT HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main input: V, Ω 2W, freq/period, capacitance, diode, temperature; 1000 VDC/750 VAC HI-LO, LO floats 500 Vpk",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT LO",
    "terminal": "FRONT LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main input: V, Ω 2W, freq/period, capacitance, diode, temperature; 1000 VDC/750 VAC HI-LO, LO floats 500 Vpk",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE HI",
    "terminal": "FRONT SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire Ω / temperature sense",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE LO",
    "terminal": "FRONT SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire Ω / temperature sense",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT I (3 A)",
    "terminal": "FRONT I (3 A)",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "AC/DC current input, 3 A range",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR VM COMP",
    "terminal": "REAR VM COMP",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "Voltmeter Measurement Complete output, 3.3 V logic, programmable edge, ~2 µs pulse (34460A: functional only with option 34460A-LAN / 3446LANU, which enables LAN/LXI and external triggering)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REAR EXT TRIG",
    "terminal": "REAR EXT TRIG",
    "side": "input",
    "domain": "control",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "External Trigger input, low-power TTL, programmable edge, ≥1 µs pulse (34460A: functional only with option 34460A-LAN / 3446LANU, which enables LAN/LXI and external triggering)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REAR LAN",
@@ -120,10 +127,11 @@
    "terminal": "REAR GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB IEEE-488 — OPTIONAL user-installable module (34460A-GPB / 3446GPBU)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

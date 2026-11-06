@@ -30,7 +30,7 @@
    "group": "ATSC/QAM RF IN",
    "block": "Antenna",
    "side": "input",
-   "connector": "F-type",
+   "connector": "COAX-F",
    "domain": "rf",
    "count": 8,
    "labels": [
@@ -42,15 +42,17 @@
     "RF-IN-6",
     "RF-IN-7",
     "RF-IN-8"
-   ]
+   ],
+   "connector_as_declared": "F-type"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

@@ -22,7 +22,7 @@
    "group": "SDI INPUTS",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 32,
    "labels": [
@@ -58,13 +58,14 @@
     "IN-30",
     "IN-31",
     "IN-32"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI OUTPUTS",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 32,
    "labels": [
@@ -100,15 +101,17 @@
     "OUT-30",
     "OUT-31",
     "OUT-32"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "AC IN 1",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

@@ -14,7 +14,7 @@
    "group": "INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 6,
    "labels": [
@@ -24,7 +24,8 @@
     "LS",
     "RS",
     "LFE"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "OUTPUTS",
@@ -44,7 +45,7 @@
    "group": "INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 5,
    "labels": [
@@ -53,15 +54,17 @@
     "INPUT-3",
     "INPUT-4",
     "INPUT-5"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "MAINS INPUT (7050C)",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "MAINS INPUT (8020D)",

@@ -14,53 +14,59 @@
    "group": "SMPTE FIBER",
    "block": "Smpte Hybrid Fiber",
    "side": "connection",
-   "connector": "HFOS",
+   "connector": "SMPTE-311-F",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HFOS"
   },
   {
    "group": "12G-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "PROGRAM RETURN IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "PGM-RET-1",
     "PGM-RET-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HEADSET",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-5 F",
+   "connector": "XLR5-F",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-5 F"
   },
   {
    "group": "LENS",
    "block": "Gpio",
    "side": "output",
-   "connector": "HR12S",
+   "connector": "HIROSE-12-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HR12S"
   },
   {
    "group": "DC 12V",
    "block": "Power",
    "side": "output",
-   "connector": "XLR-4 F",
+   "connector": "XLR4-F",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-4 F"
   }
  ],
  "media": {

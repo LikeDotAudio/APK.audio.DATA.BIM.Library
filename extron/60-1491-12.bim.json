@@ -38,7 +38,7 @@
    "group": "RS-232/IR",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "control",
    "count": 1,
    "labels": [
@@ -47,15 +47,17 @@
     "G",
     "IR IN",
     "IR OUT"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "12V",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "media": {

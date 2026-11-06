@@ -14,19 +14,20 @@
    "group": "OPTICAL IN",
    "block": "Video",
    "side": "input",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "OPTICAL IN 1",
     "OPTICAL IN 2"
-   ]
+   ],
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "3G-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -34,15 +35,17 @@
     "SDI OUT 1B",
     "SDI OUT 2A",
     "SDI OUT 2B"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "5-20VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin",
+   "connector": "CIRCULAR-POWER-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin"
   }
  ],
  "media": {

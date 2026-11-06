@@ -14,45 +14,49 @@
    "group": "INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "IN-1",
     "IN-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "LOOP OUTPUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "LOOP-1",
     "LOOP-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "48 V DC OUT",
    "block": "Power",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "power",
    "count": 2,
    "labels": [
     "CH-1",
     "CH-2"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   }
  ],
  "sources": [

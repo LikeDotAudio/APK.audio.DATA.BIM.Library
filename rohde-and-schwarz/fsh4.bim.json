@@ -20,55 +20,61 @@
    "group": "RF INPUT",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "RF input on the top, 50 Ω, max +20 dBm continuous",
    "terminal": "RF INPUT",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "TG OUTPUT",
    "terminal": "Tracking generator output",
    "side": "connection",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "tracking generator, 50 Ω, 0 dBm nom., 100 kHz–3.6 GHz (models .14/.24 only)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "POWER SENSOR",
    "side": "connection",
    "domain": "control",
-   "connector": "7-contact female (Binder 712)",
+   "connector": "BINDER-712-7-F",
    "signal": "power sensor supply and data",
    "terminal": "POWER SENSOR",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "7-contact female (Binder 712)"
   },
   {
    "group": "HEADPHONE",
    "side": "output",
    "domain": "audio",
-   "connector": "3.5 mm mini jack",
+   "connector": "TRS-3.5",
    "signal": "AF output, AM/FM demod, 32 Ω nom.",
    "terminal": "HEADPHONE",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm mini jack"
   },
   {
    "group": "BNC 1",
    "terminal": "EXT TRIG / EXT REF",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external trigger (TTL) or 10 MHz reference in (≥ 0 dBm), 50 Ω; DC bias port 2 on model .24",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "BNC 2",
    "terminal": "IF OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "IF out 54.4 MHz (21.4 MHz before S/N 105000), 50 Ω; DC bias port 1 on model .24",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "LAN",
@@ -83,10 +89,11 @@
    "group": "MINI USB",
    "side": "connection",
    "domain": "control",
-   "connector": "USB mini-B",
+   "connector": "USB-MINI-B",
    "signal": "USB 1.1 PC connection",
    "terminal": "MINI USB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "USB mini-B"
   },
   {
    "group": "USB HOST",

@@ -16,160 +16,176 @@
    "terminal": "INPUT/OUTPUT HI",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "source-and-measure HI — volts, amps, ohms (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "INPUT/OUTPUT LO",
    "terminal": "INPUT/OUTPUT LO",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "source-and-measure LO (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "4-WIRE SENSE HI",
    "terminal": "4-WIRE SENSE HI",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "remote (4-wire) sense HI (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "4-WIRE SENSE LO",
    "terminal": "4-WIRE SENSE LO",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "remote (4-wire) sense LO (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "REAR INPUT/OUTPUT HI",
    "terminal": "REAR INPUT/OUTPUT HI",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "source-and-measure HI (rear; FRONT/REAR selects)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "REAR INPUT/OUTPUT LO",
    "terminal": "REAR INPUT/OUTPUT LO",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "source-and-measure LO (rear)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "REAR 4-WIRE SENSE HI",
    "terminal": "REAR 4-WIRE SENSE HI",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "remote sense HI (rear)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "REAR 4-WIRE SENSE LO",
    "terminal": "REAR 4-WIRE SENSE LO",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "remote sense LO (rear)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "V, Ω GUARD",
    "terminal": "V, Ω GUARD",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "driven guard for guarded measurements",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "GUARD SENSE",
    "terminal": "GUARD SENSE",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "guard sense — corrects IR drop in the guard lead",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "screw",
+   "connector": "SCREW-TERMINAL",
    "signal": "earth (chassis) ground screw",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "screw"
   },
   {
    "group": "OUTPUT ENABLE / DIGITAL I/O",
    "terminal": "OUTPUT ENABLE / DIGITAL I/O",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "digital output lines, output enable and component-handler signals",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "TRIGGER LINK",
    "terminal": "TRIGGER LINK",
    "side": "connection",
    "domain": "control",
-   "connector": "8-pin micro-DIN",
+   "connector": "MINIDIN-8",
    "signal": "trigger pulses in and out",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "8-pin micro-DIN"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "RS-232 serial remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "power module",
+   "connector": "IEC-INLET",
    "signal": "mains — AC line receptacle and fuse",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "power module"
   }
  ],
  "media": {

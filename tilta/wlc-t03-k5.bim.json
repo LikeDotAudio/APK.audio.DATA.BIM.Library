@@ -14,22 +14,24 @@
    "group": "USB",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "ANTENNA",
    "block": "Antenna",
    "side": "output",
-   "connector": "SMA",
+   "connector": "COAX-SMA",
    "domain": "rf",
    "count": 2,
    "labels": [
     "ANT-1",
     "ANT-2"
-   ]
+   ],
+   "connector_as_declared": "SMA"
   }
  ],
  "sources": [

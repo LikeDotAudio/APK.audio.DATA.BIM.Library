@@ -16,80 +16,88 @@
    "terminal": "INPUT +",
    "side": "input",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "DC load input — the supply under test lands here (positive)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "INPUT -",
    "terminal": "INPUT -",
    "side": "input",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "DC load input — the supply under test lands here (return)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "SENSE +S / -S",
    "terminal": "SENSE +S / -S",
    "side": "input",
    "domain": "signal",
-   "connector": "10-pin terminal block",
+   "connector": "EUROBLOCK-10",
    "signal": "remote sense leads from the source under test (control connector pins 1–2)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "10-pin terminal block"
   },
   {
    "group": "IM / VM",
    "terminal": "IM / VM",
    "side": "output",
    "domain": "signal",
-   "connector": "10-pin terminal block",
+   "connector": "EUROBLOCK-10",
    "signal": "input current / voltage monitors, 0–10 V full scale (pins 3–4, common pin 5)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "10-pin terminal block"
   },
   {
    "group": "EXT PRG",
    "terminal": "EXT PRG",
    "side": "input",
    "domain": "signal",
-   "connector": "10-pin terminal block",
+   "connector": "EUROBLOCK-10",
    "signal": "external programming of CC / CV, 0–10 V ac or dc, summed with GPIB setting (pin 6)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "10-pin terminal block"
   },
   {
    "group": "FLT / PORT",
    "terminal": "FLT / PORT",
    "side": "output",
    "domain": "control",
-   "connector": "10-pin terminal block",
+   "connector": "EUROBLOCK-10",
    "signal": "TTL fault output (pin 8) and general-purpose PORT output (pin 9)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "10-pin terminal block"
   },
   {
    "group": "TRIGGER",
    "terminal": "TRIGGER",
    "side": "connection",
    "domain": "control",
-   "connector": "4-pin terminal block",
+   "connector": "EUROBLOCK-4",
    "signal": "trigger in and trigger out",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "4-pin terminal block"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

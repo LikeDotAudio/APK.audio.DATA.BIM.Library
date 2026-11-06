@@ -23,9 +23,10 @@
    "terminal": "SLOTS 100, 200, 300",
    "side": "input",
    "domain": "signal",
-   "connector": "module slot",
+   "connector": "MODULE-SLOT",
    "signal": "plug-in module slot (e.g. 34901A 20-channel multiplexer)",
-   "count": 3
+   "count": 3,
+   "connector_as_declared": "module slot"
   },
   {
    "group": "EXT TRIG / ALARMS",
@@ -40,9 +41,10 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB (IEEE-488) interface",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
@@ -57,18 +59,20 @@
    "terminal": "CHASSIS GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "screw terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "chassis ground screw",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "screw terminal"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — 100 / 120 / 220 / 240 V ±10 %, 45–66 Hz",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

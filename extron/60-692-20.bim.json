@@ -14,15 +14,16 @@
    "group": "INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "OUTPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 6,
    "labels": [
@@ -32,15 +33,17 @@
     "4",
     "5",
     "6"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "100-240V~ 50-60 Hz",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

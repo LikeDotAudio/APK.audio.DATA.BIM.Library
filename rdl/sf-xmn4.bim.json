@@ -30,7 +30,7 @@
    "group": "MIC/LINE IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -38,19 +38,21 @@
     "IN-2",
     "IN-3",
     "IN-4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "24 VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 1,
    "labels": [
     "+24V",
     "GND"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "sources": [

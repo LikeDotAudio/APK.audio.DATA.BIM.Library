@@ -66,29 +66,32 @@
    "group": "AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "5V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin",
+   "connector": "CIRCULAR-POWER-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "PWR-TX",
     "PWR-RX"
-   ]
+   ],
+   "connector_as_declared": "Circular 2-pin"
   }
  ],
  "sources": [

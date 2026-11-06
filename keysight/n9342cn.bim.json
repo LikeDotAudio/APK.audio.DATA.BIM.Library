@@ -22,36 +22,40 @@
    "terminal": "RF Input 50Ω",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "RF input, 50 Ω, +30 dBm / 50 VDC max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "RF OUT",
    "terminal": "RF Out 50Ω",
    "side": "connection",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "tracking generator output, 50 Ω, 5 MHz–7 GHz (Option TG7)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "EXT TRIG/EXT REF",
    "terminal": "EXT TRIG IN/REF IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz reference in (0 to +10 dBm) or 5 V TTL external trigger, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "GPS ANTENNA",
    "terminal": "GPS Antenna",
    "side": "input",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "external GPS antenna (Option GPA)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "USB HOST",
@@ -67,9 +71,10 @@
    "terminal": "USB Device (PC)",
    "side": "connection",
    "domain": "control",
-   "connector": "USB mini-AB",
+   "connector": "USB-MINI-AB",
    "signal": "USB 2.0 full speed device, PC / SCPI",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "USB mini-AB"
   },
   {
    "group": "LAN",

@@ -22,117 +22,130 @@
    "terminal": "PORT 1, PORT 2",
    "side": "output",
    "domain": "rf",
-   "connector": "3.5 mm precision",
+   "connector": "COAX-APC-3.5",
    "signal": "test port N — stimulus out and response in, 50 Ω",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "3.5 mm precision"
   },
   {
    "group": "EXTERNAL REFERENCE INPUT",
    "terminal": "EXT REF INPUT",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "1/2/5/10 MHz reference in, −10 to +20 dBm, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "10 MHZ PRECISION REFERENCE OUTPUT",
    "terminal": "Option 1D5",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz high-stability ref out, ≥0 dBm, 50 Ω (Option 1D5)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "AUXILIARY INPUT",
    "terminal": "AUX INPUT",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "dc/ac voltage input, ±10 V",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "LIMIT TEST",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL limit-test result (pass high / fail low)",
    "terminal": "LIMIT TEST",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TEST SEQUENCE",
    "terminal": "TEST SEQ",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "TTL test-sequence / end-of-sweep output for part handlers",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TEST SET INTERCONNECT",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female",
+   "connector": "DSUB-25-F",
    "signal": "external special test sets (K36, K39)",
    "terminal": "TEST SET INTERCONNECT",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 female"
   },
   {
    "group": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488 (24-pin microribbon, female)",
+   "connector": "GPIB",
    "signal": "GPIB controller/talker-listener",
    "terminal": "GPIB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488 (24-pin microribbon, female)"
   },
   {
    "group": "PARALLEL",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female",
+   "connector": "DSUB-25-F",
    "signal": "printer port / GPIO (8 out, 5 in)",
    "terminal": "PARALLEL",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 female"
   },
   {
    "group": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 male",
+   "connector": "DSUB-9-M",
    "signal": "RS-232 serial",
    "terminal": "RS-232",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 male"
   },
   {
    "group": "KEYBOARD",
    "terminal": "Mini-DIN keyboard/barcode reader",
    "side": "connection",
    "domain": "control",
-   "connector": "6-pin mini-DIN (PS/2) female",
+   "connector": "MINIDIN-6-F",
    "signal": "external keyboard / barcode reader",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "6-pin mini-DIN (PS/2) female"
   },
   {
    "group": "EXTERNAL MONITOR: VGA",
    "terminal": "VGA",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15 female",
+   "connector": "VGA",
    "signal": "VGA video out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15 female"
   },
   {
    "group": "LINE",
    "terminal": "Power cord receptacle (fused)",
    "side": "input",
    "domain": "power",
-   "connector": "power-cord receptacle with fuse",
+   "connector": "IEC-INLET",
    "signal": "mains, 115/230 V selectable, 47–66 Hz, 350 VA max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "power-cord receptacle with fuse"
   }
  ],
  "media": {

@@ -16,70 +16,77 @@
    "terminal": "FRONT HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main V/Ω/freq/cap/diode input",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT LO",
    "terminal": "FRONT LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main V/Ω/freq/cap/diode input",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE HI",
    "terminal": "FRONT SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire Ω sense (200 Vpk limit)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE LO",
    "terminal": "FRONT SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire Ω sense (200 Vpk limit)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT I (mA)",
    "terminal": "FRONT I (mA)",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Current input, 100 mA rms protection limit (fuse on back panel)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT 10 A",
    "terminal": "FRONT 10 A",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "10 A current input (internal fuse)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR SERIAL",
    "terminal": "REAR SERIAL",
    "side": "connection",
    "domain": "control",
-   "connector": "5-pin male",
+   "connector": "UNSPECIFIED-MULTIPIN",
    "signal": "3-wire RS-232 (TX, RX, GND) plus pin 4 TRIGGER IN and pin 5 TRIGGER OUT; default 9600 8N1",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "5-pin male"
   },
   {
    "group": "REAR USB DEVICE",
@@ -95,10 +102,11 @@
    "terminal": "REAR GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB — OPTIONAL (Option 3445GPBU / 34450A-800)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

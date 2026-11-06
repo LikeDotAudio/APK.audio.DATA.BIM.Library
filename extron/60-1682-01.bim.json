@@ -14,14 +14,15 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 3,
    "labels": [
     "TX",
     "RX",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "HDMI IN",
@@ -43,7 +44,7 @@
    "group": "AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 5,
    "labels": [
@@ -52,27 +53,30 @@
     "R+",
     "R-",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "S/PDIF IN",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "SPDIF",
+   "connector": "SPDIF-RCA",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SPDIF"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "+12V",
     "GND"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "media": {

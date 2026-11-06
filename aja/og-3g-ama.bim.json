@@ -14,23 +14,25 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ANALOG AUDIO I/O",
    "block": "Audio Analog",
    "side": "connection",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -38,7 +40,8 @@
     "CH-2",
     "CH-3",
     "CH-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   }
  ],
  "sources": [

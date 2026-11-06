@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "LAN",
@@ -31,17 +32,19 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "IR/S",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "HDMI INPUTS",
@@ -99,31 +102,33 @@
    "group": "MIC/LINE INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "MIC/LINE-1",
     "MIC/LINE-2"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "LINE OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 1,
    "labels": [
     "L",
     "R"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "RELAY",
    "block": "Gpio",
    "side": "output",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -131,13 +136,14 @@
     "RELAY-2",
     "RELAY-3",
     "RELAY-4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "DIGITAL I/O",
    "block": "Gpio",
    "side": "connection",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 1,
    "labels": [
@@ -145,13 +151,14 @@
     "IO-2",
     "IO-3",
     "IO-4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AMPLIFIER OUTPUT",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 1,
    "labels": [
@@ -159,15 +166,17 @@
     "L-",
     "R+",
     "R-"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "100-240V~ 50-60 Hz",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

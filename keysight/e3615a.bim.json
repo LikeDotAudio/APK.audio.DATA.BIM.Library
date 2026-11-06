@@ -16,90 +16,99 @@
    "terminal": "OUTPUT +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "positive DC output (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "OUTPUT -",
    "terminal": "OUTPUT -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "negative DC output / return (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "ground terminal — either output terminal may be strapped to it",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "REAR OUT +",
    "terminal": "REAR OUT +",
    "side": "output",
    "domain": "power",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "positive DC output, rear (paralleled with the front)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "REAR OUT -",
    "terminal": "REAR OUT -",
    "side": "output",
    "domain": "power",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "negative DC output, rear",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "+S",
    "terminal": "+S",
    "side": "output",
    "domain": "power",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "remote sense + (rear-panel SENSE switch selects local/remote)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "-S",
    "terminal": "-S",
    "side": "output",
    "domain": "power",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "remote sense −",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "CV / CC / VREF",
    "terminal": "CV / CC / VREF",
    "side": "input",
    "domain": "signal",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "remote analogue programming of voltage (CV) and current (CC) with external voltage / resistance",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "A1–A5",
    "terminal": "A1–A5",
    "side": "connection",
    "domain": "control",
-   "connector": "terminal strip",
+   "connector": "BARRIER-STRIP",
    "signal": "master / slave (series / parallel auto-tracking) links, set by the M/S rear switches",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal strip"
   },
   {
    "group": "MAINS IN",

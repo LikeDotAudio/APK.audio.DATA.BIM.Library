@@ -16,60 +16,66 @@
    "terminal": "MODULE INPUT",
    "side": "input",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "DC load input — the supply under test lands here — each module's + / − input binding posts",
    "count": 6,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "MODULE CONTROL",
    "terminal": "MODULE CONTROL",
    "side": "connection",
    "domain": "control",
-   "connector": "14-pin connector",
+   "connector": "UNSPECIFIED-MULTIPIN",
    "signal": "each module: remote sense ±S, V / I monitor outputs, external programming input, fault and port outputs",
    "count": 6,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "14-pin connector"
   },
   {
    "group": "TRIGGER / DIGITAL",
    "terminal": "TRIGGER / DIGITAL",
    "side": "connection",
    "domain": "control",
-   "connector": "6-pin connector",
+   "connector": "UNSPECIFIED-MULTIPIN",
    "signal": "trigger and digital I/O",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "6-pin connector"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "9-pin",
+   "connector": "UNSPECIFIED-MULTIPIN",
    "signal": "RS-232 serial remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "9-pin"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC 320",
+   "connector": "IEC-INLET",
    "signal": "mains — 3-pin IEC 320 inlet, cord needs a ground conductor",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEC 320"
   }
  ],
  "media": {

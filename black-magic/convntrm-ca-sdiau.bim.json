@@ -30,29 +30,32 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "BALANCED ANALOG AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "BAL-OUT-L",
     "BAL-OUT-R"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "HIFI ANALOG AUDIO OUT",
@@ -70,17 +73,19 @@
    "group": "SPDIF DIGITAL AUDIO OUT",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "SPDIF",
+   "connector": "SPDIF-RCA",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SPDIF"
   },
   {
    "group": "AC 100-240V~",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

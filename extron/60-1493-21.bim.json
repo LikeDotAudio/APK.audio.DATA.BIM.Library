@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "LAN",
@@ -31,9 +32,10 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "INPUTS",
@@ -67,21 +69,23 @@
    "group": "AUDIO OUTPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 2,
    "labels": [
     "AUDIO OUT 1",
     "AUDIO OUT 2"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

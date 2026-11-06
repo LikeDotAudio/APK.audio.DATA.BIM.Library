@@ -26,7 +26,7 @@
    "group": "MIC INPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -34,13 +34,14 @@
     "MIC-2",
     "MIC-3",
     "MIC-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "ANALOG OUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -48,13 +49,14 @@
     "OUT-2",
     "OUT-3",
     "OUT-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "AES OUT",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -62,7 +64,8 @@
     "AES-2",
     "AES-3",
     "AES-4"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "USB AUDIO IN",
@@ -82,9 +85,10 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

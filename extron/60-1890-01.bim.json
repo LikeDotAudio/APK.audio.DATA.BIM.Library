@@ -14,14 +14,15 @@
    "group": "AC OUTLETS",
    "block": "Front Panel",
    "side": "output",
-   "connector": "NEMA 5-15R",
+   "connector": "NEMA-5-15R",
    "domain": "power",
    "count": 2,
    "labels": [
     "AC-TOP-1",
     "AC-TOP-2"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "NEMA 5-15R"
   },
   {
    "group": "USB CHARGING",
@@ -40,21 +41,23 @@
    "group": "AC IN (CORD)",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-15P",
+   "connector": "NEMA-5-15P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-15P"
   },
   {
    "group": "CONVENIENCE OUTLETS (UNDER)",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-15R",
+   "connector": "NEMA-5-15R",
    "domain": "power",
    "count": 2,
    "labels": [
     "AC-UNDER-1",
     "AC-UNDER-2"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-15R"
   }
  ],
  "sources": [

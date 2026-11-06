@@ -22,9 +22,10 @@
    "group": "RS-232/RS-485",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "DANTE",
@@ -42,7 +43,7 @@
    "group": "MIC/LINE INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 12,
    "labels": [
@@ -58,13 +59,14 @@
     "IN 10",
     "IN 11",
     "IN 12"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "LINE OUTPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -76,15 +78,17 @@
     "OUT 6",
     "OUT 7",
     "OUT 8"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

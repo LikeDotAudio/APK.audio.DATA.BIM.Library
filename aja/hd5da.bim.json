@@ -14,15 +14,16 @@
    "group": "HD/SD-SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HD/SD-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -30,7 +31,8 @@
     "OUT-2",
     "OUT-3",
     "OUT-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "POWER",

@@ -14,33 +14,37 @@
    "group": "INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "LOOP OUTPUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "AC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "PC1P/S",
+   "connector": "POWERCON-TRUE1",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "PC1P/S"
   },
   {
    "group": "AC THRU",
    "block": "Power",
    "side": "output",
-   "connector": "PC1P/S",
+   "connector": "POWERCON-TRUE1",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "PC1P/S"
   }
  ],
  "media": {

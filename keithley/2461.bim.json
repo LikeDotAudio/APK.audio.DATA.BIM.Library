@@ -16,50 +16,55 @@
    "terminal": "FORCE HI",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "source-and-measure force HI (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "FORCE LO",
    "terminal": "FORCE LO",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "source-and-measure force LO (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "SENSE HI",
    "terminal": "SENSE HI",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "sense HI at the DUT (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "SENSE LO",
    "terminal": "SENSE LO",
    "side": "output",
    "domain": "signal",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "sense LO at the DUT (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "banana jack",
+   "connector": "BANANA-F",
    "signal": "chassis connection (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana jack"
   },
   {
    "group": "USB HOST",
@@ -76,30 +81,33 @@
    "terminal": "REAR SCREW TERMINAL",
    "side": "output",
    "domain": "signal",
-   "connector": "8-pin screw-terminal",
+   "connector": "EUROBLOCK-8",
    "signal": "source-and-measure — force HI / LO, sense HI / LO, guard, guard sense and chassis (guard only at the rear)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "8-pin screw-terminal"
   },
   {
    "group": "PROTECTIVE EARTH",
    "terminal": "PROTECTIVE EARTH",
    "side": "input",
    "domain": "power",
-   "connector": "screw",
+   "connector": "SCREW-TERMINAL",
    "signal": "protective earth (safety ground) screw",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "screw"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "screw",
+   "connector": "SCREW-TERMINAL",
    "signal": "chassis ground screw",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "screw"
   },
   {
    "group": "INTERLOCK",
@@ -154,10 +162,11 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

@@ -23,10 +23,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "NETWORK",
@@ -48,9 +49,10 @@
    "group": "FOOTSWITCH",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "SLink",
@@ -64,7 +66,7 @@
    "group": "LOCAL INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 12,
    "labels": [
@@ -80,13 +82,14 @@
     "LOCAL-IN-10",
     "LOCAL-IN-11",
     "LOCAL-IN-12"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "LOCAL OUTPUTS",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 12,
    "labels": [
@@ -102,15 +105,17 @@
     "LOCAL-OUT-10",
     "LOCAL-OUT-11",
     "LOCAL-OUT-12"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "TALKBACK MIC",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "SOUNDGRID",
@@ -125,9 +130,10 @@
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

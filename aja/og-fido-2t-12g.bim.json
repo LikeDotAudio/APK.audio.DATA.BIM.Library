@@ -14,37 +14,40 @@
    "group": "12G-SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI IN 1",
     "SDI IN 2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI LOOP OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI LOOP 1",
     "SDI LOOP 2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "FIBER OUT",
    "block": "Video",
    "side": "output",
-   "connector": "LC Simplex",
+   "connector": "FIBRE-LC-SIMPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "FIBER OUT 1",
     "FIBER OUT 2"
-   ]
+   ],
+   "connector_as_declared": "LC Simplex"
   }
  ],
  "sources": [

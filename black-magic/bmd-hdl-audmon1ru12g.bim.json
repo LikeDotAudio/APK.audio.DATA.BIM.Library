@@ -27,49 +27,53 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-IN-1",
     "SDI-IN-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-OUT-1",
     "SDI-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ANALOG AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "L",
     "R"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "AES/EBU",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "audio",
    "count": 2,
    "labels": [
     "AES/EBU-1",
     "AES/EBU-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ETHERNET",
@@ -83,13 +87,14 @@
    "group": "AC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 2,
    "labels": [
     "AC-1",
     "AC-2"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

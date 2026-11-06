@@ -18,19 +18,21 @@
    "group": "Ports 1-8 1G PoE+ (30W)",
    "terminal": "POE_P1_8",
    "side": "connection",
-   "connector": "EtherCON",
+   "connector": "ETHERCON",
    "signal": "Gigabit PoE+",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "EtherCON"
   },
   {
    "group": "Ports 9-16 1G PoE+ (30W)",
    "terminal": "POE_P9_16",
    "side": "connection",
-   "connector": "EtherCON",
+   "connector": "ETHERCON",
    "signal": "Gigabit PoE+",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "EtherCON"
   },
   {
    "group": "Ports 17-24 1G PoE+ (30W)",
@@ -45,19 +47,21 @@
    "group": "SFP+ 10G Uplink 25",
    "terminal": "UPLINK_SFP_25",
    "side": "connection",
-   "connector": "OpticalCON",
+   "connector": "OPTICALCON-2",
    "signal": "10GbE SFP+",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "OpticalCON"
   },
   {
    "group": "SFP+ 10G Uplink 26",
    "terminal": "UPLINK_SFP_26",
    "side": "connection",
-   "connector": "OpticalCON",
+   "connector": "OPTICALCON-2",
    "signal": "10GbE SFP+",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "OpticalCON"
   },
   {
    "group": "OOBM Mgmt Gigabit",
@@ -81,10 +85,11 @@
    "group": "AC Mains 100-240V 400W",
    "terminal": "AC_POWER_IEC",
    "side": "input",
-   "connector": "IEC",
+   "connector": "IEC-INLET",
    "signal": "AC Mains 120/240V",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "IEC"
   }
  ],
  "sources": [

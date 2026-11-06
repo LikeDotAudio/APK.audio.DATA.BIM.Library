@@ -22,39 +22,43 @@
    "terminal": "CH1, CH2",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog inputs 1 MOhm || 16 pF; max 200 V pk",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT TRIG",
    "terminal": "Ext. In / EXT TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external trigger input (also usable as additional digital channel), 1 MOhm || 16 pF, -5..+5 V; panel location not given in the text extracted",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Logic probe / digital channels",
    "terminal": "Logic probe connectors (R&S HO3508 only)",
    "side": "input",
    "domain": "signal",
-   "connector": "R&S HO3508 active logic probe connector (proprietary)",
+   "connector": "LOGIC-PROBE",
    "signal": "8 logic channels with optional R&S HO3508 probe; connectors standard (MSO-ready) — option: R&S HO3508 logic probe optional",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "R&S HO3508 active logic probe connector (proprietary)"
   },
   {
    "group": "Probe comp",
    "terminal": "Probe adjust output",
    "side": "output",
    "domain": "signal",
-   "connector": "terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "square wave 1 kHz / 1 MHz probe adjust, ~2.5 Vpp; also pattern generator square-wave (<1 mHz-500 kHz)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "terminal"
   },
   {
    "group": "Bus signal source",
@@ -70,10 +74,11 @@
    "terminal": "AUX OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "multipurpose: component tester, trigger out (~3 V pulse per trigger), pass/fail, function generator",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",

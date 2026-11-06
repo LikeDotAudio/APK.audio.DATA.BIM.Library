@@ -23,7 +23,7 @@
    "group": "RS-232/IR",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "control",
    "count": 5,
    "labels": [
@@ -32,15 +32,17 @@
     "G",
     "IR",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "CONFIG",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "DTP OUT",
@@ -54,13 +56,14 @@
    "group": "12V",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin F",
+   "connector": "CIRCULAR-POWER-2-F",
    "domain": "power",
    "count": 2,
    "labels": [
     "+12V",
     "GND"
-   ]
+   ],
+   "connector_as_declared": "Circular 2-pin F"
   }
  ],
  "media": {

@@ -16,90 +16,99 @@
    "terminal": "+6V +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "+6 V supply positive",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "+6V -",
    "terminal": "+6V -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "+6 V supply negative",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "+25V",
    "terminal": "+25V",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "+25 V supply",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "COM",
    "terminal": "COM",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "common terminal of the ±25 V supplies",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "-25V",
    "terminal": "-25V",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "−25 V supply",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "earth ground terminal (front, for convenience)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "RS-232 serial remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — AC inlet with line-voltage selector and fuse",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "AC inlet"
   }
  ],
  "media": {

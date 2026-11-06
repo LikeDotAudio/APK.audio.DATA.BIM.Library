@@ -21,7 +21,7 @@
    "group": "MIC A",
    "side": "input",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 20,
    "labels": [
     "CH1 MIC A",
@@ -47,13 +47,14 @@
    ],
    "signal": "microphone, -60 to -10 dBm, 150 ohm source, balanced and floating (input impedance 10x source)",
    "face": "rear",
-   "card": "M470"
+   "card": "M470",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "MIC B",
    "side": "input",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 20,
    "labels": [
     "CH1 MIC B",
@@ -79,13 +80,14 @@
    ],
    "signal": "second microphone source, selected on the M470 input selector",
    "face": "rear",
-   "card": "M470"
+   "card": "M470",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "LINE IN",
    "side": "input",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 20,
    "labels": [
     "CH1 LINE",
@@ -111,13 +113,14 @@
    ],
    "signal": "high-level input, -10 to +20 dBm, 600 ohm source, 30k ohm input, balanced and floating",
    "face": "rear",
-   "card": "M470"
+   "card": "M470",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "SUB OUT",
    "side": "output",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 4,
    "labels": [
     "SUB 1 OUT",
@@ -127,13 +130,14 @@
    ],
    "signal": "submaster direct output, +8 dBm nominal, 600 ohm (also on the jackfield)",
    "face": "rear",
-   "card": "M473"
+   "card": "M473",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "MASTER OUT",
    "side": "output",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 2,
    "labels": [
     "M1 OUTPUT",
@@ -141,22 +145,24 @@
    ],
    "signal": "master program output, +8 dBm, 600 ohm, isolated (first output of each M477)",
    "face": "rear",
-   "card": "M477"
+   "card": "M477",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "LINE OUTPUT",
    "side": "output",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 1,
    "signal": "line output from the LINE key selector (M1 / M2 second outputs), +8 dBm, 600 ohm",
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "AUX OUT",
    "side": "output",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 2,
    "labels": [
     "AUX 1 OUTPUT",
@@ -164,13 +170,14 @@
    ],
    "signal": "auxiliary output, +8 dBm, 600 ohm, normalled jack pair in circuit",
    "face": "rear",
-   "card": "M479"
+   "card": "M479",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "MON OUT",
    "side": "output",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 3,
    "labels": [
     "MON 1 OUT",
@@ -179,13 +186,14 @@
    ],
    "signal": "monitor output, +8 dBm, 600 ohm (MON 1 carries SOLO)",
    "face": "rear",
-   "card": "M475"
+   "card": "M475",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "MON MUTE",
    "side": "input",
    "domain": "control",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 3,
    "labels": [
     "MON 1 MUTE",
@@ -194,13 +202,14 @@
    ],
    "signal": "external closure mutes the monitor (intercom, line key)",
    "face": "rear",
-   "card": "M475"
+   "card": "M475",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "EXT MON IN",
    "side": "input",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 2,
    "labels": [
     "EXT MON 1",
@@ -208,53 +217,58 @@
    ],
    "signal": "external monitor input, +8 dBm, 600 ohm (normalled jacks C19/D19, C20/D20)",
    "face": "rear",
-   "card": "M475"
+   "card": "M475",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "EXT CUE IN",
    "side": "input",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 1,
    "signal": "external cue input to the M453 cue amplifier, +8 dBm, 600 ohm",
    "face": "rear",
-   "card": "M453"
+   "card": "M453",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "EXT TB MIC IN",
    "side": "input",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 1,
    "signal": "external talkback microphone input, -60 dBm",
    "face": "rear",
-   "card": "M451"
+   "card": "M451",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "TB DIRECT OUT",
    "side": "output",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 1,
    "signal": "full-time talkback mic output, +8 dBm, intercom feed",
    "face": "rear",
-   "card": "M451"
+   "card": "M451",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "OSC OUT -60",
    "side": "output",
    "domain": "audio",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 1,
    "signal": "oscillator output -60 dBm, 150 ohm (0 dBm and +8 dBm outputs are on the jackfield)",
    "face": "rear",
-   "card": "M452"
+   "card": "M452",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "LINE TALLY",
    "side": "output",
    "domain": "control",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "count": 1,
    "labels": [
     "M1",
@@ -263,16 +277,18 @@
     "COMMON"
    ],
    "signal": "line-key tally/control contacts with +24 V lamp supply and control ground",
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "JACKFIELD",
    "side": "connection",
    "domain": "audio",
-   "connector": "ADC PJ339 jack",
+   "connector": "ADC-PJ339",
    "count": 100,
    "signal": "integral jackfield, 5 rows x 20: every input and bus insertion point and every console output, normalled pairs",
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "ADC PJ339 jack"
   },
   {
    "group": "AC MAINS",

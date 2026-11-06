@@ -22,36 +22,40 @@
    "terminal": "CH1, CH2",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "isolated oscilloscope inputs",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "DMM",
    "terminal": "Meter inputs",
    "side": "input",
    "domain": "signal",
-   "connector": "4 mm banana",
+   "connector": "BANANA",
    "signal": "2 banana jacks, DMM fully isolated from scope inputs; also usable as external trigger input",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "4 mm banana"
   },
   {
    "group": "Probe comp",
    "terminal": "Probe compensation output",
    "side": "output",
    "domain": "signal",
-   "connector": "terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "1 kHz, 1 Vpp rectangle",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "terminal"
   },
   {
    "group": "Logic probe / digital channels",
    "terminal": "Logic probe input",
    "side": "input",
    "domain": "signal",
-   "connector": "R&S logic probe connector (proprietary)",
+   "connector": "LOGIC-PROBE",
    "signal": "8 logic channels D0-D7 — option: R&S RTH-B1 mixed signal option",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "R&S logic probe connector (proprietary)"
   },
   {
    "group": "USB HOST",
@@ -67,9 +71,10 @@
    "terminal": "USB device",
    "side": "connection",
    "domain": "usb",
-   "connector": "mini USB-B",
+   "connector": "USB-MINI-B",
    "signal": "remote control only",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "mini USB-B"
   },
   {
    "group": "LAN",
@@ -85,9 +90,10 @@
    "terminal": "microSD card slot",
    "side": "connection",
    "domain": "control",
-   "connector": "microSD",
+   "connector": "MICROSD",
    "signal": "SDHC 4-32 GB storage",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "microSD"
   },
   {
    "group": "DC IN",

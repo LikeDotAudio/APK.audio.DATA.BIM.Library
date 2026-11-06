@@ -18,109 +18,121 @@
    "group": "Analog Ch 9 Line In",
    "terminal": "ANALOG_IN_9",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Analog Ch 10 Line In",
    "terminal": "ANALOG_IN_10",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Analog Ch 11 Line In",
    "terminal": "ANALOG_IN_11",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Analog Ch 12 Line In",
    "terminal": "ANALOG_IN_12",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Analog Ch 13 Line In",
    "terminal": "ANALOG_IN_13",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Analog Ch 14 Line In",
    "terminal": "ANALOG_IN_14",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Analog Ch 15 Line In",
    "terminal": "ANALOG_IN_15",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Analog Ch 16 Line In",
    "terminal": "ANALOG_IN_16",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "Dante Primary (1G)",
    "terminal": "DANTE_PRI",
    "side": "output",
-   "connector": "EtherCON",
+   "connector": "ETHERCON",
    "signal": "Dante / AES67",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "EtherCON"
   },
   {
    "group": "Dante Secondary (Redun)",
    "terminal": "DANTE_SEC",
    "side": "output",
-   "connector": "EtherCON",
+   "connector": "ETHERCON",
    "signal": "Dante / AES67",
    "count": 1,
-   "domain": "network"
+   "domain": "network",
+   "connector_as_declared": "EtherCON"
   },
   {
    "group": "WordClock Sync In",
    "terminal": "WORD_CLOCK",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "WordClock",
    "count": 1,
-   "domain": "clock"
+   "domain": "clock",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC Mains 100-240V",
    "terminal": "AC_POWER",
    "side": "input",
-   "connector": "IEC",
+   "connector": "IEC-INLET",
    "signal": "AC Mains 120/240V",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "IEC"
   }
  ],
  "sources": [

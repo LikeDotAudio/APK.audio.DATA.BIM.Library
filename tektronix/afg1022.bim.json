@@ -20,9 +20,10 @@
    "terminal": "Out1 / Out2",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel CH1 / CH2 outputs, 50 Ω",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",
@@ -38,36 +39,40 @@
    "terminal": "EXT MOD IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel external modulation input",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT TRIG",
    "terminal": "EXT TRIG",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel Ext Trig / Burst / FSK In",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF CLK / COUNTER IN",
    "terminal": "REF CLK / COUNTER IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel external reference clock or counter input",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF CLK OUT",
    "terminal": "REF CLK OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel reference clock output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB",
@@ -83,9 +88,10 @@
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — 100–120 / 220–240 VAC, 50/60 Hz, selector on the rear",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

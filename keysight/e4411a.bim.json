@@ -22,153 +22,170 @@
    "terminal": "INPUT 50Ω",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "RF input, 50 Ω (75 Ω BNC (f) with Option 1DP)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "RF OUT",
    "terminal": "RF OUT 50Ω",
    "side": "connection",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "tracking generator output, 50 Ω (Option 1DN; 75 Ω BNC (f) with 75 Ω tracking generator)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "EXT KEYBOARD",
    "terminal": "EXT KEYBOARD",
    "side": "connection",
    "domain": "control",
-   "connector": "6-pin mini-DIN",
+   "connector": "MINIDIN-6",
    "signal": "PC keyboard for titles and file names",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "6-pin mini-DIN"
   },
   {
    "group": "EARPHONE",
    "terminal": "EARPHONE",
    "side": "output",
    "domain": "audio",
-   "connector": "3.5 mm miniature audio jack",
+   "connector": "TRS-3.5",
    "signal": "earphone output, bypasses internal speaker",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm miniature audio jack"
   },
   {
    "group": "10 MHz REF OUT",
    "terminal": "10 MHz REF OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz timebase reference out, 50 Ω, >0 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "10 MHz REF IN",
    "terminal": "10 MHz REF IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external 10 MHz reference in, 50 Ω, −15 to +10 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT TRIG IN",
    "terminal": "EXT TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external sweep trigger, 5 V TTL",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HI SWP OUT",
    "terminal": "HI SWP OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "high while sweeping, 5 V TTL",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "VGA OUTPUT",
    "terminal": "VGA OUTPUT",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15 (15-pin mini D-SUB)",
+   "connector": "VGA",
    "signal": "VGA monitor out, 640×480",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15 (15-pin mini D-SUB)"
   },
   {
    "group": "AUX IF OUT",
    "terminal": "AUX IF OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "21.4 MHz IF out, 50 Ω (Option A4J)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "AUX VIDEO OUT",
    "terminal": "AUX VIDEO OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "detected video out, 0 to 1 V uncorrected (Option A4J)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HI SWP IN",
    "terminal": "HI SWP IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "low stops sweep, 5 V TTL (Option A4J)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HI SWP OUT (option)",
    "terminal": "HI SWP OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "high while sweeping, 5 V TTL (Option A4J)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "SWP OUT",
    "terminal": "SWP OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "sweep ramp 0 to +10 V (Option A4J)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HP-IB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "remote control (Option A4H)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9",
+   "connector": "DSUB-9",
    "signal": "serial remote control (Option 1AX)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9"
   },
   {
    "group": "PARALLEL",
    "terminal": "Parallel",
    "side": "output",
    "domain": "control",
-   "connector": "DB-25",
+   "connector": "DSUB-25",
    "signal": "printer port only (Option A4H or 1AX)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25"
   },
   {
    "group": "MAINS IN",

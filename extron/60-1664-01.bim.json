@@ -14,26 +14,28 @@
    "group": "RELAY",
    "block": "Gpio",
    "side": "output",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 1,
    "labels": [
     "NO",
     "COM",
     "NC"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "12VDC",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 1,
    "labels": [
     "V+",
     "GND"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "sources": [

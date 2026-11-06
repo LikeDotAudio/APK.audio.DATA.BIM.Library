@@ -19,18 +19,20 @@
    "terminal": "INPUT 50Ω",
    "side": "input",
    "domain": "rf",
-   "connector": "Type N female",
+   "connector": "COAX-N-F",
    "signal": "RF input, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Type N female"
   },
   {
    "group": "INPUT 75Ω",
    "terminal": "INPUT 75Ω (Opt 001)",
    "side": "input",
    "domain": "rf",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "RF input, 75 Ω (Option 001, replaces INPUT 50Ω)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "CAL OUT",
@@ -53,36 +55,40 @@
    "terminal": "RF OUT 50Ω (Opt 010)",
    "side": "connection",
    "domain": "rf",
-   "connector": "Type N female",
+   "connector": "COAX-N-F",
    "signal": "tracking generator output 100 kHz-1.8 GHz, 50 Ω (Option 010)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Type N female"
   },
   {
    "group": "RF OUT",
    "terminal": "RF OUT 75Ω (Opt 011)",
    "side": "connection",
    "domain": "rf",
-   "connector": "BNC female (75 Ω)",
+   "connector": "COAX-BNC-F",
    "signal": "tracking generator output 1 MHz-1.8 GHz, 75 Ω (Option 011)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female (75 Ω)"
   },
   {
    "group": "10 MHz REF OUTPUT",
    "terminal": "10 MHz REF OUTPUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz reference out, >0 dBm, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT REF IN",
    "terminal": "EXT REF IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz external reference in, -2 to +10 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "AUX IF OUTPUT",
@@ -97,117 +103,130 @@
    "terminal": "AUX VIDEO OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "detected video 0 to 1 V (uncorrected)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT TRIG INPUT",
    "terminal": "EXT TRIG INPUT",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external trigger, positive edge TTL",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HI-SWEEP IN/OUT",
    "terminal": "HI-SWEEP IN/OUT",
    "side": "connection",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL high = sweep / low = retrace; open-collector input, low stops sweep",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "SWEEP OUTPUT",
    "terminal": "SWEEP OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "0 to +10 V sweep ramp",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "MONITOR OUTPUT",
    "terminal": "MONITOR OUTPUT",
    "side": "output",
    "domain": "video",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external monitor video (internal-monitor / NTSC / PAL sync)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "AUX INTERFACE",
    "terminal": "AUX INTERFACE",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 (9-pin subminiature D)",
+   "connector": "DSUB-9",
    "signal": "TTL control lines A-D/I plus +5/+15/-15 Vdc",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 (9-pin subminiature D)"
   },
   {
    "group": "EXT ALC INPUT",
    "terminal": "EXT ALC INPUT (Opt 010/011)",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "tracking-generator external leveling, 1 MΩ, -66 to +6 dBV",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EARPHONE",
    "terminal": "EARPHONE (Opt 102/103)",
    "side": "output",
    "domain": "audio",
-   "connector": "1/8 inch (3.5 mm) monaural jack",
+   "connector": "TS-3.5-F",
    "signal": "demodulated audio to earphone",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/8 inch (3.5 mm) monaural jack"
   },
   {
    "group": "GATE TRIGGER INPUT",
    "terminal": "GATE TRIGGER INPUT (Opt 105/107)",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "gate trigger, TTL, min pulse >30 ns",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "GATE OUTPUT",
    "terminal": "GATE OUTPUT (Opt 105/107)",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "gate status, TTL high = on",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "REMOTE INTERFACE",
    "terminal": "GPIB (Opt 041)",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB remote interface (Option 041)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "REMOTE INTERFACE",
    "terminal": "PARALLEL (Opt 041/043)",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female (25-pin subminiature D)",
+   "connector": "DSUB-25-F",
    "signal": "parallel printer port (Options 041 and 043)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 female (25-pin subminiature D)"
   },
   {
    "group": "REMOTE INTERFACE",
    "terminal": "RS-232 (Opt 043)",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 male",
+   "connector": "DSUB-9-M",
    "signal": "RS-232 serial (Option 043)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 male"
   },
   {
    "group": "EXT KEYBOARD",
@@ -222,27 +241,30 @@
    "terminal": "TV IN (Opt 107)",
    "side": "input",
    "domain": "video",
-   "connector": "BNC female (75 Ω)",
+   "connector": "COAX-BNC-F",
    "signal": "TV signal input, 75 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female (75 Ω)"
   },
   {
    "group": "TV MON OUTPUT",
    "terminal": "TV MON OUTPUT (Opt 107)",
    "side": "output",
    "domain": "video",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "baseband video from TV receiver",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TV TRIG OUT",
    "terminal": "TV TRIG OUT (Opt 101+102)",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TV line trigger, TTL negative edge",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "POWER INPUT",

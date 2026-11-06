@@ -14,7 +14,7 @@
    "group": "CAT5e (BOX END)",
    "block": "Networking-Media",
    "side": "output",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
    "count": 4,
    "labels": [
@@ -22,13 +22,14 @@
     "BOX-2",
     "BOX-3",
     "BOX-4"
-   ]
+   ],
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "CAT5e (FAN END)",
    "block": "Networking-Media",
    "side": "input",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
    "count": 4,
    "labels": [
@@ -36,7 +37,8 @@
     "FAN-2",
     "FAN-3",
     "FAN-4"
-   ]
+   ],
+   "connector_as_declared": "etherCON"
   }
  ],
  "sources": [

@@ -25,37 +25,41 @@
    "group": "WiFi 802.11ac (2.4/5GHz)",
    "terminal": "WIFI_CAST",
    "side": "input",
-   "connector": "Blank",
+   "connector": "BLANK",
    "signal": "RF Coax",
    "count": 1,
-   "domain": "rf"
+   "domain": "rf",
+   "connector_as_declared": "Blank"
   },
   {
    "group": "3.5mm Stereo Analog Out",
    "terminal": "AUDIO_ANALOG",
    "side": "output",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "signal": "Stereo analog, 2 Vrms",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "TRS"
   },
   {
    "group": "Optical digital (in the 3.5 mm jack)",
    "terminal": "AUDIO_OPTICAL",
    "side": "output",
-   "connector": "3.5 mm combo jack (mini-TOSLINK)",
+   "connector": "TOSLINK-MINI",
    "signal": "S/PDIF optical, 96 kHz / 24-bit",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "3.5 mm combo jack (mini-TOSLINK)"
   },
   {
    "group": "Micro-USB 5V 1A DC",
    "terminal": "USB_5V_PWR",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "signal": "DC Low Voltage",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "Micro USB"
   }
  ],
  "media": {

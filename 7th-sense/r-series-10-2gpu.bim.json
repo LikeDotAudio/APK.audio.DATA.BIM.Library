@@ -19,7 +19,7 @@
    "group": "DISPLAYPORT 1.4 OUT (GPU 1)",
    "block": "Video",
    "side": "output",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -27,13 +27,14 @@
     "DP-GPU1-2",
     "DP-GPU1-3",
     "DP-GPU1-4"
-   ]
+   ],
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "DISPLAYPORT 1.4 OUT (GPU 2)",
    "block": "Video",
    "side": "output",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -41,7 +42,8 @@
     "DP-GPU2-2",
     "DP-GPU2-3",
     "DP-GPU2-4"
-   ]
+   ],
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "AC MAINS",

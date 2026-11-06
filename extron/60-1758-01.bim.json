@@ -14,37 +14,41 @@
    "group": "INPUT 1",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "INPUT 2",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "OUTPUTS",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Terminal Block 4-pin",
+   "connector": "EUROBLOCK-4",
    "domain": "audio",
    "count": 1,
    "labels": [
     "CH 1",
     "CH 2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 4-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

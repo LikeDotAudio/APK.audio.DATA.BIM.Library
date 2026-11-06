@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "LAN",
@@ -31,9 +32,10 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "INPUT 1",
@@ -71,17 +73,19 @@
    "group": "INPUT 5",
    "block": "Video",
    "side": "input",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "INPUT 6",
    "block": "Video",
    "side": "input",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "HDMI OUT 1",
@@ -111,33 +115,37 @@
    "group": "MIC/LINE 1",
    "block": "Preamp/Line",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "MIC/LINE 2",
    "block": "Preamp/Line",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "LINE OUT",
    "block": "Preamp/Line",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

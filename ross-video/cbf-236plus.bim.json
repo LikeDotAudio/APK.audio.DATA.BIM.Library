@@ -14,7 +14,7 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 36,
    "labels": [
@@ -54,13 +54,14 @@
     "IN-34",
     "IN-35",
     "IN-36"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 25,
    "labels": [
@@ -89,7 +90,8 @@
     "OUT-23",
     "OUT-24",
     "OUT-25"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "sources": [

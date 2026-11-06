@@ -40,30 +40,33 @@
    "terminal": "FRONT SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "gold-plated tellurium copper terminals",
+   "connector": "SCREW-TERMINAL",
    "signal": "4-wire Ω sense; exact label not confirmed",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "gold-plated tellurium copper terminals"
   },
   {
    "group": "FRONT SENSE LO",
    "terminal": "FRONT SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "gold-plated tellurium copper terminals",
+   "connector": "SCREW-TERMINAL",
    "signal": "4-wire Ω sense; exact label not confirmed",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "gold-plated tellurium copper terminals"
   },
   {
    "group": "FRONT GUARD",
    "terminal": "FRONT GUARD",
    "side": "input",
    "domain": "signal",
-   "connector": "terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "Guard for max common-mode rejection (LO–Guard ±200 Vpk, Guard–Earth ±500 Vpk)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "terminal"
   },
   {
    "group": "REAR EXT TRIG",
@@ -88,10 +91,11 @@
    "terminal": "REAR GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488.1, HPML) — standard",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

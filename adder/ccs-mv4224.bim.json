@@ -14,7 +14,7 @@
    "group": "DISPLAYPORT IN",
    "block": "Video",
    "side": "input",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -22,7 +22,8 @@
     "DP-IN-2",
     "DP-IN-3",
     "DP-IN-4"
-   ]
+   ],
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "HDMI IN",
@@ -76,9 +77,10 @@
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

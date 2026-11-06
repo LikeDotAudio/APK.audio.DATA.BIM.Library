@@ -31,50 +31,55 @@
    "terminal": "FRONT HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main input V/Ω/cap/diode/freq, 1000 Vpk",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT LO",
    "terminal": "FRONT LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main input V/Ω/cap/diode/freq, 1000 Vpk",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT HI SENSE",
    "terminal": "FRONT HI SENSE",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire sense HI",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE LO / 200 mA",
    "terminal": "FRONT SENSE LO / 200 mA",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire sense LO and small-current input (≤200 mA range, 250 mA rear fuse)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT 10 A",
    "terminal": "FRONT 10 A",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Large current input (2 A & 10 A ranges, internal fuse)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR LAN",
@@ -90,10 +95,11 @@
    "terminal": "REAR GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB IEEE-488.2",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "REAR VM COMP",

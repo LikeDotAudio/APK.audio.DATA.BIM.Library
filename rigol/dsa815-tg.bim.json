@@ -20,19 +20,21 @@
    "group": "RF INPUT 50Ω",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "RF input, 50 Ω, max +20 dBm / 50 V DC",
    "terminal": "RF INPUT 50Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "GEN OUTPUT 50Ω",
    "side": "connection",
    "domain": "rf",
-   "connector": "N-type female",
+   "connector": "COAX-N-F",
    "signal": "tracking generator output, 50 Ω",
    "terminal": "GEN OUTPUT 50Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female"
   },
   {
    "group": "USB HOST",
@@ -47,37 +49,41 @@
    "group": "EARPHONE",
    "side": "output",
    "domain": "audio",
-   "connector": "earphone jack",
+   "connector": "TRS-3.5-F",
    "signal": "AM/FM demodulated audio",
    "terminal": "EARPHONE",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "earphone jack"
   },
   {
    "group": "10MHz IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external 10 MHz reference in, 50 Ω, 0 to +10 dBm",
    "terminal": "10MHz IN",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "10MHz OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "internal 10 MHz reference out, 50 Ω, +3 to +10 dBm",
    "terminal": "10MHz OUT",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TRIGGER IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external trigger in (TTL), 1 kΩ",
    "terminal": "TRIGGER IN",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "LAN",

@@ -14,15 +14,16 @@
    "group": "IEC C20 INLET",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C20",
+   "connector": "IEC-C20",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C20"
   },
   {
    "group": "NEMA 5-20R OUTLETS",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-20R",
+   "connector": "NEMA-5-20R",
    "domain": "power",
    "count": 24,
    "labels": [
@@ -50,7 +51,8 @@
     "OUT-22",
     "OUT-23",
     "OUT-24"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-20R"
   }
  ],
  "sources": [

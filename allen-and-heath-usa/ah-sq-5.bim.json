@@ -23,10 +23,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "NETWORK",
@@ -56,7 +57,7 @@
    "group": "LOCAL IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 16,
    "labels": [
@@ -76,21 +77,23 @@
     "IN-14",
     "IN-15",
     "IN-16"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "TB MIC",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "LOCAL OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 12,
    "labels": [
@@ -106,31 +109,35 @@
     "OUT-10",
     "OUT-11",
     "OUT-12"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "AES OUT",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "FOOTSWITCH",
    "block": "Gpio",
    "side": "input",
-   "connector": "1/4\" TS",
+   "connector": "TS-6.35",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "1/4\" TS"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

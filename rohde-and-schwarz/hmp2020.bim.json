@@ -22,100 +22,110 @@
    "terminal": "CH1 +",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm safety socket",
+   "connector": "BANANA-SAFETY-F",
    "signal": "channel 1 positive, 0–32 V / 10 A",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm safety socket"
   },
   {
    "group": "CH1 -",
    "terminal": "CH1 -",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm safety socket",
+   "connector": "BANANA-SAFETY-F",
    "signal": "channel 1 negative",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm safety socket"
   },
   {
    "group": "CH1 SENSE",
    "terminal": "CH1 SENSE",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm safety socket",
+   "connector": "BANANA-SAFETY-F",
    "signal": "channel 1 sense + / − (lead compensation up to 1 V)",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm safety socket"
   },
   {
    "group": "CH2 +",
    "terminal": "CH2 +",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm safety socket",
+   "connector": "BANANA-SAFETY-F",
    "signal": "channel 2 positive, 0–32 V / 5 A",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm safety socket"
   },
   {
    "group": "CH2 -",
    "terminal": "CH2 -",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm safety socket",
+   "connector": "BANANA-SAFETY-F",
    "signal": "channel 2 negative",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm safety socket"
   },
   {
    "group": "CH2 SENSE",
    "terminal": "CH2 SENSE",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm safety socket",
+   "connector": "BANANA-SAFETY-F",
    "signal": "channel 2 sense + / − (lead compensation up to 1 V)",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm safety socket"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "4 mm socket",
+   "connector": "BANANA-F",
    "signal": "ground socket — reference, tied to protective earth",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "4 mm socket"
   },
   {
    "group": "REAR OUTPUT",
    "terminal": "REAR OUTPUT",
    "side": "output",
    "domain": "power",
-   "connector": "screw terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "rear outputs for rack use — 4 terminals per channel (output ± and sense ±)",
    "count": 2,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "screw terminal"
   },
   {
    "group": "INTERFACE",
    "terminal": "INTERFACE",
    "side": "connection",
    "domain": "control",
-   "connector": "interface module slot",
+   "connector": "MODULE-SLOT",
    "signal": "HO720 dual USB / RS-232 (standard); HO730 / HO732 Ethernet + USB or HO740 GPIB (options)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "interface module slot"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "signal": "mains — IEC inlet with mains fuses, 115 / 230 V selector",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

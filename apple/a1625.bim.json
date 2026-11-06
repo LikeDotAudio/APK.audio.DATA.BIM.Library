@@ -31,19 +31,21 @@
    "group": "AirPlay 2 MIMO 802.11ac",
    "terminal": "WIFI_AIRPLAY",
    "side": "input",
-   "connector": "Blank",
+   "connector": "BLANK",
    "signal": "RF Coax",
    "count": 1,
-   "domain": "rf"
+   "domain": "rf",
+   "connector_as_declared": "Blank"
   },
   {
    "group": "AC Mains (C7 2-Prong)",
    "terminal": "AC_MAINS",
    "side": "input",
-   "connector": "IEC",
+   "connector": "IEC-INLET",
    "signal": "AC Mains 120/240V",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "IEC"
   }
  ],
  "sources": [

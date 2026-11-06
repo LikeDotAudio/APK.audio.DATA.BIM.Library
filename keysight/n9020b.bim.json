@@ -21,9 +21,10 @@
    "terminal": "RF Input",
    "side": "input",
    "domain": "rf",
-   "connector": "N-type female (Opt 503/508/513/526); 2.4 mm male (Opt 532/544/550)",
+   "connector": "COAX-N-F / COAX-APC-2.4-M",
    "signal": "RF input, 50 Ω, +30 dBm max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "N-type female (Opt 503/508/513/526); 2.4 mm male (Opt 532/544/550)"
   },
   {
    "group": "USB (front)",
@@ -39,72 +40,80 @@
    "terminal": "Headphones",
    "side": "output",
    "domain": "audio",
-   "connector": "3.5 mm stereo jack",
+   "connector": "TRS-3.5-F",
    "signal": "headphone audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm stereo jack"
   },
   {
    "group": "10 MHz OUT",
    "terminal": "10 MHz OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz reference out, 50 Ω, ≥0 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT REF IN",
    "terminal": "EXT REF IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external reference in, 1 to 50 MHz, 50 Ω, −5 to +10 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "SYNC",
    "terminal": "Sync",
    "side": "connection",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "reserved for future use",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TRIGGER IN",
    "terminal": "TRIGGER 1 IN / TRIGGER 2 IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external trigger in, 10 kΩ, −5 to +5 V",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TRIGGER OUT",
    "terminal": "TRIGGER 1 OUT / TRIGGER 2 OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "trigger out, 50 Ω, 0 to 5 V CMOS",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "NOISE SOURCE DRIVE",
    "terminal": "Noise Source Drive +28 V (Pulsed)",
    "side": "supply",
    "domain": "power",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "+28 V pulsed drive for 346A/B/C noise sources",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "ANALOG OUT",
    "terminal": "Analog Out",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "screen video / demod audio, 50 Ω (with Option YAS/YAV/EMC)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "DIGITAL BUS",
@@ -120,18 +129,20 @@
    "terminal": "VGA",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15 (15-pin mini D-SUB)",
+   "connector": "VGA",
    "signal": "external monitor, XGA (depends on CPU)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15 (15-pin mini D-SUB)"
   },
   {
    "group": "DISPLAYPORT",
    "terminal": "DisplayPort",
    "side": "output",
    "domain": "video",
-   "connector": "Mini DisplayPort",
+   "connector": "DISPLAYPORT-MINI",
    "signal": "external monitor video out (full-size DisplayPort on some CPUs)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Mini DisplayPort"
   },
   {
    "group": "USB (rear)",
@@ -174,9 +185,10 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB remote control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

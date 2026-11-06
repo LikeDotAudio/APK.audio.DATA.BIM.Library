@@ -22,99 +22,110 @@
    "terminal": "RF INPUT",
    "side": "input",
    "domain": "rf",
-   "connector": "Type N female (precision)",
+   "connector": "COAX-N-F",
    "signal": "RF input 50 Hz-2.9 GHz, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Type N female (precision)"
   },
   {
    "group": "1ST LO OUTPUT",
    "terminal": "1ST LO OUTPUT",
    "side": "output",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "first LO out 3.0-6.8107 GHz, +16.5 dBm (+14.5 dBm Opt 002), 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "IF INPUT",
    "terminal": "SECOND IF INPUT",
    "side": "input",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "310.7 MHz IF input for external mixers",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "CAL OUTPUT",
    "terminal": "CAL OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "calibrator output, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "RF OUT 50Ω",
    "terminal": "RF OUT (Opt 002)",
    "side": "connection",
    "domain": "rf",
-   "connector": "Type N",
+   "connector": "COAX-N",
    "signal": "built-in tracking generator output 300 kHz-2.9 GHz, -10 to +1 dBm, 50 Ω (Option 002)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Type N"
   },
   {
    "group": "10 MHz REF IN/OUT",
    "terminal": "10 MHz REF",
    "side": "connection",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz reference input/output, 50 Ω; input -2 to +10 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "VIDEO OUTPUT",
    "terminal": "VIDEO OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "detected video, dc-coupled, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "LO SWP / 0.5 V/GHz",
    "terminal": "LO SWEEP / 0.5 V/GHz OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "shared LO sweep (0 to +10 V) / 0.5 V/GHz output, 2 kΩ, dc-coupled",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT TRIG INPUT",
    "terminal": "EXT TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external trigger, rising edge TTL, >10 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT ALC INPUT",
    "terminal": "EXT ALC IN (Opt 002)",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "tracking-generator external leveling input, use with negative detector (rear, Option 002)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HP-IB",
    "terminal": "HP-IB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB remote control / plotter-printer output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "LINE",

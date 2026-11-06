@@ -14,15 +14,16 @@
    "group": "Power Cord 15 ft (NEMA 5-15P)",
    "block": "Power",
    "side": "input",
-   "connector": "NEMA 5-15P",
+   "connector": "NEMA-5-15P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "NEMA 5-15P"
   },
   {
    "group": "NEMA 5-15R OUTLETS",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-15R",
+   "connector": "NEMA-5-15R",
    "domain": "power",
    "count": 6,
    "labels": [
@@ -32,7 +33,8 @@
     "OUTLET-4",
     "OUTLET-5",
     "OUTLET-6"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-15R"
   }
  ],
  "media": {

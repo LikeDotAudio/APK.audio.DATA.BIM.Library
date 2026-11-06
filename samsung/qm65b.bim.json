@@ -22,25 +22,28 @@
    "group": "RS232C IN",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "RS232C OUT",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "IR OUT",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "3.5 mm TS",
+   "connector": "TS-3.5",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm TS"
   },
   {
    "group": "USB",
@@ -67,33 +70,37 @@
    "group": "DISPLAYPORT IN",
    "block": "Video",
    "side": "input",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "DISPLAYPORT OUT",
    "block": "Video",
    "side": "output",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

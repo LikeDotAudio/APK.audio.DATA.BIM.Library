@@ -14,23 +14,25 @@
    "group": "POWERCON IN",
    "block": "Power",
    "side": "output",
-   "connector": "powerCON 20 A (in)",
+   "connector": "POWERCON-20A-BLUE",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "powerCON 20 A (in)"
   },
   {
    "group": "POWERCON THRU",
    "block": "Power",
    "side": "output",
-   "connector": "powerCON 20 A (out)",
+   "connector": "POWERCON-20A-GREY",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "powerCON 20 A (out)"
   },
   {
    "group": "POWERCON OUT",
    "block": "Power",
    "side": "output",
-   "connector": "powerCON 20 A (out)",
+   "connector": "POWERCON-20A-GREY",
    "domain": "power",
    "count": 6,
    "labels": [
@@ -40,7 +42,8 @@
     "OUT-4",
     "OUT-5",
     "OUT-6"
-   ]
+   ],
+   "connector_as_declared": "powerCON 20 A (out)"
   }
  ],
  "sources": [

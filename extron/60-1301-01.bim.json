@@ -14,7 +14,7 @@
    "group": "INPUTS",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -22,47 +22,52 @@
     "INPUT 2",
     "INPUT 3",
     "INPUT 4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "SPEAKER OUTPUTS 1/2 (BRIDGEABLE)",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 2,
    "labels": [
     "CH-1",
     "CH-2"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "SPEAKER OUTPUTS 3/4 (BRIDGEABLE)",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 2,
    "labels": [
     "CH-3",
     "CH-4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "REMOTE STANDBY",
    "block": "Gpio",
    "side": "input",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "AC MAINS 100-240V~ 50/60Hz",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

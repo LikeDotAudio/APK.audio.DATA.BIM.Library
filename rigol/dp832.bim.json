@@ -22,70 +22,77 @@
    "terminal": "CH1 +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "channel 1 positive, 30 V / 3 A",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CH1 -",
    "terminal": "CH1 -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "channel 1 negative",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CH2 +",
    "terminal": "CH2 +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "channel 2 positive, 30 V / 3 A",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CH2 -",
    "terminal": "CH2 -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "channel 2 negative",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CH3 +",
    "terminal": "CH3 +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "channel 3 positive, 5 V / 3 A",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CH3 -",
    "terminal": "CH3 -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "channel 3 negative",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "ground terminal — tied to the chassis and the power-cord ground",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "USB HOST",
@@ -132,10 +139,11 @@
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "RS-232 serial remote control (option on DP832)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "DIGITAL I/O",
@@ -151,10 +159,11 @@
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — power socket with fuse and voltage selector",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "AC inlet"
   }
  ],
  "media": {

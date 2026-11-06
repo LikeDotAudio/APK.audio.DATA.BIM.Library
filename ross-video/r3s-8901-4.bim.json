@@ -14,19 +14,20 @@
    "group": "IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 2,
    "labels": [
     "IN-L",
     "IN-R"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 8,
    "labels": [
@@ -38,7 +39,8 @@
     "OUT-R-2",
     "OUT-R-3",
     "OUT-R-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "sources": [

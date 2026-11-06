@@ -14,41 +14,46 @@
    "group": "SDI IN 1",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI IN 2",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "OPTICAL OUT 1",
    "block": "Video",
    "side": "output",
-   "connector": "LC Simplex",
+   "connector": "FIBRE-LC-SIMPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Simplex"
   },
   {
    "group": "OPTICAL OUT 2",
    "block": "Video",
    "side": "output",
-   "connector": "LC Simplex",
+   "connector": "FIBRE-LC-SIMPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Simplex"
   },
   {
    "group": "USB",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "5–20VDC",

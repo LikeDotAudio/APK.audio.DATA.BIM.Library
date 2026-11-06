@@ -18,46 +18,51 @@
    "group": "12G-SDI Inputs 1-4",
    "terminal": "SDI_IN_1_4",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "12G-SDI",
    "count": 1,
-   "domain": "video"
+   "domain": "video",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "12G-SDI Inputs 5-8",
    "terminal": "SDI_IN_5_8",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "12G-SDI",
    "count": 1,
-   "domain": "video"
+   "domain": "video",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Analog Audio In L/R",
    "terminal": "AUDIO_XLR_IN",
    "side": "input",
-   "connector": "XLR-F",
+   "connector": "XLR3-F",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-F"
   },
   {
    "group": "12G-SDI Program Out 1/2",
    "terminal": "SDI_PGM_OUT",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "12G-SDI",
    "count": 1,
-   "domain": "video"
+   "domain": "video",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "12G-SDI Aux Output",
    "terminal": "SDI_AUX_OUT",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "12G-SDI",
    "count": 1,
-   "domain": "video"
+   "domain": "video",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HDMI Multiview (4K/HD)",
@@ -72,10 +77,11 @@
    "group": "Analog Audio PGM Out L/R",
    "terminal": "AUDIO_XLR_OUT",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Ethernet Control & Panel",
@@ -90,19 +96,21 @@
    "group": "Blackburst / Tri-Level In",
    "terminal": "REF_GENLOCK",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "WordClock",
    "count": 1,
-   "domain": "clock"
+   "domain": "clock",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC Mains 100-240V IEC",
    "terminal": "AC_POWER",
    "side": "input",
-   "connector": "IEC",
+   "connector": "IEC-INLET",
    "signal": "AC Mains 120/240V",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "IEC"
   }
  ],
  "sources": [

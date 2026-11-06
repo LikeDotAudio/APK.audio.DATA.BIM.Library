@@ -22,45 +22,50 @@
    "terminal": "RF INPUT",
    "side": "input",
    "domain": "rf",
-   "connector": "Type N female",
+   "connector": "COAX-N-F",
    "signal": "RF input 9 kHz-26.5 GHz (30 Hz with Opt 006), 50 Ω, +30 dBm max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Type N female"
   },
   {
    "group": "INPUT 50Ω",
    "terminal": "RF INPUT (Opt 026)",
    "side": "input",
    "domain": "rf",
-   "connector": "APC 3.5 mm male",
+   "connector": "COAX-APC-3.5-M",
    "signal": "Option 026 replaces the Type N input with APC 3.5 mm male, 50 Ω (8563E only)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "APC 3.5 mm male"
   },
   {
    "group": "1ST LO OUTPUT",
    "terminal": "1ST LO OUTPUT",
    "side": "output",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "first LO out 3.000-6.8107 GHz, +16.5 dBm nominal, 50 Ω (8560E Opt 002: 3.9107-6.8107 GHz, +14.5 dBm)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "IF INPUT",
    "terminal": "IF INPUT",
    "side": "input",
    "domain": "rf",
-   "connector": "SMA female",
+   "connector": "COAX-SMA-F",
    "signal": "310.7 MHz IF input for external mixers, 50 Ω (deleted with Opt 002 or Opt 327)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA female"
   },
   {
    "group": "CAL OUTPUT",
    "terminal": "CAL OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "300 MHz calibrator, -10 dBm, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "PROBE POWER",
@@ -75,63 +80,70 @@
    "terminal": "10 MHz REF",
    "side": "connection",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "shared 10 MHz reference in/out, 50 Ω; out 0 dBm, in -2 to +10 dBm",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "J4 VIDEO OUTPUT",
    "terminal": "VIDEO OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "detected video 0 to +1 V full scale, 50 Ω (deleted with Opt 327)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "J8 LO SWP / 0.5 V/GHz",
    "terminal": "LO SWEEP / V/GHz OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "0-10 V LO sweep ramp or 0.5 V/GHz frequency-analog output, 120 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "J6 BLANKING/GATE OUTPUT",
    "terminal": "BLANKING/GATE OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "shared blanking or gate output, TTL, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "J5 EXT/GATE TRIG INPUT",
    "terminal": "EXT/GATE TRIG IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external or gate trigger input, TTL, >10 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "J1 EARPHONE",
    "terminal": "EARPHONE",
    "side": "output",
    "domain": "audio",
-   "connector": "subminiature mono jack",
+   "connector": "TS-3.5-F",
    "signal": "demodulated audio, 0.2 W into 4 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "subminiature mono jack"
   },
   {
    "group": "J2 GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB remote control / direct plotter-printer output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "J3 OPTION MODULE",

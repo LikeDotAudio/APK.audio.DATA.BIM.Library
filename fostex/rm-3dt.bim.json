@@ -43,29 +43,32 @@
    "group": "DIGITAL AUDIO IN AES/EBU",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "DIGITAL AUDIO IN COAXIAL (S/PDIF)",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "SPDIF",
+   "connector": "SPDIF-RCA",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SPDIF"
   },
   {
    "group": "ANALOG IN (BALANCED)",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 F",
+   "connector": "XLR3-F",
    "domain": "audio",
    "count": 2,
    "labels": [
     "L",
     "R"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 F"
   },
   {
    "group": "ANALOG IN (UNBALANCED)",
@@ -83,9 +86,10 @@
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

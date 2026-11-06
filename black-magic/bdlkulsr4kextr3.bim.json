@@ -14,45 +14,49 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "MIC",
    "block": "Front Panel",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "RS-422",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-IN-1",
     "SDI-IN-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -60,7 +64,8 @@
     "SDI-OUT-2",
     "SDI-OUT-3",
     "SDI-OUT-4"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "HDMI IN",
@@ -82,59 +87,65 @@
    "group": "COMPONENT VIDEO IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 3,
    "labels": [
     "Y-IN",
     "B-Y-IN",
     "R-Y-IN"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "COMPONENT VIDEO OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 3,
    "labels": [
     "Y-OUT",
     "B-Y-OUT",
     "R-Y-OUT"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "COMPOSITE VIDEO IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "COMPOSITE VIDEO OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "S-VIDEO IN",
    "block": "Video",
    "side": "input",
-   "connector": "MDIN4S",
+   "connector": "MINIDIN-4-F",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "MDIN4S"
   },
   {
    "group": "S-VIDEO OUT",
    "block": "Video",
    "side": "output",
-   "connector": "MDIN4S",
+   "connector": "MINIDIN-4-F",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "MDIN4S"
   },
   {
    "group": "OPTICAL FIBER",
@@ -160,7 +171,7 @@
    "group": "ANALOG AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "D25P",
+   "connector": "DSUB-25-M",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -172,13 +183,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "D25P"
   },
   {
    "group": "ANALOG AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "D25P",
+   "connector": "DSUB-25-M",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -190,13 +202,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "D25P"
   },
   {
    "group": "AES/EBU IN",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -204,13 +217,14 @@
     "AES-IN-2",
     "AES-IN-3",
     "AES-IN-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AES/EBU OUT",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -218,47 +232,53 @@
     "AES-OUT-2",
     "AES-OUT-3",
     "AES-OUT-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TIME CODE IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TIME CODE OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

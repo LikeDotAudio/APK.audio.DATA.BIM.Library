@@ -22,10 +22,11 @@
    "terminal": "CH",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog channel, 1 MΩ (50 Ω only on 54640-series)",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "D15-D0",
@@ -41,60 +42,66 @@
    "terminal": "PROBE COMP",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp terminal (with ground lug)",
+   "connector": "PROBE-COMP",
    "signal": "calibrator ~1.2 kHz, ~5 V",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "probe-comp terminal (with ground lug)"
   },
   {
    "group": "EXT TRIG",
    "terminal": "EXT TRIG",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external trigger, 1 MΩ (on MSO/4-ch models it is rear; front only on 2-ch A models)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIG OUT",
    "terminal": "TRIG OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "trigger pulse 0–5 V, 50 Ω source, ~55 ns delay",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "RS-232 serial controller port (9-pin D)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "PARALLEL",
    "terminal": "PARALLEL",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25",
+   "connector": "DSUB-25",
    "signal": "parallel printer port (25-pin small D)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-25"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "OPTIONAL N2757A GPIB interface module, IEEE 488.2",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

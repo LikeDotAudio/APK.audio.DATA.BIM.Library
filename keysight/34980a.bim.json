@@ -28,27 +28,30 @@
    "terminal": "SLOTS 1–8",
    "side": "input",
    "domain": "signal",
-   "connector": "module slot",
+   "connector": "MODULE-SLOT",
    "signal": "plug-in module slot (e.g. 34921A 40-channel armature multiplexer)",
-   "count": 8
+   "count": 8,
+   "connector_as_declared": "module slot"
   },
   {
    "group": "ANALOG BUS",
    "terminal": "ANALOG BUS",
    "side": "connection",
    "domain": "signal",
-   "connector": "D-sub 9 female",
+   "connector": "DSUB-9-F",
    "signal": "rear-panel access to the four 2-wire analog buses (ABus1–4 HI/LO, current I)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "D-sub 9 female"
   },
   {
    "group": "EXT TRIG",
    "terminal": "EXT TRIG",
    "side": "input",
    "domain": "signal",
-   "connector": "D-sub 9 male",
+   "connector": "DSUB-9-M",
    "signal": "rear-panel external trigger input (pin 6, gnd pin 9)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "D-sub 9 male"
   },
   {
    "group": "LAN",
@@ -72,36 +75,40 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "IEEE-488.2 GPIB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MODULE GROUND",
    "terminal": "MODULE GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "screw terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "module ground screw",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "screw terminal"
   },
   {
    "group": "CHASSIS GROUND",
    "terminal": "CHASSIS GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "screw terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "chassis ground screw",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "screw terminal"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — 100–240 VAC, 50–60 Hz",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

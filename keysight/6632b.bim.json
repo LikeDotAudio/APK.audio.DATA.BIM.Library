@@ -16,90 +16,99 @@
    "terminal": "OUTPUT +",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "positive DC output",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "OUTPUT -",
    "terminal": "OUTPUT -",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "negative DC output",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "SENSE +",
    "terminal": "SENSE +",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "remote sense + (jumpered to + for local sense)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "SENSE -",
    "terminal": "SENSE -",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "remote sense − (jumpered to − for local sense)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "earth ground terminal on the output block",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "INH / FLT",
    "terminal": "INH / FLT",
    "side": "connection",
    "domain": "control",
-   "connector": "removable plug connector",
+   "connector": "EUROBLOCK",
    "signal": "remote inhibit input and fault output",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "removable plug connector"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "RS-232 serial remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC 320",
+   "connector": "IEC-INLET",
    "signal": "mains — IEC 320 power cord connector",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEC 320"
   }
  ],
  "media": {

@@ -22,17 +22,19 @@
    "group": "RS-232/IR",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "USB CONFIG",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "HDMI IN",
@@ -46,25 +48,28 @@
    "group": "FIBER OPTICAL",
    "block": "Video",
    "side": "connection",
-   "connector": "LCM4D",
+   "connector": "FIBRE-LC-MM-OM4-DUPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LCM4D"
   },
   {
    "group": "AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin",
+   "connector": "CIRCULAR-POWER-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin"
   }
  ],
  "sources": [

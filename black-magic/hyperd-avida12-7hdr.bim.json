@@ -23,10 +23,11 @@
    "group": "HEADPHONE",
    "block": "Front Panel",
    "side": "output",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "SD CARD",
@@ -44,17 +45,19 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "HDMI IN",
@@ -76,25 +79,28 @@
    "group": "MIC/LINE IN 1",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XS3P",
+   "connector": "XLR3-SWITCHCRAFT-M",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XS3P"
   },
   {
    "group": "MIC/LINE IN 2",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XS3P",
+   "connector": "XLR3-SWITCHCRAFT-M",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XS3P"
   },
   {
    "group": "DC 12V",
    "block": "Power",
    "side": "input",
-   "connector": "Circular 2-pin M",
+   "connector": "CIRCULAR-POWER-2-M",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Circular 2-pin M"
   },
   {
    "group": "LP-E6 BATTERY",

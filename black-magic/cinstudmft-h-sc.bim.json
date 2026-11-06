@@ -22,66 +22,72 @@
    "group": "12G-SDI CAMERA OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "CAM-OUT-1",
     "CAM-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "12G-SDI PROGRAM IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "PGM-IN-1",
     "PGM-IN-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "A-IN-1",
     "A-IN-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "AUDIO OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "XLR-3",
+   "connector": "XLR3",
    "domain": "audio",
    "count": 2,
    "labels": [
     "A-OUT-1",
     "A-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3"
   },
   {
    "group": "HEADPHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS M",
+   "connector": "TRS-6.35-M",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS M"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

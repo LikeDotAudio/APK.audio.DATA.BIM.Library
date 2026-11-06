@@ -32,130 +32,143 @@
    "terminal": "FRONT HI",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Main input",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "FRONT LO",
    "terminal": "FRONT LO",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Main input",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "FRONT SENSE HI",
    "terminal": "FRONT SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "4-wire Ω / ratio sense",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "FRONT SENSE LO",
    "terminal": "FRONT SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "4-wire Ω / ratio sense",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "FRONT I (3 A)",
    "terminal": "FRONT I (3 A)",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Current input up to 3 A; 3 A 250 V 5×20 mm fuse externally accessible",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "REAR HI",
    "terminal": "REAR HI",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Rear main input",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "REAR LO",
    "terminal": "REAR LO",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Rear main input",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "REAR SENSE HI",
    "terminal": "REAR SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Rear sense",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "REAR SENSE LO",
    "terminal": "REAR SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Rear sense",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "REAR I (3 A)",
    "terminal": "REAR I (3 A)",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "Rear current input to 3 A",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "REAR 10 A",
    "terminal": "REAR 10 A",
    "side": "input",
    "domain": "signal",
-   "connector": "safety banana",
+   "connector": "BANANA-SAFETY-F",
    "signal": "10 A current input (rear only per data sheet 'Rear inputs including 10A current input')",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "safety banana"
   },
   {
    "group": "REAR TRIG IN",
    "terminal": "REAR TRIG IN",
    "side": "input",
    "domain": "control",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "External trigger in, 0–5 V TTL, programmable edge",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REAR TRIG OUT",
    "terminal": "REAR TRIG OUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "External trigger out, 0–5 V TTL",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REAR LAN",
@@ -182,20 +195,22 @@
    "terminal": "REAR COMMUNICATION SLOT",
    "side": "connection",
    "domain": "control",
-   "connector": "card slot",
+   "connector": "MODULE-SLOT",
    "signal": "OPTIONAL KTTI card: KTTI-GPIB (GPIB, IEEE-488 + 6 DIO), KTTI-TSP (TSP-Link, RJ45 x2 + 6 DIO), KTTI-RS232 (DB-9 female + 6 DIO); DIO on 9-pin D-sub female",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "card slot"
   },
   {
    "group": "REAR SCANNER SLOT",
    "terminal": "REAR SCANNER SLOT",
    "side": "connection",
    "domain": "signal",
-   "connector": "card slot",
+   "connector": "MODULE-SLOT",
    "signal": "OPTIONAL 2000-SCAN (9/10 ch) / 2001-TCSCAN (10 ch)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "card slot"
   },
   {
    "group": "MAINS IN",

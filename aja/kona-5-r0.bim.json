@@ -14,7 +14,7 @@
    "group": "12G-SDI",
    "block": "Video",
    "side": "connection",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -22,7 +22,8 @@
     "SDI-2",
     "SDI-3",
     "SDI-4"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "HDMI 2.0",
@@ -36,9 +37,10 @@
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ATX POWER",

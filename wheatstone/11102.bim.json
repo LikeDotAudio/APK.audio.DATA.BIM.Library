@@ -14,10 +14,11 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS M",
+   "connector": "TRS-6.35-M",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS M"
   },
   {
    "group": "WHEATNET-IP",
@@ -35,7 +36,7 @@
    "group": "ANALOG IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -47,13 +48,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "ANALOG OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -65,13 +67,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "AES3 IN",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -83,13 +86,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "AES3 OUT",
    "block": "Audio Digital",
    "side": "output",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -101,13 +105,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "UNIVERSAL GPIO",
    "block": "Gpio",
    "side": "connection",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "control",
    "count": 12,
    "labels": [
@@ -123,15 +128,17 @@
     "GPIO-10",
     "GPIO-11",
     "GPIO-12"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "AC MAINS",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

@@ -14,21 +14,23 @@
    "group": "AC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "12 V OUTPUT",
    "block": "Power",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 1,
    "labels": [
     "+",
     "-"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   }
  ],
  "sources": [

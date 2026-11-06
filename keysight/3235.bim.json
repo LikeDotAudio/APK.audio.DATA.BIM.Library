@@ -21,27 +21,30 @@
    "terminal": "VXI BACKPLANE",
    "side": "connection",
    "domain": "control",
-   "connector": "VXIbus P1/P2",
+   "connector": "MODULE-SLOT",
    "signal": "the backplane every installed card hangs off",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "VXIbus P1/P2"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB into the mainframe",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC C13",
+   "connector": "IEC-C13",
    "signal": "what the chassis and every card in it draw from the wall",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C13"
   }
  ],
  "media": {

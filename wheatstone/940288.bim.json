@@ -31,9 +31,10 @@
    "group": "CONSOLE USB",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "MGMT",
@@ -93,17 +94,19 @@
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "GROUND",
    "block": "Ground",
    "side": "input",
-   "connector": "Spade",
+   "connector": "SPADE",
    "domain": "signal",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Spade"
   }
  ],
  "sources": [

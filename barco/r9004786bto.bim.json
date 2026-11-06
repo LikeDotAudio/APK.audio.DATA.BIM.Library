@@ -14,13 +14,14 @@
    "group": "DP 1.2 OUT",
    "block": "Video",
    "side": "output",
-   "connector": "DisplayPort",
+   "connector": "DISPLAYPORT",
    "domain": "video",
    "count": 2,
    "labels": [
     "DP-OUT-1",
     "DP-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "DisplayPort"
   },
   {
    "group": "HDMI 2.0 OUT",
@@ -38,13 +39,14 @@
    "group": "12G-SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "SDI-OUT-1",
     "SDI-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   }
  ],
  "sources": [

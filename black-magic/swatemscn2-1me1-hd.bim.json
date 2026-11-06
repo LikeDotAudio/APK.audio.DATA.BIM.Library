@@ -14,19 +14,21 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "MIC",
    "block": "Front Panel",
    "side": "input",
-   "connector": "3.5 mm TRS",
+   "connector": "TRS-3.5",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "3.5 mm TRS"
   },
   {
    "group": "ETHERNET",
@@ -48,7 +50,7 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 10,
    "labels": [
@@ -62,13 +64,14 @@
     "IN-8",
     "IN-9",
     "IN-10"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AUX",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 6,
    "labels": [
@@ -78,31 +81,35 @@
     "AUX-4",
     "AUX-5",
     "AUX-6"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MULTIVIEW",
    "block": "Mv",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "signal",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

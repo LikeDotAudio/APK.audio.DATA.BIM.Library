@@ -22,60 +22,66 @@
    "terminal": "CH1..CH4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analog channel input, 1 MOhm; max 400 V pk / 300 V RMS",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT TRIG",
    "terminal": "Ext. Trig",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external trigger input, 1 MOhm, level -5..+5 V",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Logic probe",
    "terminal": "D0-D7, D8-D15",
    "side": "input",
    "domain": "signal",
-   "connector": "R&S logic probe connector (proprietary)",
+   "connector": "LOGIC-PROBE",
    "signal": "2 logic probe connectors, 8 digital channels each; 100 kOhm, max 40 V pk — option: R&S RTB-B1 (MSO option)",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "R&S logic probe connector (proprietary)"
   },
   {
    "group": "Probe Comp.",
    "terminal": "Probe comp / ground",
    "side": "output",
    "domain": "signal",
-   "connector": "pin/lug",
+   "connector": "LUG",
    "signal": "1 kHz square wave (0 / 2.5 V) for probe compensation + ground lug",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "pin/lug"
   },
   {
    "group": "Pattern Generator",
    "terminal": "P0..P3",
    "side": "output",
    "domain": "signal",
-   "connector": "lug",
+   "connector": "LUG",
    "signal": "4-bit pattern generator outputs — option: R&S RTB-B6",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "lug"
   },
   {
    "group": "Demo",
    "terminal": "Demo 1",
    "side": "output",
    "domain": "signal",
-   "connector": "lug",
+   "connector": "LUG",
    "signal": "demonstration signal",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "lug"
   },
   {
    "group": "USB HOST",
@@ -92,10 +98,11 @@
    "terminal": "Aux Out",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "multipurpose: trigger out (0-4.8 V hi-Z), pass/fail pulse, 10 MHz reference out (+-3.5 ppm meas.), waveform generator out with RTB-B6",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LAN",

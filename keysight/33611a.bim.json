@@ -28,18 +28,20 @@
    "terminal": "CH1",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel BNC, 50 Ω, shell isolated from chassis (±42 V max)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SYNC",
    "terminal": "SYNC",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel Sync / Marker out (sync, sweep, burst or arb marker), 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",
@@ -55,36 +57,40 @@
    "terminal": "MOD IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel external modulation in, ±5 V full-scale, 5 kΩ",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT TRIG",
    "terminal": "EXT TRIG",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel Ext Trig / Gate / FSK / Burst — functions as input or output, chassis-referenced",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10 MHz IN",
    "terminal": "10 MHz IN",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external 10 MHz reference in, 1 kΩ, isolated (±42 V max)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "10 MHz OUT",
    "terminal": "10 MHz OUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "internal 10 MHz reference out, 0 dBm into 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LAN",
@@ -109,27 +115,30 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "IEEE-488.1 / 488.2 — optional (3446GPBU, customer installable)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "CHASSIS GROUND",
    "terminal": "CHASSIS GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "screw terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "chassis ground screw",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "screw terminal"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — 100–240 V ±10 %, 50/60 Hz (100–120 V at 400 Hz)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

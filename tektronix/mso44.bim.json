@@ -22,9 +22,10 @@
    "terminal": "FlexChannel 1-4",
    "side": "input",
    "domain": "signal",
-   "connector": "TekVPI+ BNC (FlexChannel)",
+   "connector": "COAX-BNC-PROBE",
    "signal": "TekVPI+/TekVPI probes, BNC passive probes, BNC cables, or TLP058 logic probe (8 digital ch each)",
-   "count": 4
+   "count": 4,
+   "connector_as_declared": "TekVPI+ BNC (FlexChannel)"
   },
   {
    "group": "AUX IN",
@@ -39,9 +40,10 @@
    "terminal": "Probe Compensation + Ground",
    "side": "output",
    "domain": "signal",
-   "connector": "probe-comp tab + ground",
+   "connector": "PROBE-COMP",
    "signal": "1 kHz 0-2.5 V, 1 kOhm; lower right side near front",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "probe-comp tab + ground"
   },
   {
    "group": "USB HOST",
@@ -92,18 +94,20 @@
    "terminal": "AUX Out",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "Trigger pulse, 10 MHz reference clock out, or AFG sync",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF IN",
    "terminal": "Ref In",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "10 MHz external reference (±4 ppm lock)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "AFG OUT",

@@ -22,21 +22,23 @@
    "group": "RS-232/422",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 2,
    "labels": [
     "AC-IN-1",
     "AC-IN-2"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

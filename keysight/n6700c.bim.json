@@ -21,40 +21,44 @@
    "terminal": "MODULE OUTPUT",
    "side": "output",
    "domain": "power",
-   "connector": "output connector",
+   "connector": "UNSPECIFIED-JACK",
    "signal": "each installed power module's +/− output and +/− sense terminals",
    "count": 4,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "output connector"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "chassis ground binding post",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "DIGITAL",
    "terminal": "DIGITAL",
    "side": "connection",
    "domain": "control",
-   "connector": "8-pin connector",
+   "connector": "UNSPECIFIED-MULTIPIN",
    "signal": "digital port — pin functions user-configurable (I/O, trigger, fault, inhibit); pin 8 common",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "8-pin connector"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "USB DEVICE",
@@ -81,10 +85,11 @@
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC 320",
+   "connector": "IEC-INLET",
    "signal": "mains — IEC 320 inlet, cord needs a ground conductor",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEC 320"
   }
  ],
  "media": {

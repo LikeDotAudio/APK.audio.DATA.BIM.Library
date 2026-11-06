@@ -22,60 +22,66 @@
    "terminal": "CH1..CH4",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC (R&S active probe interface)",
+   "connector": "COAX-BNC-PROBE",
    "signal": "analog inputs, 50 Ohm / 1 MOhm, passive-probe auto detection",
    "count": 4,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC (R&S active probe interface)"
   },
   {
    "group": "EXT TRIG",
    "terminal": "External trigger input",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC (probe interface)",
+   "connector": "COAX-BNC-PROBE",
    "signal": "external trigger input",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC (probe interface)"
   },
   {
    "group": "GEN OUT",
    "terminal": "Waveform generator outputs",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "2-ch arbitrary waveform generator, 50 Ohm — option: R&S MXO4-B6",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Demo",
    "terminal": "Demo lugs + GND lug",
    "side": "output",
    "domain": "signal",
-   "connector": "lug",
+   "connector": "LUG",
    "signal": "generator demo signals and ground — option: R&S MXO4-B6",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "lug"
   },
   {
    "group": "Logic probe / digital channels",
    "terminal": "Digital channel inputs D15-D8, D7-D0",
    "side": "input",
    "domain": "signal",
-   "connector": "R&S RT-ZL04 logic probe interface",
+   "connector": "LOGIC-PROBE",
    "signal": "16 digital channels via two RT-ZL04 probes (connector standard, probes in MXO4-B1) — option: R&S MXO4-B1 (2x RT-ZL04)",
    "count": 2,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "R&S RT-ZL04 logic probe interface"
   },
   {
    "group": "Probe comp",
    "terminal": "Probe compensation output",
    "side": "output",
    "domain": "signal",
-   "connector": "terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "1 kHz rectangle 0-3.3 V",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "terminal"
   },
   {
    "group": "USB HOST",
@@ -92,10 +98,11 @@
    "terminal": "Trigger out",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "pulse per event, 0-5 V hi-Z, 16 ns-50 ms",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB HOST",
@@ -142,20 +149,22 @@
    "terminal": "Reference input",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "10 MHz (+-20 ppm), 50 Ohm, -10..+10 dBm",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF OUT",
    "terminal": "Reference output",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "10 MHz, 50 Ohm, 8 dBm nom.",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Ground",

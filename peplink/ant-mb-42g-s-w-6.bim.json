@@ -14,7 +14,7 @@
    "group": "LTE/5G",
    "block": "Antenna",
    "side": "input",
-   "connector": "SMA",
+   "connector": "COAX-SMA",
    "domain": "rf",
    "count": 4,
    "labels": [
@@ -22,27 +22,30 @@
     "LTE/5G-2",
     "LTE/5G-3",
     "LTE/5G-4"
-   ]
+   ],
+   "connector_as_declared": "SMA"
   },
   {
    "group": "Wi-Fi",
    "block": "Antenna",
    "side": "input",
-   "connector": "SMA",
+   "connector": "COAX-SMA",
    "domain": "rf",
    "count": 2,
    "labels": [
     "Wi-Fi-1",
     "Wi-Fi-2"
-   ]
+   ],
+   "connector_as_declared": "SMA"
   },
   {
    "group": "GPS",
    "block": "Antenna",
    "side": "input",
-   "connector": "SMA",
+   "connector": "COAX-SMA",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "SMA"
   }
  ],
  "media": {

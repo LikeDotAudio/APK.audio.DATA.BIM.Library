@@ -22,126 +22,140 @@
    "terminal": "PORT 1, PORT 2",
    "side": "output",
    "domain": "rf",
-   "connector": "7 mm precision",
+   "connector": "COAX-APC-7",
    "signal": "test port N — stimulus out and response in, 50 Ω (Option 011: Type-N 50 Ω; Option 075: Type-N 75 Ω)",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "7 mm precision"
   },
   {
    "group": "EXT REF INPUT",
    "terminal": "EXTERNAL REFERENCE INPUT",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "1/2/5/10 MHz reference in, −10 to +20 dBm, 50 Ω",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "10 MHZ PRECISION REFERENCE OUTPUT",
    "terminal": "Option 1D5",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "10 MHz high-stability ref out, 0 dBm min, 50 Ω (Option 1D5)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT AM",
    "terminal": "EXTERNAL AM",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "external AM input, ±1 V into 5 kΩ, 1 kHz max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "EXT TRIGGER",
    "terminal": "EXTERNAL TRIGGER",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "trigger in, negative TTL transition or contact closure",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "TEST SEQ",
    "terminal": "TEST SEQUENCE",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL end-of-sweep / test-sequence output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "LIMIT TEST",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "TTL limit-test result",
    "terminal": "LIMIT TEST",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "BIAS INPUTS AND FUSES",
    "terminal": "BIAS CONNECT port 1 / port 2",
    "side": "input",
    "domain": "power",
-   "connector": "BNC female",
+   "connector": "COAX-BNC-F",
    "signal": "test-port bias, +30 VDC max, fused 1 A",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC female"
   },
   {
    "group": "HP-IB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB controller/talker-listener",
    "terminal": "HP-IB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "PARALLEL",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-25 female",
+   "connector": "DSUB-25-F",
    "signal": "Centronics printer port / GPIO",
    "terminal": "PARALLEL",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 female"
   },
   {
    "group": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DE-9 male",
+   "connector": "DSUB-9-M",
    "signal": "RS-232C serial",
    "terminal": "RS-232",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-9 male"
   },
   {
    "group": "KEYBOARD",
    "terminal": "KEYBOARD input",
    "side": "connection",
    "domain": "control",
-   "connector": "mini-DIN",
+   "connector": "MINIDIN",
    "signal": "PC-AT compatible keyboard",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "mini-DIN"
   },
   {
    "group": "EXTERNAL MONITOR: VGA",
    "terminal": "EXT MON",
    "side": "output",
    "domain": "video",
-   "connector": "DE-15",
+   "connector": "VGA",
    "signal": "VGA video out",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DE-15"
   },
   {
    "group": "LINE",
    "terminal": "Power cord receptacle (fused)",
    "side": "input",
    "domain": "power",
-   "connector": "power-cord receptacle with fuse",
+   "connector": "IEC-INLET",
    "signal": "mains, 115/230 V selectable, 48–66 Hz, 280 VA max",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "power-cord receptacle with fuse"
   }
  ],
  "media": {

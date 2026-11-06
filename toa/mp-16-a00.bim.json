@@ -14,16 +14,17 @@
    "group": "PHONES",
    "block": "Front Panel",
    "side": "output",
-   "connector": "1/4\" TRS",
+   "connector": "TRS-6.35",
    "domain": "audio",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "1/4\" TRS"
   },
   {
    "group": "INPUT 1–8",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 1,
    "labels": [
@@ -35,13 +36,14 @@
     "CH-6",
     "CH-7",
     "CH-8"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "INPUT 9–16",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "audio",
    "count": 1,
    "labels": [
@@ -53,15 +55,17 @@
     "CH-14",
     "CH-15",
     "CH-16"
-   ]
+   ],
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

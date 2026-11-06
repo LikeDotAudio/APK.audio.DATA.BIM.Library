@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "LAN",
@@ -31,19 +32,20 @@
    "group": "RS-232/422/485",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "control",
    "count": 2,
    "labels": [
     "COM1",
     "COM2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "IR/S",
    "block": "Gpio",
    "side": "output",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -51,13 +53,14 @@
     "IR/S-2",
     "IR/S-3",
     "IR/S-4"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   },
   {
    "group": "RELAY",
    "block": "Gpio",
    "side": "output",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -65,13 +68,14 @@
     "RELAY-2",
     "RELAY-3",
     "RELAY-4"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   },
   {
    "group": "DIGITAL I/O",
    "block": "Gpio",
    "side": "connection",
-   "connector": "Terminal Block 9-pin",
+   "connector": "EUROBLOCK-9",
    "domain": "control",
    "count": 8,
    "labels": [
@@ -83,15 +87,17 @@
     "I/O-6",
     "I/O-7",
     "I/O-8"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 9-pin"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "media": {

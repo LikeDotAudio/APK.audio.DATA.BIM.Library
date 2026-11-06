@@ -16,160 +16,176 @@
    "terminal": "OUTPUT 1 +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "output 1 positive (front, bench use)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "OUTPUT 1 -",
    "terminal": "OUTPUT 1 -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "output 1 negative (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "OUTPUT 2 +",
    "terminal": "OUTPUT 2 +",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "output 2 positive (front, bench use)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "OUTPUT 2 -",
    "terminal": "OUTPUT 2 -",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "output 2 negative (front)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "binding post"
   },
   {
    "group": "REAR OUT 1 +",
    "terminal": "REAR OUT 1 +",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 1 positive, rear",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "REAR OUT 1 -",
    "terminal": "REAR OUT 1 -",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 1 negative, rear",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "REAR SENSE 1 +",
    "terminal": "REAR SENSE 1 +",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 1 remote sense +, rear only",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "REAR SENSE 1 -",
    "terminal": "REAR SENSE 1 -",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 1 remote sense −, rear only",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "REAR OUT 2 +",
    "terminal": "REAR OUT 2 +",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 2 positive, rear",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "REAR OUT 2 -",
    "terminal": "REAR OUT 2 -",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 2 negative, rear",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "REAR SENSE 2 +",
    "terminal": "REAR SENSE 2 +",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 2 remote sense +, rear only",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "REAR SENSE 2 -",
    "terminal": "REAR SENSE 2 -",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "output 2 remote sense −, rear only",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "CHASSIS GND",
    "terminal": "CHASSIS GND",
    "side": "output",
    "domain": "power",
-   "connector": "terminal block",
+   "connector": "EUROBLOCK",
    "signal": "earth ground terminal on the rear output blocks",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "terminal block"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB (IEEE-488) remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "RS-232 serial remote control",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC inlet",
+   "connector": "IEC-INLET",
    "signal": "mains — AC inlet with line-voltage module and fuse",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "AC inlet"
   }
  ],
  "media": {

@@ -19,7 +19,7 @@
    "group": "BNC",
    "block": "I/O Panel",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "signal",
    "count": 4,
    "labels": [
@@ -27,19 +27,21 @@
     "BNC-2",
     "BNC-3",
     "BNC-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "F",
    "block": "I/O Panel",
    "side": "output",
-   "connector": "F-type",
+   "connector": "COAX-F",
    "domain": "rf",
    "count": 2,
    "labels": [
     "F-1",
     "F-2"
-   ]
+   ],
+   "connector_as_declared": "F-type"
   }
  ],
  "sources": [

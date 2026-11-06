@@ -31,50 +31,55 @@
    "terminal": "FRONT HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main input, 1000 VDC/750 VAC, LO floats 500 Vpk",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT LO",
    "terminal": "FRONT LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Main input, 1000 VDC/750 VAC, LO floats 500 Vpk",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE HI",
    "terminal": "FRONT SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire resistance sense (200 Vpk)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE LO",
    "terminal": "FRONT SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire resistance sense (200 Vpk)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT I",
    "terminal": "FRONT I",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Current input up to 10 A (rear-panel fuse)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR LAN",
@@ -91,10 +96,11 @@
    "terminal": "REAR GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB — DM3058 only (not DM3058E)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "REAR USB DEVICE",

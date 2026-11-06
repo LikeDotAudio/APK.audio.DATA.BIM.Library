@@ -30,7 +30,7 @@
    "group": "RS-422 REMOTE",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -38,13 +38,14 @@
     "REMOTE-2",
     "REMOTE-3",
     "REMOTE-4"
-   ]
+   ],
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 40,
    "labels": [
@@ -88,13 +89,14 @@
     "IN-38",
     "IN-39",
     "IN-40"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 24,
    "labels": [
@@ -122,13 +124,14 @@
     "OUT-22",
     "OUT-23",
     "OUT-24"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "MULTIVIEW OUT",
    "block": "Mv",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -136,13 +139,14 @@
     "MV-2",
     "MV-3",
     "MV-4"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "MADI IN",
    "block": "Madi",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -150,13 +154,14 @@
     "MADI-IN-2",
     "MADI-IN-3",
     "MADI-IN-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MADI OUT",
    "block": "Madi",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -164,51 +169,56 @@
     "MADI-OUT-2",
     "MADI-OUT-3",
     "MADI-OUT-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF IN",
    "block": "Sync",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 2,
    "labels": [
     "REF-1",
     "REF-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REF OUT",
    "block": "Sync",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "clock",
    "count": 2,
    "labels": [
     "REF-OUT-1",
     "REF-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TALLY/GPI",
    "block": "Gpio",
    "side": "connection",
-   "connector": "DB-25 F",
+   "connector": "DSUB-25-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-25 F"
   },
   {
    "group": "AC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 2,
    "labels": [
     "AC-1",
     "AC-2"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

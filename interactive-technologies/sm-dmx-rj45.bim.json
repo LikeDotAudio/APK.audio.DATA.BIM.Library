@@ -14,17 +14,19 @@
    "group": "DMX IN",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "etherCON"
   },
   {
    "group": "DMX OUT",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "etherCON",
+   "connector": "ETHERCON",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "etherCON"
   }
  ],
  "sources": [

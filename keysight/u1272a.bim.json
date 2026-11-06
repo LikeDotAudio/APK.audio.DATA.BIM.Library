@@ -57,20 +57,22 @@
    "terminal": "IR PORT",
    "side": "connection",
    "domain": "usb",
-   "connector": "IR optical",
+   "connector": "IR",
    "signal": "Remote control / data logging to PC via Keysight GUI Data Logger",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IR optical"
   },
   {
    "group": "BATTERY",
    "terminal": "BATTERY",
    "side": "supply",
    "domain": "power",
-   "connector": "4 × AAA",
+   "connector": "BATTERY",
    "signal": "4 x AAA 1.5 V alkaline batteries (supply)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "4 × AAA"
   }
  ],
  "media": {

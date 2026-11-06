@@ -22,7 +22,7 @@
    "group": "RS-232/IR",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -30,13 +30,14 @@
     "RS-232/IR-2",
     "RS-232/IR-3",
     "RS-232/IR-4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "DIGITAL I/O",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 9-pin",
+   "connector": "EUROBLOCK-9",
    "domain": "audio",
    "count": 1,
    "labels": [
@@ -48,13 +49,14 @@
     "IO-6",
     "IO-7",
     "IO-8"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 9-pin"
   },
   {
    "group": "RELAY",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -62,7 +64,8 @@
     "RELAY-2",
     "RELAY-3",
     "RELAY-4"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "HDMI IN",
@@ -120,7 +123,7 @@
    "group": "AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 8,
    "labels": [
@@ -132,47 +135,52 @@
     "IN-6",
     "IN-7",
     "IN-8"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "MIC/LINE",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "LINE OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 2,
    "labels": [
     "OUT-1",
     "OUT-2"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AMP OUTPUT 70V/100V",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Phoenix 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "audio",
    "count": 1,
    "labels": [
     "70V",
     "COM"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 2-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

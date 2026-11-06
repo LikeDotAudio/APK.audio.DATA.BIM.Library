@@ -19,7 +19,7 @@
    "group": "BNC",
    "block": "Front Panel",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "signal",
    "count": 16,
    "labels": [
@@ -40,13 +40,14 @@
     "BNC-15",
     "BNC-16"
    ],
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "BNC (REAR)",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 16,
    "labels": [
@@ -66,7 +67,8 @@
     "BNC-R-14",
     "BNC-R-15",
     "BNC-R-16"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "sources": [

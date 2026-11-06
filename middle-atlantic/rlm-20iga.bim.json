@@ -18,7 +18,7 @@
    "group": "AC FEED (MPR BUS)",
    "block": "Power",
    "side": "input",
-   "connector": "Phoenix 4-pin",
+   "connector": "EUROBLOCK-4",
    "domain": "power",
    "count": 1,
    "labels": [
@@ -26,19 +26,21 @@
     "NEUTRAL",
     "GROUND",
     "ISOLATED GROUND"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 4-pin"
   },
   {
    "group": "ISOLATED GROUND CONTROLLED OUTLETS",
    "block": "Power",
    "side": "output",
-   "connector": "NEMA 5-20R",
+   "connector": "NEMA-5-20R",
    "domain": "power",
    "count": 2,
    "labels": [
     "OUT-1",
     "OUT-2"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-20R"
   }
  ],
  "sources": [

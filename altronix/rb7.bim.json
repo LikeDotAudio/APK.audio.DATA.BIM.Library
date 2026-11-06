@@ -14,7 +14,7 @@
    "group": "TRIGGER INPUTS",
    "block": "Gpio",
    "side": "input",
-   "connector": "Terminal Block 8-pin",
+   "connector": "EUROBLOCK-8",
    "domain": "control",
    "count": 8,
    "labels": [
@@ -26,13 +26,14 @@
     "IN-6",
     "IN-7",
     "COM-"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 8-pin"
   },
   {
    "group": "RELAY OUTPUTS",
    "block": "Gpio",
    "side": "output",
-   "connector": "Terminal Block 21-pin",
+   "connector": "EUROBLOCK-21",
    "domain": "control",
    "count": 21,
    "labels": [
@@ -57,19 +58,21 @@
     "R7-NC",
     "R7-C",
     "R7-NO"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 21-pin"
   },
   {
    "group": "POWER INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "V+",
     "V-"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "sources": [

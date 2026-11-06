@@ -22,120 +22,132 @@
    "terminal": "FRONT HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Input terminals, all functions except current",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT LO",
    "terminal": "FRONT LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Input terminals, all functions except current",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE HI",
    "terminal": "FRONT SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire measurements (Ω, temperature)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE LO",
    "terminal": "FRONT SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire measurements (Ω, temperature)",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT I",
    "terminal": "FRONT I",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "AC and DC current; protection limit 3 A",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR HI",
    "terminal": "REAR HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Rear input terminals (voltage, resistance, other functions)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR LO",
    "terminal": "REAR LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Rear input terminals (voltage, resistance, other functions)",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR SENSE HI",
    "terminal": "REAR SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Rear 4-wire resistance and temperature sense",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR SENSE LO",
    "terminal": "REAR SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Rear 4-wire resistance and temperature sense",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR I",
    "terminal": "REAR I",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "Rear AC/DC current input",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR EXT TRIG",
    "terminal": "REAR EXT TRIG",
    "side": "input",
    "domain": "control",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "External Trigger input, low-power TTL, programmable edge",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REAR VM COMP",
    "terminal": "REAR VM COMP",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "Voltmeter Complete output, 3 V logic, 2 µs pulse, programmable edge",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "REAR LAN",
@@ -160,10 +172,11 @@
    "terminal": "REAR GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB interface — standard",
    "count": 1,
-   "face": "rear"
+   "face": "rear",
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",

@@ -16,27 +16,30 @@
    "terminal": "CH1 / CH2",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel CH1 / CH2 outputs",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIGGER INPUT",
    "terminal": "TRIGGER INPUT",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel trigger input",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "TRIGGER OUTPUT",
    "terminal": "TRIGGER OUTPUT",
    "side": "output",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "front-panel trigger output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "USB MEMORY",
@@ -52,36 +55,40 @@
    "terminal": "EXT REF INPUT",
    "side": "input",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel external reference input — sync several generators",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT REF OUTPUT",
    "terminal": "EXT REF OUTPUT",
    "side": "output",
    "domain": "clock",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel reference output — sync several generators",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "ADD INPUT",
    "terminal": "ADD INPUT",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel additional input, summed into the CH1 output (dual-channel models)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "EXT MODULATION IN",
    "terminal": "EXT MODULATION CH1 / CH2 INPUT",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "rear-panel external modulation inputs, CH1 and CH2",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "LAN",
@@ -106,27 +113,30 @@
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "GPIB interface",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "CHASSIS GROUND",
    "terminal": "CHASSIS GROUND",
    "side": "connection",
    "domain": "power",
-   "connector": "screw terminal",
+   "connector": "SCREW-TERMINAL",
    "signal": "chassis ground screw",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "screw terminal"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "AC power inlet",
+   "connector": "IEC-INLET",
    "signal": "mains",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC power inlet"
   }
  ],
  "media": {

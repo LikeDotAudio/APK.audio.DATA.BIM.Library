@@ -24,10 +24,11 @@
   {
    "group": "XLR Analog Output 1-4",
    "side": "output",
-   "connector": "XLR-M",
+   "connector": "XLR3-M",
    "signal": "Analog Audio",
    "count": 4,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "XLR-M"
   },
   {
    "group": "Dante Primary / Secondary",
@@ -40,18 +41,20 @@
   {
    "group": "RF Antenna A/B Inputs",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "RF Antenna",
    "count": 2,
-   "domain": "rf"
+   "domain": "rf",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "RF Antenna Cascade A/B",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "RF Antenna",
    "count": 2,
-   "domain": "rf"
+   "domain": "rf",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Ethernet Control",

@@ -15,45 +15,50 @@
    "terminal": "DSUB-25",
    "side": "connection",
    "domain": "control",
-   "connector": "D-sub",
+   "connector": "DSUB",
    "count": 2,
-   "signal": "AN8.IO: DSUB-25"
+   "signal": "AN8.IO: DSUB-25",
+   "connector_as_declared": "D-sub"
   },
   {
    "group": "MIC8.HD.IO",
    "terminal": "DSUB-25",
    "side": "connection",
    "domain": "control",
-   "connector": "D-sub",
+   "connector": "DSUB",
    "count": 2,
-   "signal": "MIC8.HD.IO: DSUB-25"
+   "signal": "MIC8.HD.IO: DSUB-25",
+   "connector_as_declared": "D-sub"
   },
   {
    "group": "MIC8.LINE.IO",
    "terminal": "DSUB-25",
    "side": "connection",
    "domain": "control",
-   "connector": "D-sub",
+   "connector": "DSUB",
    "count": 2,
-   "signal": "MIC8.LINE.IO: DSUB-25"
+   "signal": "MIC8.LINE.IO: DSUB-25",
+   "connector_as_declared": "D-sub"
   },
   {
    "group": "AES4.IO",
    "terminal": "DSUB-25 (8 audio channels)",
    "side": "connection",
    "domain": "control",
-   "connector": "D-sub",
+   "connector": "DSUB",
    "count": 1,
-   "signal": "AES4.IO: DSUB-25 (8 audio channels)"
+   "signal": "AES4.IO: DSUB-25 (8 audio channels)",
+   "connector_as_declared": "D-sub"
   },
   {
    "group": "AES4.SRC.IO",
    "terminal": "DSUB-25 (8 audio channels)",
    "side": "connection",
    "domain": "control",
-   "connector": "D-sub",
+   "connector": "DSUB",
    "count": 1,
-   "signal": "AES4.SRC.IO: DSUB-25 (8 audio channels)"
+   "signal": "AES4.SRC.IO: DSUB-25 (8 audio channels)",
+   "connector_as_declared": "D-sub"
   },
   {
    "group": "MADI2.SRC.IO",
@@ -69,18 +74,20 @@
    "terminal": "coaxial BNC input",
    "side": "connection",
    "domain": "video",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "count": 2,
-   "signal": "MADI2.BNC.SRC.IO: coaxial BNC input"
+   "signal": "MADI2.BNC.SRC.IO: coaxial BNC input",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MADI2.BNC.SRC.IO",
    "terminal": "coaxial BNC output",
    "side": "connection",
    "domain": "video",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "count": 2,
-   "signal": "MADI2.BNC.SRC.IO: coaxial BNC output"
+   "signal": "MADI2.BNC.SRC.IO: coaxial BNC output",
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MADI4.IO",
@@ -339,18 +346,20 @@
    "terminal": "6.3 mm TRS jack",
    "side": "output",
    "domain": "audio",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "count": 1,
-   "signal": "Headphone Output #1: 6.3 mm TRS jack"
+   "signal": "Headphone Output #1: 6.3 mm TRS jack",
+   "connector_as_declared": "TRS"
   },
   {
    "group": "Headphone Output #2",
    "terminal": "3.5 mm TRS jack",
    "side": "output",
    "domain": "audio",
-   "connector": "TRS",
+   "connector": "TRS-6.35",
    "count": 1,
-   "signal": "Headphone Output #2: 3.5 mm TRS jack"
+   "signal": "Headphone Output #2: 3.5 mm TRS jack",
+   "connector_as_declared": "TRS"
   }
  ],
  "sources": [

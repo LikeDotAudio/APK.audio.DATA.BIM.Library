@@ -14,7 +14,7 @@
    "group": "DPDT CONTACTS",
    "block": "Gpio",
    "side": "connection",
-   "connector": "Terminal Block 6-pin",
+   "connector": "EUROBLOCK-6",
    "domain": "control",
    "count": 6,
    "labels": [
@@ -24,19 +24,21 @@
     "COM-2",
     "NO-2",
     "NC-2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 6-pin"
   },
   {
    "group": "24VDC COIL",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "COIL+",
     "COIL-"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "sources": [

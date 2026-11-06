@@ -27,21 +27,23 @@
    "block": "Card",
    "card": "7707GPS-DT13-F2",
    "side": "output",
-   "connector": "SCS-S",
+   "connector": "FIBRE-SC-SM-SIMPLEX",
    "domain": "signal",
    "count": 2,
    "labels": [
     "OPT-OUT-1",
     "OPT-OUT-2"
-   ]
+   ],
+   "connector_as_declared": "SCS-S"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

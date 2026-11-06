@@ -21,81 +21,90 @@
    "terminal": "Hcur",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "high current — the drive leg of the four-terminal pair",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Hpot",
    "terminal": "Hpot",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "high potential — the sense leg",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Lpot",
    "terminal": "Lpot",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "low potential",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Lcur",
    "terminal": "Lcur",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "low current",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "GUARD",
    "terminal": "GUARD",
    "side": "input",
    "domain": "signal",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "guard / chassis common",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "binding post"
   },
   {
    "group": "DC BIAS IN",
    "terminal": "DC BIAS IN",
    "side": "input",
    "domain": "signal",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "external bias, where the option is fitted",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "HANDLER",
    "terminal": "HANDLER",
    "side": "connection",
    "domain": "control",
-   "connector": "36-way Amphenol",
+   "connector": "CENTRONICS-36",
    "signal": "handler interface — bin sort and trigger",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "36-way Amphenol"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC C13",
+   "connector": "IEC-C13",
    "signal": "what the instrument draws from the wall",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C13"
   }
  ],
  "media": {

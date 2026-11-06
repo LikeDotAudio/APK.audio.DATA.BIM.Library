@@ -14,17 +14,19 @@
    "group": "LNB OUT",
    "block": "Antenna",
    "side": "output",
-   "connector": "F-type",
+   "connector": "COAX-F",
    "domain": "rf",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "F-type"
   },
   {
    "group": "GROUND LUG",
    "block": "Ground",
    "side": "input",
-   "connector": "Spade",
+   "connector": "SPADE",
    "domain": "signal",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Spade"
   }
  ],
  "sources": [

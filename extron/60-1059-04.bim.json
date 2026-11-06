@@ -14,10 +14,11 @@
    "group": "CONFIG",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB"
   },
   {
    "group": "LAN",
@@ -31,9 +32,10 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "INPUT 1",
@@ -63,17 +65,19 @@
    "group": "INPUT 4",
    "block": "Video",
    "side": "input",
-   "connector": "HD-15 F (VGA)",
+   "connector": "VGA",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HD-15 F (VGA)"
   },
   {
    "group": "INPUT 5",
    "block": "Video",
    "side": "input",
-   "connector": "HD-15 F (VGA)",
+   "connector": "VGA",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HD-15 F (VGA)"
   },
   {
    "group": "HDMI OUTPUT",
@@ -87,57 +91,64 @@
    "group": "3G‑SDI/HD‑SDI OUTPUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MIC/LINE 1",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "MIC/LINE 2",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "AUDIO IN 4",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AUDIO IN 5",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "LINE OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Phoenix 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Phoenix 5-pin"
   },
   {
    "group": "AC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

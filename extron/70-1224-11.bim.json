@@ -22,35 +22,38 @@
    "group": "FIBER OPTICAL OUTPUT",
    "block": "Video",
    "side": "output",
-   "connector": "LC Simplex",
+   "connector": "FIBRE-LC-SIMPLEX",
    "domain": "network",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "LC Simplex"
   },
   {
    "group": "AUDIO INPUT",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 1,
    "labels": [
     "L",
     "R",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "RS-232/IR",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 1,
    "labels": [
     "Tx",
     "Rx",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   }
  ],
  "sources": [

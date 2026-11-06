@@ -22,117 +22,130 @@
    "terminal": "FRONT HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "volts / ohms high",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT LO",
    "terminal": "FRONT LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "volts / ohms low",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE HI",
    "terminal": "FRONT SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire ohms sense high",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT SENSE LO",
    "terminal": "FRONT SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "4-wire ohms sense low",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "FRONT I",
    "terminal": "FRONT I",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "current input, fused",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR HI",
    "terminal": "REAR HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "the same measurement, taken at the back — the front/rear switch chooses",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR LO",
    "terminal": "REAR LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "rear low",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR SENSE HI",
    "terminal": "REAR SENSE HI",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "rear 4-wire sense high",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR SENSE LO",
    "terminal": "REAR SENSE LO",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "rear 4-wire sense low",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "REAR I",
    "terminal": "REAR I",
    "side": "input",
    "domain": "signal",
-   "connector": "banana",
+   "connector": "BANANA",
    "signal": "rear current input",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "banana"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "RS-232",
    "terminal": "RS-232",
    "side": "connection",
    "domain": "control",
-   "connector": "DB-9",
+   "connector": "DSUB-9",
    "signal": "serial SCPI",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC C13",
+   "connector": "IEC-C13",
    "signal": "what the instrument draws from the wall",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C13"
   }
  ],
  "media": {

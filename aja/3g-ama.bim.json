@@ -14,32 +14,35 @@
    "group": "USB",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "SDI In",
    "block": "Video",
    "side": "input",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SDI Out",
    "block": "Video",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "Analog Audio I/O",
    "block": "Audio Analog",
    "side": "connection",
-   "connector": "HD26S",
+   "connector": "DSUB-HD26-F",
    "domain": "audio",
    "count": 1,
    "labels": [
@@ -51,7 +54,8 @@
     "OUT-2",
     "OUT-3",
     "OUT-4"
-   ]
+   ],
+   "connector_as_declared": "HD26S"
   },
   {
    "group": "5–20V DC",

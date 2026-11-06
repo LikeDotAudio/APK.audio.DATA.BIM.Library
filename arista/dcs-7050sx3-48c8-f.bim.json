@@ -39,9 +39,10 @@
    "group": "CONSOLE",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "SFP+",
@@ -122,13 +123,14 @@
    "group": "AC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
    "count": 2,
    "labels": [
     "PSU1",
     "PSU2"
-   ]
+   ],
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

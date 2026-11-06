@@ -21,36 +21,40 @@
    "terminal": "OUTPUT 1 +/−",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "front: output 1, 0–6 V",
-   "count": 2
+   "count": 2,
+   "connector_as_declared": "binding post"
   },
   {
    "group": "OUTPUT 2",
    "terminal": "OUTPUT 2",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "front: output 2, 25 V (E36311A: +25 V, sharing COM with output 3)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "binding post"
   },
   {
    "group": "OUTPUT 3",
    "terminal": "OUTPUT 3",
    "side": "output",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "front: output 3, 25 V (E36311A: −25 V, sharing COM with output 2)",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "binding post"
   },
   {
    "group": "CHASSIS GROUND",
    "terminal": "Earth ground",
    "side": "connection",
    "domain": "power",
-   "connector": "binding post",
+   "connector": "BINDING-POST",
    "signal": "front: chassis / earth ground reference",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "binding post"
   },
   {
    "group": "USB DEVICE",
@@ -66,9 +70,10 @@
    "terminal": "AC inlet",
    "side": "input",
    "domain": "power",
-   "connector": "AC inlet",
+   "connector": "IEC-INLET",
    "signal": "what the supply draws from the wall: 100/115/230 V ±10 %, 50/60 Hz, fused, line selector at the rear",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "AC inlet"
   }
  ],
  "media": {

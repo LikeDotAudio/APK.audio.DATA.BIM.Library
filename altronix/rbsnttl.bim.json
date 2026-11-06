@@ -14,38 +14,41 @@
    "group": "TRIGGER INPUT",
    "block": "Gpio",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "control",
    "count": 2,
    "labels": [
     "TRIG+",
     "TRIG-"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   },
   {
    "group": "RELAY CONTACTS",
    "block": "Gpio",
    "side": "output",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 3,
    "labels": [
     "N.O.",
     "COM",
     "N.C."
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "DC INPUT",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
    "count": 2,
    "labels": [
     "+V",
     "GND"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "sources": [

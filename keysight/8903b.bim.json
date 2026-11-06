@@ -21,54 +21,60 @@
    "terminal": "INPUT HI",
    "side": "input",
    "domain": "audio",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analysed audio, high side",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "INPUT LO",
    "terminal": "INPUT LO",
    "side": "input",
    "domain": "audio",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "analysed audio, low side — floating or grounded",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "SOURCE OUT",
    "terminal": "SOURCE OUT",
    "side": "output",
    "domain": "audio",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "low-distortion generator output",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "MONITOR OUT",
    "terminal": "MONITOR OUT",
    "side": "output",
    "domain": "audio",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "signal": "what the analyser is listening to, post filter",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC"
   },
   {
    "group": "GPIB",
    "terminal": "GPIB",
    "side": "connection",
    "domain": "control",
-   "connector": "IEEE-488",
+   "connector": "GPIB",
    "signal": "HP-IB",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEEE-488"
   },
   {
    "group": "MAINS IN",
    "terminal": "MAINS IN",
    "side": "input",
    "domain": "power",
-   "connector": "IEC C13",
+   "connector": "IEC-C13",
    "signal": "what the instrument draws from the wall",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C13"
   }
  ],
  "media": {

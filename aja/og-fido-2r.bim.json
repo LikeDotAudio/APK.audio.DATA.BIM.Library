@@ -15,20 +15,21 @@
    "block": "Card",
    "card": "OG-FiDO-2R",
    "side": "input",
-   "connector": "LC Duplex",
+   "connector": "FIBRE-LC-DUPLEX",
    "domain": "network",
    "count": 2,
    "labels": [
     "OPT-IN-1",
     "OPT-IN-2"
-   ]
+   ],
+   "connector_as_declared": "LC Duplex"
   },
   {
    "group": "3G-SDI OUT",
    "block": "Card",
    "card": "OG-FiDO-2R",
    "side": "output",
-   "connector": "BNC",
+   "connector": "COAX-BNC",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -36,7 +37,8 @@
     "SDI-OUT-2",
     "SDI-OUT-3",
     "SDI-OUT-4"
-   ]
+   ],
+   "connector_as_declared": "BNC"
   }
  ],
  "sources": [

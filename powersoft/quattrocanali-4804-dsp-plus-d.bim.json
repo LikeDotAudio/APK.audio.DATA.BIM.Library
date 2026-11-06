@@ -18,19 +18,21 @@
    "group": "Analog Inputs 1 & 2",
    "terminal": "ANALOG_IN_1_2",
    "side": "input",
-   "connector": "Terminal-Block",
+   "connector": "EUROBLOCK",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Terminal-Block"
   },
   {
    "group": "Analog Inputs 3 & 4",
    "terminal": "ANALOG_IN_3_4",
    "side": "input",
-   "connector": "Terminal-Block",
+   "connector": "EUROBLOCK",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Terminal-Block"
   },
   {
    "group": "Dante / AES67 2-In",
@@ -45,37 +47,41 @@
    "group": "Speaker Output 1 (1200W)",
    "terminal": "SPK_OUT_1",
    "side": "output",
-   "connector": "Speakon",
+   "connector": "SPEAKON",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Speakon"
   },
   {
    "group": "Speaker Output 2 (1200W)",
    "terminal": "SPK_OUT_2",
    "side": "output",
-   "connector": "Speakon",
+   "connector": "SPEAKON",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Speakon"
   },
   {
    "group": "Speaker Output 3 (1200W)",
    "terminal": "SPK_OUT_3",
    "side": "output",
-   "connector": "Speakon",
+   "connector": "SPEAKON",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Speakon"
   },
   {
    "group": "Speaker Output 4 (1200W)",
    "terminal": "SPK_OUT_4",
    "side": "output",
-   "connector": "Speakon",
+   "connector": "SPEAKON",
    "signal": "Analog Audio",
    "count": 1,
-   "domain": "audio"
+   "domain": "audio",
+   "connector_as_declared": "Speakon"
   },
   {
    "group": "RS485 / ArmoníaPlus Net",
@@ -90,19 +96,21 @@
    "group": "Fault Alarm / Standby GPIO",
    "terminal": "GPIO_ALARM",
    "side": "connection",
-   "connector": "Terminal-Block",
+   "connector": "EUROBLOCK",
    "signal": "GPIO",
    "count": 1,
-   "domain": "control"
+   "domain": "control",
+   "connector_as_declared": "Terminal-Block"
   },
   {
    "group": "PowerCON TRUE1 20A AC",
    "terminal": "POWERCON_AC",
    "side": "input",
-   "connector": "PowerCon",
+   "connector": "POWERCON",
    "signal": "AC Mains 120/240V",
    "count": 1,
-   "domain": "power"
+   "domain": "power",
+   "connector_as_declared": "PowerCon"
   }
  ],
  "sources": [

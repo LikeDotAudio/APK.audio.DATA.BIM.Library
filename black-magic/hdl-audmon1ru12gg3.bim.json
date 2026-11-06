@@ -27,17 +27,19 @@
    "group": "SDI IN",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "SDI OUT",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "HDMI IN",
@@ -51,29 +53,32 @@
    "group": "ANALOG AUDIO IN",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
    "count": 2,
    "labels": [
     "AN-IN-1",
     "AN-IN-2"
-   ]
+   ],
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "AES/EBU",
    "block": "Audio Digital",
    "side": "input",
-   "connector": "XLR-3 M",
+   "connector": "XLR3-M",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "XLR-3 M"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

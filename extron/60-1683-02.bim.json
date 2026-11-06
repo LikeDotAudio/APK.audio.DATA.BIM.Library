@@ -22,15 +22,16 @@
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "INPUTS",
    "block": "Video",
    "side": "input",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 4,
    "labels": [
@@ -38,35 +39,39 @@
     "2",
     "3",
     "4"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "OUTPUTS",
    "block": "Video",
    "side": "output",
-   "connector": "BNC (12G)",
+   "connector": "COAX-BNC-12G",
    "domain": "video",
    "count": 2,
    "labels": [
     "1",
     "2"
-   ]
+   ],
+   "connector_as_declared": "BNC (12G)"
   },
   {
    "group": "REMOTE",
    "block": "Gpio",
    "side": "input",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "12V DC",
    "block": "Power",
    "side": "input",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 2-pin"
   }
  ],
  "media": {

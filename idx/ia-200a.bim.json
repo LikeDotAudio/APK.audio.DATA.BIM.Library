@@ -18,21 +18,23 @@
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "DC OUTPUT 13.8V",
    "block": "Power",
    "side": "output",
-   "connector": "XLR-4 F",
+   "connector": "XLR4-F",
    "domain": "power",
    "count": 2,
    "labels": [
     "DC OUT 1",
     "DC OUT 2"
-   ]
+   ],
+   "connector_as_declared": "XLR-4 F"
   }
  ],
  "sources": [

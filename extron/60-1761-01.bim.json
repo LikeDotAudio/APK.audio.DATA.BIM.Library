@@ -14,46 +14,49 @@
    "group": "INPUT 1",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 3,
    "labels": [
     "+",
     "-",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "INPUT 2",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 3,
    "labels": [
     "+",
     "-",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "REMOTE",
    "block": "Gpio",
    "side": "input",
-   "connector": "Phoenix 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
    "count": 3,
    "labels": [
     "10V",
     "V",
     "G"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 3-pin"
   },
   {
    "group": "OUTPUTS",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Phoenix 4-pin",
+   "connector": "EUROBLOCK-4",
    "domain": "audio",
    "count": 4,
    "labels": [
@@ -61,15 +64,17 @@
     "1 -",
     "2 +",
     "2 -"
-   ]
+   ],
+   "connector_as_declared": "Phoenix 4-pin"
   },
   {
    "group": "AC IN",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {

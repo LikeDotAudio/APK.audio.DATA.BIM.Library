@@ -14,7 +14,7 @@
    "group": "OUTLETS",
    "block": "Power Outputs",
    "side": "output",
-   "connector": "NEMA 5-20R",
+   "connector": "NEMA-5-20R",
    "domain": "power",
    "count": 16,
    "labels": [
@@ -34,15 +34,17 @@
     "OUTLET-14",
     "OUTLET-15",
     "OUTLET-16"
-   ]
+   ],
+   "connector_as_declared": "NEMA 5-20R"
   },
   {
    "group": "AC IN 20A TL",
    "block": "Power",
    "side": "input",
-   "connector": "L5-20P",
+   "connector": "NEMA-L5-20P",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "L5-20P"
   }
  ],
  "sources": [

@@ -19,10 +19,11 @@
    "group": "iDRAC Direct",
    "block": "Front Panel",
    "side": "input",
-   "connector": "Mini USB-B",
+   "connector": "USB-MINI-B",
    "domain": "usb",
    "count": 1,
-   "face": "front"
+   "face": "front",
+   "connector_as_declared": "Mini USB-B"
   },
   {
    "group": "iDRAC",
@@ -52,17 +53,19 @@
    "group": "Serial",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "DB-9 F",
+   "connector": "DSUB-9-F",
    "domain": "control",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "DB-9 F"
   },
   {
    "group": "VGA",
    "block": "Video",
    "side": "output",
-   "connector": "HD-15 F (VGA)",
+   "connector": "VGA",
    "domain": "video",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "HD-15 F (VGA)"
   },
   {
    "group": "USB",
@@ -77,29 +80,32 @@
    "group": "USB 3.0",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "USB 3 A",
+   "connector": "USB3-A",
    "domain": "usb",
    "count": 2,
    "labels": [
     "USB-REAR-1",
     "USB-REAR-2"
-   ]
+   ],
+   "connector_as_declared": "USB 3 A"
   },
   {
    "group": "PSU 1",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   },
   {
    "group": "PSU 2",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "sources": [

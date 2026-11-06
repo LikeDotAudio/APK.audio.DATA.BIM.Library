@@ -22,27 +22,29 @@
    "group": "USB CONFIG",
    "block": "Networking-Control",
    "side": "input",
-   "connector": "Micro USB-B",
+   "connector": "USB-MICRO-B",
    "domain": "usb",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Micro USB-B"
   },
   {
    "group": "RS-232",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "control",
    "count": 2,
    "labels": [
     "RS-232 1",
     "RS-232 2"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "IR/SERIAL",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "Terminal Block 2-pin",
+   "connector": "EUROBLOCK-2",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -50,13 +52,14 @@
     "IR/S 2",
     "IR/S 3",
     "IR/S 4"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 2-pin"
   },
   {
    "group": "RELAY",
    "block": "Networking-Control",
    "side": "output",
-   "connector": "Terminal Block 12-pin",
+   "connector": "EUROBLOCK-12",
    "domain": "control",
    "count": 4,
    "labels": [
@@ -64,13 +67,14 @@
     "RELAY 2",
     "RELAY 3",
     "RELAY 4"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 12-pin"
   },
   {
    "group": "DIGITAL I/O",
    "block": "Networking-Control",
    "side": "connection",
-   "connector": "Terminal Block 8-pin",
+   "connector": "EUROBLOCK-8",
    "domain": "network",
    "count": 8,
    "labels": [
@@ -82,7 +86,8 @@
     "DIO 6",
     "DIO 7",
     "DIO 8"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 8-pin"
   },
   {
    "group": "HDMI IN",
@@ -140,49 +145,54 @@
    "group": "MIC/LINE INPUT 1",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "MIC/LINE INPUT 2",
    "block": "Audio Analog",
    "side": "input",
-   "connector": "Terminal Block 3-pin",
+   "connector": "EUROBLOCK-3",
    "domain": "audio",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "Terminal Block 3-pin"
   },
   {
    "group": "LINE OUT",
    "block": "Audio Analog",
    "side": "output",
-   "connector": "Terminal Block 5-pin",
+   "connector": "EUROBLOCK-5",
    "domain": "audio",
    "count": 2,
    "labels": [
     "L",
     "R"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 5-pin"
   },
   {
    "group": "AMPLIFIER OUTPUT",
    "block": "Speaker Post",
    "side": "output",
-   "connector": "Terminal Block 4-pin",
+   "connector": "EUROBLOCK-4",
    "domain": "audio",
    "count": 2,
    "labels": [
     "L",
     "R"
-   ]
+   ],
+   "connector_as_declared": "Terminal Block 4-pin"
   },
   {
    "group": "AC POWER",
    "block": "Power",
    "side": "input",
-   "connector": "IEC C14",
+   "connector": "IEC-C14",
    "domain": "power",
-   "count": 1
+   "count": 1,
+   "connector_as_declared": "IEC C14"
   }
  ],
  "media": {
