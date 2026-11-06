@@ -45,7 +45,7 @@ DATA;
 #38=IFCRELDECLARES('1eBFh8bMrGYv7Fui3p_ytS',#5,$,$,#26,(#37));
 #39=IFCDISTRIBUTIONPORT('3OGsSuJsLPFB9yXuDN3$Ux',#5,'3.5 mm Captive Screw (5\X2\2011\X0\Pole) Plug',$,$,$,$,.SINK.,.CABLE.,.AUDIOVISUAL.);
 #40=IFCPROPERTYENUMERATEDVALUE('ElectricalConnectionType',$,(IFCLABEL('OTHER')),$);
-#41=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Euroblock 5-pin'),$);
+#41=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Phoenix 5-pin'),$);
 #42=IFCPROPERTYENUMERATEDVALUE('ConnectionGender',$,(IFCLABEL('NOTKNOWN')),$);
 #43=IFCPROPERTYSET('3lh75quBPREf2Y6z4V8m_N',#5,'Pset_DistributionPortTypeCable',$,(#40,#41,#42));
 #44=IFCRELDEFINESBYPROPERTIES('0JA7tDBvHId89Byw2mveFD',#5,$,$,(#39),#43);

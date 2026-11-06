@@ -55,7 +55,7 @@ DATA;
 #48=IFCDISTRIBUTIONPORT('0GQy57ZQrHpv9aMUYrhsQo',#5,'Analog In 1-4 3','Analog Audio',$,$,$,.SINK.,.CABLE.,.AUDIOVISUAL.);
 #49=IFCDISTRIBUTIONPORT('3GlLrjT7HIpvW8WydYoEKT',#5,'Analog In 1-4 4','Analog Audio',$,$,$,.SINK.,.CABLE.,.AUDIOVISUAL.);
 #50=IFCPROPERTYENUMERATEDVALUE('ElectricalConnectionType',$,(IFCLABEL('OTHER')),$);
-#51=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Euroblock (pins not stated)'),$);
+#51=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Phoenix (pins not stated)'),$);
 #52=IFCPROPERTYENUMERATEDVALUE('ConnectionGender',$,(IFCLABEL('NOTKNOWN')),$);
 #53=IFCPROPERTYSET('0OzRKgYt5SkAXD0URV5plk',#5,'Pset_DistributionPortTypeCable',$,(#50,#51,#52));
 #54=IFCRELDEFINESBYPROPERTIES('1PXLxF_X1OOgDdJkMMl$Zj',#5,$,$,(#46,#47,#48,#49),#53);

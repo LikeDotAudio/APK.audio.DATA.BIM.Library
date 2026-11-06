@@ -45,7 +45,7 @@ DATA;
 #38=IFCRELDECLARES('3qcsG8ir5Vb8N$YdH7JtvC',#5,$,$,#26,(#37));
 #39=IFCDISTRIBUTIONPORT('1WiYIJs5TTvu_W616koqp2',#5,'NET',$,$,$,$,.SINK.,.CABLE.,.DATA.);
 #40=IFCPROPERTYENUMERATEDVALUE('ElectricalConnectionType',$,(IFCLABEL('OTHER')),$);
-#41=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Euroblock 4-pin'),$);
+#41=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Phoenix 4-pin'),$);
 #42=IFCPROPERTYENUMERATEDVALUE('ConnectionGender',$,(IFCLABEL('NOTKNOWN')),$);
 #43=IFCPROPERTYSET('2w6$jteaLNtfMkl9ta8Gwc',#5,'Pset_DistributionPortTypeCable',$,(#40,#41,#42));
 #44=IFCRELDEFINESBYPROPERTIES('1VwmpHdOvLD9Vjm14T9O9M',#5,$,$,(#39),#43);

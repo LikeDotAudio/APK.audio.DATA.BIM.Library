@@ -45,7 +45,7 @@ DATA;
 #38=IFCRELDECLARES('0IBYEyYq9IUujap7svyu1e',#5,$,$,#26,(#37));
 #39=IFCDISTRIBUTIONPORT('2ik7tVafvIhgdvdVnihRpe',#5,'DC IN 12/24V',$,$,$,$,.SINK.,.CABLE.,.ELECTRICAL.);
 #40=IFCPROPERTYENUMERATEDVALUE('ElectricalConnectionType',$,(IFCLABEL('OTHER')),$);
-#41=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Euroblock 2-pin'),$);
+#41=IFCPROPERTYSINGLEVALUE('ConnectionSubtype',$,IFCLABEL('Phoenix 2-pin'),$);
 #42=IFCPROPERTYENUMERATEDVALUE('ConnectionGender',$,(IFCLABEL('NOTKNOWN')),$);
 #43=IFCPROPERTYSET('2caMt_RGrVcw7Cuf44VpDe',#5,'Pset_DistributionPortTypeCable',$,(#40,#41,#42));
 #44=IFCRELDEFINESBYPROPERTIES('0rlX0BKnPPZg4JI9TG5x_c',#5,$,$,(#39),#43);
