@@ -5,9 +5,10 @@
  "maker": "brother-intl",
  "model": "HL-L2405W",
  "name": "Brother Intl HL-L2405W",
+ "description": "Mono laser printer, IPP / AirPrint (Mopria 2.1), Wi-Fi and USB, simplex, up to legal",
  "category": "Computing",
  "class": "printer",
- "stage": "stub",
+ "stage": "declared",
  "ports": [
   {
    "group": "MAINS IN",
@@ -20,6 +21,22 @@
    "side": "output",
    "domain": "signal",
    "signal": "the printed page"
+  },
+  {
+   "group": "Wi-Fi",
+   "terminal": "WIFI",
+   "side": "connection",
+   "domain": "network",
+   "signal": "IPP over Wi-Fi",
+   "count": 1
+  },
+  {
+   "group": "USB",
+   "terminal": "USB",
+   "side": "connection",
+   "domain": "usb",
+   "signal": "USB printer (PJL, HBP, URF)",
+   "count": 1
   }
  ],
  "protocols": {
@@ -34,9 +51,14 @@
    }
   ]
  },
- "sources": [
-  "bench"
+ "model_aka": [
+  "Brother HL-L2405W"
  ],
- "note": "a device type the bench showed and no catalogue names — a stub; each instance on the bench keeps the terminals it showed",
- "updated_at": "2026-11-05T20:56:55-0500"
+ "sources": [
+  "bench",
+  "ipp",
+  "edited"
+ ],
+ "note": "IPP TXT: ty=Brother HL-L2405W, usb_MFG=Brother, usb_MDL=HL-L2405W, Color=F, Duplex=F, Scan=F, PaperMax=legal-A4, mopria-certified=2.1; read 2026-11-11 off the unit itself on the bench",
+ "updated_at": "2026-11-11T23:32:04+0000"
 }

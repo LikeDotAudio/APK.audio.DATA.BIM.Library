@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "ward-beck-systems/wbs-32me",
+ "manufacturer": "Ward-Beck Systems",
+ "maker": "ward-beck-systems",
+ "model": "WBS-32me",
+ "name": "Ward-Beck Systems WBS-32me",
+ "description": "AES67 device (Archwave uNet2500 module): two multicast streams of 8 channels, L24 48 kHz, PTP domain 44, NMOS node",
+ "category": "Audio",
+ "class": "Audio I/O",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "terminal": "NET",
+   "side": "connection",
+   "domain": "network",
+   "signal": "AES67 / PTP",
+   "count": 1,
+   "connector": "RJ45"
+  },
+  {
+   "group": "AES67 TX",
+   "terminal": "AES67_TX",
+   "side": "output",
+   "domain": "audio",
+   "count": 16,
+   "signal": "AES67 L24 48 kHz, 2 streams x 8 ch (32ME-STREAM-1, 32ME-STREAM-2)"
+  }
+ ],
+ "protocols": {
+  "speaks": [
+   {
+    "kind": "protocol",
+    "part": "protocol/nmos"
+   },
+   {
+    "kind": "protocol",
+    "part": "protocol/sap"
+   },
+   {
+    "kind": "protocol",
+    "part": "protocol/ravenna"
+   },
+   {
+    "kind": "protocol",
+    "part": "protocol/ptp"
+   }
+  ]
+ },
+ "model_aka": [
+  "32ME"
+ ],
+ "sources": [
+  "discovered",
+  "nmos",
+  "edited"
+ ],
+ "note": "NMOS IS-04 v1.0 node label 'uNet2500 (Archwave)', hostname WBS-32me, senders 32ME-STREAM-1/2; SDP L24 48000Hz 8ch each, PTPv2 domain 44; read 2026-11-11 off the unit itself on the bench",
+ "updated_at": "2026-11-11T23:31:49+0000"
+}

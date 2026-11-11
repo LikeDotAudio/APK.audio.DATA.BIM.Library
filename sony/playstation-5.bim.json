@@ -1,0 +1,48 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "sony/playstation-5",
+ "manufacturer": "Sony",
+ "maker": "sony",
+ "model": "PlayStation 5",
+ "name": "Sony PlayStation 5",
+ "description": "Games console; answers the PlayStation discovery protocol (host_type PS5)",
+ "category": "Computing",
+ "class": "Games Console",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "terminal": "NET",
+   "side": "connection",
+   "domain": "network",
+   "signal": "Ethernet or Wi-Fi",
+   "count": 1
+  },
+  {
+   "group": "HDMI OUT",
+   "terminal": "HDMI_OUT",
+   "side": "output",
+   "domain": "video",
+   "connector": "HDMI",
+   "count": 1
+  }
+ ],
+ "protocols": {
+  "speaks": [
+   {
+    "kind": "protocol",
+    "part": "protocol/playstation"
+   }
+  ]
+ },
+ "model_aka": [
+  "PS5"
+ ],
+ "sources": [
+  "discovered",
+  "playstation",
+  "edited"
+ ],
+ "note": "PlayStation discovery: host_type PS5, model PlayStation 5, device_class Games Console, firmware 14.22; read 2026-11-11 off the unit itself on the bench. Disc/Digital and CFI number not said by the unit",
+ "updated_at": "2026-11-11T23:31:49+0000"
+}

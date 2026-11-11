@@ -1,0 +1,47 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "keysight/e5810",
+ "manufacturer": "Keysight",
+ "maker": "keysight",
+ "model": "E5810",
+ "name": "Agilent E5810 LAN/GPIB Gateway",
+ "description": "Web-Enabled E5810 LAN/GPIB Gateway (VXI-11)",
+ "category": "Test & Measurement",
+ "class": "Gateway",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "terminal": "NET",
+   "side": "connection",
+   "domain": "network",
+   "signal": "Ethernet, VXI-11",
+   "count": 1,
+   "connector": "RJ45"
+  },
+  {
+   "group": "GPIB",
+   "terminal": "GPIB",
+   "side": "connection",
+   "domain": "control",
+   "connector": "GPIB",
+   "count": 1,
+   "signal": "IEEE-488 bus"
+  }
+ ],
+ "aka": [
+  "Agilent",
+  "Agilent Technologies"
+ ],
+ "model_aka": [
+  "E5810A",
+  "Agilent E5810"
+ ],
+ "sources": [
+  "discovered",
+  "maker-page",
+  "edited"
+ ],
+ "note": "its web page: 'Agilent E5810 (00-30-D3-05-70-7E)', 'Web-Enabled E5810 LAN/GPIB Gateway'; MAC OUI 00:30:d3 Agilent Technologies; read 2026-11-11 off the unit itself on the bench",
+ "updated_at": "2026-11-11T23:31:49+0000"
+}

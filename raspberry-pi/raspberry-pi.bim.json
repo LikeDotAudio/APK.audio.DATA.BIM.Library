@@ -1,0 +1,29 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "raspberry-pi/raspberry-pi",
+ "manufacturer": "Raspberry Pi Foundation",
+ "maker": "raspberry-pi",
+ "model": "Raspberry Pi",
+ "name": "Raspberry Pi",
+ "description": "Raspberry Pi single-board computer (board revision not said on the network)",
+ "category": "Computing",
+ "class": "Single-Board Computer",
+ "stage": "declared",
+ "ports": [
+  {
+   "group": "LAN",
+   "terminal": "NET",
+   "side": "connection",
+   "domain": "network",
+   "signal": "Ethernet or Wi-Fi",
+   "count": 1
+  }
+ ],
+ "sources": [
+  "discovered",
+  "oui",
+  "edited"
+ ],
+ "note": "MAC OUI b8:27:eb (Raspberry Pi Foundation); HTTP Server: Apache/2.4.25 (Raspbian); read 2026-11-11 off the unit itself on the bench. The board revision is not on the wire, so this is the family part",
+ "updated_at": "2026-11-11T23:31:49+0000"
+}
