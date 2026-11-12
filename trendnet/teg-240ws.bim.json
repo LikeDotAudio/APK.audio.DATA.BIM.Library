@@ -1,0 +1,61 @@
+{
+ "schema": "apk.bim.part/1",
+ "id": "trendnet/teg-240ws",
+ "manufacturer": "Trendnet",
+ "maker": "trendnet",
+ "model": "TEG-240WS",
+ "name": "TRENDnet TEG-240WS",
+ "description": "24-port Gigabit Web Smart Switch with 2 shared Mini-GBIC slots (hardware C1.0R/C2.x): 48 Gbps switching capacity, SNMP v1, 802.1Q VLAN, 802.1X, STP, 802.1p QoS, IGMP snooping, port trunking; web-browser management",
+ "category": "Network",
+ "class": "Switch",
+ "physical": {
+  "width_mm": 440,
+  "depth_mm": 210,
+  "height_mm": 44,
+  "weight_kg": 3,
+  "rack_units": 1,
+  "mount": "rack"
+ },
+ "power": {
+  "watts": 35,
+  "voltage_v": "100-240"
+ },
+ "ports": [
+  {
+   "group": "Gigabit 1-22",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "10/100/1000Base-T Auto-MDIX",
+   "count": 22,
+   "domain": "network"
+  },
+  {
+   "group": "Gigabit 23-24 (shared with Mini-GBIC 1-2)",
+   "side": "connection",
+   "connector": "RJ45",
+   "signal": "10/100/1000Base-T Auto-MDIX",
+   "count": 2,
+   "domain": "network"
+  },
+  {
+   "group": "Mini-GBIC 1-2 (shared with Gigabit 23-24)",
+   "side": "connection",
+   "connector": "SFP",
+   "signal": "1000Base-SX/LX",
+   "count": 2,
+   "domain": "network"
+  },
+  {
+   "group": "AC Mains",
+   "side": "input",
+   "signal": "100-240 VAC 50/60 Hz, internal universal switching power supply",
+   "count": 1,
+   "domain": "power"
+  }
+ ],
+ "sources": [
+  "manual"
+ ],
+ "note": "From the maker's own TRENDnet datasheet 'TEG-240WS [C1.0R]', rev 06.04.2009 (EN_Spec_TEG-240WS(C1.0R).pdf, sha256 f645ad8d…c4b1; PLUGIN.TRENDNET Documentation/archive, in that repo's history at 28c3c1e): interface, power (100~240VAC 50/60Hz; 35 W max), dimensions 440 x 210 x 44 mm, 3 kg, 1U rackmount kit included, operating 0-40 °C. The mains inlet's connector is not stated there, so it is left unknown. The bench unit (MAC 00:14:D1:1E:A0:5F, firmware 3.02.03 = TRENDnet's combined C1.0R/C2.0R image) is a C-revision; its MIB is TEG-240WS-C1-MIB (PLUGIN.TRENDNET 'Vendor Files/MIB/MIB_TEG-240WS_C2.zip'), the first fixture of the MIB-driven switch UI. A D1 unit (datasheet D1.0R/D1.1R: 4 shared SFP) is different hardware and is not described here.",
+ "stage": "declared"
+}
