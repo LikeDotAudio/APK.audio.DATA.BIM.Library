@@ -27,7 +27,12 @@
    "connector": "RJ45",
    "signal": "10/100/1000Base-T Auto-MDIX",
    "count": 22,
-   "domain": "network"
+   "domain": "network",
+   "protocols": [
+    "10BASE-T",
+    "100BASE-T",
+    "1000BASE-T"
+   ]
   },
   {
    "group": "Gigabit 23-24 (shared with Mini-GBIC 1-2)",
@@ -35,7 +40,12 @@
    "connector": "RJ45",
    "signal": "10/100/1000Base-T Auto-MDIX",
    "count": 2,
-   "domain": "network"
+   "domain": "network",
+   "protocols": [
+    "10BASE-T",
+    "100BASE-T",
+    "1000BASE-T"
+   ]
   },
   {
    "group": "Mini-GBIC 1-2 (shared with Gigabit 23-24)",
@@ -43,7 +53,11 @@
    "connector": "SFP",
    "signal": "1000Base-SX/LX",
    "count": 2,
-   "domain": "network"
+   "domain": "network",
+   "protocols": [
+    "1000BASE-SX",
+    "1000BASE-LX"
+   ]
   },
   {
    "group": "AC Mains",
