@@ -807,11 +807,19 @@
      "group": "Input Control",
      "subsystem": "INPut"
     },
+    "Clear_Protection": {
+     "scpi": "INP:PROT:CLE",
+     "description": "Clear Protection",
+     "group": "Input Control",
+     "subsystem": "INPut",
+     "notes": "Was `PROT:CLE`: the table generator cut the `INPut` parent off, so the unit heard a root `PROTection` it does not have (-113 \"Undefined header\"). Full path from the Electronic Load Family Programming Manual 06060-90005, p. 50 (`INP:PROT:CLEar`) (scpi_paths.py, 2026-11-11)."
+    },
     "Do_Input_Prot_Cle": {
      "scpi": "INP:PROT:CLE",
      "description": "Resetting Latched Protection",
      "subsystem": "INP",
-     "unverified": true
+     "unverified": true,
+     "alias_of": "Clear_Protection"
     },
     "Do_Input_Short": {
      "scpi": "INPUT:SHORT",
@@ -837,12 +845,6 @@
      "description": "Set Mode Voltage",
      "group": "CC / CV / CR",
      "subsystem": "MODE"
-    },
-    "Clear_Protection": {
-     "scpi": "PROT:CLE",
-     "description": "Clear Protection",
-     "group": "Input Control",
-     "subsystem": "INPut"
     },
     "Do_Res_Tlev": {
      "scpi": "RES:TLEV",
@@ -977,7 +979,7 @@
      "returns": {
       "count": 1,
       "type": "NR3",
-      "unit": "V"
+      "unit": "A"
      },
      "subsystem": "CURR",
      "unverified": true
@@ -1037,7 +1039,7 @@
      "returns": {
       "count": 1,
       "type": "NR3",
-      "unit": "V"
+      "unit": "A"
      },
      "subsystem": "CURR"
     },
@@ -1478,7 +1480,7 @@
      "subsystem": "VOLT"
     }
    },
-   "hash": "170a1062fa481d627381ce21e474d5a37c856b8c37aebbcaca3167be6b295e03",
+   "hash": "1d29261f74bdbd6a770becc97cea5ce84f75db11ba759e147b3c463a910d2ed4",
    "origin": "INSTRUMENTS/INSTRUMENT.Load/6060B/6060B.komand"
   }
  },

@@ -189,7 +189,8 @@
       "kind": "numeric",
       "unit": "A",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Set_Curr_Lev": {
      "scpi": "CURR:LEV <value>",
@@ -199,7 +200,8 @@
       "kind": "numeric",
       "unit": "A",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR:LEV <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Set_Curr_Slew": {
      "scpi": "CURR:SLEW <value>",
@@ -209,7 +211,8 @@
       "kind": "numeric",
       "unit": "A/s",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR:SLEW <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Set_Curr_Tlev": {
      "scpi": "CURR:TLEV <value>",
@@ -219,7 +222,8 @@
       "kind": "numeric",
       "unit": "A",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR:TLEV <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Display_State": {
      "scpi": ":DISPlay:STATe <state>",
@@ -248,12 +252,14 @@
        "OFF",
        "ON"
       ]
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `INP <state>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Set_Mode": {
      "scpi": "MODE <value>",
      "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true
+     "unverified": true,
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `MODE <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Set_Res": {
      "scpi": "RES <value>",
@@ -263,7 +269,8 @@
       "kind": "numeric",
       "unit": "Ohm",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `RES <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Average_Count": {
      "scpi": ":SENSe:AVERage:COUNt <count>",
@@ -422,7 +429,8 @@
       "kind": "numeric",
       "unit": "%",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `TRAN:DCYC <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Set_Tran_Freq": {
      "scpi": "TRAN:FREQ <value>",
@@ -432,7 +440,8 @@
       "kind": "numeric",
       "unit": "Hz",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `TRAN:FREQ <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Set_Tran_Stat": {
      "scpi": "TRAN:STAT <value>",
@@ -444,7 +453,8 @@
        "OFF",
        "ON"
       ]
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `TRAN:STAT <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     },
     "Trigger_Delay": {
      "scpi": ":TRIGger:DELay <seconds>",
@@ -481,7 +491,8 @@
       "kind": "numeric",
       "unit": "V",
       "limits": "query"
-     }
+     },
+     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `VOLT <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
     }
    },
    "do": {
@@ -592,7 +603,9 @@
       "count": 1
      },
      "subsystem": "MEASure",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "Bench 2026-11-07 03:13 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: `:MEASure?` answered -113,\"Undefined header\" then -420,\"Query UNTERMINATED\" — the unit has no bare MEASure query; read with `:READ?` (trigger + fetch) or `:FETCh?`"
     },
     "Read_Measurement": {
      "scpi": ":READ?",
@@ -639,7 +652,7 @@
     }
    },
    "rig": {},
-   "hash": "793cfc4bfc0d52d713e65b1f31ec04b682067e78ca3b323a9af2229f4259b451",
+   "hash": "6de3eaff8b2be96133aae9de00b106a75decc3d87c69c9074e92ad5eac94216b",
    "origin": "INSTRUMENTS/INSTRUMENT.LCR/4263A/4263A.komand"
   }
  },

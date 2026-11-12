@@ -249,23 +249,6 @@
      "subsystem": "AM",
      "notes": "The two-way form of the pair `AM_State_ON` / `AM_State_OFF`, which stay for the momentary buttons that use them. A LATCHING control cannot drive a pair: one widget publishes one value to one command, so a AM switch bound to `AM_State_ON` could only ever turn AM on. Same bytes on the wire that `AM_State_ON` already proves the instrument accepts — only the keyword is a placeholder."
     },
-    "Set_Beeper_State": {
-     "scpi": ":BEEPer:STATe <value>",
-     "scpiFast": ":BEEP:STAT <value>",
-     "description": "System-Related Commands",
-     "arg": {
-      "kind": "bool",
-      "values": [
-       "OFF",
-       "ON"
-      ]
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "BEEP",
-     "unverified": true
-    },
     "Set_Burst_Internal_Period": {
      "scpi": "BURS:INT:PER <value>",
      "description": "Burst Commands",
@@ -400,21 +383,6 @@
       "value"
      ],
      "subsystem": "CAL",
-     "unverified": true
-    },
-    "Set_Deviation_Dcycle": {
-     "scpi": "DEViation:DCYCle <value>",
-     "scpiFast": "DEV:DCYC <value>",
-     "description": "Pulse Width Modulation (PWM) Commands",
-     "arg": {
-      "kind": "numeric",
-      "unit": "%",
-      "limits": "query"
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "DEV",
      "unverified": true
     },
     "Set_Display_Text": {
@@ -574,66 +542,6 @@
       "value"
      ],
      "subsystem": "FREQ",
-     "unverified": true
-    },
-    "Set_Fskey_Source": {
-     "scpi": "FSK:SOUR <value>",
-     "description": "FSK Commands",
-     "arg": {
-      "kind": "enum",
-      "values": [
-       "INT",
-       "EXT"
-      ]
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "FSK",
-     "unverified": true
-    },
-    "Set_Fskey_Frequency": {
-     "scpi": "FSKey:FREQuency <value>",
-     "scpiFast": "FSK:FREQ <value>",
-     "description": "FSK Commands",
-     "arg": {
-      "kind": "unknown"
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "FSK",
-     "unverified": true
-    },
-    "Set_Fskey_Internal_Rate": {
-     "scpi": "FSKey:INTernal:RATE <value>",
-     "scpiFast": "FSK:INT:RATE <value>",
-     "description": "FSK Commands",
-     "arg": {
-      "kind": "numeric",
-      "limits": "query"
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "FSK",
-     "unverified": true
-    },
-    "Set_Fskey_State": {
-     "scpi": "FSKey:STATe <value>",
-     "scpiFast": "FSK:STAT <value>",
-     "description": "FSK Commands",
-     "arg": {
-      "kind": "bool",
-      "values": [
-       "OFF",
-       "ON"
-      ]
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "FSK",
      "unverified": true
     },
     "Set_Function_Pulse_Hold": {
@@ -876,65 +784,6 @@
      "subsystem": "PHAS",
      "unverified": true
     },
-    "Set_Pm_Deviation": {
-     "scpi": "PM:DEViation <value>",
-     "scpiFast": "PM:DEV <value>",
-     "description": "PM Commands",
-     "arg": {
-      "kind": "unknown"
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "PM",
-     "unverified": true
-    },
-    "Set_Pm_Internal_Frequency": {
-     "scpi": "PM:INTernal:FREQuency <value>",
-     "scpiFast": "PM:INT:FREQ <value>",
-     "description": "Modulating Waveform Frequency",
-     "arg": {
-      "kind": "unknown"
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "PM",
-     "unverified": true
-    },
-    "Set_Pm_Source": {
-     "scpi": "PM:SOUR <value>",
-     "description": "PM Commands",
-     "arg": {
-      "kind": "enum",
-      "values": [
-       "INT",
-       "EXT"
-      ]
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "PM",
-     "unverified": true
-    },
-    "Set_Pm_State": {
-     "scpi": "PM:STATe <value>",
-     "scpiFast": "PM:STAT <value>",
-     "description": "PM Commands",
-     "arg": {
-      "kind": "bool",
-      "values": [
-       "OFF",
-       "ON"
-      ]
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "PM",
-     "unverified": true
-    },
     "Set_Pulse_Period": {
      "scpi": "PULSe:PERiod <value>",
      "scpiFast": "PULS:PER <value>",
@@ -954,13 +803,26 @@
      "scpi": "PWM:DEV <value>",
      "description": "PWM Commands",
      "arg": {
-      "kind": "unknown"
+      "kind": "numeric",
+      "unit": "s",
+      "min": 0,
+      "default": 1e-05,
+      "limits": "query",
+      "before": [
+       "FUNCtion PULSe"
+      ],
+      "limits_depend_on": [
+       "FUNCtion:PULSe:WIDTh",
+       "FUNCtion:PULSe:PERiod",
+       "FUNCtion:PULSe:TRANsition"
+      ]
      },
      "args": [
       "value"
      ],
      "subsystem": "PWM",
-     "unverified": true
+     "unverified": true,
+     "notes": "Arg from the manual: pulse-width deviation in seconds, default 10 µs, MIN 0, MAX 1000 s but limited by the carrier: deviation < width − Wmin, < period − width − Wmin, and < width − 1.6 × edge time (p. 211-213 of 33220-90002 (Ch. 4, Pulse Width Modulation (PWM) Commands)). PWM exists only under FUNCtion PULSe, so `before` names that setting and the range is asked (MIN/MAX) in that state, never fixed."
     },
     "Set_Pwm_Deviation_Dcycle": {
      "scpi": "PWM:DEViation:DCYCle <value>",
@@ -969,26 +831,41 @@
      "arg": {
       "kind": "numeric",
       "unit": "%",
-      "limits": "query"
+      "limits": "query",
+      "before": [
+       "FUNCtion PULSe"
+      ],
+      "limits_depend_on": [
+       "FUNCtion:PULSe:DCYCle",
+       "FUNCtion:PULSe:PERiod",
+       "FUNCtion:PULSe:TRANsition"
+      ]
      },
      "args": [
       "value"
      ],
      "subsystem": "PWM",
-     "unverified": true
+     "unverified": true,
+     "notes": "STATE-DEPENDENT RANGE: duty-cycle deviation < duty cycle − 100 × Wmin ÷ period and < 100 − duty cycle − 100 × Wmin ÷ period (p. 211-213 of 33220-90002 (Ch. 4, Pulse Width Modulation (PWM) Commands)). Certify 2026-11-11 read MAX 49.999999 at the 50 % default duty and the unit then answered -222 \"Data out of range; PWM deviation; value clipped to upper limit\" at that very value — clipped to the UPPER limit, so the MAX the unit reported (49.999999) is not the upper bound it then enforces: the true upper bound is set by the pulse duty, width and edge time at that moment. Ask MIN/MAX under FUNCtion PULSe (`before`) and test inside, not at, the edge."
     },
     "Set_Pwm_Internal_Frequency": {
      "scpi": "PWM:INTernal:FREQuency <value>",
      "scpiFast": "PWM:INT:FREQ <value>",
      "description": "Modulating Waveform Frequency",
      "arg": {
-      "kind": "unknown"
+      "kind": "numeric",
+      "unit": "Hz",
+      "min": 0.002,
+      "max": 20000,
+      "default": 10,
+      "limits": "query"
      },
      "args": [
       "value"
      ],
      "subsystem": "PWM",
-     "unverified": true
+     "unverified": true,
+     "notes": "Arg from the manual: 2 mHz to 20 kHz, default 10 Hz (p. 211-213 of 33220-90002 (Ch. 4, Pulse Width Modulation (PWM) Commands)); used only with PWM:SOURce INTernal."
     },
     "Set_Pwm_Source": {
      "scpi": "PWM:SOURce <value>",
@@ -1016,57 +893,33 @@
       "values": [
        "OFF",
        "ON"
+      ],
+      "before": [
+       "FUNCtion PULSe"
       ]
      },
      "args": [
       "value"
      ],
      "subsystem": "PWM",
-     "unverified": true
-    },
-    "Set_Questionable_Enable": {
-     "scpi": ":QUEStionable:ENABle <value>",
-     "scpiFast": ":QUES:ENAB <value>",
-     "description": "Status Reporting Commands",
-     "arg": {
-      "kind": "integer",
-      "limits": "query"
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "QUES",
-     "unverified": true
-    },
-    "Set_Secure_State": {
-     "scpi": ":SECure:STATe <value>",
-     "scpiFast": ":SEC:STAT <value>",
-     "description": "Calibration Commands",
-     "arg": {
-      "kind": "bool",
-      "values": [
-       "OFF",
-       "ON"
-      ]
-     },
-     "args": [
-      "value"
-     ],
-     "subsystem": "SEC",
-     "unverified": true
+     "unverified": true,
+     "notes": "Needs FUNCtion PULSe: ON is refused until the function is pulse (Certify 2026-11-11: \"needs ON under FUNCtion PULS\"; PWM is pulse-only, 33220-90002 Ch. 3 Pulse Width Modulation)."
     },
     "Set_State_Questionable_Enable": {
      "scpi": "STAT:QUES:ENAB <value>",
      "description": "The Questionable Data Register",
      "arg": {
       "kind": "integer",
+      "min": 0,
+      "max": 32767,
       "limits": "query"
      },
      "args": [
       "value"
      ],
      "subsystem": "STAT",
-     "unverified": true
+     "unverified": true,
+     "notes": "Arg: a decimal binary-weighted sum of the enable bits (33220-90002 p. 271, STATus:QUEStionable:ENABle); a 16-bit SCPI enable register, bit 15 unused (IEEE 488.2 §11.4.2.3), so 0…32767."
     },
     "Set_Sweep_Time": {
      "scpi": "SWE:TIME <value>",
@@ -1236,13 +1089,19 @@
      "scpiFast": "UNIT:ANGL <value>",
      "description": "Burst Commands",
      "arg": {
-      "kind": "unknown"
+      "kind": "enum",
+      "values": [
+       "DEG",
+       "RAD"
+      ],
+      "default": "DEG"
      },
      "args": [
       "value"
      ],
      "subsystem": "UNIT",
-     "unverified": true
+     "unverified": true,
+     "notes": "Arg from the manual: UNIT:ANGLe {DEGree|RADian} (33220-90002 Ch. 4, Phase-Lock Commands); was `unknown`, which Certify could only write back."
     },
     "Set_Amplitude": {
      "scpi": "VOLTage <amp>",
@@ -1364,6 +1223,26 @@
      "subsystem": "APPL",
      "unverified": true
     },
+    "Do_Gate_Polarity": {
+     "scpi": "BURSt:GATE:POLarity",
+     "scpiFast": "BURS:GATE:POL",
+     "description": "Do gate polarity",
+     "subsystem": "GATE",
+     "unverified": true,
+     "notes": "Was `GATE:POLarity`: the table generator cut the `BURSt` parent off, so the unit heard a root `GATE` it does not have (-113 \"Undefined header\"). Full path from the 33210A/33220A SCPI Command Summary (33220-90002 Ch. 4) (scpi_paths.py, 2026-11-11).",
+     "retired": true,
+     "retired_because": "Was `GATE:POLarity`: the table generator cut the `BURSt` parent off, so the unit heard a root `GATE` it does not have (-113 \"Undefined header\"). Full path from the 33210A/33220A SCPI Command Summary (33220-90002 Ch. 4) (scpi_paths.py, 2026-11-11). Retired as a `do`: the manual gives this node only with a value (BURSt:GATE:POLarity {NORMal|INVerted}), so a bare send is -109 \"Missing parameter\"; the set/nab of the same node stay."
+    },
+    "Do_Internal_Period": {
+     "scpi": "BURSt:INTernal:PERiod",
+     "scpiFast": "BURS:INT:PER",
+     "description": "Do internal period",
+     "subsystem": "INT",
+     "unverified": true,
+     "notes": "Was `INTernal:PERiod`: the table generator cut the `BURSt` parent off, so the unit heard a root `INTernal` it does not have (-113 \"Undefined header\"). Full path from the 33210A/33220A SCPI Command Summary (33220-90002 Ch. 4) (scpi_paths.py, 2026-11-11).",
+     "retired": true,
+     "retired_because": "Was `INTernal:PERiod`: the table generator cut the `BURSt` parent off, so the unit heard a root `INTernal` it does not have (-113 \"Undefined header\"). Full path from the 33210A/33220A SCPI Command Summary (33220-90002 Ch. 4) (scpi_paths.py, 2026-11-11). Retired as a `do`: the manual gives this node only with a value (BURSt:INTernal:PERiod {<seconds>|MINimum|MAXimum}), so a bare send is -109 \"Missing parameter\"; the set/nab of the same node stay."
+    },
     "Do_Calibration_Secure_Code": {
      "scpi": "CAL:SECure:CODE",
      "scpiFast": "CAL:SEC:CODE",
@@ -1395,6 +1274,15 @@
      "description": "Clear Text",
      "group": "System Actions",
      "subsystem": "System"
+    },
+    "Do_Text_Clear": {
+     "scpi": "DISPlay:TEXT:CLEar",
+     "scpiFast": "DISP:TEXT:CLE",
+     "description": "System-Related Commands",
+     "subsystem": "TEXT",
+     "unverified": true,
+     "notes": "Was `:TEXT:CLEar`: the table generator cut the `DISPlay` parent off, so the unit heard a root `TEXT` it does not have (-113 \"Undefined header\"). Full path from the 33210A/33220A SCPI Command Summary (33220-90002 Ch. 4) (scpi_paths.py, 2026-11-11).",
+     "alias_of": "Clear_Text"
     },
     "Do_Fm_Internal": {
      "scpi": "FM:INTernal",
@@ -1441,20 +1329,6 @@
      "scpiFast": "FUNC:SHAP",
      "description": "Do function shape",
      "subsystem": "FUNC",
-     "unverified": true
-    },
-    "Do_Gate_Polarity": {
-     "scpi": "GATE:POLarity",
-     "scpiFast": "GATE:POL",
-     "description": "Do gate polarity",
-     "subsystem": "GATE",
-     "unverified": true
-    },
-    "Do_Internal_Period": {
-     "scpi": "INTernal:PERiod",
-     "scpiFast": "INT:PER",
-     "description": "Do internal period",
-     "subsystem": "INT",
      "unverified": true
     },
     "Do_Memory_State": {
@@ -1506,19 +1380,15 @@
      "subsystem": "PHAS",
      "unverified": true
     },
-    "Do_Pm_Internal": {
-     "scpi": "PM:INTernal",
-     "scpiFast": "PM:INT",
-     "description": "PM Commands",
-     "subsystem": "PM",
-     "unverified": true
-    },
-    "Do_Pm_Internal_Function": {
-     "scpi": "PM:INTernal:FUNCtion",
-     "scpiFast": "PM:INT:FUNC",
-     "description": "Modulating Waveform Shape",
-     "subsystem": "PM",
-     "unverified": true
+    "Do_Unlock_Error_State": {
+     "scpi": "PHASe:UNLock:ERRor:STATe",
+     "scpiFast": "PHAS:UNL:ERR:STAT",
+     "description": "Do unlock error state",
+     "subsystem": "UNL",
+     "unverified": true,
+     "notes": "Was `UNLock:ERRor:STATe`: the table generator cut the `PHASe` parent off, so the unit heard a root `UNLock` it does not have (-113 \"Undefined header\"). Full path from the 33210A/33220A SCPI Command Summary (33220-90002 Ch. 4) (scpi_paths.py, 2026-11-11).",
+     "retired": true,
+     "retired_because": "Was `UNLock:ERRor:STATe`: the table generator cut the `PHASe` parent off, so the unit heard a root `UNLock` it does not have (-113 \"Undefined header\"). Full path from the 33210A/33220A SCPI Command Summary (33220-90002 Ch. 4) (scpi_paths.py, 2026-11-11). Retired as a `do`: the manual gives this node only with a value (PHASe:UNLock:ERRor:STATe {OFF|ON}), so a bare send is -109 \"Missing parameter\"; the set/nab of the same node stay."
     },
     "Do_Pulse_Transition": {
      "scpi": "PULSe:TRANsition",
@@ -1546,13 +1416,6 @@
      "scpiFast": "PWM:INT:FUNC",
      "description": "Modulating Waveform Shape",
      "subsystem": "PWM",
-     "unverified": true
-    },
-    "Do_Secure_Code": {
-     "scpi": ":SECure:CODE",
-     "scpiFast": ":SEC:CODE",
-     "description": "Calibration Commands",
-     "subsystem": "SEC",
      "unverified": true
     },
     "Do_State_Preset": {
@@ -1625,20 +1488,6 @@
      "subsystem": "SYST",
      "unverified": true
     },
-    "Do_Text_Clear": {
-     "scpi": ":TEXT:CLEar",
-     "scpiFast": ":TEXT:CLE",
-     "description": "System-Related Commands",
-     "subsystem": "TEXT",
-     "unverified": true
-    },
-    "Do_Unlock_Error_State": {
-     "scpi": "UNLock:ERRor:STATe",
-     "scpiFast": "UNL:ERR:STAT",
-     "description": "Do unlock error state",
-     "subsystem": "UNL",
-     "unverified": true
-    },
     "Do_Voltage_High": {
      "scpi": "VOLTage:HIGH",
      "scpiFast": "VOLT:HIGH",
@@ -1656,8 +1505,8 @@
    },
    "rig": {
     "Setup_AM": {
-     "scpi": "AM:INTernal:FUNCtion <shape>;AM:INTernal:FREQuency <freq>;AM:DEPTh <depth>",
-     "scpiFast": "AM:INT:FUNC <shape>;AM:INT:FREQ <freq>;AM:DEPT <depth>",
+     "scpi": "AM:INTernal:FUNCtion <shape>;:AM:INTernal:FREQuency <freq>;:AM:DEPTh <depth>",
+     "scpiFast": "AM:INT:FUNC <shape>;:AM:INT:FREQ <freq>;:AM:DEPT <depth>",
      "description": "Setup AM",
      "arg": {
       "kind": "multi",
@@ -1695,7 +1544,8 @@
       "freq",
       "depth"
      ],
-     "subsystem": "Modulation"
+     "subsystem": "Modulation",
+     "notes": "Was `AM:INTernal:FUNCtion <shape>;AM:INTernal:FREQuency <freq>;AM:DEPTh <depth>`: after `;` the parser stays under the previous header's path (AM:INTernal:), so the second statement read as AM:INTernal:AM:INTernal:FREQuency — -113 \"Undefined header\" on the unit (Certify 2026-11-11, three tries). Every statement after the first now starts at the root with `:` (SCPI-99 §6.2.4; scpi_paths.py `relative`)."
     },
     "Apply_Pulse": {
      "scpi": "APPLy:PULSe <freq>, <amp>, <offset>",
@@ -1956,65 +1806,6 @@
      "group": "APPLy Readbacks",
      "subsystem": "APPLy"
     },
-    "Get_Attribute_Average": {
-     "scpi": ":ATTRibute:AVERage?",
-     "scpiFast": ":ATTR:AVER?",
-     "description": "Arbitrary Waveform Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR1",
-      "unit": "dB"
-     },
-     "subsystem": "ATTR",
-     "unverified": true
-    },
-    "Get_Attribute_Cfactor": {
-     "scpi": ":ATTRibute:CFACtor?",
-     "scpiFast": ":ATTR:CFAC?",
-     "description": "Arbitrary Waveform Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR3",
-      "unit": "dB"
-     },
-     "subsystem": "ATTR",
-     "unverified": true
-    },
-    "Get_Attribute_Points": {
-     "scpi": ":ATTRibute:POINts?",
-     "scpiFast": ":ATTR:POIN?",
-     "description": "Arbitrary Waveform Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR1",
-      "unit": "dB"
-     },
-     "subsystem": "ATTR",
-     "unverified": true
-    },
-    "Get_Attribute_Ptpeak": {
-     "scpi": ":ATTRibute:PTPeak?",
-     "scpiFast": ":ATTR:PTP?",
-     "description": "Arbitrary Waveform Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR3",
-      "unit": "dB"
-     },
-     "subsystem": "ATTR",
-     "unverified": true
-    },
-    "Get_Beeper_State": {
-     "scpi": ":BEEPer:STATe?",
-     "scpiFast": ":BEEP:STAT?",
-     "description": "System-Related Commands",
-     "returns": {
-      "count": 1,
-      "type": "BOOL"
-     },
-     "subsystem": "BEEP",
-     "unverified": true
-    },
     "Get_Burst_Gate_Polarity": {
      "scpi": "BURSt:GATE:POLarity?",
      "scpiFast": "BURS:GATE:POL?",
@@ -2170,8 +1961,7 @@
      "description": "Arbitrary Waveform Commands",
      "returns": {
       "count": 1,
-      "type": "NR1",
-      "unit": "dB"
+      "type": "NR3"
      },
      "subsystem": "DATA",
      "unverified": true
@@ -2182,8 +1972,7 @@
      "description": "Arbitrary Waveform Commands",
      "returns": {
       "count": 1,
-      "type": "NR3",
-      "unit": "dB"
+      "type": "NR3"
      },
      "subsystem": "DATA",
      "unverified": true
@@ -2194,8 +1983,7 @@
      "description": "Arbitrary Waveform Commands",
      "returns": {
       "count": 1,
-      "type": "NR1",
-      "unit": "dB"
+      "type": "NR1"
      },
      "subsystem": "DATA",
      "unverified": true
@@ -2206,8 +1994,7 @@
      "description": "Arbitrary Waveform Commands",
      "returns": {
       "count": 1,
-      "type": "NR3",
-      "unit": "dB"
+      "type": "NR3"
      },
      "subsystem": "DATA",
      "unverified": true
@@ -2239,17 +2026,6 @@
       "count": 1
      },
      "subsystem": "DATA",
-     "unverified": true
-    },
-    "Get_Deviation_Dcycle": {
-     "scpi": ":DEV:DCYC?",
-     "description": "Pulse Width Modulation (PWM) Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR3",
-      "unit": "%"
-     },
-     "subsystem": "DEV",
      "unverified": true
     },
     "Get_Display_Text": {
@@ -2336,49 +2112,6 @@
      "subsystem": "FREQ",
      "unverified": true
     },
-    "Get_Fskey_Frequency": {
-     "scpi": "FSKey:FREQuency?",
-     "scpiFast": "FSK:FREQ?",
-     "description": "FSK Commands",
-     "returns": {
-      "count": 1
-     },
-     "subsystem": "FSK",
-     "unverified": true
-    },
-    "Get_Fskey_Internal_Rate": {
-     "scpi": "FSKey:INTernal:RATE?",
-     "scpiFast": "FSK:INT:RATE?",
-     "description": "FSK Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR3"
-     },
-     "subsystem": "FSK",
-     "unverified": true
-    },
-    "Get_Fskey_Source": {
-     "scpi": "FSKey:SOURce?",
-     "scpiFast": "FSK:SOUR?",
-     "description": "FSK Commands",
-     "returns": {
-      "count": 1,
-      "type": "CRD"
-     },
-     "subsystem": "FSK",
-     "unverified": true
-    },
-    "Get_Fskey_State": {
-     "scpi": "FSKey:STATe?",
-     "scpiFast": "FSK:STAT?",
-     "description": "FSK Commands",
-     "returns": {
-      "count": 1,
-      "type": "BOOL"
-     },
-     "subsystem": "FSK",
-     "unverified": true
-    },
     "Get_Function_Pulse_Dcycle": {
      "scpi": "FUNCtion:PULSe:DCYCle?",
      "scpiFast": "FUNC:PULS:DCYC?",
@@ -2397,7 +2130,11 @@
      "description": "Using the APPLy Command",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "CRD",
+      "values": [
+       "WIDT",
+       "DCYC"
+      ]
      },
      "subsystem": "FUNC",
      "unverified": true
@@ -2684,48 +2421,6 @@
      "subsystem": "PHAS",
      "unverified": true
     },
-    "Get_Pm_Deviation": {
-     "scpi": "PM:DEViation?",
-     "scpiFast": "PM:DEV?",
-     "description": "PM Commands",
-     "returns": {
-      "count": 1
-     },
-     "subsystem": "PM",
-     "unverified": true
-    },
-    "Get_Pm_Internal_Frequency": {
-     "scpi": "PM:INTernal:FREQuency?",
-     "scpiFast": "PM:INT:FREQ?",
-     "description": "Phase Modulation (PM) Commands",
-     "returns": {
-      "count": 1
-     },
-     "subsystem": "PM",
-     "unverified": true
-    },
-    "Get_Pm_Source": {
-     "scpi": "PM:SOURce?",
-     "scpiFast": "PM:SOUR?",
-     "description": "PM Commands",
-     "returns": {
-      "count": 1,
-      "type": "CRD"
-     },
-     "subsystem": "PM",
-     "unverified": true
-    },
-    "Get_Pm_State": {
-     "scpi": "PM:STATe?",
-     "scpiFast": "PM:STAT?",
-     "description": "PM Commands",
-     "returns": {
-      "count": 1,
-      "type": "BOOL"
-     },
-     "subsystem": "PM",
-     "unverified": true
-    },
     "Get_Pulse_Period": {
      "scpi": "PULSe:PERiod?",
      "scpiFast": "PULS:PER?",
@@ -2790,62 +2485,6 @@
       "type": "BOOL"
      },
      "subsystem": "PWM",
-     "unverified": true
-    },
-    "Get_Questionable_Condition": {
-     "scpi": ":QUEStionable:CONDition?",
-     "scpiFast": ":QUES:COND?",
-     "description": "Status Reporting Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR1"
-     },
-     "subsystem": "QUES",
-     "unverified": true
-    },
-    "Get_Questionable_Enable": {
-     "scpi": ":QUEStionable:ENABle?",
-     "scpiFast": ":QUES:ENAB?",
-     "description": "Status Reporting Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR1"
-     },
-     "subsystem": "QUES",
-     "unverified": true
-    },
-    "Get_Questionable_Event": {
-     "scpi": ":QUEStionable:EVENt?",
-     "scpiFast": ":QUES:EVEN?",
-     "description": "Status Reporting Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR1"
-     },
-     "subsystem": "QUES",
-     "unverified": true
-    },
-    "Get_Secure_State": {
-     "scpi": ":SECure:STATe?",
-     "scpiFast": ":SEC:STAT?",
-     "description": "Calibration Commands",
-     "returns": {
-      "count": 1,
-      "type": "BOOL"
-     },
-     "subsystem": "SEC",
-     "unverified": true
-    },
-    "Get_Square_Dcycle": {
-     "scpi": "SQUare:DCYCle?",
-     "scpiFast": "SQU:DCYC?",
-     "description": "Output Configuration Commands",
-     "returns": {
-      "count": 1,
-      "type": "NR3",
-      "unit": "%"
-     },
-     "subsystem": "SQU",
      "unverified": true
     },
     "Get_State_Questionable_Event": {
@@ -3087,7 +2726,7 @@
      "unverified": true
     }
    },
-   "hash": "b336bb6e844bf6f8e50a4494b7faff67b4fb9e2d45fddca926d06d112e4b42fb",
+   "hash": "81fd0a955e732b9c535394534c3ea7dc1b44c0031fccfc0a9c8165bd58dfe004",
    "origin": "INSTRUMENTS/INSTRUMENT.Generator/33210A/33210A.komand"
   }
  },
