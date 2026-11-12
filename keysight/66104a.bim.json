@@ -96,6 +96,20 @@
      "subsystem": "Common",
      "unverified": true
     },
+    "Set_Psc_0": {
+     "scpi": "*PSC 0",
+     "description": "Set_Psc → 0. Set psc",
+     "subsystem": "Common",
+     "unverified": true,
+     "notes": "Individual of selector Set_Psc = 0 — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Psc_1": {
+     "scpi": "*PSC 1",
+     "description": "Set_Psc → 1. Set psc",
+     "subsystem": "Common",
+     "unverified": true,
+     "notes": "Individual of selector Set_Psc = 1 — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Psc": {
      "scpi": "*PSC <value>",
      "description": "Set psc",
@@ -166,6 +180,20 @@
      "subsystem": "CAL",
      "unverified": true
     },
+    "Set_Calibrate_Status_OFF": {
+     "scpi": "CAL:STAT OFF",
+     "description": "Set_Calibrate_Status → OFF. RST Value OFF",
+     "subsystem": "CAL",
+     "unverified": true,
+     "notes": "Individual of selector Set_Calibrate_Status = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Calibrate_Status_ON": {
+     "scpi": "CAL:STAT ON",
+     "description": "Set_Calibrate_Status → ON. RST Value OFF",
+     "subsystem": "CAL",
+     "unverified": true,
+     "notes": "Individual of selector Set_Calibrate_Status = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Current": {
      "scpi": "CURR <value>",
      "description": "Current limit.",
@@ -210,6 +238,20 @@
      "subsystem": "DISP",
      "unverified": true
     },
+    "Set_Display_Window_Status_OFF": {
+     "scpi": "DISP:WIND:STAT OFF",
+     "description": "Set_Display_Window_Status → OFF. This command turns the power module optional front panel voltage and current displays on and off",
+     "subsystem": "DISP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Display_Window_Status = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Display_Window_Status_ON": {
+     "scpi": "DISP:WIND:STAT ON",
+     "description": "Set_Display_Window_Status → ON. This command turns the power module optional front panel voltage and current displays on and off",
+     "subsystem": "DISP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Display_Window_Status = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Initiate_Continuous": {
      "scpi": "INIT:CONT <value>",
      "description": "Controlling Triggers",
@@ -225,6 +267,20 @@
      ],
      "subsystem": "INIT",
      "unverified": true
+    },
+    "Set_Initiate_Continuous_OFF": {
+     "scpi": "INIT:CONT OFF",
+     "description": "Set_Initiate_Continuous → OFF. Controlling Triggers",
+     "subsystem": "INIT",
+     "unverified": true,
+     "notes": "Individual of selector Set_Initiate_Continuous = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Initiate_Continuous_ON": {
+     "scpi": "INIT:CONT ON",
+     "description": "Set_Initiate_Continuous → ON. Controlling Triggers",
+     "subsystem": "INIT",
+     "unverified": true,
+     "notes": "Individual of selector Set_Initiate_Continuous = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_List_Dwel_Points": {
      "scpi": "LIST:DWEL:POIN <value>",
@@ -255,21 +311,117 @@
      "subsystem": "OUTPut",
      "notes": "`OUTP?` answers 1 or 0, so the panel's toggle is keyed 1/0 and sends what it reads back. Verified on the 66101A at gpib7,30,0, 2026-08-08."
     },
+    "Set_Output_OFF": {
+     "scpi": "OUTP OFF",
+     "description": "Set_Output → OFF. Output on or off.",
+     "subsystem": "OUTPut",
+     "group": "Output Control",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_ON": {
+     "scpi": "OUTP ON",
+     "description": "Set_Output → ON. Output on or off.",
+     "subsystem": "OUTPut",
+     "group": "Output Control",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Output_Dfi_Link": {
-     "scpi": "OUTP:DFI:LINK <value>",
+     "scpi": "OUTP:DFI:LINK \"<value>\"",
      "description": "This command specifies which events within the power module are linked to DFI source events",
      "arg": {
-      "kind": "bool",
+      "kind": "enum",
       "values": [
        "OFF",
-       "ON"
-      ]
+       "CC",
+       "CV",
+       "ESB",
+       "OPC",
+       "OPER",
+       "QUES",
+       "MAV",
+       "RQS",
+       "SUM3"
+      ],
+      "default": "SUM3"
      },
      "args": [
       "value"
      ],
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "String data, sent quoted: `OUTP:DFI:LINK OFF` is -148 \"Character data not allowed\", `\"OFF\"` is taken (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 40, Table 3-1; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
+    },
+    "Set_Output_Dfi_Link_CC": {
+     "scpi": "OUTP:DFI:LINK \"CC\"",
+     "description": "Set_Output_Dfi_Link → CC. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = CC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_CV": {
+     "scpi": "OUTP:DFI:LINK \"CV\"",
+     "description": "Set_Output_Dfi_Link → CV. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = CV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_ESB": {
+     "scpi": "OUTP:DFI:LINK \"ESB\"",
+     "description": "Set_Output_Dfi_Link → ESB. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = ESB — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_MAV": {
+     "scpi": "OUTP:DFI:LINK \"MAV\"",
+     "description": "Set_Output_Dfi_Link → MAV. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = MAV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_OFF": {
+     "scpi": "OUTP:DFI:LINK \"OFF\"",
+     "description": "Set_Output_Dfi_Link → OFF. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_OPC": {
+     "scpi": "OUTP:DFI:LINK \"OPC\"",
+     "description": "Set_Output_Dfi_Link → OPC. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = OPC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_OPER": {
+     "scpi": "OUTP:DFI:LINK \"OPER\"",
+     "description": "Set_Output_Dfi_Link → OPER. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = OPER — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_QUES": {
+     "scpi": "OUTP:DFI:LINK \"QUES\"",
+     "description": "Set_Output_Dfi_Link → QUES. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = QUES — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_RQS": {
+     "scpi": "OUTP:DFI:LINK \"RQS\"",
+     "description": "Set_Output_Dfi_Link → RQS. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = RQS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Link_SUM3": {
+     "scpi": "OUTP:DFI:LINK \"SUM3\"",
+     "description": "Set_Output_Dfi_Link → SUM3. This command specifies which events within the power module are linked to DFI source events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Link = SUM3 — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Output_Dfi_Source": {
      "scpi": "OUTP:DFI:SOUR <value>",
@@ -287,6 +439,13 @@
      "subsystem": "OUTP",
      "unverified": true
     },
+    "Set_Output_Dfi_Source_LINK": {
+     "scpi": "OUTP:DFI:SOUR LINK",
+     "description": "Set_Output_Dfi_Source → LINK. This command selects the source for DFI events",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Source = LINK — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Output_Dfi_Status": {
      "scpi": "OUTP:DFI:STAT <value>",
      "description": "This command enables or disables the discrete fault indicator (DFI) signal to the power module backplane",
@@ -302,6 +461,20 @@
      ],
      "subsystem": "OUTP",
      "unverified": true
+    },
+    "Set_Output_Dfi_Status_OFF": {
+     "scpi": "OUTP:DFI:STAT OFF",
+     "description": "Set_Output_Dfi_Status → OFF. This command enables or disables the discrete fault indicator (DFI) signal to the power module backplane",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Status = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Dfi_Status_ON": {
+     "scpi": "OUTP:DFI:STAT ON",
+     "description": "Set_Output_Dfi_Status → ON. This command enables or disables the discrete fault indicator (DFI) signal to the power module backplane",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Dfi_Status = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Output_Protection_Delay": {
      "scpi": "OUTP:PROT:DEL <value>",
@@ -320,13 +493,32 @@
      "scpi": "OUTP:REL <value>",
      "description": "Controlling the Output State",
      "arg": {
-      "kind": "unknown"
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
      },
      "args": [
       "value"
      ],
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Valid only with the optional relay connector: a module without it answers -241 \"Hardware missing\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 41; seen on the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
+    },
+    "Set_Output_Relay_OFF": {
+     "scpi": "OUTP:REL OFF",
+     "description": "Set_Output_Relay → OFF. Controlling the Output State",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Relay = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Relay_ON": {
+     "scpi": "OUTP:REL ON",
+     "description": "Set_Output_Relay → ON. Controlling the Output State",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Relay = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Output_Relay_Polarity": {
      "scpi": "OUTP:REL:POL <value>",
@@ -343,7 +535,22 @@
       "value"
      ],
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Valid only with the optional relay connector: a module without it answers -241 \"Hardware missing\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 41; seen on the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
+    },
+    "Set_Output_Relay_Polarity_NORM": {
+     "scpi": "OUTP:REL:POL NORM",
+     "description": "Set_Output_Relay_Polarity → NORM. This command is valid only if the power module is configured for the optional relay connector",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Relay_Polarity = NORM — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Relay_Polarity_REV": {
+     "scpi": "OUTP:REL:POL REV",
+     "description": "Set_Output_Relay_Polarity → REV. This command is valid only if the power module is configured for the optional relay connector",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Relay_Polarity = REV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Output_Relay_Status": {
      "scpi": "OUTP:REL:STAT <value>",
@@ -359,7 +566,22 @@
       "value"
      ],
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Valid only with the optional relay connector: a module without it answers -241 \"Hardware missing\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 41; seen on the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
+    },
+    "Set_Output_Relay_Status_OFF": {
+     "scpi": "OUTP:REL:STAT OFF",
+     "description": "Set_Output_Relay_Status → OFF. This command is valid only if the power module is configured for the optional relay connector",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Relay_Status = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Relay_Status_ON": {
+     "scpi": "OUTP:REL:STAT ON",
+     "description": "Set_Output_Relay_Status → ON. This command is valid only if the power module is configured for the optional relay connector",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Relay_Status = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Output_Status": {
      "scpi": "OUTP:STAT <value>",
@@ -377,21 +599,155 @@
      "subsystem": "OUTP",
      "unverified": true
     },
+    "Set_Output_Status_OFF": {
+     "scpi": "OUTP:STAT OFF",
+     "description": "Set_Output_Status → OFF. If the power module is configured to use the relay option, the command opens the relay contacts when the output is disabled and closes them when it is enabled",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Status = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Status_ON": {
+     "scpi": "OUTP:STAT ON",
+     "description": "Set_Output_Status → ON. If the power module is configured to use the relay option, the command opens the relay contacts when the output is disabled and closes them when it is enabled",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Status = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Output_Ttltrg_Link": {
-     "scpi": "OUTP:TTLT:LINK <value>",
+     "scpi": "OUTP:TTLT:LINK \"<value>\"",
      "description": "Controlling Triggers",
      "arg": {
-      "kind": "bool",
+      "kind": "enum",
       "values": [
        "OFF",
-       "ON"
-      ]
+       "CC",
+       "CV",
+       "ESB",
+       "LSC",
+       "OPC",
+       "OPER",
+       "QUES",
+       "MAV",
+       "RQS",
+       "RTG",
+       "STC",
+       "STS",
+       "SUM3",
+       "TDC"
+      ],
+      "default": "OFF"
      },
      "args": [
       "value"
      ],
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "String data, sent quoted: `OUTP:TTLT:LINK OFF` is -148 \"Character data not allowed\", `\"OFF\"` is taken (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 42, Table 3-1; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
+    },
+    "Set_Output_Ttltrg_Link_CC": {
+     "scpi": "OUTP:TTLT:LINK \"CC\"",
+     "description": "Set_Output_Ttltrg_Link → CC. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = CC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_CV": {
+     "scpi": "OUTP:TTLT:LINK \"CV\"",
+     "description": "Set_Output_Ttltrg_Link → CV. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = CV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_ESB": {
+     "scpi": "OUTP:TTLT:LINK \"ESB\"",
+     "description": "Set_Output_Ttltrg_Link → ESB. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = ESB — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_LSC": {
+     "scpi": "OUTP:TTLT:LINK \"LSC\"",
+     "description": "Set_Output_Ttltrg_Link → LSC. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = LSC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_MAV": {
+     "scpi": "OUTP:TTLT:LINK \"MAV\"",
+     "description": "Set_Output_Ttltrg_Link → MAV. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = MAV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_OFF": {
+     "scpi": "OUTP:TTLT:LINK \"OFF\"",
+     "description": "Set_Output_Ttltrg_Link → OFF. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_OPC": {
+     "scpi": "OUTP:TTLT:LINK \"OPC\"",
+     "description": "Set_Output_Ttltrg_Link → OPC. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = OPC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_OPER": {
+     "scpi": "OUTP:TTLT:LINK \"OPER\"",
+     "description": "Set_Output_Ttltrg_Link → OPER. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = OPER — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_QUES": {
+     "scpi": "OUTP:TTLT:LINK \"QUES\"",
+     "description": "Set_Output_Ttltrg_Link → QUES. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = QUES — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_RQS": {
+     "scpi": "OUTP:TTLT:LINK \"RQS\"",
+     "description": "Set_Output_Ttltrg_Link → RQS. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = RQS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_RTG": {
+     "scpi": "OUTP:TTLT:LINK \"RTG\"",
+     "description": "Set_Output_Ttltrg_Link → RTG. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = RTG — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_STC": {
+     "scpi": "OUTP:TTLT:LINK \"STC\"",
+     "description": "Set_Output_Ttltrg_Link → STC. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = STC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_STS": {
+     "scpi": "OUTP:TTLT:LINK \"STS\"",
+     "description": "Set_Output_Ttltrg_Link → STS. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = STS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_SUM3": {
+     "scpi": "OUTP:TTLT:LINK \"SUM3\"",
+     "description": "Set_Output_Ttltrg_Link → SUM3. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = SUM3 — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Link_TDC": {
+     "scpi": "OUTP:TTLT:LINK \"TDC\"",
+     "description": "Set_Output_Ttltrg_Link → TDC. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Link = TDC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Output_Ttltrg_Source": {
      "scpi": "OUTP:TTLT:SOUR <value>",
@@ -412,6 +768,34 @@
      "subsystem": "OUTP",
      "unverified": true
     },
+    "Set_Output_Ttltrg_Source_BUS": {
+     "scpi": "OUTP:TTLT:SOUR BUS",
+     "description": "Set_Output_Ttltrg_Source → BUS. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Source = BUS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Source_EXT": {
+     "scpi": "OUTP:TTLT:SOUR EXT",
+     "description": "Set_Output_Ttltrg_Source → EXT. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Source = EXT — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Source_HOLD": {
+     "scpi": "OUTP:TTLT:SOUR HOLD",
+     "description": "Set_Output_Ttltrg_Source → HOLD. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Source = HOLD — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Source_LINK": {
+     "scpi": "OUTP:TTLT:SOUR LINK",
+     "description": "Set_Output_Ttltrg_Source → LINK. Controlling Triggers",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Source = LINK — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Output_Ttltrg_Status": {
      "scpi": "OUTP:TTLT:STAT <value>",
      "description": "This command enables or disables the power module Trigger Out signal, which is available at a BNC connector on the rear of the mainframe",
@@ -427,6 +811,20 @@
      ],
      "subsystem": "OUTP",
      "unverified": true
+    },
+    "Set_Output_Ttltrg_Status_OFF": {
+     "scpi": "OUTP:TTLT:STAT OFF",
+     "description": "Set_Output_Ttltrg_Status → OFF. This command enables or disables the power module Trigger Out signal, which is available at a BNC connector on the rear of the mainframe",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Status = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Output_Ttltrg_Status_ON": {
+     "scpi": "OUTP:TTLT:STAT ON",
+     "description": "Set_Output_Ttltrg_Status → ON. This command enables or disables the power module Trigger Out signal, which is available at a BNC connector on the rear of the mainframe",
+     "subsystem": "OUTP",
+     "unverified": true,
+     "notes": "Individual of selector Set_Output_Ttltrg_Status = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Source_Current_Level_Immediate_Amplitude": {
      "scpi": "SOUR:CURR:LEV:IMM:AMPL <value>",
@@ -460,13 +858,33 @@
      "scpi": "SOUR:LIST:STEP <value>",
      "description": "In either mode, triggers that occur during a dwell interval are ignored",
      "arg": {
-      "kind": "integer"
+      "kind": "enum",
+      "values": [
+       "ONCE",
+       "AUTO"
+      ],
+      "default": "AUTO"
      },
      "args": [
       "value"
      ],
      "subsystem": "SOUR",
-     "unverified": true
+     "unverified": true,
+     "notes": "Arg from the manual: [SOURce:]LIST:STEP {ONCE|AUTO} (5959-3362 Ch. 4); the 66104A answers AUTO to LIST:STEP? on the bench."
+    },
+    "Set_Source_List_Step_AUTO": {
+     "scpi": "SOUR:LIST:STEP AUTO",
+     "description": "Set_Source_List_Step → AUTO. In either mode, triggers that occur during a dwell interval are ignored",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_List_Step = AUTO — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Source_List_Step_ONCE": {
+     "scpi": "SOUR:LIST:STEP ONCE",
+     "description": "Set_Source_List_Step → ONCE. In either mode, triggers that occur during a dwell interval are ignored",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_List_Step = ONCE — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Source_Voltage_Level_Trigger_Amplitude": {
      "scpi": "SOUR:VOLT:LEV:TRIG:AMPL <value>",
@@ -514,6 +932,22 @@
      "subsystem": "SOUR",
      "unverified": true
     },
+    "Set_Source_Current_Mode_FIX": {
+     "scpi": "SOURce:CURRent:MODE FIX",
+     "scpiFast": "SOUR:CURR:MODE FIX",
+     "description": "Set_Source_Current_Mode → FIX. LIST:CURR . If the LIST parameter is used, then the output current may be changed by the subsequent execution of a list",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_Current_Mode = FIX — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Source_Current_Mode_LIST": {
+     "scpi": "SOURce:CURRent:MODE LIST",
+     "scpiFast": "SOUR:CURR:MODE LIST",
+     "description": "Set_Source_Current_Mode → LIST. LIST:CURR . If the LIST parameter is used, then the output current may be changed by the subsequent execution of a list",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_Current_Mode = LIST — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Source_Current_Protection_Status": {
      "scpi": "SOURce:CURRent:PROTection:STATe <value>",
      "scpiFast": "SOUR:CURR:PROT:STAT <value>",
@@ -530,6 +964,22 @@
      ],
      "subsystem": "SOUR",
      "unverified": true
+    },
+    "Set_Source_Current_Protection_Status_OFF": {
+     "scpi": "SOURce:CURRent:PROTection:STATe OFF",
+     "scpiFast": "SOUR:CURR:PROT:STAT OFF",
+     "description": "Set_Source_Current_Protection_Status → OFF. This command enables or disables the power module overcurrent (OC) protection function",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_Current_Protection_Status = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Source_Current_Protection_Status_ON": {
+     "scpi": "SOURce:CURRent:PROTection:STATe ON",
+     "scpiFast": "SOUR:CURR:PROT:STAT ON",
+     "description": "Set_Source_Current_Protection_Status → ON. This command enables or disables the power module overcurrent (OC) protection function",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_Current_Protection_Status = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Source_List_Count": {
      "scpi": "SOURce:LIST:COUNt <value>",
@@ -574,6 +1024,22 @@
      ],
      "subsystem": "SOUR",
      "unverified": true
+    },
+    "Set_Source_Voltage_Mode_FIX": {
+     "scpi": "SOURce:VOLTage:MODE FIX",
+     "scpiFast": "SOUR:VOLT:MODE FIX",
+     "description": "Set_Source_Voltage_Mode → FIX. LIST:VOLT . If the LIST parameter is used, then the output voltage may be changed by the subsequent execution of a list",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_Voltage_Mode = FIX — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Source_Voltage_Mode_LIST": {
+     "scpi": "SOURce:VOLTage:MODE LIST",
+     "scpiFast": "SOUR:VOLT:MODE LIST",
+     "description": "Set_Source_Voltage_Mode → LIST. LIST:VOLT . If the LIST parameter is used, then the output voltage may be changed by the subsequent execution of a list",
+     "subsystem": "SOUR",
+     "unverified": true,
+     "notes": "Individual of selector Set_Source_Voltage_Mode = LIST — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Status_Operation": {
      "scpi": "STAT:OPER <value>",
@@ -699,20 +1165,140 @@
      "unverified": true
     },
     "Set_Trigger_Link": {
-     "scpi": "TRIG:LINK <value>",
+     "scpi": "TRIG:LINK \"<value>\"",
      "description": "Controlling Triggers",
      "arg": {
-      "kind": "bool",
+      "kind": "enum",
       "values": [
        "OFF",
-       "ON"
-      ]
+       "CC",
+       "CV",
+       "ESB",
+       "LSC",
+       "OPC",
+       "OPER",
+       "QUES",
+       "MAV",
+       "RQS",
+       "RTG",
+       "STC",
+       "STS",
+       "SUM3",
+       "TDC"
+      ],
+      "default": "OFF"
      },
      "args": [
       "value"
      ],
      "subsystem": "TRIG",
-     "unverified": true
+     "unverified": true,
+     "notes": "String data, sent quoted: `TRIG:LINK OFF` is -148 \"Character data not allowed\", `\"OFF\"` is taken (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 47, Table 3-1; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
+    },
+    "Set_Trigger_Link_CC": {
+     "scpi": "TRIG:LINK \"CC\"",
+     "description": "Set_Trigger_Link → CC. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = CC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_CV": {
+     "scpi": "TRIG:LINK \"CV\"",
+     "description": "Set_Trigger_Link → CV. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = CV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_ESB": {
+     "scpi": "TRIG:LINK \"ESB\"",
+     "description": "Set_Trigger_Link → ESB. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = ESB — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_LSC": {
+     "scpi": "TRIG:LINK \"LSC\"",
+     "description": "Set_Trigger_Link → LSC. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = LSC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_MAV": {
+     "scpi": "TRIG:LINK \"MAV\"",
+     "description": "Set_Trigger_Link → MAV. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = MAV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_OFF": {
+     "scpi": "TRIG:LINK \"OFF\"",
+     "description": "Set_Trigger_Link → OFF. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_OPC": {
+     "scpi": "TRIG:LINK \"OPC\"",
+     "description": "Set_Trigger_Link → OPC. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = OPC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_OPER": {
+     "scpi": "TRIG:LINK \"OPER\"",
+     "description": "Set_Trigger_Link → OPER. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = OPER — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_QUES": {
+     "scpi": "TRIG:LINK \"QUES\"",
+     "description": "Set_Trigger_Link → QUES. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = QUES — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_RQS": {
+     "scpi": "TRIG:LINK \"RQS\"",
+     "description": "Set_Trigger_Link → RQS. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = RQS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_RTG": {
+     "scpi": "TRIG:LINK \"RTG\"",
+     "description": "Set_Trigger_Link → RTG. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = RTG — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_STC": {
+     "scpi": "TRIG:LINK \"STC\"",
+     "description": "Set_Trigger_Link → STC. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = STC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_STS": {
+     "scpi": "TRIG:LINK \"STS\"",
+     "description": "Set_Trigger_Link → STS. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = STS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_SUM3": {
+     "scpi": "TRIG:LINK \"SUM3\"",
+     "description": "Set_Trigger_Link → SUM3. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = SUM3 — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Link_TDC": {
+     "scpi": "TRIG:LINK \"TDC\"",
+     "description": "Set_Trigger_Link → TDC. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Link = TDC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Trigger_Source": {
      "scpi": "TRIG:SOUR <value>",
@@ -734,21 +1320,176 @@
      "subsystem": "TRIG",
      "unverified": true
     },
+    "Set_Trigger_Source_BUS": {
+     "scpi": "TRIG:SOUR BUS",
+     "description": "Set_Trigger_Source → BUS. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Source = BUS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Source_EXT": {
+     "scpi": "TRIG:SOUR EXT",
+     "description": "Set_Trigger_Source → EXT. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Source = EXT — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Source_HOLD": {
+     "scpi": "TRIG:SOUR HOLD",
+     "description": "Set_Trigger_Source → HOLD. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Source = HOLD — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Source_LINK": {
+     "scpi": "TRIG:SOUR LINK",
+     "description": "Set_Trigger_Source → LINK. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Source = LINK — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Source_TTLT": {
+     "scpi": "TRIG:SOUR TTLT",
+     "description": "Set_Trigger_Source → TTLT. Controlling Triggers",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Source = TTLT — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Trigger_Start_Link": {
-     "scpi": "TRIG:STAR:LINK <value>",
+     "scpi": "TRIG:STAR:LINK \"<value>\"",
      "description": "This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
      "arg": {
-      "kind": "bool",
+      "kind": "enum",
       "values": [
        "OFF",
-       "ON"
-      ]
+       "CC",
+       "CV",
+       "ESB",
+       "LSC",
+       "OPC",
+       "OPER",
+       "QUES",
+       "MAV",
+       "RQS",
+       "RTG",
+       "STC",
+       "STS",
+       "SUM3",
+       "TDC"
+      ],
+      "default": "OFF"
      },
      "args": [
       "value"
      ],
      "subsystem": "TRIG",
-     "unverified": true
+     "unverified": true,
+     "notes": "String data, sent quoted: `TRIG:STAR:LINK OFF` is -148 \"Character data not allowed\", `\"OFF\"` is taken (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 47, Table 3-1; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
+    },
+    "Set_Trigger_Start_Link_CC": {
+     "scpi": "TRIG:STAR:LINK \"CC\"",
+     "description": "Set_Trigger_Start_Link → CC. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = CC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_CV": {
+     "scpi": "TRIG:STAR:LINK \"CV\"",
+     "description": "Set_Trigger_Start_Link → CV. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = CV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_ESB": {
+     "scpi": "TRIG:STAR:LINK \"ESB\"",
+     "description": "Set_Trigger_Start_Link → ESB. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = ESB — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_LSC": {
+     "scpi": "TRIG:STAR:LINK \"LSC\"",
+     "description": "Set_Trigger_Start_Link → LSC. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = LSC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_MAV": {
+     "scpi": "TRIG:STAR:LINK \"MAV\"",
+     "description": "Set_Trigger_Start_Link → MAV. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = MAV — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_OFF": {
+     "scpi": "TRIG:STAR:LINK \"OFF\"",
+     "description": "Set_Trigger_Start_Link → OFF. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_OPC": {
+     "scpi": "TRIG:STAR:LINK \"OPC\"",
+     "description": "Set_Trigger_Start_Link → OPC. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = OPC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_OPER": {
+     "scpi": "TRIG:STAR:LINK \"OPER\"",
+     "description": "Set_Trigger_Start_Link → OPER. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = OPER — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_QUES": {
+     "scpi": "TRIG:STAR:LINK \"QUES\"",
+     "description": "Set_Trigger_Start_Link → QUES. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = QUES — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_RQS": {
+     "scpi": "TRIG:STAR:LINK \"RQS\"",
+     "description": "Set_Trigger_Start_Link → RQS. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = RQS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_RTG": {
+     "scpi": "TRIG:STAR:LINK \"RTG\"",
+     "description": "Set_Trigger_Start_Link → RTG. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = RTG — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_STC": {
+     "scpi": "TRIG:STAR:LINK \"STC\"",
+     "description": "Set_Trigger_Start_Link → STC. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = STC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_STS": {
+     "scpi": "TRIG:STAR:LINK \"STS\"",
+     "description": "Set_Trigger_Start_Link → STS. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = STS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_SUM3": {
+     "scpi": "TRIG:STAR:LINK \"SUM3\"",
+     "description": "Set_Trigger_Start_Link → SUM3. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = SUM3 — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Link_TDC": {
+     "scpi": "TRIG:STAR:LINK \"TDC\"",
+     "description": "Set_Trigger_Start_Link → TDC. This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Link = TDC — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Trigger_Start_Delay": {
      "scpi": "TRIGger:STARt:DELay <value>",
@@ -784,6 +1525,46 @@
      ],
      "subsystem": "TRIG",
      "unverified": true
+    },
+    "Set_Trigger_Start_Source_BUS": {
+     "scpi": "TRIGger:STARt:SOURce BUS",
+     "scpiFast": "TRIG:STAR:SOUR BUS",
+     "description": "Set_Trigger_Start_Source → BUS. This command selects the power module input trigger source as follows",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Source = BUS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Source_EXT": {
+     "scpi": "TRIGger:STARt:SOURce EXT",
+     "scpiFast": "TRIG:STAR:SOUR EXT",
+     "description": "Set_Trigger_Start_Source → EXT. This command selects the power module input trigger source as follows",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Source = EXT — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Source_HOLD": {
+     "scpi": "TRIGger:STARt:SOURce HOLD",
+     "scpiFast": "TRIG:STAR:SOUR HOLD",
+     "description": "Set_Trigger_Start_Source → HOLD. This command selects the power module input trigger source as follows",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Source = HOLD — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Source_LINK": {
+     "scpi": "TRIGger:STARt:SOURce LINK",
+     "scpiFast": "TRIG:STAR:SOUR LINK",
+     "description": "Set_Trigger_Start_Source → LINK. This command selects the power module input trigger source as follows",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Source = LINK — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Trigger_Start_Source_TTLT": {
+     "scpi": "TRIGger:STARt:SOURce TTLT",
+     "scpiFast": "TRIG:STAR:SOUR TTLT",
+     "description": "Set_Trigger_Start_Source → TTLT. This command selects the power module input trigger source as follows",
+     "subsystem": "TRIG",
+     "unverified": true,
+     "notes": "Individual of selector Set_Trigger_Start_Source = TTLT — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Set_Voltage": {
      "scpi": "VOLT <value>",
@@ -860,6 +1641,14 @@
      "description": "System Reset",
      "group": "Common Commands",
      "subsystem": "Common"
+    },
+    "Reset_Module": {
+     "scpi": "*RST",
+     "description": "Reset Module",
+     "group": "Output Control",
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL <chan>;*RST`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
+     "unverified": true,
+     "alias_of": "Reset_Device"
     },
     "Trigger_Immediate": {
      "scpi": "*TRG",
@@ -999,26 +1788,14 @@
      "scpiFast": ":IMM:AMPL",
      "description": "This command directly programs the immediate current level of the power module",
      "subsystem": "IMM",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) pp. 35, 48: the manual writes [SOURce]:CURRent[:LEVel] [:IMMediate][:AMPLitude] and [SOURce]:VOLTage[:LEVel] [:IMMediate][:AMPlitude] with a space before [:IMMediate]; the scraper split there, so `:IMMediate:AMPlitude` alone is a fragment with no root — the real commands are CURR/VOLT (SOUR:CURR:LEV:IMM:AMPL, SOUR:VOLT:LEV:IMM:AMPL)"
     },
     "Do_Initiate_Immediate": {
      "scpi": "INIT:IMM",
      "description": "subsequent trigger action",
      "subsystem": "INIT",
-     "unverified": true
-    },
-    "S1_OFF": {
-     "scpi": "INST:NSEL 1;OUTP OFF",
-     "description": "S1 OFF",
-     "group": "Individual Output Control",
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
-     "unverified": true
-    },
-    "S1_ON": {
-     "scpi": "INST:NSEL 1;OUTP ON",
-     "description": "S1 ON",
-     "group": "Individual Output Control",
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
      "unverified": true
     },
     "Select_Channel": {
@@ -1027,21 +1804,9 @@
      "group": "Channel Selection",
      "subsystem": "INSTrument",
      "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
-     "unverified": true
-    },
-    "Reset_Module": {
-     "scpi": "INST:NSEL <chan>;*RST",
-     "description": "Reset Module",
-     "group": "Output Control",
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
-     "unverified": true
-    },
-    "Clear_Protection": {
-     "scpi": "INST:NSEL <chan>;OUTP:PROT:CLE",
-     "description": "Clear Protection",
-     "group": "Output Control",
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "Retired: Was `INST:NSEL <chan>`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. There is nothing to select."
     },
     "Do_List_Count": {
      "scpi": "LIST:COUN",
@@ -1080,6 +1845,14 @@
      "subsystem": "OUTPut",
      "notes": "Was `INST:NSEL <chan>;OUTP OFF`. Verified on the 66101A at gpib7,30,0, 2026-08-08."
     },
+    "S1_OFF": {
+     "scpi": "OUTP OFF",
+     "description": "S1 OFF",
+     "group": "Individual Output Control",
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL 1;OUTP OFF`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
+     "unverified": true,
+     "alias_of": "Output_OFF"
+    },
     "Output_ON": {
      "scpi": "OUTP ON",
      "description": "Output on.",
@@ -1087,16 +1860,33 @@
      "subsystem": "OUTPut",
      "notes": "Was `INST:NSEL <chan>;OUTP ON`. Verified on the 66101A at gpib7,30,0, 2026-08-08."
     },
+    "S1_ON": {
+     "scpi": "OUTP ON",
+     "description": "S1 ON",
+     "group": "Individual Output Control",
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL 1;OUTP ON`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
+     "unverified": true,
+     "alias_of": "Output_ON"
+    },
     "Do_Output_Dfi": {
      "scpi": "OUTP:DFI",
      "description": "DFI (Discrete Fault Indicator) Output",
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 39: OUTPut:DFI[:STATe] takes a <bool>; bare OUTP:DFI is a missing parameter — it is Set_Output_Dfi_Status"
     },
     "Do_Output_Protection": {
      "scpi": "OUTP:PROT",
      "description": "Do output protection",
      "subsystem": "OUTP",
+     "unverified": true
+    },
+    "Clear_Protection": {
+     "scpi": "OUTP:PROT:CLE",
+     "description": "Clear Protection",
+     "group": "Output Control",
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL <chan>;OUTP:PROT:CLE`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
      "unverified": true
     },
     "Do_Output_Ttltrg": {
@@ -1106,11 +1896,13 @@
      "unverified": true
     },
     "Do_Protection_Clear": {
-     "scpi": "PROTECTION:CLEAR",
-     "scpiFast": "PROT:CLE",
+     "scpi": "OUTPut:PROTection:CLEar",
+     "scpiFast": "OUTP:PROT:CLE",
      "description": "The Effect of Optional Headers",
      "subsystem": "PROTECTION",
-     "unverified": true
+     "unverified": true,
+     "notes": "Was `PROTECTION:CLEAR`: PROTection hangs off OUTPut — `OUTPut:PROTection:CLEar` (the HP 661xxA MPS Programming Guide 5959-3362 p. 41; the \"Effect of Optional Headers\" example the scraper read it from).",
+     "alias_of": "Clear_Protection"
     },
     "Do_Source_Voltage_Level_Immediate_Amplitude": {
      "scpi": "SOUR:VOLT:LEV:IMM:AMPL",
@@ -1213,7 +2005,9 @@
      "scpi": "TTLT:LINK",
      "description": "Do ttltrg link",
      "subsystem": "TTLT",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) ch. 3: there is no TTLT root node — the link is OUTPut:TTLTrg:LINK <CRD> (Set_Output_Ttltrg_Link)"
     },
     "Do_Voltage_Immediate": {
      "scpi": "VOLT:IMM",
@@ -1266,7 +2060,7 @@
    },
    "rig": {
     "Set_S1_Levels": {
-     "scpi": "INST:NSEL 1;VOLT <volt>;CURR <curr>",
+     "scpi": "VOLT <volt>;:CURR <curr>",
      "description": "Set S1 Levels",
      "arg": {
       "kind": "numeric",
@@ -1277,35 +2071,7 @@
       "volt",
       "curr"
      ],
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
-     "unverified": true
-    },
-    "Set_Voltage_Current": {
-     "scpi": "INST:NSEL <chan>;VOLT <voltage>;CURR <current>",
-     "description": "Set Voltage Current",
-     "arg": {
-      "kind": "integer"
-     },
-     "group": "MPS Settings",
-     "args": [
-      "voltage",
-      "current"
-     ],
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
-     "unverified": true
-    },
-    "Set_Protection": {
-     "scpi": "INST:NSEL <chan>;VOLT:PROT <ovp_level>;CURR:PROT:STAT <ocp_state>",
-     "description": "Set Protection",
-     "arg": {
-      "kind": "integer"
-     },
-     "group": "MPS Settings",
-     "args": [
-      "ovp_level",
-      "ocp_state"
-     ],
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL 1;VOLT <volt>;CURR <curr>`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
      "unverified": true
     },
     "Set_Levels": {
@@ -1322,7 +2088,37 @@
       "kind": "numeric",
       "unit": "V",
       "limits": "query"
-     }
+     },
+     "alias_of": "Set_S1_Levels"
+    },
+    "Set_Voltage_Current": {
+     "scpi": "VOLT <voltage>;:CURR <current>",
+     "description": "Set Voltage Current",
+     "arg": {
+      "kind": "integer"
+     },
+     "group": "MPS Settings",
+     "args": [
+      "voltage",
+      "current"
+     ],
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL <chan>;VOLT <voltage>;CURR <current>`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
+     "unverified": true,
+     "alias_of": "Set_S1_Levels"
+    },
+    "Set_Protection": {
+     "scpi": "VOLT:PROT <ovp_level>;:CURR:PROT:STAT <ocp_state>",
+     "description": "Set Protection",
+     "arg": {
+      "kind": "integer"
+     },
+     "group": "MPS Settings",
+     "args": [
+      "ovp_level",
+      "ocp_state"
+     ],
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL <chan>;VOLT:PROT <ovp_level>;CURR:PROT:STAT <ocp_state>`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
+     "unverified": true
     }
    },
    "nab": {
@@ -1422,10 +2218,11 @@
      "description": "RST Value OFF",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "BOOL"
      },
      "subsystem": "CAL",
-     "unverified": true
+     "unverified": true,
+     "notes": "Returns BOOL: an {OFF|ON} state answers 0 or 1 (5959-3362 Ch. 4; the set of this node is bool)."
     },
     "Get_Current_Trigger": {
      "scpi": "CURR:TRIG?",
@@ -1444,10 +2241,11 @@
      "description": "This command turns the power module optional front panel voltage and current displays on and off",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "BOOL"
      },
      "subsystem": "DISP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Returns BOOL: an {OFF|ON} state answers 0 or 1 (5959-3362 Ch. 4; the set of this node is bool)."
     },
     "Get_Immediate_Amplitude": {
      "scpi": ":IMMediate:AMPlitude?",
@@ -1457,7 +2255,9 @@
       "count": 1
      },
      "subsystem": "IMM",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) pp. 35, 48: the manual writes [SOURce]:CURRent[:LEVel] [:IMMediate][:AMPLitude] and [SOURce]:VOLTage[:LEVel] [:IMMediate][:AMPlitude] with a space before [:IMMediate]; the scraper split there, so `:IMMediate:AMPlitude` alone is a fragment with no root — the real commands are CURR/VOLT (SOUR:CURR:LEV:IMM:AMPL, SOUR:VOLT:LEV:IMM:AMPL)"
     },
     "Get_Initiate_Continuous": {
      "scpi": "INITiate:CONTinuous?",
@@ -1465,41 +2265,18 @@
      "description": "Controlling Triggers",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "BOOL"
      },
      "subsystem": "INIT",
-     "unverified": true
-    },
-    "Read_Values": {
-     "scpi": "INST:NSEL <chan>;MEAS:VOLT?;MEAS:CURR?",
-     "description": "Read Voltage and Current",
-     "returns": {
-      "count": 2,
-      "separator": ";",
-      "fields": [
-       {
-        "name": "voltage",
-        "type": "NR3",
-        "unit": "V"
-       },
-       {
-        "name": "current",
-        "type": "NR3",
-        "unit": "A"
-       }
-      ]
-     },
-     "group": "MPS Metering",
-     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08.",
-     "unverified": true
+     "unverified": true,
+     "notes": "Returns BOOL: an {OFF|ON} state answers 0 or 1 (5959-3362 Ch. 4; the set of this node is bool)."
     },
     "Get_List_Current_Points": {
      "scpi": "LIST:CURR:POIN?",
      "description": "Controlling List-Mode Output",
      "returns": {
       "count": 1,
-      "type": "NR1",
-      "unit": "A"
+      "type": "NR1"
      },
      "subsystem": "LIST",
      "unverified": true
@@ -1519,8 +2296,7 @@
      "description": "Controlling List-Mode Output",
      "returns": {
       "count": 1,
-      "type": "NR1",
-      "unit": "V"
+      "type": "NR1"
      },
      "subsystem": "LIST",
      "unverified": true
@@ -1548,6 +2324,30 @@
      },
      "notes": "Was `INST:NSEL <chan>;MEAS:VOLT?;MEAS:CURR?` — see the module docstring; it answered nothing here on either count. Verified on the 66101A at gpib7,30,0, 2026-08-08."
     },
+    "Read_Values": {
+     "scpi": "MEAS:VOLT?;:MEAS:CURR?",
+     "description": "Read Voltage and Current",
+     "returns": {
+      "count": 2,
+      "separator": ";",
+      "fields": [
+       {
+        "name": "voltage",
+        "type": "NR3",
+        "unit": "V"
+       },
+       {
+        "name": "current",
+        "type": "NR3",
+        "unit": "A"
+       }
+      ]
+     },
+     "group": "MPS Metering",
+     "notes": "Undefined on a module addressed at its own GPIB secondary address, which is how all seven on this bench are wired — `SYST:ERR?` answers -113 after it, and it silently kills any reply chained behind it. Correct only for a mainframe addressed as one instrument. Checked 2026-08-08. Was `INST:NSEL <chan>;MEAS:VOLT?;MEAS:CURR?`: the 661xxA has no INSTrument subsystem (the HP 661xxA MPS Programming Guide 5959-3362 has none) — each module is its own GPIB secondary address (Dev730-N), and the bench answered -113 after `INST:NSEL`, which also killed every reply chained behind it. The module's own commands, each from the root (p. 41, 48, 35, 33).",
+     "unverified": true,
+     "alias_of": "Get_Values"
+    },
     "Get_Output_Relay_Status": {
      "scpi": "OUTP:REL:STAT?",
      "description": "This command is valid only if the power module is configured for the optional relay connector",
@@ -1556,27 +2356,30 @@
       "type": "BOOL"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Valid only with the optional relay connector: a module without it answers -241 \"Hardware missing\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 41; seen on the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Output_Relay": {
      "scpi": "OUTP:REL?",
      "description": "Output Subsystem",
      "returns": {
       "count": 1,
-      "type": "NR1"
+      "type": "BOOL"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "OUTPut:RELay[:STATe]? answers 0|1. Valid only with the optional relay connector: a module without it answers -241 \"Hardware missing\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 41; seen on the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Output_Ttltrg_Link": {
      "scpi": "OUTP:TTLT:LINK?",
      "description": "Controlling Triggers",
      "returns": {
       "count": 1,
-      "type": "BOOL"
+      "type": "STR"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "String data from Table 3-1, quoted: answers \"OFF\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 42; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Output_Ttltrg_Source": {
      "scpi": "OUTP:TTLT:SOUR?",
@@ -1604,10 +2407,11 @@
      "description": "This command specifies which events within the power module are linked to DFI source events",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "STR"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "String data from Table 3-1, quoted: answers \"SUM3\", the *RST value (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 40; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Output_Dfi_Source": {
      "scpi": "OUTPut:DFI:SOUR?",
@@ -1615,10 +2419,11 @@
      "description": "This command selects the source for DFI events",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "CRD"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "The only source is LINK; answers LINK (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 40; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Output_Dfi_Status": {
      "scpi": "OUTPut:DFI:STATe?",
@@ -1626,10 +2431,11 @@
      "description": "This command enables or disables the discrete fault indicator (DFI) signal to the power module backplane",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "BOOL"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Answers 0|1 (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 39; answered 0 on the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Output_Protection_Delay": {
      "scpi": "OUTPut:PROTection:DELay?",
@@ -1649,10 +2455,11 @@
      "description": "This command is valid only if the power module is configured for the optional relay connector",
      "returns": {
       "count": 1,
-      "type": "NR1"
+      "type": "CRD"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Answers NORM|REV. Valid only with the optional relay connector: a module without it answers -241 \"Hardware missing\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 41; seen on the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Output_Status": {
      "scpi": "OUTPut:STATe?",
@@ -1660,10 +2467,11 @@
      "description": "If the power module is configured to use the relay option, the command opens the relay contacts when the output is disabled and closes them when it is enabled",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "BOOL"
      },
      "subsystem": "OUTP",
-     "unverified": true
+     "unverified": true,
+     "notes": "Returns BOOL: an {OFF|ON} state answers 0 or 1 (5959-3362 Ch. 4; the set of this node is bool)."
     },
     "Get_Questionable_Event": {
      "scpi": "QUES:EVEN?",
@@ -1673,7 +2481,9 @@
       "type": "NR1"
      },
      "subsystem": "QUES",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "QUES:EVEN? answers -113 Undefined header on the 66104A (bench 2026-11-07): a scrape fragment of STAT:QUES:EVEN?, which is Get_Status_Questionable_Event"
     },
     "Get_Source_Current_Level_Immediate_Amplitude": {
      "scpi": "SOUR:CURR:LEV:IMM:AMPL?",
@@ -1681,7 +2491,7 @@
      "returns": {
       "count": 1,
       "type": "NR3",
-      "unit": "V"
+      "unit": "A"
      },
      "subsystem": "SOUR",
      "unverified": true
@@ -1692,7 +2502,7 @@
      "returns": {
       "count": 1,
       "type": "NR3",
-      "unit": "V"
+      "unit": "A"
      },
      "subsystem": "SOUR",
      "unverified": true
@@ -1714,14 +2524,16 @@
       "count": 1
      },
      "subsystem": "SOUR",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "SOUR:LIST:DWEL? and LIST:DWEL? answer -113 Undefined header on the 66103A (bench 2026-11-09); LIST:DWEL:POIN? is the query that answers"
     },
     "Get_Source_List_Step": {
      "scpi": "SOUR:LIST:STEP?",
      "description": "In either mode, triggers that occur during a dwell interval are ignored",
      "returns": {
       "count": 1,
-      "type": "NR1"
+      "type": "CRD"
      },
      "subsystem": "SOUR",
      "unverified": true
@@ -1757,7 +2569,9 @@
       "unit": "V"
      },
      "subsystem": "SOUR",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "SOUR:VOLT:SENS? answers -113 Undefined header on the 66103A (bench 2026-11-09): a fragment of VOLT:SENS:SOUR?, which answers INT"
     },
     "Get_Source_Current_Mode": {
      "scpi": "SOURce:CURRent:MODE?",
@@ -1765,7 +2579,7 @@
      "description": "LIST:CURR . If the LIST parameter is used, then the output current may be changed by the subsequent execution of a list",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "CRD"
      },
      "subsystem": "SOUR",
      "unverified": true
@@ -1776,10 +2590,11 @@
      "description": "This command enables or disables the power module overcurrent (OC) protection function",
      "returns": {
       "count": 1,
-      "type": "NR3"
+      "type": "BOOL"
      },
      "subsystem": "SOUR",
-     "unverified": true
+     "unverified": true,
+     "notes": "Returns BOOL: an {OFF|ON} state answers 0 or 1 (5959-3362 Ch. 4; the set of this node is bool)."
     },
     "Get_Source_List_Count": {
      "scpi": "SOURce:LIST:COUNt?",
@@ -1812,7 +2627,9 @@
       "type": "NR1"
      },
      "subsystem": "SOUR",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "A scrape misreading of DWEL: SOUR:LIST:DWFL1:POIN? answers -113 on the 66103A (bench 2026-11-09); LIST:DWEL:POIN? is the real query"
     },
     "Get_Source_List_Voltage_Points": {
      "scpi": "SOURce:LIST:VOLTage:POINts?",
@@ -1820,8 +2637,7 @@
      "description": "This query returns the number of points specified in LIST:VOLT",
      "returns": {
       "count": 1,
-      "type": "NR1",
-      "unit": "V"
+      "type": "NR1"
      },
      "subsystem": "SOUR",
      "unverified": true
@@ -1981,7 +2797,9 @@
       "type": "NR1"
      },
      "subsystem": "STAT",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "A scrape misspelling: STAT:QUES:PTRansitiion? answers -113 on the 66103A (bench 2026-11-09); STAT:QUES:PTR? is the real query"
     },
     "Read_Error": {
      "scpi": "SYST:ERR?",
@@ -2018,10 +2836,11 @@
      "description": "Controlling Triggers",
      "returns": {
       "count": 1,
-      "type": "BOOL"
+      "type": "STR"
      },
      "subsystem": "TRIG",
-     "unverified": true
+     "unverified": true,
+     "notes": "TRIG[:STAR]:LINK? — string data from Table 3-1, quoted: answers \"OFF\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 47; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Trigger_Source": {
      "scpi": "TRIG:SOUR?",
@@ -2051,10 +2870,11 @@
      "description": "This command specifies which event conditions within the power module are linked to trigger source events when LINK is the parameter of the TRIG:SOUR command",
      "returns": {
       "count": 1,
-      "type": "CRD"
+      "type": "STR"
      },
      "subsystem": "TRIG",
-     "unverified": true
+     "unverified": true,
+     "notes": "String data from Table 3-1, quoted: answers \"OFF\" (HP 66lxxA MPS Programming Guide 5959-3362 (https://xdevs.com/doc/HP_Agilent_Keysight/661xxA_programming.pdf) p. 47; the 66102A at gpib7,30,1 (Dev730-1), 2026-11-06)."
     },
     "Get_Trigger_Start_Source": {
      "scpi": "TRIGger:STARt:SOURce?",
@@ -2109,7 +2929,9 @@
       "unit": "V"
      },
      "subsystem": "VOLT",
-     "unverified": true
+     "unverified": true,
+     "retired": true,
+     "retired_because": "The same header as SOUR:VOLT:SENS?, which answers -113 on the 66103A (bench 2026-11-09): a fragment of VOLT:SENS:SOUR?"
     },
     "Get_Voltage_Trigger": {
      "scpi": "VOLT:TRIG?",
@@ -2164,7 +2986,7 @@
      "notes": "The panel's whole readback: every control on the module page names this as its `readback`, so ONE query after any write leaves nothing on screen that the instrument has not just confirmed.\n\noper_condition is the Operation Condition register. Bit 8 (256) is CV and bit 10 (1024) is CC — measured, not assumed: output on at 2 V into no load reads +256, and the same 2 V behind a 1 mA limit reads +1024 with MEAS:VOLT? collapsed to 0. Output off reads +0.\n\n`:STAT:QUES:COND?` is deliberately NOT chained on the end. It answers on its own and in a pair with :STAT:OPER:COND?, but appended to these six the whole reply is lost — and a chain that fails takes the five good values with it. Verified on the 66101A at gpib7,30,0, 2026-08-08."
     }
    },
-   "hash": "205375b9bb9c062e69bd5d4442aa0b29c5637f6df98eb79569785ef283547c33",
+   "hash": "a2a09d72f01247ffd4c45bb444568e896283ec0ef61aa8fa109b4e1cb1e910a1",
    "origin": "INSTRUMENTS/INSTRUMENT.Power/66104A/66104A.komand"
   }
  },

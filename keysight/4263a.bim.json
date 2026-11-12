@@ -141,16 +141,80 @@
     "Primary_Parameter": {
      "scpi": ":CALCulate1:FORMat <param>",
      "scpiFast": ":CALC1:FORM <param>",
-     "description": "Selects the primary measurement parameter (e.g. CP, CS, LP, LS, R, Z).",
+     "description": "Selects the primary measurement parameter (Cp, Cs, Lp, Ls, R/G, |Z|/|Y|).",
      "arg": {
-      "kind": "enum"
+      "kind": "enum",
+      "values": [
+       "CP",
+       "CS",
+       "LP",
+       "LS",
+       "REAL",
+       "MLIN"
+      ],
+      "labels": {
+       "CP": "parallel capacitance",
+       "CS": "series capacitance",
+       "LP": "parallel inductance",
+       "LS": "series inductance",
+       "REAL": "R under impedance FIMP, G under admittance FADM",
+       "MLIN": "|Z| under FIMP, |Y| under FADM"
+      }
      },
      "args": [
       "param"
      ],
      "subsystem": "CALCulate",
      "unverified": true,
-     "notes": "Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); header recalled from the 4263B User's Guide 04263-90040 ch. 8, not confirmed; path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+     "notes": "4263B Operation Manual 04263-90041 p. 5-9: CALCulate1:FORMat REAL|MLINear|CP|CS|LP|LS; path confirmed by its query / the unit's *LRN? (`:CALC1:FORM CP`, bench 2026-11-12); options listed 2026-11-11 so each is also its own SET (owner: selector AND individuals); the setting itself never sent, so still unverified"
+    },
+    "Primary_Parameter_CP": {
+     "scpi": ":CALCulate1:FORMat CP",
+     "scpiFast": ":CALC1:FORM CP",
+     "description": "Primary_Parameter → CP (parallel capacitance). Selects the primary measurement parameter (Cp, Cs, Lp, Ls, R/G, |Z|/|Y|).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Primary_Parameter = CP — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Primary_Parameter_CS": {
+     "scpi": ":CALCulate1:FORMat CS",
+     "scpiFast": ":CALC1:FORM CS",
+     "description": "Primary_Parameter → CS (series capacitance). Selects the primary measurement parameter (Cp, Cs, Lp, Ls, R/G, |Z|/|Y|).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Primary_Parameter = CS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Primary_Parameter_LP": {
+     "scpi": ":CALCulate1:FORMat LP",
+     "scpiFast": ":CALC1:FORM LP",
+     "description": "Primary_Parameter → LP (parallel inductance). Selects the primary measurement parameter (Cp, Cs, Lp, Ls, R/G, |Z|/|Y|).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Primary_Parameter = LP — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Primary_Parameter_LS": {
+     "scpi": ":CALCulate1:FORMat LS",
+     "scpiFast": ":CALC1:FORM LS",
+     "description": "Primary_Parameter → LS (series inductance). Selects the primary measurement parameter (Cp, Cs, Lp, Ls, R/G, |Z|/|Y|).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Primary_Parameter = LS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Primary_Parameter_MLIN": {
+     "scpi": ":CALCulate1:FORMat MLIN",
+     "scpiFast": ":CALC1:FORM MLIN",
+     "description": "Primary_Parameter → MLIN (|Z| under FIMP, |Y| under FADM). Selects the primary measurement parameter (Cp, Cs, Lp, Ls, R/G, |Z|/|Y|).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Primary_Parameter = MLIN — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Primary_Parameter_REAL": {
+     "scpi": ":CALCulate1:FORMat REAL",
+     "scpiFast": ":CALC1:FORM REAL",
+     "description": "Primary_Parameter → REAL (R under impedance FIMP, G under admittance FADM). Selects the primary measurement parameter (Cp, Cs, Lp, Ls, R/G, |Z|/|Y|).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Primary_Parameter = REAL — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Limit_Lower": {
      "scpi": ":CALCulate1:LIMit:LOWer <limit>",
@@ -184,6 +248,22 @@
      "unverified": true,
      "notes": "Path fixed 2026-11-11 (was `:CALCulate:LIMit:STATe <state>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-10: `:CALCulate{1|2}:LIMit:STATe`; the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:CALC1:LIM:STAT 0`. Never sent in this form, so still unverified"
     },
+    "Limit_State_OFF": {
+     "scpi": ":CALCulate1:LIMit:STATe OFF",
+     "scpiFast": ":CALC1:LIM:STAT OFF",
+     "description": "Limit_State → OFF. Enables or disables the comparator function.",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Limit_State = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Limit_State_ON": {
+     "scpi": ":CALCulate1:LIMit:STATe ON",
+     "scpiFast": ":CALC1:LIM:STAT ON",
+     "description": "Limit_State → ON. Enables or disables the comparator function.",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Limit_State = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Limit_Upper": {
      "scpi": ":CALCulate1:LIMit:UPPer <limit>",
      "scpiFast": ":CALC1:LIM:UPP <limit>",
@@ -203,14 +283,88 @@
      "scpiFast": ":CALC2:FORM <param>",
      "description": "Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
      "arg": {
-      "kind": "enum"
+      "kind": "enum",
+      "values": [
+       "IMAG",
+       "PHAS",
+       "D",
+       "Q",
+       "REAL",
+       "LP",
+       "RP"
+      ],
+      "labels": {
+       "IMAG": "X under FIMP, B under FADM",
+       "PHAS": "θ",
+       "D": "dissipation factor",
+       "Q": "quality factor",
+       "REAL": "Rs/G",
+       "LP": "Lp",
+       "RP": "Rp"
+      }
      },
      "args": [
       "param"
      ],
      "subsystem": "CALCulate",
      "unverified": true,
-     "notes": "Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); header recalled from the 4263B User's Guide 04263-90040 ch. 8, not confirmed; path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+     "notes": "Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); header recalled from the 4263B User's Guide 04263-90040 ch. 8, not confirmed; path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified; options 2026-11-11 from the 4263B Operation Manual p. 5-9 (CALCulate2:FORMat IMAGinary|PHASe|D|Q|REAL|LP|RP; INV left out, its meaning unstated)"
+    },
+    "Secondary_Parameter_D": {
+     "scpi": ":CALCulate2:FORMat D",
+     "scpiFast": ":CALC2:FORM D",
+     "description": "Secondary_Parameter → D (dissipation factor). Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Secondary_Parameter = D — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Secondary_Parameter_IMAG": {
+     "scpi": ":CALCulate2:FORMat IMAG",
+     "scpiFast": ":CALC2:FORM IMAG",
+     "description": "Secondary_Parameter → IMAG (X under FIMP, B under FADM). Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Secondary_Parameter = IMAG — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Secondary_Parameter_LP": {
+     "scpi": ":CALCulate2:FORMat LP",
+     "scpiFast": ":CALC2:FORM LP",
+     "description": "Secondary_Parameter → LP (Lp). Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Secondary_Parameter = LP — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Secondary_Parameter_PHAS": {
+     "scpi": ":CALCulate2:FORMat PHAS",
+     "scpiFast": ":CALC2:FORM PHAS",
+     "description": "Secondary_Parameter → PHAS (θ). Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Secondary_Parameter = PHAS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Secondary_Parameter_Q": {
+     "scpi": ":CALCulate2:FORMat Q",
+     "scpiFast": ":CALC2:FORM Q",
+     "description": "Secondary_Parameter → Q (quality factor). Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Secondary_Parameter = Q — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Secondary_Parameter_REAL": {
+     "scpi": ":CALCulate2:FORMat REAL",
+     "scpiFast": ":CALC2:FORM REAL",
+     "description": "Secondary_Parameter → REAL (Rs/G). Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Secondary_Parameter = REAL — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Secondary_Parameter_RP": {
+     "scpi": ":CALCulate2:FORMat RP",
+     "scpiFast": ":CALC2:FORM RP",
+     "description": "Secondary_Parameter → RP (Rp). Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Individual of selector Secondary_Parameter = RP — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Display_State": {
      "scpi": ":DISPlay:STATe <state>",
@@ -230,6 +384,22 @@
      "unverified": true,
      "notes": "4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-19: `:DISPlay[:WINDow][:STATe]` — the path is right. Certify 2026-11-12 03:02 UTC: OFF read back 0 and ON read back 1 (both agreed); the first error query after OFF read -113 and the next two read +0 — the -113 is not shown to come from this header (the tries just before were the load commands CURR:TLEV?, each -113). Still unverified"
     },
+    "Display_State_OFF": {
+     "scpi": ":DISPlay:STATe OFF",
+     "scpiFast": ":DISP:STAT OFF",
+     "description": "Display_State → OFF. Turns the display ON or OFF.",
+     "subsystem": "DISPlay",
+     "unverified": true,
+     "notes": "Individual of selector Display_State = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Display_State_ON": {
+     "scpi": ":DISPlay:STATe ON",
+     "scpiFast": ":DISP:STAT ON",
+     "description": "Display_State → ON. Turns the display ON or OFF.",
+     "subsystem": "DISPlay",
+     "unverified": true,
+     "notes": "Individual of selector Display_State = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Init_Continuous": {
      "scpi": ":INITiate:CONTinuous <state>",
      "scpiFast": ":INIT:CONT <state>",
@@ -247,6 +417,22 @@
      "subsystem": "INITiate",
      "unverified": true,
      "notes": "Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+    },
+    "Init_Continuous_OFF": {
+     "scpi": ":INITiate:CONTinuous OFF",
+     "scpiFast": ":INIT:CONT OFF",
+     "description": "Init_Continuous → OFF. Enables or disables continuous triggering.",
+     "subsystem": "INITiate",
+     "unverified": true,
+     "notes": "Individual of selector Init_Continuous = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Init_Continuous_ON": {
+     "scpi": ":INITiate:CONTinuous ON",
+     "scpiFast": ":INIT:CONT ON",
+     "description": "Init_Continuous → ON. Enables or disables continuous triggering.",
+     "subsystem": "INITiate",
+     "unverified": true,
+     "notes": "Individual of selector Init_Continuous = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Average_Count": {
      "scpi": ":SENSe:AVERage:COUNt <count>",
@@ -280,6 +466,22 @@
      "unverified": true,
      "notes": "Path fixed 2026-11-11 (was `:SENSe:VOLTage:RANGe:AUTO <state>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-26: no SENSe:VOLTage subsystem — auto range is `[:SENSe]:FIMPedance:RANGe:AUTO`; the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:FIMP:APER +6.5E-02;RANG:AUTO 1`. Never sent in this form, so still unverified"
     },
+    "Voltage_Range_Auto_OFF": {
+     "scpi": ":SENSe:FIMPedance:RANGe:AUTO OFF",
+     "scpiFast": ":SENS:FIMP:RANG:AUTO OFF",
+     "description": "Voltage_Range_Auto → OFF. Turns impedance auto-ranging ON or OFF (OFF = hold range); the name is kept for the panels that bind it.",
+     "subsystem": "SENSe",
+     "unverified": true,
+     "notes": "Individual of selector Voltage_Range_Auto = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Voltage_Range_Auto_ON": {
+     "scpi": ":SENSe:FIMPedance:RANGe:AUTO ON",
+     "scpiFast": ":SENS:FIMP:RANG:AUTO ON",
+     "description": "Voltage_Range_Auto → ON. Turns impedance auto-ranging ON or OFF (OFF = hold range); the name is kept for the panels that bind it.",
+     "subsystem": "SENSe",
+     "unverified": true,
+     "notes": "Individual of selector Voltage_Range_Auto = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Current_Range": {
      "scpi": ":SENSe:FIMPedance:RANGe:UPPer <range>",
      "scpiFast": ":SENS:FIMP:RANG:UPP <range>",
@@ -294,19 +496,43 @@
      "unverified": true,
      "notes": "Path fixed 2026-11-11 (was `:SENSe:CURRent:RANGe <range>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-27: the 4263B has no SENSe:CURRent subsystem — its one measurement range is the impedance range `[:SENSe]:FIMPedance:RANGe[:UPPer] <ohms>` (0.1, 1, 10, 100, 1k, 10k, 100k, 1M; MIN/MAX/UP/DOWN); the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:FIMP:APER …;RANG:AUTO 1`. Never sent in this form, so still unverified"
     },
+    "Measurement_Function_FADM": {
+     "scpi": ":SENSe:FUNCtion \"FADM\"",
+     "scpiFast": ":SENS:FUNC \"FADM\"",
+     "description": "Measurement_Function → \"FADM\" (admittance). Selects the measurement: impedance (FIMP) or admittance (FADM).",
+     "subsystem": "SENSe",
+     "unverified": true,
+     "notes": "Individual of selector Measurement_Function = \"FADM\" — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Measurement_Function_FIMP": {
+     "scpi": ":SENSe:FUNCtion \"FIMP\"",
+     "scpiFast": ":SENS:FUNC \"FIMP\"",
+     "description": "Measurement_Function → \"FIMP\" (impedance). Selects the measurement: impedance (FIMP) or admittance (FADM).",
+     "subsystem": "SENSe",
+     "unverified": true,
+     "notes": "Individual of selector Measurement_Function = \"FIMP\" — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Measurement_Function": {
      "scpi": ":SENSe:FUNCtion <function>",
      "scpiFast": ":SENS:FUNC <function>",
-     "description": "Selects measurement parameters (e.g., CP-D, LS-Q).",
+     "description": "Selects the measurement: impedance (FIMP) or admittance (FADM).",
      "arg": {
-      "kind": "enum"
+      "kind": "enum",
+      "values": [
+       "\"FIMP\"",
+       "\"FADM\""
+      ],
+      "labels": {
+       "\"FIMP\"": "impedance",
+       "\"FADM\"": "admittance"
+      }
      },
      "args": [
       "function"
      ],
      "subsystem": "SENSe",
      "unverified": true,
-     "notes": "The 4263B's SENSe:FUNCtion selects the measurement (impedance or the transformer option); the parameter pair is CALCulate1/2:FORMat (Primary_Parameter / Secondary_Parameter); path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+     "notes": "The 4263B's SENSe:FUNCtion selects the measurement (impedance or the transformer option); the parameter pair is CALCulate1/2:FORMat (Primary_Parameter / Secondary_Parameter); path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified; options 2026-11-11: \"FIMP\" / \"FADM\" quoted as the unit's *LRN? (`:FUNC \"FADM\"`) and the rigs write them"
     },
     "Set_Test_Frequency": {
      "scpi": ":SOURce:FREQuency <freq>",
@@ -371,6 +597,22 @@
      "unverified": true,
      "notes": "Path fixed 2026-11-11 (was `:SOURce:BIAS:STATe <state>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-30: no SOURce:BIAS subsystem — the DC bias is the voltage offset `:SOURce:VOLTage[:LEVel][:IMMediate]:OFFSet:STATe`; the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:SOUR:FREQ …;VOLT …;VOLT:OFFS:STAT 0`. ON applies DC bias to the DUT. Never sent in this form, so still unverified"
     },
+    "Set_Bias_State_OFF": {
+     "scpi": ":SOURce:VOLTage:OFFSet:STATe OFF",
+     "scpiFast": ":SOUR:VOLT:OFFS:STAT OFF",
+     "description": "Set_Bias_State → OFF. Turns the DC bias ON or OFF.",
+     "subsystem": "SOURce",
+     "unverified": true,
+     "notes": "Individual of selector Set_Bias_State = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Bias_State_ON": {
+     "scpi": ":SOURce:VOLTage:OFFSet:STATe ON",
+     "scpiFast": ":SOUR:VOLT:OFFS:STAT ON",
+     "description": "Set_Bias_State → ON. Turns the DC bias ON or OFF.",
+     "subsystem": "SOURce",
+     "unverified": true,
+     "notes": "Individual of selector Set_Bias_State = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Set_Beeper": {
      "scpi": ":SYSTem:BEEPer:STATe <state>",
      "scpiFast": ":SYST:BEEP:STAT <state>",
@@ -388,6 +630,22 @@
      "subsystem": "SYSTem",
      "unverified": true
     },
+    "Set_Beeper_OFF": {
+     "scpi": ":SYSTem:BEEPer:STATe OFF",
+     "scpiFast": ":SYST:BEEP:STAT OFF",
+     "description": "Set_Beeper → OFF. Turns the front-panel beeper ON or OFF.",
+     "subsystem": "SYSTem",
+     "unverified": true,
+     "notes": "Individual of selector Set_Beeper = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Set_Beeper_ON": {
+     "scpi": ":SYSTem:BEEPer:STATe ON",
+     "scpiFast": ":SYST:BEEP:STAT ON",
+     "description": "Set_Beeper → ON. Turns the front-panel beeper ON or OFF.",
+     "subsystem": "SYSTem",
+     "unverified": true,
+     "notes": "Individual of selector Set_Beeper = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
     "Key_Lock": {
      "scpi": ":SYSTem:KLOCk <state>",
      "scpiFast": ":SYST:KLOC <state>",
@@ -404,6 +662,22 @@
      ],
      "subsystem": "SYSTem",
      "unverified": true
+    },
+    "Key_Lock_OFF": {
+     "scpi": ":SYSTem:KLOCk OFF",
+     "scpiFast": ":SYST:KLOC OFF",
+     "description": "Key_Lock → OFF. Locks or unlocks the front-panel keys.",
+     "subsystem": "SYSTem",
+     "unverified": true,
+     "notes": "Individual of selector Key_Lock = OFF — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Key_Lock_ON": {
+     "scpi": ":SYSTem:KLOCk ON",
+     "scpiFast": ":SYST:KLOC ON",
+     "description": "Key_Lock → ON. Locks or unlocks the front-panel keys.",
+     "subsystem": "SYSTem",
+     "unverified": true,
+     "notes": "Individual of selector Key_Lock = ON — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     },
     "Trigger_Delay": {
      "scpi": ":TRIGger:DELay <seconds>",
@@ -425,14 +699,58 @@
      "scpiFast": ":TRIG:SOUR <source>",
      "description": "Selects trigger source (INT, MAN, EXT, or BUS).",
      "arg": {
-      "kind": "enum"
+      "kind": "enum",
+      "values": [
+       "BUS",
+       "EXT",
+       "MAN",
+       "INT"
+      ],
+      "labels": {
+       "BUS": "*TRG / GET",
+       "EXT": "rear trigger input",
+       "MAN": "front-panel key",
+       "INT": "free run"
+      }
      },
      "args": [
       "source"
      ],
      "subsystem": "TRIGger",
      "unverified": true,
-     "notes": "path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+     "notes": "path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified; options 2026-11-11 from the 4263B Operation Manual (TRIGger:SOURce BUS|EXTernal|MANual|INTernal); the unit's *LRN? answers SOUR INT"
+    },
+    "Trigger_Source_BUS": {
+     "scpi": ":TRIGger:SOURce BUS",
+     "scpiFast": ":TRIG:SOUR BUS",
+     "description": "Trigger_Source → BUS (*TRG / GET). Selects trigger source (INT, MAN, EXT, or BUS).",
+     "subsystem": "TRIGger",
+     "unverified": true,
+     "notes": "Individual of selector Trigger_Source = BUS — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Trigger_Source_EXT": {
+     "scpi": ":TRIGger:SOURce EXT",
+     "scpiFast": ":TRIG:SOUR EXT",
+     "description": "Trigger_Source → EXT (rear trigger input). Selects trigger source (INT, MAN, EXT, or BUS).",
+     "subsystem": "TRIGger",
+     "unverified": true,
+     "notes": "Individual of selector Trigger_Source = EXT — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Trigger_Source_INT": {
+     "scpi": ":TRIGger:SOURce INT",
+     "scpiFast": ":TRIG:SOUR INT",
+     "description": "Trigger_Source → INT (free run). Selects trigger source (INT, MAN, EXT, or BUS).",
+     "subsystem": "TRIGger",
+     "unverified": true,
+     "notes": "Individual of selector Trigger_Source = INT — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
+    },
+    "Trigger_Source_MAN": {
+     "scpi": ":TRIGger:SOURce MAN",
+     "scpiFast": ":TRIG:SOUR MAN",
+     "description": "Trigger_Source → MAN (front-panel key). Selects trigger source (INT, MAN, EXT, or BUS).",
+     "subsystem": "TRIGger",
+     "unverified": true,
+     "notes": "Individual of selector Trigger_Source = MAN — written by _komand/expand_selectors.py from the selector; edit the selector (its arg.values / arg.labels), not this. Unverified until the bench sends this option."
     }
    },
    "do": {
@@ -512,7 +830,7 @@
     "Nab_All_C": {
      "scpi": "*TRG;*WAI;:FETCh?",
      "scpiFast": "*TRG;*WAI;:FETC?",
-     "description": "One C reading on the rigged setup: triggers and reads status, CP, D.",
+     "description": "One C reading on the rigged setup: triggers and reads status, cp, d.",
      "group": "All C",
      "subsystem": "MEASure",
      "unverified": true,
@@ -534,12 +852,39 @@
        }
       ]
      },
-     "notes": "Friends: Rig_All_C once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_C as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; run Rig_All_C first — the reading is whatever the meter is set to"
+     "notes": "Friends: Rig_All_C once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_C as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the CP/D spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ); run Rig_All_C first — the reading is whatever the meter is set to"
+    },
+    "Nab_All_G": {
+     "scpi": "*TRG;*WAI;:FETCh?",
+     "scpiFast": "*TRG;*WAI;:FETC?",
+     "description": "One G reading on the rigged setup: triggers and reads status, g, b.",
+     "group": "All G",
+     "subsystem": "MEASure",
+     "unverified": true,
+     "returns": {
+      "count": 3,
+      "separator": ",",
+      "fields": [
+       {
+        "name": "status",
+        "type": "NR1"
+       },
+       {
+        "name": "g",
+        "type": "NR3"
+       },
+       {
+        "name": "b",
+        "type": "NR3"
+       }
+      ]
+     },
+     "notes": "Friends: Rig_All_G once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_G as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the REAL/IMAG spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ); run Rig_All_G first — the reading is whatever the meter is set to"
     },
     "Nab_All_L": {
      "scpi": "*TRG;*WAI;:FETCh?",
      "scpiFast": "*TRG;*WAI;:FETC?",
-     "description": "One L reading on the rigged setup: triggers and reads status, LS, Q.",
+     "description": "One L reading on the rigged setup: triggers and reads status, ls, q.",
      "group": "All L",
      "subsystem": "MEASure",
      "unverified": true,
@@ -561,12 +906,12 @@
        }
       ]
      },
-     "notes": "Friends: Rig_All_L once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_L as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; run Rig_All_L first — the reading is whatever the meter is set to"
+     "notes": "Friends: Rig_All_L once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_L as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the LS/Q spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ); run Rig_All_L first — the reading is whatever the meter is set to"
     },
     "Nab_All_R": {
      "scpi": "*TRG;*WAI;:FETCh?",
      "scpiFast": "*TRG;*WAI;:FETC?",
-     "description": "One R reading on the rigged setup: triggers and reads status, REAL, IMAG.",
+     "description": "One R reading on the rigged setup: triggers and reads status, r, x.",
      "group": "All R",
      "subsystem": "MEASure",
      "unverified": true,
@@ -588,7 +933,61 @@
        }
       ]
      },
-     "notes": "Friends: Rig_All_R once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_R as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; REAL/IMAG as the R and X spellings are recalled from the 4263B guide, not confirmed (the unit's *LRN? shows only CP and D); run Rig_All_R first — the reading is whatever the meter is set to"
+     "notes": "Friends: Rig_All_R once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_R as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the REAL/IMAG spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ); run Rig_All_R first — the reading is whatever the meter is set to"
+    },
+    "Nab_All_S": {
+     "scpi": "*TRG;*WAI;:FETCh?",
+     "scpiFast": "*TRG;*WAI;:FETC?",
+     "description": "One S reading on the rigged setup: triggers and reads status, y, theta.",
+     "group": "All S",
+     "subsystem": "MEASure",
+     "unverified": true,
+     "returns": {
+      "count": 3,
+      "separator": ",",
+      "fields": [
+       {
+        "name": "status",
+        "type": "NR1"
+       },
+       {
+        "name": "y",
+        "type": "NR3"
+       },
+       {
+        "name": "theta",
+        "type": "NR3"
+       }
+      ]
+     },
+     "notes": "Friends: Rig_All_S once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_S as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the MLIN/PHAS spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ); S read as admittance |Y| (siemens) — the owner said \"S\"; run Rig_All_S first — the reading is whatever the meter is set to"
+    },
+    "Nab_All_Z": {
+     "scpi": "*TRG;*WAI;:FETCh?",
+     "scpiFast": "*TRG;*WAI;:FETC?",
+     "description": "One Z reading on the rigged setup: triggers and reads status, z, theta.",
+     "group": "All Z",
+     "subsystem": "MEASure",
+     "unverified": true,
+     "returns": {
+      "count": 3,
+      "separator": ",",
+      "fields": [
+       {
+        "name": "status",
+        "type": "NR1"
+       },
+       {
+        "name": "z",
+        "type": "NR3"
+       },
+       {
+        "name": "theta",
+        "type": "NR3"
+       }
+      ]
+     },
+     "notes": "Friends: Rig_All_Z once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_Z as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the MLIN/PHAS spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ); run Rig_All_Z first — the reading is whatever the meter is set to"
     },
     "Self_Test": {
      "scpi": "*TST?",
@@ -747,8 +1146,8 @@
    },
    "rig": {
     "Rig_All_C": {
-     "scpi": ":TRIGger:SOURce BUS;:CALCulate1:FORMat CP;:CALCulate2:FORMat D;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
-     "scpiFast": ":TRIG:SOUR BUS;:CALC1:FORM CP;:CALC2:FORM D;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "scpi": ":SENSe:FUNCtion \"FADM\";:TRIGger:SOURce BUS;:CALCulate1:FORMat CP;:CALCulate2:FORMat D;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":SENS:FUNC \"FADM\";:TRIG:SOUR BUS;:CALC1:FORM CP;:CALC2:FORM D;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
      "description": "Sets the meter up to measure capacitance (parallel C and its D): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
      "arg": {
       "kind": "numeric"
@@ -760,11 +1159,43 @@
      "group": "All C",
      "subsystem": "CALCulate",
      "unverified": true,
-     "notes": "Friends: Rig_All_C once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_C as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench"
+     "notes": "Friends: Rig_All_C once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_C as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the CP/D spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ)"
+    },
+    "Rig_All_S": {
+     "scpi": ":SENSe:FUNCtion \"FADM\";:TRIGger:SOURce BUS;:CALCulate1:FORMat MLIN;:CALCulate2:FORMat PHAS;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":SENS:FUNC \"FADM\";:TRIG:SOUR BUS;:CALC1:FORM MLIN;:CALC2:FORM PHAS;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "description": "Sets the meter up to measure admittance in siemens (|Y| and its phase θ): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "freq",
+      "level"
+     ],
+     "group": "All S",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Friends: Rig_All_S once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_S as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the MLIN/PHAS spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ); S read as admittance |Y| (siemens) — the owner said \"S\""
+    },
+    "Rig_All_G": {
+     "scpi": ":SENSe:FUNCtion \"FADM\";:TRIGger:SOURce BUS;:CALCulate1:FORMat REAL;:CALCulate2:FORMat IMAG;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":SENS:FUNC \"FADM\";:TRIG:SOUR BUS;:CALC1:FORM REAL;:CALC2:FORM IMAG;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "description": "Sets the meter up to measure conductance (G and its susceptance B): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "freq",
+      "level"
+     ],
+     "group": "All G",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Friends: Rig_All_G once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_G as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the REAL/IMAG spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ)"
     },
     "Rig_All_L": {
-     "scpi": ":TRIGger:SOURce BUS;:CALCulate1:FORMat LS;:CALCulate2:FORMat Q;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
-     "scpiFast": ":TRIG:SOUR BUS;:CALC1:FORM LS;:CALC2:FORM Q;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "scpi": ":SENSe:FUNCtion \"FIMP\";:TRIGger:SOURce BUS;:CALCulate1:FORMat LS;:CALCulate2:FORMat Q;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":SENS:FUNC \"FIMP\";:TRIG:SOUR BUS;:CALC1:FORM LS;:CALC2:FORM Q;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
      "description": "Sets the meter up to measure inductance (series L and its Q): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
      "arg": {
       "kind": "numeric"
@@ -776,11 +1207,27 @@
      "group": "All L",
      "subsystem": "CALCulate",
      "unverified": true,
-     "notes": "Friends: Rig_All_L once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_L as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench"
+     "notes": "Friends: Rig_All_L once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_L as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the LS/Q spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ)"
+    },
+    "Rig_All_Z": {
+     "scpi": ":SENSe:FUNCtion \"FIMP\";:TRIGger:SOURce BUS;:CALCulate1:FORMat MLIN;:CALCulate2:FORMat PHAS;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":SENS:FUNC \"FIMP\";:TRIG:SOUR BUS;:CALC1:FORM MLIN;:CALC2:FORM PHAS;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "description": "Sets the meter up to measure impedance (|Z| and its phase θ): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "freq",
+      "level"
+     ],
+     "group": "All Z",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Friends: Rig_All_Z once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_Z as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the MLIN/PHAS spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ)"
     },
     "Rig_All_R": {
-     "scpi": ":TRIGger:SOURce BUS;:CALCulate1:FORMat REAL;:CALCulate2:FORMat IMAG;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
-     "scpiFast": ":TRIG:SOUR BUS;:CALC1:FORM REAL;:CALC2:FORM IMAG;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "scpi": ":SENSe:FUNCtion \"FIMP\";:TRIGger:SOURce BUS;:CALCulate1:FORMat REAL;:CALCulate2:FORMat IMAG;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":SENS:FUNC \"FIMP\";:TRIG:SOUR BUS;:CALC1:FORM REAL;:CALC2:FORM IMAG;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
      "description": "Sets the meter up to measure resistance (R and its reactance X): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
      "arg": {
       "kind": "numeric"
@@ -792,10 +1239,10 @@
      "group": "All R",
      "subsystem": "CALCulate",
      "unverified": true,
-     "notes": "Friends: Rig_All_R once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_R as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; REAL/IMAG as the R and X spellings are recalled from the 4263B guide, not confirmed (the unit's *LRN? shows only CP and D)"
+     "notes": "Friends: Rig_All_R once at the beginning (impedance/admittance function, the parameter pair, bus trigger, frequency, level), then Nab_All_R as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench. The unit's *LRN? confirms :FUNC \"FADM\" with CALC1 CP / CALC2 D; \"FIMP\" and the REAL/IMAG spellings are recalled from the 4263B guide (REAL/IMAG read R/X under FIMP and G/B under FADM; MLIN/PHAS read |Z| or |Y| and θ)"
     }
    },
-   "hash": "ec46cb29daa92b8bb6dd8e0d6012a5951844a4ae8b30399283b625b4a7bdd0b0",
+   "hash": "e291a12075f2dbb47f5b3ee6bad73e85e6178aec84e98aedc40b4e9bfef05b79",
    "origin": "INSTRUMENTS/INSTRUMENT.LCR/4263A/4263A.komand"
   }
  },
