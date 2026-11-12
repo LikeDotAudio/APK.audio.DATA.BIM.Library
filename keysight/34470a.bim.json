@@ -16,6 +16,13 @@
   "depth_mm": 303.2,
   "weight_kg": 3.76
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS",
+  "qto": {
+   "GrossWeight": 3.76
+  }
+ },
  "ports": [
   {
    "group": "FRONT USB HOST",
@@ -224,12 +231,6 @@
     "url": "https://www.farnell.com/datasheets/1897038.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

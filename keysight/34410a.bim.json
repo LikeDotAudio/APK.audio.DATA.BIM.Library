@@ -16,6 +16,13 @@
   "depth_mm": 303.2,
   "weight_kg": 3.72
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS",
+  "qto": {
+   "GrossWeight": 3.72
+  }
+ },
  "ports": [
   {
    "group": "FRONT HI",
@@ -203,12 +210,6 @@
     "url": "https://www.keysight.com.cn/cn/zh/assets/9018-02005/quick-start-guides/9018-02005.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

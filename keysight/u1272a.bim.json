@@ -15,6 +15,10 @@
   "height_mm": 207,
   "depth_mm": 59
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS"
+ },
  "ports": [
   {
    "group": "V Ω",
@@ -90,12 +94,6 @@
     "url": "https://www.keysight.com/dk/en/assets/9018-03364/user-manuals/9018-03364.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

@@ -10,6 +10,10 @@
  "class": "DMM",
  "symbol": "🔢",
  "stage": "declared",
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS"
+ },
  "ports": [
   {
    "group": "FRONT HI",
@@ -129,12 +133,6 @@
     "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/7/Keysight_34450A_spec_sheet.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

@@ -16,6 +16,13 @@
   "depth_mm": 502.9,
   "weight_kg": 12.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS",
+  "qto": {
+   "GrossWeight": 12
+  }
+ },
  "ports": [
   {
    "group": "FRONT HI",
@@ -122,12 +129,6 @@
     "url": "https://www.manualslib.fr/manual/618843/Keysight-Technologies-3458A.html"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

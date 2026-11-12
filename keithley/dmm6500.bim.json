@@ -16,6 +16,13 @@
   "depth_mm": 387.4,
   "weight_kg": 4.54
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS",
+  "qto": {
+   "GrossWeight": 4.54
+  }
+ },
  "ports": [
   {
    "group": "FRONT USB HOST",
@@ -237,12 +244,6 @@
     "url": "https://www.tek.com/en/manual/model-dmm6500-6-1-2-digit-multimeter-user-manual"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

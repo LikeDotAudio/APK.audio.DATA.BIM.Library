@@ -16,6 +16,13 @@
   "depth_mm": 290.5,
   "weight_kg": 2.5
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS",
+  "qto": {
+   "GrossWeight": 2.5
+  }
+ },
  "ports": [
   {
    "group": "FRONT USB HOST",
@@ -128,12 +135,6 @@
     "url": "https://www.lemona.lt/Files/Instrukcijos/NI/En/Pdf/DM3058-EN.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

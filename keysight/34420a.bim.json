@@ -16,6 +16,13 @@
   "depth_mm": 374.0,
   "weight_kg": 3.0
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS",
+  "qto": {
+   "GrossWeight": 3
+  }
+ },
  "ports": [
   {
    "group": "FRONT INPUT (CH1 HI/LO, CH2 HI/LO)",
@@ -98,12 +105,6 @@
     "url": "https://www.farnell.com/datasheets/1843818.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",

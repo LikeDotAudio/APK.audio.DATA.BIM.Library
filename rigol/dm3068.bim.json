@@ -16,6 +16,13 @@
   "depth_mm": 290.5,
   "weight_kg": 3.2
  },
+ "ifc": {
+  "entity": "IfcFlowInstrumentType",
+  "predefined_type": "VOLTMETER_RMS",
+  "qto": {
+   "GrossWeight": 3.2
+  }
+ },
  "ports": [
   {
    "group": "FRONT USB HOST",
@@ -145,12 +152,6 @@
     "url": "https://www.physics.smu.edu/tneumann/110X_Summer2025/intro/manuals/RIGOL-DM3068_UserGuide_EN.pdf"
    }
   ]
- },
- "ext": {
-  "ifc": {
-   "entity": "IfcFlowInstrument",
-   "predefined_type": "VOLTMETER_RMS"
-  }
  },
  "roles": [
   "inputs",
