@@ -14,6 +14,9 @@ From this repository's own commits (the commit message is the record):
 - trendnet/teg-240ws: the bench switch's part, from TRENDnet's own C1.0R datasheet (ROAD-3719) (`91b80ee`)
 - 6 powered AV/comm parts: power.voltage_v from their own mains-inlet label (ROAD-3707) (`274ff92`)
 - library: instrument parts updated; protocol screen + sound parts; keysight/to (`81441c9`)
+- wiki: lanes, README and smoke result refreshed (wiki.py + smoke.py) (`d4553cd`)
+- wiki: smoke result on the home page (`a5767e4`)
+- 2 network parts: port Protocols from their own port signal text (ROAD-3736) (`5979ab3`)
 
 ## Releases
 - **Released `2.0.0`, tag `v2.0.0`** (2026-11-05, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
