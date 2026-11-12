@@ -138,9 +138,23 @@
  "protocols": {
   "scpi": {
    "set": {
+    "Primary_Parameter": {
+     "scpi": ":CALCulate1:FORMat <param>",
+     "scpiFast": ":CALC1:FORM <param>",
+     "description": "Selects the primary measurement parameter (e.g. CP, CS, LP, LS, R, Z).",
+     "arg": {
+      "kind": "enum"
+     },
+     "args": [
+      "param"
+     ],
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); header recalled from the 4263B User's Guide 04263-90040 ch. 8, not confirmed; path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+    },
     "Limit_Lower": {
-     "scpi": ":CALCulate:LIMit:LOWer <limit>",
-     "scpiFast": ":CALC:LIM:LOW <limit>",
+     "scpi": ":CALCulate1:LIMit:LOWer <limit>",
+     "scpiFast": ":CALC1:LIM:LOW <limit>",
      "description": "Sets the lower limit for the comparator.",
      "arg": {
       "kind": "numeric"
@@ -149,11 +163,12 @@
       "limit"
      ],
      "subsystem": "CALCulate",
-     "unverified": true
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:CALCulate:LIMit:LOWer <limit>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-10: `:CALCulate{1|2}:LIMit:LOWer[:DATA]` — the comparator limit belongs to CALCulate1 (primary) or 2; the bare CALCulate meant suffix 1, now written out as the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:CALC1:LIM:STAT 0`. Never sent in this form, so still unverified"
     },
     "Limit_State": {
-     "scpi": ":CALCulate:LIMit:STATe <state>",
-     "scpiFast": ":CALC:LIM:STAT <state>",
+     "scpi": ":CALCulate1:LIMit:STATe <state>",
+     "scpiFast": ":CALC1:LIM:STAT <state>",
      "description": "Enables or disables the comparator function.",
      "arg": {
       "kind": "bool",
@@ -166,11 +181,12 @@
       "state"
      ],
      "subsystem": "CALCulate",
-     "unverified": true
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:CALCulate:LIMit:STATe <state>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-10: `:CALCulate{1|2}:LIMit:STATe`; the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:CALC1:LIM:STAT 0`. Never sent in this form, so still unverified"
     },
     "Limit_Upper": {
-     "scpi": ":CALCulate:LIMit:UPPer <limit>",
-     "scpiFast": ":CALC:LIM:UPP <limit>",
+     "scpi": ":CALCulate1:LIMit:UPPer <limit>",
+     "scpiFast": ":CALC1:LIM:UPP <limit>",
      "description": "Sets the higher limit for the comparator.",
      "arg": {
       "kind": "numeric"
@@ -179,51 +195,22 @@
       "limit"
      ],
      "subsystem": "CALCulate",
-     "unverified": true
-    },
-    "Set_Curr": {
-     "scpi": "CURR <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
      "unverified": true,
-     "arg": {
-      "kind": "numeric",
-      "unit": "A",
-      "limits": "query"
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
+     "notes": "Path fixed 2026-11-11 (was `:CALCulate:LIMit:UPPer <limit>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-11: `:CALCulate{1|2}:LIMit:UPPer[:DATA]`; suffix 1 written out as the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:CALC1:LIM:STAT 0`. Never sent in this form, so still unverified"
     },
-    "Set_Curr_Lev": {
-     "scpi": "CURR:LEV <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
+    "Secondary_Parameter": {
+     "scpi": ":CALCulate2:FORMat <param>",
+     "scpiFast": ":CALC2:FORM <param>",
+     "description": "Selects the secondary measurement parameter (e.g. D, Q, X, theta).",
      "arg": {
-      "kind": "numeric",
-      "unit": "A",
-      "limits": "query"
+      "kind": "enum"
      },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR:LEV <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
-    },
-    "Set_Curr_Slew": {
-     "scpi": "CURR:SLEW <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "args": [
+      "param"
+     ],
+     "subsystem": "CALCulate",
      "unverified": true,
-     "arg": {
-      "kind": "numeric",
-      "unit": "A/s",
-      "limits": "query"
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR:SLEW <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
-    },
-    "Set_Curr_Tlev": {
-     "scpi": "CURR:TLEV <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "arg": {
-      "kind": "numeric",
-      "unit": "A",
-      "limits": "query"
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `CURR:TLEV <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
+     "notes": "Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); header recalled from the 4263B User's Guide 04263-90040 ch. 8, not confirmed; path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
     },
     "Display_State": {
      "scpi": ":DISPlay:STATe <state>",
@@ -240,12 +227,13 @@
       "state"
      ],
      "subsystem": "DISPlay",
-     "unverified": true
-    },
-    "Set_Inp": {
-     "scpi": "INP <state>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
      "unverified": true,
+     "notes": "4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-19: `:DISPlay[:WINDow][:STATe]` — the path is right. Certify 2026-11-12 03:02 UTC: OFF read back 0 and ON read back 1 (both agreed); the first error query after OFF read -113 and the next two read +0 — the -113 is not shown to come from this header (the tries just before were the load commands CURR:TLEV?, each -113). Still unverified"
+    },
+    "Init_Continuous": {
+     "scpi": ":INITiate:CONTinuous <state>",
+     "scpiFast": ":INIT:CONT <state>",
+     "description": "Enables or disables continuous triggering.",
      "arg": {
       "kind": "bool",
       "values": [
@@ -253,24 +241,12 @@
        "ON"
       ]
      },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `INP <state>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
-    },
-    "Set_Mode": {
-     "scpi": "MODE <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
+     "args": [
+      "state"
+     ],
+     "subsystem": "INITiate",
      "unverified": true,
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `MODE <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
-    },
-    "Set_Res": {
-     "scpi": "RES <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "arg": {
-      "kind": "numeric",
-      "unit": "Ohm",
-      "limits": "query"
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `RES <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
+     "notes": "Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
     },
     "Average_Count": {
      "scpi": ":SENSe:AVERage:COUNt <count>",
@@ -283,12 +259,31 @@
       "count"
      ],
      "subsystem": "SENSe",
-     "unverified": true
+     "unverified": true,
+     "notes": "path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+    },
+    "Voltage_Range_Auto": {
+     "scpi": ":SENSe:FIMPedance:RANGe:AUTO <state>",
+     "scpiFast": ":SENS:FIMP:RANG:AUTO <state>",
+     "description": "Turns impedance auto-ranging ON or OFF (OFF = hold range); the name is kept for the panels that bind it.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "SENSe",
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:SENSe:VOLTage:RANGe:AUTO <state>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-26: no SENSe:VOLTage subsystem — auto range is `[:SENSe]:FIMPedance:RANGe:AUTO`; the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:FIMP:APER +6.5E-02;RANG:AUTO 1`. Never sent in this form, so still unverified"
     },
     "Current_Range": {
-     "scpi": ":SENSe:CURRent:RANGe <range>",
-     "scpiFast": ":SENS:CURR:RANG <range>",
-     "description": "Sets the current measurement range.",
+     "scpi": ":SENSe:FIMPedance:RANGe:UPPer <range>",
+     "scpiFast": ":SENS:FIMP:RANG:UPP <range>",
+     "description": "Sets the impedance measurement range in ohms (0.1 to 1M, or UP/DOWN); the name is kept for the panels that bind it.",
      "arg": {
       "kind": "numeric"
      },
@@ -296,21 +291,8 @@
       "range"
      ],
      "subsystem": "SENSe",
-     "unverified": true
-    },
-    "Set_Test_Frequency": {
-     "scpi": ":SENSe:FREQuency <freq>",
-     "scpiFast": ":SENS:FREQ <freq>",
-     "description": "Sets the test signal frequency (100, 1k, 10k, 100k Hz).",
-     "arg": {
-      "kind": "numeric",
-      "unit": "Hz"
-     },
-     "args": [
-      "freq"
-     ],
-     "subsystem": "SENSe",
-     "unverified": true
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:SENSe:CURRent:RANGe <range>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-27: the 4263B has no SENSe:CURRent subsystem — its one measurement range is the impedance range `[:SENSe]:FIMPedance:RANGe[:UPPer] <ohms>` (0.1, 1, 10, 100, 1k, 10k, 100k, 1M; MIN/MAX/UP/DOWN); the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:FIMP:APER …;RANG:AUTO 1`. Never sent in this form, so still unverified"
     },
     "Measurement_Function": {
      "scpi": ":SENSe:FUNCtion <function>",
@@ -323,55 +305,23 @@
       "function"
      ],
      "subsystem": "SENSe",
-     "unverified": true
+     "unverified": true,
+     "notes": "The 4263B's SENSe:FUNCtion selects the measurement (impedance or the transformer option); the parameter pair is CALCulate1/2:FORMat (Primary_Parameter / Secondary_Parameter); path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
     },
-    "Voltage_Range_Auto": {
-     "scpi": ":SENSe:VOLTage:RANGe:AUTO <state>",
-     "scpiFast": ":SENS:VOLT:RANG:AUTO <state>",
-     "description": "Enables or disables auto-ranging.",
-     "arg": {
-      "kind": "bool",
-      "values": [
-       "OFF",
-       "ON"
-      ]
-     },
-     "args": [
-      "state"
-     ],
-     "subsystem": "SENSe",
-     "unverified": true
-    },
-    "Set_Bias_State": {
-     "scpi": ":SOURce:BIAS:STATe <state>",
-     "scpiFast": ":SOUR:BIAS:STAT <state>",
-     "description": "Turns the DC bias ON or OFF.",
-     "arg": {
-      "kind": "bool",
-      "values": [
-       "OFF",
-       "ON"
-      ]
-     },
-     "args": [
-      "state"
-     ],
-     "subsystem": "SOURce",
-     "unverified": true
-    },
-    "Set_Bias_Voltage": {
-     "scpi": ":SOURce:BIAS:VOLTage <volt>",
-     "scpiFast": ":SOUR:BIAS:VOLT <volt>",
-     "description": "Sets the internal DC bias voltage level.",
+    "Set_Test_Frequency": {
+     "scpi": ":SOURce:FREQuency <freq>",
+     "scpiFast": ":SOUR:FREQ <freq>",
+     "description": "Sets the test signal frequency (100, 120, 1k, 10k, 100k Hz).",
      "arg": {
       "kind": "numeric",
-      "unit": "V"
+      "unit": "Hz"
      },
      "args": [
-      "volt"
+      "freq"
      ],
      "subsystem": "SOURce",
-     "unverified": true
+     "unverified": true,
+     "notes": "Was `:SENSe:FREQuency`: the test oscillator's frequency is a SOURce setting on the 4263 (4263B 04263-90040 ch. 8 :SOURce:FREQuency[:CW]); changed 2026-11-11, unverified on the bench; path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
     },
     "Set_Test_Level": {
      "scpi": ":SOURce:VOLTage <level>",
@@ -385,7 +335,41 @@
       "level"
      ],
      "subsystem": "SOURce",
-     "unverified": true
+     "unverified": true,
+     "notes": "path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
+    },
+    "Set_Bias_Voltage": {
+     "scpi": ":SOURce:VOLTage:OFFSet <volt>",
+     "scpiFast": ":SOUR:VOLT:OFFS <volt>",
+     "description": "Sets the internal DC bias voltage level.",
+     "arg": {
+      "kind": "numeric",
+      "unit": "V"
+     },
+     "args": [
+      "volt"
+     ],
+     "subsystem": "SOURce",
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:SOURce:BIAS:VOLTage <volt>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-29: `:SOURce:VOLTage[:LEVel][:IMMediate]:OFFSet <numeric value>[MV|V]` (the bracketed default nodes left out); no SOURce:BIAS subsystem. Never sent in this form, so still unverified"
+    },
+    "Set_Bias_State": {
+     "scpi": ":SOURce:VOLTage:OFFSet:STATe <state>",
+     "scpiFast": ":SOUR:VOLT:OFFS:STAT <state>",
+     "description": "Turns the DC bias ON or OFF.",
+     "arg": {
+      "kind": "bool",
+      "values": [
+       "OFF",
+       "ON"
+      ]
+     },
+     "args": [
+      "state"
+     ],
+     "subsystem": "SOURce",
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:SOURce:BIAS:STATe <state>`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-30: no SOURce:BIAS subsystem — the DC bias is the voltage offset `:SOURce:VOLTage[:LEVel][:IMMediate]:OFFSet:STATe`; the unit's own *LRN? (bench 2026-11-12 03:07 UTC, 3145J01840 fw 02.00) answers `:SOUR:FREQ …;VOLT …;VOLT:OFFS:STAT 0`. ON applies DC bias to the DUT. Never sent in this form, so still unverified"
     },
     "Set_Beeper": {
      "scpi": ":SYSTem:BEEPer:STATe <state>",
@@ -421,41 +405,6 @@
      "subsystem": "SYSTem",
      "unverified": true
     },
-    "Set_Tran_Dcyc": {
-     "scpi": "TRAN:DCYC <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "arg": {
-      "kind": "numeric",
-      "unit": "%",
-      "limits": "query"
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `TRAN:DCYC <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
-    },
-    "Set_Tran_Freq": {
-     "scpi": "TRAN:FREQ <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "arg": {
-      "kind": "numeric",
-      "unit": "Hz",
-      "limits": "query"
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `TRAN:FREQ <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
-    },
-    "Set_Tran_Stat": {
-     "scpi": "TRAN:STAT <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "arg": {
-      "kind": "bool",
-      "values": [
-       "OFF",
-       "ON"
-      ]
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `TRAN:STAT <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
-    },
     "Trigger_Delay": {
      "scpi": ":TRIGger:DELay <seconds>",
      "scpiFast": ":TRIG:DEL <seconds>",
@@ -468,7 +417,8 @@
       "seconds"
      ],
      "subsystem": "TRIGger",
-     "unverified": true
+     "unverified": true,
+     "notes": "path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
     },
     "Trigger_Source": {
      "scpi": ":TRIGger:SOURce <source>",
@@ -481,18 +431,8 @@
       "source"
      ],
      "subsystem": "TRIGger",
-     "unverified": true
-    },
-    "Set_Volt": {
-     "scpi": "VOLT <value>",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
      "unverified": true,
-     "arg": {
-      "kind": "numeric",
-      "unit": "V",
-      "limits": "query"
-     },
-     "notes": "Unresolved (scpi_paths.py, 2026-11-11): `VOLT <value>` is the electronic-load command set (Electronic Load Family Programming Manual 06060-90005), not an LCR meter's — no 4263A manual was obtainable and the 4263B's tree has no such root. INSTRUMENT.LCR/gui/LCR.json binds it, so it stays, unverified, until a person decides."
+     "notes": "path confirmed by its query / the unit's *LRN? (bench 2026-11-12); the setting itself never sent, so still unverified"
     }
    },
    "do": {
@@ -500,40 +440,42 @@
      "scpi": "*CLS",
      "description": "Clears the status byte and error queue.",
      "subsystem": "Common",
-     "unverified": true
+     "notes": "Bench 2026-11-12 02:55 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed"
     },
     "Reset_Device": {
      "scpi": "*RST",
      "description": "Resets the unit to its factory default settings.",
      "subsystem": "Common",
-     "unverified": true
+     "notes": "Bench 2026-11-07 04:20 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed"
     },
     "Trigger_Bus": {
      "scpi": "*TRG",
      "description": "Triggers the unit (equivalent to the Bus trigger).",
      "subsystem": "Common",
-     "unverified": true
+     "notes": "Bench 2026-11-12 02:55 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed"
     },
     "Correction_Open": {
-     "scpi": ":SENSe:CORRection:OPEN",
-     "scpiFast": ":SENS:CORR:OPEN",
+     "scpi": ":SENSe:CORRection:COLLect STANdard1",
+     "scpiFast": ":SENS:CORR:COLL STAN1",
      "description": "Executes the OPEN correction.",
      "subsystem": "SENSe",
-     "unverified": true
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:SENSe:CORRection:OPEN`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-25: there is no CORRection:OPEN node — `[:SENSe]:CORRection:COLLect[:ACQuire] STANdard1` performs the OPEN correction (manual example p. 4-8 `:SENS:CORR:COLL STAN1` then *OPC?); it also turns CORRection[:STATe] ON. Never sent in this form, so still unverified"
     },
     "Correction_Short": {
-     "scpi": ":SENSe:CORRection:SHORt",
-     "scpiFast": ":SENS:CORR:SHOR",
+     "scpi": ":SENSe:CORRection:COLLect STANdard2",
+     "scpiFast": ":SENS:CORR:COLL STAN2",
      "description": "Executes the SHORT correction.",
      "subsystem": "SENSe",
-     "unverified": true
+     "unverified": true,
+     "notes": "Path fixed 2026-11-11 (was `:SENSe:CORRection:SHORt`): 4263B Operation Manual 04263-90041 (Agilent, ch. 5 GPIB Reference: Subsystem Command List p. 5-2/5-3 and Command Reference p. 5-8 on; the 4263A's own manual is not obtainable) p. 5-25: `[:SENSe]:CORRection:COLLect[:ACQuire] STANdard2` performs the SHORT correction (example p. 4-8 `:SENS:CORR:COLL STAN2`). Never sent in this form, so still unverified"
     },
     "Trigger_Immediate": {
      "scpi": ":TRIGger",
      "scpiFast": ":TRIG",
      "description": "Manually triggers a measurement.",
      "subsystem": "TRIGger",
-     "unverified": true
+     "notes": "Bench 2026-11-12 02:54 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed"
     }
    },
    "nab": {
@@ -545,7 +487,17 @@
       "type": "AARD"
      },
      "subsystem": "Common",
-     "unverified": true
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `*IDN?` answered HEWLETT-PACKARD,4263A,3145J01840,02.00"
+    },
+    "Learn_Settings": {
+     "scpi": "*LRN?",
+     "description": "Reads the learn string: every current setting in one reply.",
+     "returns": {
+      "count": 1,
+      "type": "AARD"
+     },
+     "subsystem": "Common",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `*LRN?` answered 18 `;`-separated settings: :FUNC:CONC 0;:FUNC \"FADM\";:CAL:CABL +0;:SOUR:FREQ +1.00000E+03;VOLT +1.00000E+00;VOLT:OFFS:STAT 0;:AVER 1;:AVER:COUN +1;:FIMP:APER +6.50000E-02;RANG:AUTO 1;:FIMP:CONT:VER 0;:TRIG:DEL +0.00000E+00;SOUR INT;:CALC1:FORM CP;:CALC2:FORM D;:CALC1:MATH:STAT 0;:CALC2:MATH:STAT 0;:CALC1:LIM:STAT 0 — the whole-state nab; it answers many values, so it is never stacked into the GRAB"
     },
     "Get_Operation_Complete": {
      "scpi": "*OPC?",
@@ -555,66 +507,171 @@
       "type": "NR1"
      },
      "subsystem": "Common",
-     "unverified": true
+     "notes": "Bench 2026-11-07 03:12 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed, answered 1"
+    },
+    "Nab_All_C": {
+     "scpi": "*TRG;*WAI;:FETCh?",
+     "scpiFast": "*TRG;*WAI;:FETC?",
+     "description": "One C reading on the rigged setup: triggers and reads status, CP, D.",
+     "group": "All C",
+     "subsystem": "MEASure",
+     "unverified": true,
+     "returns": {
+      "count": 3,
+      "separator": ",",
+      "fields": [
+       {
+        "name": "status",
+        "type": "NR1"
+       },
+       {
+        "name": "cp",
+        "type": "NR3"
+       },
+       {
+        "name": "d",
+        "type": "NR3"
+       }
+      ]
+     },
+     "notes": "Friends: Rig_All_C once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_C as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; run Rig_All_C first — the reading is whatever the meter is set to"
+    },
+    "Nab_All_L": {
+     "scpi": "*TRG;*WAI;:FETCh?",
+     "scpiFast": "*TRG;*WAI;:FETC?",
+     "description": "One L reading on the rigged setup: triggers and reads status, LS, Q.",
+     "group": "All L",
+     "subsystem": "MEASure",
+     "unverified": true,
+     "returns": {
+      "count": 3,
+      "separator": ",",
+      "fields": [
+       {
+        "name": "status",
+        "type": "NR1"
+       },
+       {
+        "name": "ls",
+        "type": "NR3"
+       },
+       {
+        "name": "q",
+        "type": "NR3"
+       }
+      ]
+     },
+     "notes": "Friends: Rig_All_L once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_L as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; run Rig_All_L first — the reading is whatever the meter is set to"
+    },
+    "Nab_All_R": {
+     "scpi": "*TRG;*WAI;:FETCh?",
+     "scpiFast": "*TRG;*WAI;:FETC?",
+     "description": "One R reading on the rigged setup: triggers and reads status, REAL, IMAG.",
+     "group": "All R",
+     "subsystem": "MEASure",
+     "unverified": true,
+     "returns": {
+      "count": 3,
+      "separator": ",",
+      "fields": [
+       {
+        "name": "status",
+        "type": "NR1"
+       },
+       {
+        "name": "r",
+        "type": "NR3"
+       },
+       {
+        "name": "x",
+        "type": "NR3"
+       }
+      ]
+     },
+     "notes": "Friends: Rig_All_R once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_R as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; REAL/IMAG as the R and X spellings are recalled from the 4263B guide, not confirmed (the unit's *LRN? shows only CP and D); run Rig_All_R first — the reading is whatever the meter is set to"
+    },
+    "Self_Test": {
+     "scpi": "*TST?",
+     "description": "Runs the internal self-test; 0 = pass, else an error code.",
+     "returns": {
+      "count": 1,
+      "type": "NR1"
+     },
+     "subsystem": "Common",
+     "notes": "Bench 2026-11-12 03:07 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed, answered +0; Added 2026-11-11 from the owner's expected-parameters list (pasted, not a manual); runs a self-test (seconds, measurement interrupted) — an action that answers, never stacked into a GRAB or asked by a panel on open"
+    },
+    "Get_Primary_Parameter": {
+     "scpi": ":CALCulate1:FORMat?",
+     "scpiFast": ":CALC1:FORM?",
+     "description": "Reads the primary measurement parameter.",
+     "returns": {
+      "count": 1,
+      "type": "CRD"
+     },
+     "group": "Readback Queries",
+     "subsystem": "CALCulate",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:CALCulate1:FORMat?` answered CP"
+    },
+    "Get_Secondary_Parameter": {
+     "scpi": ":CALCulate2:FORMat?",
+     "scpiFast": ":CALC2:FORM?",
+     "description": "Reads the secondary measurement parameter.",
+     "returns": {
+      "count": 1,
+      "type": "CRD"
+     },
+     "group": "Readback Queries",
+     "subsystem": "CALCulate",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:CALCulate2:FORMat?` answered D"
     },
     "Fetch_Existing": {
      "scpi": ":FETCh?",
      "scpiFast": ":FETC?",
      "description": "Retrieves the most recent measurement data.",
      "returns": {
-      "count": 1
+      "count": 3,
+      "separator": ",",
+      "fields": [
+       {
+        "name": "status",
+        "type": "NR1"
+       },
+       {
+        "name": "primary",
+        "type": "NR3"
+       },
+       {
+        "name": "secondary",
+        "type": "NR3"
+       }
+      ]
      },
      "subsystem": "MEASure",
-     "unverified": true
+     "notes": "Bench 2026-11-07 03:12 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed, answered +0,+1.01820E-11,+4.18142E-03 (status, primary, secondary)"
     },
-    "Get_Meas_All": {
-     "scpi": "MEAS:ALL?",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "retired": true,
-     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
-    },
-    "Get_Meas_Curr": {
-     "scpi": "MEAS:CURR?",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "retired": true,
-     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
-    },
-    "Get_Meas_Pow": {
-     "scpi": "MEAS:POW?",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "retired": true,
-     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
-    },
-    "Get_Meas_Volt": {
-     "scpi": "MEAS:VOLT?",
-     "description": "Authored from a panel literal in LCR.json; never executed before.",
-     "unverified": true,
-     "retired": true,
-     "retired_because": "Owner decision 2026-10-31: no HP 4263A manual was obtainable, and MEAS:ALL?/CURR?/POW?/VOLT? are the electronic-load measurement set (Electronic Load Family Programming Manual 06060-90005 p. 51), authored here from a panel literal — an LCR meter measures impedance, not load current/power"
-    },
-    "Measure": {
-     "scpi": ":MEASure?",
-     "scpiFast": ":MEAS?",
-     "description": "Executes a complete measurement and retrieves data.",
+    "Get_Init_Continuous": {
+     "scpi": ":INITiate:CONTinuous?",
+     "scpiFast": ":INIT:CONT?",
+     "description": "Reads whether continuous triggering is on.",
      "returns": {
-      "count": 1
+      "count": 1,
+      "type": "NR1"
      },
-     "subsystem": "MEASure",
-     "unverified": true,
-     "retired": true,
-     "retired_because": "Bench 2026-11-07 03:13 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: `:MEASure?` answered -113,\"Undefined header\" then -420,\"Query UNTERMINATED\" — the unit has no bare MEASure query; read with `:READ?` (trigger + fetch) or `:FETCh?`"
+     "group": "Readback Queries",
+     "subsystem": "INITiate",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:INITiate:CONTinuous?` answered 1"
     },
-    "Read_Measurement": {
-     "scpi": ":READ?",
-     "description": "Triggers a measurement and retrieves the results.",
+    "Get_Measurement_Function": {
+     "scpi": ":SENSe:FUNCtion?",
+     "scpiFast": ":SENS:FUNC?",
+     "description": "Reads what the meter is measuring.",
      "returns": {
-      "count": 1
+      "count": 1,
+      "type": "CRD"
      },
-     "subsystem": "MEASure",
-     "unverified": true
+     "group": "Readback Queries",
+     "subsystem": "SENSe",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:SENSe:FUNCtion?` answered \"FADM\" (*LRN? also lists :FUNC:CONC 0)"
     },
     "lcr_reading": {
      "scpi": ":SENSe:FUNCtion?;:FETCh?",
@@ -636,8 +693,33 @@
        }
       ]
      },
-     "unverified": true,
-     "notes": "The LCR's reading for the capture recorder's READ ALWAYS (2026-11-04). No HP 4263A manual was obtainable (owner, 2026-10-31), so nothing is claimed about the answer's inner layout: `measurement` is the whole :FETCh? answer as the meter gives it. :FETCh? returns the last result without triggering one. Unverified: the bench qualifies :SENS:FUNC? and :FETC? each ALONE before this stack is ever asked; if :SENS:FUNC? loses, :FETC? is asked alone."
+     "notes": "Bench 2026-11-12 02:54 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11: the instrument page's Certify passed, answered \"FADM\";+0,+9.83875E-12,+7.14722E-03; The LCR's reading for the capture recorder's READ ALWAYS (2026-11-04). No HP 4263A manual was obtainable (owner, 2026-10-31), so nothing is claimed about the answer's inner layout: `measurement` is the whole :FETCh? answer as the meter gives it. :FETCh? returns the last result without triggering one. Unverified: the bench qualifies :SENS:FUNC? and :FETC? each ALONE before this stack is ever asked; if :SENS:FUNC? loses, :FETC? is asked alone."
+    },
+    "Get_Test_Frequency": {
+     "scpi": ":SOURce:FREQuency?",
+     "scpiFast": ":SOUR:FREQ?",
+     "description": "Reads the test signal frequency.",
+     "returns": {
+      "count": 1,
+      "type": "NR3",
+      "unit": "Hz"
+     },
+     "group": "Readback Queries",
+     "subsystem": "SOURce",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:SOURce:FREQuency?` answered +1.00000E+03"
+    },
+    "Get_Test_Level": {
+     "scpi": ":SOURce:VOLTage?",
+     "scpiFast": ":SOUR:VOLT?",
+     "description": "Reads the test signal voltage level.",
+     "returns": {
+      "count": 1,
+      "type": "NR3",
+      "unit": "V"
+     },
+     "group": "Readback Queries",
+     "subsystem": "SOURce",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:SOURce:VOLTage?` answered +1.00000E+00"
     },
     "Get_Error_Queue": {
      "scpi": ":SYSTem:ERRor?",
@@ -648,11 +730,72 @@
       "type": "ERROR"
      },
      "subsystem": "SYSTem",
-     "unverified": true
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:SYSTem:ERRor?` answered -410,\"Query INTERRUPTED\" (left from an earlier asker), then +0,\"No error\""
+    },
+    "Get_Trigger_Source": {
+     "scpi": ":TRIGger:SOURce?",
+     "scpiFast": ":TRIG:SOUR?",
+     "description": "Reads the trigger source.",
+     "returns": {
+      "count": 1,
+      "type": "CRD"
+     },
+     "group": "Readback Queries",
+     "subsystem": "TRIGger",
+     "notes": "Bench 2026-11-12 03:07–03:08 UTC, HP 4263A 3145J01840 fw 02.00 on gpib7,11 (asked alone through /api/instrument/send, SYST:ERR? after: +0): `:TRIGger:SOURce?` answered INT"
     }
    },
-   "rig": {},
-   "hash": "6de3eaff8b2be96133aae9de00b106a75decc3d87c69c9074e92ad5eac94216b",
+   "rig": {
+    "Rig_All_C": {
+     "scpi": ":TRIGger:SOURce BUS;:CALCulate1:FORMat CP;:CALCulate2:FORMat D;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":TRIG:SOUR BUS;:CALC1:FORM CP;:CALC2:FORM D;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "description": "Sets the meter up to measure capacitance (parallel C and its D): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "freq",
+      "level"
+     ],
+     "group": "All C",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Friends: Rig_All_C once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_C as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench"
+    },
+    "Rig_All_L": {
+     "scpi": ":TRIGger:SOURce BUS;:CALCulate1:FORMat LS;:CALCulate2:FORMat Q;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":TRIG:SOUR BUS;:CALC1:FORM LS;:CALC2:FORM Q;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "description": "Sets the meter up to measure inductance (series L and its Q): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "freq",
+      "level"
+     ],
+     "group": "All L",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Friends: Rig_All_L once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_L as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench"
+    },
+    "Rig_All_R": {
+     "scpi": ":TRIGger:SOURce BUS;:CALCulate1:FORMat REAL;:CALCulate2:FORMat IMAG;:SOURce:FREQuency <freq>;:SOURce:VOLTage <level>",
+     "scpiFast": ":TRIG:SOUR BUS;:CALC1:FORM REAL;:CALC2:FORM IMAG;:SOUR:FREQ <freq>;:SOUR:VOLT <level>",
+     "description": "Sets the meter up to measure resistance (R and its reactance X): bus trigger, test frequency (100, 120, 1k, 10k, 100k Hz) and level (V).",
+     "arg": {
+      "kind": "numeric"
+     },
+     "args": [
+      "freq",
+      "level"
+     ],
+     "group": "All R",
+     "subsystem": "CALCulate",
+     "unverified": true,
+     "notes": "Friends: Rig_All_R once at the beginning (function, trigger from the bus, frequency, level), then Nab_All_R as many times as wanted — each nab one bus trigger and its reading. Authored 2026-11-12 on the owner's ask — unverified on the bench; REAL/IMAG as the R and X spellings are recalled from the 4263B guide, not confirmed (the unit's *LRN? shows only CP and D)"
+    }
+   },
+   "hash": "ec46cb29daa92b8bb6dd8e0d6012a5951844a4ae8b30399283b625b4a7bdd0b0",
    "origin": "INSTRUMENTS/INSTRUMENT.LCR/4263A/4263A.komand"
   }
  },
@@ -672,963 +815,71 @@
       "fluid_ew": true
      },
      "blocks": {
-      "DC_Load_Station": {
+      "LCR_Measurement": {
        "type": "OcaBlock",
        "description": {
-        "En": "Energy Dissipation Interface",
-        "Fr": "Interface de dissipation d'énergie",
-        "De": "Energiedissipations-Schnittstelle",
-        "Es": "Interfaz de disipación de energía"
+        "En": "Impedance reading",
+        "Fr": "Mesure d'impédance",
+        "De": "Impedanzmessung",
+        "Es": "Medida de impedancia"
        },
        "fields": {
-        "Activation_Sector": {
-         "type": "OcaBlock",
-         "description": {
-          "En": "MAIN INPUT CONTROL",
-          "Fr": "MAIN INPUT CONTROL",
-          "De": "MAIN INPUT CONTROL",
-          "Es": "MAIN INPUT CONTROL"
-         },
-         "fields": {
-          "Master_Input_Switch": {
-           "type": "_TrapezoidButton",
-           "label": {
-            "active": {
-             "text": {
-              "En": "🔥 LOAD ACTIVE (SINKING) 🔥",
-              "Fr": "🔥 LOAD ACTIVE (SINKING) 🔥",
-              "De": "🔥 LOAD ACTIVE (SINKING) 🔥",
-              "Es": "🔥 LOAD ACTIVE (SINKING) 🔥"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            },
-            "inactive": {
-             "text": {
-              "En": "LOAD DISENGAGED",
-              "Fr": "CHARGE DÉSENGAGÉE",
-              "De": "LAST GETRENNT",
-              "Es": "CARGA DESENGANCHADA"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
+        "Fetch_Existing": {
+         "type": "_GuiActuator",
+         "label": {
+          "inactive": {
+           "text": {
+            "En": "FETCH READING (:FETCh?)",
+            "Fr": "LIRE LA MESURE (:FETCh?)",
+            "De": "MESSWERT LESEN (:FETCh?)",
+            "Es": "LEER MEDIDA (:FETCh?)"
            },
-           "state_default": false,
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "set",
-              "sub_path": "LCR",
-              "command": "Set_Inp",
-              "input_name": "state",
-              "converter": ""
-             }
-            }
-           }
+           "text_size": 12,
+           "text_color": "#cccccc"
           }
+         },
+         "AES70": "OcaBooleanActuator",
+         "style": {
+          "active": {
+           "font_style": "bold",
+           "font_size": null,
+           "text_color": "#FF902C",
+           "bg_color": "#000000",
+           "border_color": "#FF9900",
+           "border_thickness": 2,
+           "glow_intensity": 1.944
+          },
+          "inactive": {
+           "font_style": "normal",
+           "font_size": null,
+           "text_color": "#888888",
+           "bg_color": "#2b2b2b",
+           "border_color": "#555555",
+           "border_thickness": 2,
+           "glow_intensity": 0
+          }
+         },
+         "komand_handler": {
+          "enable": true,
+          "komand_type": "nab",
+          "sub_path": "LCR",
+          "command": "Fetch_Existing"
          }
         },
-        "Telemetry_Deck": {
-         "type": "OcaBlock",
-         "description": {
-          "En": "Real-Time Drain Analysis",
-          "Fr": "Analyse de consommation en temps réel",
-          "De": "Echtzeit-Entladungsanalyse",
-          "Es": "Análisis de drenaje en temps réel"
+        "Reading_Readout": {
+         "type": "_TextInput",
+         "label": {
+          "En": "Status, primary, secondary",
+          "Fr": "État, primaire, secondaire",
+          "De": "Status, primär, sekundär",
+          "Es": "Estado, primario, secundario"
          },
-         "fields": {
-          "Meter_Volts": {
-           "type": "_NeedleVUMeter",
-           "domain": {
-            "min": "0",
-            "max": "100",
-            "units": "V"
-           },
-           "label": {
-            "active": {
-             "text": {
-              "En": "INPUT VOLTS",
-              "Fr": "VOLTS D'ENTRÉE",
-              "De": "EINGANGSSPANNUNG",
-              "Es": "VOLTIOS DE ENTRADA"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "nab",
-              "sub_path": "LCR",
-              "command": "Get_Meas_Volt",
-              "converter": ""
-             }
-            }
-           }
-          },
-          "Meter_Amps": {
-           "type": "_NeedleVUMeter",
-           "domain": {
-            "min": "0",
-            "max": "60",
-            "units": "A"
-           },
-           "label": {
-            "active": {
-             "text": {
-              "En": "SINK CURRENT",
-              "Fr": "SINK CURRENT",
-              "De": "SINK CURRENT",
-              "Es": "SINK CURRENT"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "nab",
-              "sub_path": "LCR",
-              "command": "Get_Meas_Curr",
-              "converter": ""
-             }
-            }
-           }
-          },
-          "Meter_Watts": {
-           "type": "_NeedleVUMeter",
-           "domain": {
-            "min": "0",
-            "max": "300",
-            "units": "W"
-           },
-           "label": {
-            "active": {
-             "text": {
-              "En": "DISSIPATION",
-              "Fr": "DISSIPATION",
-              "De": "DISSIPATION",
-              "Es": "DISSIPATION"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "nab",
-              "sub_path": "LCR",
-              "command": "Get_Meas_Pow",
-              "converter": ""
-             }
-            }
-           }
-          }
-         }
-        },
-        "History_Sector": {
-         "type": "OcaBlock",
-         "description": {
-          "En": "Visual Log",
-          "Fr": "Visual Log",
-          "De": "Visual Log",
-          "Es": "Visual Log"
-         },
-         "fields": {
-          "Load_Graph": {
-           "type": "_GuiGraph",
-           "label": {
-            "active": {
-             "text": {
-              "En": "Drain Timeline",
-              "Fr": "Chronologie de consommation",
-              "De": "Entladungs-Zeitachse",
-              "Es": "Línea de tiempo de drenaje"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "description": {
-            "En": "Voltage/Current Drop over Time",
-            "Fr": "Tension/Courant Drop over Temps",
-            "De": "Spannenung/Strom Drop over Zeit",
-            "Es": "Voltaje/Corriente Drop over Tiempo"
-           },
-           "height": 200,
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "nab",
-              "sub_path": "LCR",
-              "command": "Get_Meas_All",
-              "converter": ""
-             }
-            }
-           }
-          }
-         }
-        },
-        "Mode_Logic_Sector": {
-         "type": "OcaBlock",
-         "description": {
-          "En": "Physics Configuration",
-          "Fr": "Physics Configuration",
-          "De": "Physics Konfiguration",
-          "Es": "Physics Configuración"
-         },
-         "fields": {
-          "Mode_Selector": {
-           "type": "_GuiDropDownOption",
-           "label": {
-            "active": {
-             "text": {
-              "En": "Operating Mode",
-              "Fr": "Operating Mode",
-              "De": "Operating Modus",
-              "Es": "Operating Modo"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "options": [
-            "CC (Const Current)",
-            "CV (Const Volt)",
-            "CR (Const Res)",
-            "CP (Const Power)"
-           ],
-           "default_option": "CC (Const Current)",
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "set",
-              "sub_path": "LCR",
-              "command": "Set_Mode",
-              "input_name": "value",
-              "converter": ""
-             }
-            }
-           }
-          }
-         }
-        },
-        "Control_Banks": {
-         "type": "OcaBlock",
-         "description": {
-          "En": "Parameter Adjustment",
-          "Fr": "Parameter Adjustment",
-          "De": "Parameter Adjustment",
-          "Es": "Parameter Adjustment"
-         },
-         "fields": {
-          "CC_Controls": {
-           "type": "OcaBlock",
-           "description": {
-            "En": "Constant Current (CC)",
-            "Fr": "Constant Courant (CC)",
-            "De": "Constant Strom (CC)",
-            "Es": "Constant Corriente (CC)"
-           },
-           "fields": {
-            "Set_Current": {
-             "type": "_GuiHorizontalKnob",
-             "domain": {
-              "min": "0.0",
-              "max": "60.0",
-              "units": "A"
-             },
-             "value": {
-              "default_value": "0.0"
-             },
-             "label": {
-              "active": {
-               "text": {
-                "En": "Current Set",
-                "Fr": "Réglage de courant",
-                "De": "Stromeinstellung",
-                "Es": "Ajuste de corriente"
-               },
-               "text_size": 12,
-               "text_color": "#cccccc"
-              }
-             },
-             "message_details": {
-              "DC_LOAD_MODEL": {
-               "type": "_GuiActuator",
-               "style": {
-                "active": {
-                 "font_style": "bold",
-                 "font_size": null,
-                 "text_color": "#FF902C",
-                 "bg_color": "#000000",
-                 "border_color": "#FF9900",
-                 "border_thickness": 2,
-                 "glow_intensity": 1.944
-                },
-                "inactive": {
-                 "font_style": "normal",
-                 "font_size": null,
-                 "text_color": "#888888",
-                 "bg_color": "#2b2b2b",
-                 "border_color": "#555555",
-                 "border_thickness": 2,
-                 "glow_intensity": 0
-                }
-               },
-               "trigger": false,
-               "komand_handler": {
-                "enable": true,
-                "komand_type": "set",
-                "sub_path": "LCR",
-                "command": "Set_Curr",
-                "input_name": "value",
-                "converter": ""
-               }
-              }
-             }
-            },
-            "Set_Slew": {
-             "type": "_GuiHorizontalKnob",
-             "domain": {
-              "min": "10",
-              "max": "5000",
-              "units": "A/s"
-             },
-             "value": {
-              "default_value": "1000"
-             },
-             "label": {
-              "active": {
-               "text": {
-                "En": "Slew Rate",
-                "Fr": "Slew Rate",
-                "De": "Slew Rate",
-                "Es": "Slew Rate"
-               },
-               "text_size": 12,
-               "text_color": "#cccccc"
-              }
-             },
-             "message_details": {
-              "DC_LOAD_MODEL": {
-               "type": "_GuiActuator",
-               "style": {
-                "active": {
-                 "font_style": "bold",
-                 "font_size": null,
-                 "text_color": "#FF902C",
-                 "bg_color": "#000000",
-                 "border_color": "#FF9900",
-                 "border_thickness": 2,
-                 "glow_intensity": 1.944
-                },
-                "inactive": {
-                 "font_style": "normal",
-                 "font_size": null,
-                 "text_color": "#888888",
-                 "bg_color": "#2b2b2b",
-                 "border_color": "#555555",
-                 "border_thickness": 2,
-                 "glow_intensity": 0
-                }
-               },
-               "trigger": false,
-               "komand_handler": {
-                "enable": true,
-                "komand_type": "set",
-                "sub_path": "LCR",
-                "command": "Set_Curr_Slew",
-                "input_name": "value",
-                "converter": ""
-               }
-              }
-             }
-            }
-           }
-          },
-          "CV_CR_Controls": {
-           "type": "OcaBlock",
-           "description": {
-            "En": "CV / CR Parameters",
-            "Fr": "CV / CR Parameters",
-            "De": "CV / CR Parameters",
-            "Es": "CV / CR Parameters"
-           },
-           "fields": {
-            "Set_Voltage": {
-             "type": "_GuiHorizontalKnob",
-             "domain": {
-              "min": "0.1",
-              "max": "100.0",
-              "units": "V"
-             },
-             "value": {
-              "default_value": "12.0"
-             },
-             "label": {
-              "active": {
-               "text": {
-                "En": "Voltage Set",
-                "Fr": "Réglage de tension",
-                "De": "Spannungseinstellung",
-                "Es": "Ajuste de voltaje"
-               },
-               "text_size": 12,
-               "text_color": "#cccccc"
-              }
-             },
-             "message_details": {
-              "DC_LOAD_MODEL": {
-               "type": "_GuiActuator",
-               "style": {
-                "active": {
-                 "font_style": "bold",
-                 "font_size": null,
-                 "text_color": "#FF902C",
-                 "bg_color": "#000000",
-                 "border_color": "#FF9900",
-                 "border_thickness": 2,
-                 "glow_intensity": 1.944
-                },
-                "inactive": {
-                 "font_style": "normal",
-                 "font_size": null,
-                 "text_color": "#888888",
-                 "bg_color": "#2b2b2b",
-                 "border_color": "#555555",
-                 "border_thickness": 2,
-                 "glow_intensity": 0
-                }
-               },
-               "trigger": false,
-               "komand_handler": {
-                "enable": true,
-                "komand_type": "set",
-                "sub_path": "LCR",
-                "command": "Set_Volt",
-                "input_name": "value",
-                "converter": ""
-               }
-              }
-             }
-            },
-            "Set_Resistance": {
-             "type": "_GuiHorizontalKnob",
-             "domain": {
-              "min": "0.1",
-              "max": "10000",
-              "units": "Ω"
-             },
-             "value": {
-              "default_value": "100"
-             },
-             "label": {
-              "active": {
-               "text": {
-                "En": "Resistance Set",
-                "Fr": "Résistance Set",
-                "De": "Breitrstand Set",
-                "Es": "Resistencia Set"
-               },
-               "text_size": 12,
-               "text_color": "#cccccc"
-              }
-             },
-             "message_details": {
-              "DC_LOAD_MODEL": {
-               "type": "_GuiActuator",
-               "style": {
-                "active": {
-                 "font_style": "bold",
-                 "font_size": null,
-                 "text_color": "#FF902C",
-                 "bg_color": "#000000",
-                 "border_color": "#FF9900",
-                 "border_thickness": 2,
-                 "glow_intensity": 1.944
-                },
-                "inactive": {
-                 "font_style": "normal",
-                 "font_size": null,
-                 "text_color": "#888888",
-                 "bg_color": "#2b2b2b",
-                 "border_color": "#555555",
-                 "border_thickness": 2,
-                 "glow_intensity": 0
-                }
-               },
-               "trigger": false,
-               "komand_handler": {
-                "enable": true,
-                "komand_type": "set",
-                "sub_path": "LCR",
-                "command": "Set_Res",
-                "input_name": "value",
-                "converter": ""
-               }
-              }
-             }
-            }
-           }
-          }
-         }
-        },
-        "Transient_Lab": {
-         "type": "OcaBlock",
-         "description": {
-          "En": "Dynamic Pulse Testing",
-          "Fr": "Test de pulsation dynamique",
-          "De": "Dynamische Impulsprüfung",
-          "Es": "Prueba de pulso dinámico"
-         },
-         "fields": {
-          "Trans_Enable": {
-           "type": "_GuiButtonToggle",
-           "label": {
-            "active": {
-             "text": {
-              "En": "PULSE MODE ON",
-              "Fr": "PULSE MODE ON",
-              "De": "PULSE MODE ON",
-              "Es": "PULSE MODE ON"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            },
-            "inactive": {
-             "text": {
-              "En": "PULSE MODE OFF",
-              "Fr": "MODE PULSÉ DÉSACTIVÉ",
-              "De": "IMPULSMODUS AUS",
-              "Es": "MODO PULSO DESACTIVADO"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "style": {
-            "active": {
-             "font_style": "bold",
-             "font_size": null,
-             "text_color": "#1a1a1a",
-             "bg_color": "#000000",
-             "border_color": "#FF9900",
-             "border_thickness": 2,
-             "glow_intensity": 1.944
-            },
-            "inactive": {
-             "font_style": "normal",
-             "font_size": null,
-             "text_color": "#888888",
-             "bg_color": "#2b2b2b",
-             "border_color": "#555555",
-             "border_thickness": 2,
-             "glow_intensity": 0
-            }
-           },
-           "state_default": false,
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "set",
-              "sub_path": "LCR",
-              "command": "Set_Tran_Stat",
-              "input_name": "value",
-              "converter": ""
-             }
-            }
-           }
-          },
-          "Level_A": {
-           "type": "_GuiHorizontalKnob",
-           "domain": {
-            "units": "A"
-           },
-           "value": {
-            "default_value": "1.0"
-           },
-           "label": {
-            "active": {
-             "text": {
-              "En": "Level A (Base)",
-              "Fr": "Niveau A (Base)",
-              "De": "Pegel A (Base)",
-              "Es": "Nivel A (Base)"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "set",
-              "sub_path": "LCR",
-              "command": "Set_Curr_Lev",
-              "input_name": "value",
-              "converter": ""
-             }
-            }
-           }
-          },
-          "Level_B": {
-           "type": "_GuiHorizontalKnob",
-           "domain": {
-            "units": "A"
-           },
-           "value": {
-            "default_value": "5.0"
-           },
-           "label": {
-            "active": {
-             "text": {
-              "En": "Level B (Peak)",
-              "Fr": "Niveau B (Peak)",
-              "De": "Pegel B (Peak)",
-              "Es": "Nivel B (Peak)"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "set",
-              "sub_path": "LCR",
-              "command": "Set_Curr_Tlev",
-              "input_name": "value",
-              "converter": ""
-             }
-            }
-           }
-          },
-          "Pulse_Freq": {
-           "type": "_GuiHorizontalKnob",
-           "domain": {
-            "min": "0.1",
-            "max": "10000",
-            "units": "Hz"
-           },
-           "value": {
-            "default_value": "100"
-           },
-           "label": {
-            "active": {
-             "text": {
-              "En": "Frequency",
-              "Fr": "Fréquence",
-              "De": "Frequenz",
-              "Es": "Frecuencia"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "set",
-              "sub_path": "LCR",
-              "command": "Set_Tran_Freq",
-              "input_name": "value",
-              "converter": ""
-             }
-            }
-           }
-          },
-          "Pulse_Duty": {
-           "type": "_GuiHorizontalKnob",
-           "domain": {
-            "min": "1",
-            "max": "99",
-            "units": "%"
-           },
-           "value": {
-            "default_value": "50"
-           },
-           "label": {
-            "active": {
-             "text": {
-              "En": "Duty Cycle",
-              "Fr": "Duty Cycle",
-              "De": "Duty Cycle",
-              "Es": "Duty Cycle"
-             },
-             "text_size": 12,
-             "text_color": "#cccccc"
-            }
-           },
-           "message_details": {
-            "DC_LOAD_MODEL": {
-             "type": "_GuiActuator",
-             "style": {
-              "active": {
-               "font_style": "bold",
-               "font_size": null,
-               "text_color": "#FF902C",
-               "bg_color": "#000000",
-               "border_color": "#FF9900",
-               "border_thickness": 2,
-               "glow_intensity": 1.944
-              },
-              "inactive": {
-               "font_style": "normal",
-               "font_size": null,
-               "text_color": "#888888",
-               "bg_color": "#2b2b2b",
-               "border_color": "#555555",
-               "border_thickness": 2,
-               "glow_intensity": 0
-              }
-             },
-             "trigger": false,
-             "komand_handler": {
-              "enable": true,
-              "komand_type": "set",
-              "sub_path": "LCR",
-              "command": "Set_Tran_Dcyc",
-              "input_name": "value",
-              "converter": ""
-             }
-            }
-           }
-          }
+         "value_default": "---",
+         "komand_readout": true,
+         "read_only": true,
+         "layout": {
+          "width": "100%",
+          "font": 13
          }
         }
        }
@@ -1883,7 +1134,7 @@
    "LCR.json": "INSTRUMENTS/INSTRUMENT.LCR/gui/LCR.json",
    "descriptor": "INSTRUMENTS/INSTRUMENT.LCR/4263A/4263A.gui"
   },
-  "hash": "5d04379fb778ec3d58b3a210979f4768bd44c79260f286207f2d210582780d99"
+  "hash": "ebb6b5cb6fb2a02eecda988eb6dbcb95c0c0e493a47071fdedef7cb228a8fa57"
  },
  "aka": [
   "Agilent Technologies",
