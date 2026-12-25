@@ -55,3 +55,11 @@ Rules that block a save (`bim/part.py:335`):
 
 - ISO 16739-1:2024 (IFC), schema `IFC4X3_ADD2`, view `ReferenceView` (the header of every `.ifc`).
 - Licence: MIT. Product pictures and pages are links to their publishers; the files are not copied here.
+
+## Audit coverage
+
+Line-by-line audit, 2026-12-24.
+
+Files read: `README.md` (first 30 lines), `.gitattributes`, one `_maker.json`, one `<model>.bim.json` and the head of its `.ifc` twin. The code line numbers on this page were checked against the parent `SRC/`.
+
+First-party files not read: the other data files (about 38 700 `.bim.json`, `.ifc` and `_maker.json` files) are bulk data; only the samples above were read. The repository holds no code.
