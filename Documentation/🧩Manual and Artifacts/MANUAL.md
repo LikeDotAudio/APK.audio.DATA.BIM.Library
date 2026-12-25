@@ -33,7 +33,7 @@ The Table lens shows one row for each part.
 
 *The BIM library app, Table lens, reading this data.*
 
-The Data quality lens shows which fields are declared, seeded or missing.
+The Data quality lens shows the declared, seeded and missing fields.
 
 ![Data quality lens](../%F0%9F%93%B8Shots/data-quality.png)
 
